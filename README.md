@@ -29,11 +29,14 @@ npm run dev      # http://localhost:3000
 - **Événements de la frise :** `content/frise.json`, du plus ancien au plus récent : c'est la place dans le fichier qui fait la bonne réponse. `icone` est un des dessins de `components/decors/IconeFrise.tsx`.
 - **Paroles de « Qui a dit ça ? » :** `content/paroles.json`. Une parole, un contexte, la bonne personne et trois autres. Chaque nom doit avoir son portrait dans `lib/portraits.ts`.
 - **Versets à trous :** `content/versets.json`. Les mots à trouver sont entre crochets dans `texte`, `\n` va à la ligne, et `intrus` liste les mots en trop.
-- **Texte biblique :** les paroles et les versets cités sont recopiés de la Louis Segond 1910 (domaine public). Toute correction doit suivre ce texte.
+- **Mots croisés :** `content/mots-croises.json`. De 4 à 9 lettres, avec un indice et une référence. Les grilles se composent toutes seules, et deux mots dont l'un figure dans l'indice de l'autre ne sortent jamais ensemble.
+- **Versets du labyrinthe :** `content/eaux.json`, un par cruche ramassée.
+- **Voyages de Paul :** `content/voyages.json`. Huit étapes par voyage, chacune avec un indice facile et un difficile. `position` et `par` sont des longitudes et latitudes ; `par` fait passer la route par la mer. Les côtes sont dans `lib/carte.ts`.
+- **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Louis Segond 1910 (domaine public). Toute correction doit suivre ce texte.
 - **Animaux du Memory :** noms dans `lib/memory.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts, comptes de don, vœux :** `lib/site.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
-- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts` et `lib/versets.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts` et `lib/voyages.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
 - **Couleurs et mise en page :** `app/globals.css`.
 
 ## Logo de l'église
@@ -42,4 +45,4 @@ npm run dev      # http://localhost:3000
 
 ## Données des joueurs
 
-Réglages, records, questions, grilles, personnages, affirmations, événements, paroles et versets déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.
+Réglages, records, questions, grilles, personnages, affirmations, événements, paroles, versets, mots croisés et voyages déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.

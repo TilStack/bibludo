@@ -111,6 +111,20 @@
   .parchemin { animation: deroule .5s ease-out; }
   @keyframes deroule { from { opacity: 0; scale: 1 .3; } }
   .trou[data-etat="rempli"] { animation: surgit .3s ease-out; }
+  .croises-grille [data-etat="trouvee"], .croises-liste [data-trouve] { animation: bravo .45s ease-out; }
+  .croises-indice p { animation: surgit-doux .3s ease-out; }
+  .clavier button, .voyages-choix button { transition: scale .12s, background-color .2s, opacity .2s; }
+  .clavier button:active, .voyages-choix button:not(:disabled):active { scale: .94; }
+  .laby-heros { transition: translate .28s ease-out; }
+  .laby-cruche svg { animation: goutte 1.8s ease-in-out infinite alternate; }
+  @keyframes goutte { from { scale: .92; } to { scale: 1.06; } }
+  .laby-message [data-etat="faux"] { animation: secoue .4s; }
+  .laby-verset { animation: surgit-doux .4s ease-out; }
+  .voyages-route { animation: fondu .7s ease-out; }
+  .voyages-cote h1 { animation: monte .4s ease-out; }
+  .voyages-carte [data-etat="ici"] { transform-box: fill-box; transform-origin: center; animation: surgit .5s ease-out; }
+  .voyages-choix [data-etat="juste"] { animation: bravo .45s ease-out; }
+  .voyages-choix [data-etat="faux"] { animation: secoue .4s; }
 
   /* Résultat */
   .resultat { position: relative; overflow: hidden; }
