@@ -43,7 +43,6 @@
   { "id": "bapteme-jesus", "niveau": 1, "nom": "Le baptême de Jésus", "reference": "Matthieu 3", "icone": "colombe" },
   { "id": "cana", "niveau": 2, "nom": "Les noces de Cana", "reference": "Jean 2", "icone": "cruche" },
   { "id": "pains", "niveau": 2, "nom": "La multiplication des pains", "reference": "Matthieu 14", "icone": "pain" },
-  { "id": "transfiguration", "niveau": 3, "nom": "La transfiguration", "reference": "Matthieu 17", "icone": "montagne" },
   { "id": "lazare", "niveau": 3, "nom": "La résurrection de Lazare", "reference": "Jean 11", "icone": "tombeau" },
   { "id": "rameaux", "niveau": 2, "nom": "L'entrée à Jérusalem", "reference": "Matthieu 21", "icone": "chemin" },
   { "id": "dernier-repas", "niveau": 1, "nom": "Le dernier repas de Jésus", "reference": "Matthieu 26", "icone": "pain" },
