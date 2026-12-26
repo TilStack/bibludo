@@ -1,0 +1,572 @@
+[
+  {
+    "mot": "Moïse",
+    "niveau": 1,
+    "indice": "Dieu lui parle depuis un buisson en feu",
+    "reference": "Exode 3.4"
+  },
+  {
+    "mot": "David",
+    "niveau": 1,
+    "indice": "Il joue de la harpe pour calmer le roi Saül",
+    "reference": "1 Samuel 16.23"
+  },
+  {
+    "mot": "Arche",
+    "niveau": 1,
+    "indice": "Huit personnes y échappent au déluge",
+    "reference": "1 Pierre 3.20"
+  },
+  {
+    "mot": "Jonas",
+    "niveau": 1,
+    "indice": "Il s'enfuit en bateau et réveille une tempête",
+    "reference": "Jonas 1.3-4"
+  },
+  {
+    "mot": "Marie",
+    "niveau": 1,
+    "indice": "Elle voyage vers Bethléhem en attendant un enfant",
+    "reference": "Luc 2.4-5"
+  },
+  {
+    "mot": "Pierre",
+    "niveau": 1,
+    "indice": "Il renie Jésus avant le chant du coq",
+    "reference": "Matthieu 26.74-75"
+  },
+  {
+    "mot": "Adam",
+    "niveau": 1,
+    "indice": "Le premier homme",
+    "reference": "1 Corinthiens 15.45"
+  },
+  {
+    "mot": "Esther",
+    "niveau": 1,
+    "indice": "Orpheline élevée par Mardochée, elle devient reine",
+    "reference": "Esther 2.7-17"
+  },
+  {
+    "mot": "Samson",
+    "niveau": 1,
+    "indice": "Il perd sa force avec ses cheveux",
+    "reference": "Juges 16.19"
+  },
+  {
+    "mot": "Goliath",
+    "niveau": 1,
+    "indice": "Un géant abattu d'une seule pierre",
+    "reference": "1 Samuel 17.49"
+  },
+  {
+    "mot": "Abel",
+    "niveau": 1,
+    "indice": "Le frère tué par Caïn",
+    "reference": "Genèse 4.8"
+  },
+  {
+    "mot": "Croix",
+    "niveau": 1,
+    "indice": "Simon de Cyrène la porte derrière Jésus",
+    "reference": "Luc 23.26"
+  },
+  {
+    "mot": "Étoile",
+    "niveau": 1,
+    "indice": "Les mages la suivent jusqu'à Bethléhem",
+    "reference": "Matthieu 2.9"
+  },
+  {
+    "mot": "Manne",
+    "niveau": 1,
+    "indice": "Du pain au goût de gâteau au miel",
+    "reference": "Exode 16.31"
+  },
+  {
+    "mot": "Daniel",
+    "niveau": 1,
+    "indice": "Un ange ferme la gueule des lions pour lui",
+    "reference": "Daniel 6.22"
+  },
+  {
+    "mot": "Joseph",
+    "niveau": 1,
+    "indice": "Ses frères le vendent pour vingt sicles d'argent",
+    "reference": "Genèse 37.28"
+  },
+  {
+    "mot": "Crèche",
+    "niveau": 1,
+    "indice": "L'enfant Jésus y est couché, faute de place à l'hôtellerie",
+    "reference": "Luc 2.7"
+  },
+  {
+    "mot": "Berger",
+    "niveau": 1,
+    "indice": "« L'Éternel est mon … »",
+    "reference": "Psaume 23.1"
+  },
+  {
+    "mot": "Judas",
+    "niveau": 1,
+    "indice": "Il donne un baiser à Jésus pour le livrer",
+    "reference": "Luc 22.47-48"
+  },
+  {
+    "mot": "Égypte",
+    "niveau": 1,
+    "indice": "Joseph y devient gouverneur",
+    "reference": "Genèse 41.41"
+  },
+  {
+    "mot": "Salomon",
+    "niveau": 1,
+    "indice": "Il construit le temple de Jérusalem",
+    "reference": "1 Rois 6.1"
+  },
+  {
+    "mot": "Paul",
+    "niveau": 1,
+    "indice": "On l'appelait aussi Saul",
+    "reference": "Actes 13.9"
+  },
+  {
+    "mot": "Agneau",
+    "niveau": 1,
+    "indice": "Jean-Baptiste appelle Jésus « l'… de Dieu »",
+    "reference": "Jean 1.29"
+  },
+  {
+    "mot": "Colombe",
+    "niveau": 1,
+    "indice": "L'Esprit descend sur Jésus comme cet oiseau",
+    "reference": "Matthieu 3.16"
+  },
+  {
+    "mot": "Jardin",
+    "niveau": 1,
+    "indice": "Dieu en plante un en Éden",
+    "reference": "Genèse 2.8"
+  },
+  {
+    "mot": "Lion",
+    "niveau": 1,
+    "indice": "David en a tué un pour sauver une brebis",
+    "reference": "1 Samuel 17.34-36"
+  },
+  {
+    "mot": "Zachée",
+    "niveau": 1,
+    "indice": "Un chef des publicains, de petite taille",
+    "reference": "Luc 19.2-3"
+  },
+  {
+    "mot": "Thomas",
+    "niveau": 1,
+    "indice": "« Mon Seigneur et mon Dieu ! », dit ce disciple",
+    "reference": "Jean 20.28"
+  },
+  {
+    "mot": "Temple",
+    "niveau": 1,
+    "indice": "À douze ans, Jésus y écoute les docteurs",
+    "reference": "Luc 2.46"
+  },
+  {
+    "mot": "Ange",
+    "niveau": 1,
+    "indice": "Gabriel en est un",
+    "reference": "Luc 1.26"
+  },
+  {
+    "mot": "Mages",
+    "niveau": 1,
+    "indice": "Ils offrent de l'or, de l'encens et de la myrrhe",
+    "reference": "Matthieu 2.11"
+  },
+  {
+    "mot": "Pain",
+    "niveau": 1,
+    "indice": "Jésus en multiplie cinq pour une foule",
+    "reference": "Matthieu 14.19"
+  },
+  {
+    "mot": "Sinaï",
+    "niveau": 2,
+    "indice": "La montagne de la loi",
+    "reference": "Exode 19.20"
+  },
+  {
+    "mot": "Ésaü",
+    "niveau": 2,
+    "indice": "Il vend son droit d'aînesse contre un potage",
+    "reference": "Genèse 25.33-34"
+  },
+  {
+    "mot": "Gédéon",
+    "niveau": 2,
+    "indice": "Vainqueur avec trois cents hommes",
+    "reference": "Juges 7.7"
+  },
+  {
+    "mot": "Ruth",
+    "niveau": 2,
+    "indice": "Elle glane dans le champ de Boaz",
+    "reference": "Ruth 2.3"
+  },
+  {
+    "mot": "Lévi",
+    "niveau": 2,
+    "indice": "Sa tribu ne reçoit pas de territoire",
+    "reference": "Deutéronome 10.9"
+  },
+  {
+    "mot": "Silas",
+    "niveau": 2,
+    "indice": "Le compagnon de Paul au deuxième voyage",
+    "reference": "Actes 15.40"
+  },
+  {
+    "mot": "Marthe",
+    "niveau": 2,
+    "indice": "Elle accueille Jésus et s'occupe du service",
+    "reference": "Luc 10.38-40"
+  },
+  {
+    "mot": "Lazare",
+    "niveau": 2,
+    "indice": "Jésus pleure devant son tombeau",
+    "reference": "Jean 11.35-38"
+  },
+  {
+    "mot": "Samuel",
+    "niveau": 2,
+    "indice": "Il verse l'huile sur la tête de David",
+    "reference": "1 Samuel 16.13"
+  },
+  {
+    "mot": "Aaron",
+    "niveau": 2,
+    "indice": "Le frère de Moïse",
+    "reference": "Exode 4.14"
+  },
+  {
+    "mot": "Jéricho",
+    "niveau": 2,
+    "indice": "Israël en fait le tour pendant sept jours",
+    "reference": "Josué 6.14-15"
+  },
+  {
+    "mot": "Élie",
+    "niveau": 2,
+    "indice": "Il monte au ciel dans un tourbillon",
+    "reference": "2 Rois 2.11"
+  },
+  {
+    "mot": "Rebecca",
+    "niveau": 2,
+    "indice": "Elle puise de l'eau pour les chameaux",
+    "reference": "Genèse 24.19"
+  },
+  {
+    "mot": "Rachel",
+    "niveau": 2,
+    "indice": "Jacob travaille sept ans pour l'épouser",
+    "reference": "Genèse 29.20"
+  },
+  {
+    "mot": "Isaac",
+    "niveau": 2,
+    "indice": "Abraham avait cent ans à sa naissance",
+    "reference": "Genèse 21.5"
+  },
+  {
+    "mot": "Anne",
+    "niveau": 2,
+    "indice": "Elle prie en silence pour avoir un fils",
+    "reference": "1 Samuel 1.13"
+  },
+  {
+    "mot": "Babel",
+    "niveau": 2,
+    "indice": "Ses briques devaient toucher le ciel",
+    "reference": "Genèse 11.3-9"
+  },
+  {
+    "mot": "Pâque",
+    "niveau": 2,
+    "indice": "La fête qui rappelle la sortie d'Égypte",
+    "reference": "Exode 12.26-27"
+  },
+  {
+    "mot": "Hérode",
+    "niveau": 2,
+    "indice": "Il demande aux mages de revenir le voir",
+    "reference": "Matthieu 2.7-8"
+  },
+  {
+    "mot": "Pilate",
+    "niveau": 2,
+    "indice": "Il se lave les mains devant la foule",
+    "reference": "Matthieu 27.24"
+  },
+  {
+    "mot": "Barabbas",
+    "niveau": 2,
+    "indice": "La foule le choisit à la place de Jésus",
+    "reference": "Matthieu 27.21"
+  },
+  {
+    "mot": "Cana",
+    "niveau": 2,
+    "indice": "Des noces, et l'eau devient du vin",
+    "reference": "Jean 2.1-11"
+  },
+  {
+    "mot": "Étienne",
+    "niveau": 2,
+    "indice": "Lapidé, il voit les cieux ouverts",
+    "reference": "Actes 7.56-59"
+  },
+  {
+    "mot": "Lydie",
+    "niveau": 2,
+    "indice": "Elle vend de la pourpre et ouvre sa maison à Paul",
+    "reference": "Actes 16.14-15"
+  },
+  {
+    "mot": "Josué",
+    "niveau": 2,
+    "indice": "Il succède à Moïse",
+    "reference": "Deutéronome 34.9"
+  },
+  {
+    "mot": "Caleb",
+    "niveau": 2,
+    "indice": "Il dit au peuple : « Montons, emparons-nous du pays »",
+    "reference": "Nombres 13.30"
+  },
+  {
+    "mot": "Jacob",
+    "niveau": 2,
+    "indice": "Il lutte toute une nuit et reçoit le nom d'Israël",
+    "reference": "Genèse 32.24-28"
+  },
+  {
+    "mot": "Sara",
+    "niveau": 2,
+    "indice": "Elle rit en apprenant qu'elle aura un fils",
+    "reference": "Genèse 18.12"
+  },
+  {
+    "mot": "Fronde",
+    "niveau": 2,
+    "indice": "L'arme du jeune David",
+    "reference": "1 Samuel 17.40"
+  },
+  {
+    "mot": "Saül",
+    "niveau": 2,
+    "indice": "Il essaie de clouer David au mur avec sa lance",
+    "reference": "1 Samuel 18.11"
+  },
+  {
+    "mot": "Myrrhe",
+    "niveau": 2,
+    "indice": "Un parfum offert à la naissance de Jésus",
+    "reference": "Matthieu 2.11"
+  },
+  {
+    "mot": "Élisée",
+    "niveau": 3,
+    "indice": "Il fait flotter un fer de hache",
+    "reference": "2 Rois 6.5-6"
+  },
+  {
+    "mot": "Naaman",
+    "niveau": 3,
+    "indice": "Il se plonge sept fois dans le Jourdain",
+    "reference": "2 Rois 5.14"
+  },
+  {
+    "mot": "Abigaïl",
+    "niveau": 3,
+    "indice": "Elle apaise David en lui apportant des vivres",
+    "reference": "1 Samuel 25.18-35"
+  },
+  {
+    "mot": "Boaz",
+    "niveau": 3,
+    "indice": "Il rachète le champ de Naomi",
+    "reference": "Ruth 4.9"
+  },
+  {
+    "mot": "Débora",
+    "niveau": 3,
+    "indice": "Elle juge Israël sous un palmier",
+    "reference": "Juges 4.4-5"
+  },
+  {
+    "mot": "Éhud",
+    "niveau": 3,
+    "indice": "Le juge qui ne se servait pas de la main droite",
+    "reference": "Juges 3.15"
+  },
+  {
+    "mot": "Nathan",
+    "niveau": 3,
+    "indice": "Il reprend David avec l'histoire d'une brebis",
+    "reference": "2 Samuel 12.1-7"
+  },
+  {
+    "mot": "Jonathan",
+    "niveau": 3,
+    "indice": "Il aime David comme son âme",
+    "reference": "1 Samuel 18.1"
+  },
+  {
+    "mot": "Séphora",
+    "niveau": 3,
+    "indice": "La femme de Moïse",
+    "reference": "Exode 2.21"
+  },
+  {
+    "mot": "Rahab",
+    "niveau": 3,
+    "indice": "Un cordon de fil cramoisi à sa fenêtre la protège",
+    "reference": "Josué 2.18"
+  },
+  {
+    "mot": "Néhémie",
+    "niveau": 3,
+    "indice": "Échanson du roi, il rebâtit la muraille",
+    "reference": "Néhémie 1.11 et 2.17"
+  },
+  {
+    "mot": "Esdras",
+    "niveau": 3,
+    "indice": "Il lit la loi au peuple depuis le matin jusqu'au milieu du jour",
+    "reference": "Néhémie 8.3"
+  },
+  {
+    "mot": "Amos",
+    "niveau": 3,
+    "indice": "Berger, il cultivait aussi des sycomores",
+    "reference": "Amos 7.14"
+  },
+  {
+    "mot": "Osée",
+    "niveau": 3,
+    "indice": "Prophète, fils de Beéri",
+    "reference": "Osée 1.1"
+  },
+  {
+    "mot": "Michée",
+    "niveau": 3,
+    "indice": "Il annonce que le chef d'Israël sortira de Bethléhem",
+    "reference": "Michée 5.1"
+  },
+  {
+    "mot": "Balaam",
+    "niveau": 3,
+    "indice": "Son ânesse lui parle",
+    "reference": "Nombres 22.28"
+  },
+  {
+    "mot": "Nimrod",
+    "niveau": 3,
+    "indice": "Un vaillant chasseur devant l'Éternel",
+    "reference": "Genèse 10.9"
+  },
+  {
+    "mot": "Nebo",
+    "niveau": 3,
+    "indice": "Du haut de ce mont, Moïse voit le pays promis",
+    "reference": "Deutéronome 34.1"
+  },
+  {
+    "mot": "Patmos",
+    "niveau": 3,
+    "indice": "L'île de l'Apocalypse",
+    "reference": "Apocalypse 1.9"
+  },
+  {
+    "mot": "Damas",
+    "niveau": 3,
+    "indice": "Paul en sort de nuit, dans une corbeille",
+    "reference": "Actes 9.25"
+  },
+  {
+    "mot": "Tabitha",
+    "niveau": 3,
+    "indice": "Couturière de Joppé, Pierre la ramène à la vie",
+    "reference": "Actes 9.36-41"
+  },
+  {
+    "mot": "Philippe",
+    "niveau": 3,
+    "indice": "Il rejoint un Éthiopien sur son char",
+    "reference": "Actes 8.29-31"
+  },
+  {
+    "mot": "Eunice",
+    "niveau": 3,
+    "indice": "La mère de Timothée",
+    "reference": "2 Timothée 1.5"
+  },
+  {
+    "mot": "Béthanie",
+    "niveau": 3,
+    "indice": "Le village de Marthe, Marie et Lazare",
+    "reference": "Jean 11.1"
+  },
+  {
+    "mot": "Céphas",
+    "niveau": 3,
+    "indice": "Le nom que Jésus donne à Simon",
+    "reference": "Jean 1.42"
+  },
+  {
+    "mot": "Nicodème",
+    "niveau": 3,
+    "indice": "Il apporte cent livres d'aromates au tombeau",
+    "reference": "Jean 19.39"
+  },
+  {
+    "mot": "Matthias",
+    "niveau": 3,
+    "indice": "Tiré au sort pour remplacer Judas",
+    "reference": "Actes 1.26"
+  },
+  {
+    "mot": "Ananias",
+    "niveau": 3,
+    "indice": "Il hésite à aller voir Saul, à Damas",
+    "reference": "Actes 9.10-14"
+  },
+  {
+    "mot": "Timothée",
+    "niveau": 3,
+    "indice": "Paul l'appelle son enfant légitime en la foi",
+    "reference": "1 Timothée 1.2"
+  },
+  {
+    "mot": "Agar",
+    "niveau": 3,
+    "indice": "Un ange la trouve près d'une source, au désert",
+    "reference": "Genèse 16.7-8"
+  },
+  {
+    "mot": "Éphod",
+    "niveau": 3,
+    "indice": "Le vêtement de lin du jeune Samuel",
+    "reference": "1 Samuel 2.18"
+  },
+  {
+    "mot": "Josias",
+    "niveau": 3,
+    "indice": "Il devient roi à huit ans",
+    "reference": "2 Rois 22.1"
+  }
+]

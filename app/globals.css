@@ -521,6 +521,129 @@ h1:focus { outline: none; }
   .mots-libres button { min-height: 48px; padding: 0 16px; font-size: 18px; }
 }
 
+/* Mots croisés */
+.page-croises { --fond: #dbe6fb; --vague1: #b3c8f3; --vague2: #7f9fe0; --cadre: #24407c; --case: #fff; --case-mot: #fff0c2; --case-sure: #e3eafa; --case-trouvee: #bfe8cf; }
+[data-theme="sombre"] .page-croises { --fond: #132650; --vague1: #223f7c; --vague2: #2f5199; --cadre: #0a1838; }
+.croises-duo { display: grid; grid-template-columns: minmax(0, 500px) minmax(0, 1fr); gap: 40px; align-items: start; }
+.croises-grille { display: grid; grid-template-columns: repeat(var(--colonnes), minmax(0, 1fr)); gap: 4px; padding: 14px; border-radius: 24px; background: var(--cadre); }
+.croises-grille button { position: relative; aspect-ratio: 1; padding: 0; border-radius: 8px; background: var(--case); color: var(--nuit); font: 400 clamp(20px, 5.4vw, 27px)/1 var(--titre); }
+.croises-grille button:focus-visible { outline: 3px solid #fff; outline-offset: 0; }
+.croises-grille small { position: absolute; left: 4px; top: 3px; font: 800 12px/1 "Nunito Variable", sans-serif; }
+.croises-grille [data-mot] { background: var(--case-mot); }
+.croises-grille [data-etat="offerte"]:not([data-mot]) { background: var(--case-sure); }
+.croises-grille [data-etat="trouvee"] { background: var(--case-trouvee); }
+.croises-grille [data-etat="manquee"] { background: #f7c9bf; }
+.croises-grille [aria-current] { background: var(--jaune); }
+.croises-cote { display: flex; flex-direction: column; gap: 16px; }
+.croises-indice { border-radius: 22px; padding: 16px 22px; background: var(--pan); font-size: 16px; }
+.croises-indice p { font: 400 27px/1.14 var(--titre); }
+.croises-message { margin-top: 6px; min-height: 1.4em; font-weight: 800; }
+.clavier { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; touch-action: manipulation; }
+.clavier button { height: 48px; padding: 0; border-radius: 12px; background: var(--pan); font-weight: 800; font-size: 19px; }
+.clavier .clavier-effacer { grid-column: span 4; background: var(--encre); color: var(--pan); font-size: 17px; }
+.croises-liste { display: flex; flex-direction: column; gap: 6px; }
+.croises-liste h2 { font-size: 21px; }
+.croises-liste button { min-height: 48px; padding: 8px 16px; border-radius: 15px; background: var(--pan); text-align: left; font-size: 16px; line-height: 1.25; display: flex; align-items: center; gap: 14px; }
+.croises-liste button > strong { flex: none; min-width: 1.2em; }
+.croises-liste button[aria-pressed="true"] { background: var(--jaune); color: var(--nuit); }
+.croises-liste [data-trouve] { background: #bfe8cf !important; color: var(--nuit); }
+.croises-liste small { display: block; margin-top: 2px; font-size: 15px; font-weight: 800; }
+@media (max-width: 860px) {
+  .page-croises .contenu { gap: 14px; padding-top: 14px; }
+  .croises-duo { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .croises-grille { width: 100%; max-width: clamp(290px, 100svh - 330px, 460px); margin: 0 auto; padding: 8px; gap: 3px; border-radius: 20px; }
+  .croises-grille small { left: 3px; top: 2px; font-size: 11px; }
+  .croises-cote { gap: 12px; }
+  .croises-indice { padding: 10px 16px; font-size: 15px; }
+  .croises-indice p { font-size: 21px; }
+  .croises-message { margin-top: 2px; }
+  .clavier { gap: 4px; }
+  .page-croises .actions { gap: 8px; }
+  .page-croises .actions .bouton { flex: 1 1 auto; padding: 8px 12px; font-size: 16px; }
+}
+
+/* Labyrinthe du désert */
+.page-labyrinthe { --fond: #ffe0a3; --vague1: #f0b566; --vague2: #d98f3f; --sable: #fff0cc; --roche: #c67a34; --roche-ombre: #8f4d18; --touche-ombre: #b9762c; }
+[data-theme="sombre"] .page-labyrinthe { --fond: #2b2140; --vague1: #5a3a45; --vague2: #7a4a3a; --sable: #e9cf98; --roche: #8a4f2c; --roche-ombre: #55290f; --touche-ombre: #14245a; }
+.laby-duo { display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); gap: 48px; align-items: start; }
+.laby-plan { position: relative; aspect-ratio: 1; border-radius: 24px; overflow: hidden; background: var(--sable); touch-action: none; user-select: none; -webkit-user-select: none; }
+.laby-plan > svg { display: block; width: 100%; height: 100%; }
+.laby-roche { fill: var(--roche); }
+.laby-ombre { fill: var(--roche-ombre); }
+.laby-objet { position: absolute; left: 0; top: 0; width: calc(100% / var(--cases)); height: calc(100% / var(--cases)); translate: calc(var(--x) * 100%) calc(var(--y) * 100%); pointer-events: none; }
+.laby-objet svg { display: block; width: 100%; height: 100%; }
+.laby-heros svg { scale: 1.25; }
+.laby-cote { display: flex; flex-direction: column; gap: 18px; }
+.laby-cote h1 { font-size: 38px; line-height: 1.08; }
+.laby-compte { display: flex; align-items: center; gap: 12px; }
+.laby-compte span { flex: none; width: 46px; height: 46px; }
+.laby-compte [data-vide] { opacity: .3; }
+.laby-message { min-height: 62px; padding: 12px 20px; border-radius: 20px; background: var(--pan); font-weight: 800; display: flex; align-items: center; }
+.laby-fleches { display: grid; grid-template: ". haut ." 68px "gauche . droite" 68px ". bas ." 68px / 68px 68px 68px; gap: 8px; justify-content: center; }
+.laby-fleches button { padding: 0; border-radius: 22px; background: var(--pan); box-shadow: 0 5px 0 var(--touche-ombre); display: grid; place-items: center; touch-action: manipulation; }
+.laby-fleches button:active { translate: 0 3px; box-shadow: 0 2px 0 var(--touche-ombre); }
+.laby-fleches [data-direction="haut"] { grid-area: haut; }
+.laby-fleches [data-direction="gauche"] { grid-area: gauche; }
+.laby-fleches [data-direction="droite"] { grid-area: droite; }
+.laby-fleches [data-direction="bas"] { grid-area: bas; }
+.laby-fleches svg { fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.laby-verset { margin: 0; padding: 16px 20px; border-radius: 20px; background: #d5eef4; color: var(--nuit); }
+.laby-verset cite { display: block; margin-top: 4px; font-style: normal; font-weight: 800; font-size: 16px; }
+@media (max-width: 860px) {
+  .page-labyrinthe .contenu { padding-top: 14px; }
+  .laby-duo { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .laby-plan { width: 100%; max-width: 560px; margin: 0 auto; border-radius: 18px; }
+  .laby-cote { gap: 12px; }
+  /* Le but du jeu est redit dans le message : la place sert aux flèches. */
+  .laby-cote h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .laby-compte span { width: 34px; height: 34px; }
+  .laby-message { min-height: 52px; padding: 8px 16px; font-size: 16px; line-height: 1.25; }
+}
+
+@media (max-width: 860px) and (max-height: 700px) {
+  .laby-fleches { grid-template-rows: 56px 56px 56px; }
+}
+
+/* Les voyages de Paul */
+.page-voyages { --fond: #cfeaf0; --vague1: #93d0dc; --vague2: #58b4c6; --mer: #58b4c6; --terre: #f3dca2; --cote: #d2ab5e; }
+[data-theme="sombre"] .page-voyages { --fond: #0f2a4d; --vague1: #17456a; --vague2: #1c5f7d; --mer: #2b7f95; --terre: #d9bd80; --cote: #a98442; }
+.voyages-duo { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.voyages-carte { display: block; width: 100%; border-radius: 28px; background: var(--mer); }
+.voyages-terre { fill: var(--terre); stroke: var(--cote); stroke-width: calc(3px * var(--echelle)); stroke-linejoin: round; }
+.voyages-route { fill: none; stroke: #d23a22; stroke-width: calc(8px * var(--echelle)); stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: calc(1px * var(--echelle)) calc(15px * var(--echelle)); }
+.voyages-carte circle { r: calc(10px * var(--echelle)); fill: #fff; stroke: #14305f; stroke-width: calc(5px * var(--echelle)); }
+.voyages-carte [data-etat="passee"] { fill: #ffd04a; }
+.voyages-carte [data-etat="ici"] { r: calc(16px * var(--echelle)); fill: #d23a22; }
+.voyages-carte text { font: 400 calc(30px * var(--echelle))/1 var(--titre); fill: #14305f; stroke: #fff; stroke-width: calc(8px * var(--echelle)); stroke-linejoin: round; paint-order: stroke; }
+.voyages-cote { display: flex; flex-direction: column; gap: 16px; }
+.voyages-cote h1 { font-size: 30px; line-height: 1.14; text-wrap: balance; }
+.voyages-cote h1 + p { margin-top: 8px; }
+.voyages-choix { display: flex; flex-direction: column; gap: 10px; }
+.voyages-choix button { min-height: 56px; padding: 8px 20px; border-radius: 19px; background: var(--pan); font-weight: 800; font-size: 20px; line-height: 1.2; text-align: left; }
+.voyages-choix [data-etat="juste"] { background: var(--vert); color: #fff; }
+.voyages-choix [data-etat="faux"] { background: var(--erreur); color: #fff; }
+.voyages-choix [data-etat="autre"] { opacity: .6; }
+.voyages-cote .verdict { padding: 16px 20px 22px; gap: 14px; }
+.voyages-cote .verdict > div { flex-basis: 200px; }
+.voyages-cote .verdict .bouton { flex: none; }
+@media (hover: hover) {
+  .voyages-choix button:not(:disabled):hover { box-shadow: inset 0 0 0 4px var(--jaune); }
+}
+@media (max-width: 860px) {
+  .page-voyages .contenu { gap: 14px; padding-top: 14px; }
+  .voyages-duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .voyages-carte { border-radius: 20px; }
+  .voyages-carte text { font-size: calc(50px * var(--echelle)); stroke-width: calc(12px * var(--echelle)); }
+  .voyages-cote { gap: 12px; }
+  .voyages-cote h1 { font-size: 24px; }
+  .voyages-route { stroke-width: calc(12px * var(--echelle)); stroke-dasharray: calc(1px * var(--echelle)) calc(22px * var(--echelle)); }
+  .voyages-carte circle { r: calc(13px * var(--echelle)); }
+  .voyages-carte [data-etat="ici"] { r: calc(20px * var(--echelle)); }
+  .voyages-cote .verdict .bouton { width: 100%; }
+  .voyages-choix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .voyages-choix button { padding: 8px 14px; font-size: 18px; }
+}
+
 /* Réglages */
 .page-reglages { --fond: #ffe9bd; --creux: #dfe9f2; }
 [data-theme="sombre"] .page-reglages { --fond: #0f1d44; --creux: #122450; }
@@ -567,4 +690,5 @@ h1:focus { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .bouton-rouge:active:not(:disabled), .jouer:active, .vrai-choix button:active { transform: none; }
+  .laby-fleches button:active { translate: none; }
 }

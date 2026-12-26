@@ -1,0 +1,465 @@
+{
+  "villes": [
+    {
+      "id": "antioche",
+      "nom": "Antioche de Syrie",
+      "position": [36.16, 36.2]
+    },
+    {
+      "id": "salamine",
+      "nom": "Salamine",
+      "position": [33.9, 35.18]
+    },
+    {
+      "id": "paphos",
+      "nom": "Paphos",
+      "position": [32.41, 34.76]
+    },
+    {
+      "id": "perge",
+      "nom": "Perge",
+      "position": [30.85, 36.96]
+    },
+    {
+      "id": "pisidie",
+      "nom": "Antioche de Pisidie",
+      "position": [31.19, 38.31]
+    },
+    {
+      "id": "icone",
+      "nom": "Icone",
+      "position": [32.48, 37.87]
+    },
+    {
+      "id": "lystre",
+      "nom": "Lystre",
+      "position": [32.34, 37.6]
+    },
+    {
+      "id": "derbe",
+      "nom": "Derbe",
+      "position": [33.36, 37.35]
+    },
+    {
+      "id": "attalie",
+      "nom": "Attalie",
+      "position": [30.7, 36.88]
+    },
+    {
+      "id": "troas",
+      "nom": "Troas",
+      "position": [26.16, 39.75]
+    },
+    {
+      "id": "philippes",
+      "nom": "Philippes",
+      "position": [24.28, 41.01]
+    },
+    {
+      "id": "thessalonique",
+      "nom": "Thessalonique",
+      "position": [22.94, 40.64]
+    },
+    {
+      "id": "beree",
+      "nom": "Bérée",
+      "position": [22.2, 40.52]
+    },
+    {
+      "id": "athenes",
+      "nom": "Athènes",
+      "position": [23.73, 37.97]
+    },
+    {
+      "id": "corinthe",
+      "nom": "Corinthe",
+      "position": [22.88, 37.91]
+    },
+    {
+      "id": "ephese",
+      "nom": "Éphèse",
+      "position": [27.34, 37.94]
+    },
+    {
+      "id": "assos",
+      "nom": "Assos",
+      "position": [26.34, 39.49]
+    },
+    {
+      "id": "milet",
+      "nom": "Milet",
+      "position": [27.28, 37.53]
+    },
+    {
+      "id": "tyr",
+      "nom": "Tyr",
+      "position": [35.2, 33.27]
+    },
+    {
+      "id": "cesaree",
+      "nom": "Césarée",
+      "position": [34.89, 32.5]
+    },
+    {
+      "id": "jerusalem",
+      "nom": "Jérusalem",
+      "position": [35.23, 31.78]
+    },
+    {
+      "id": "sidon",
+      "nom": "Sidon",
+      "position": [35.37, 33.56]
+    },
+    {
+      "id": "myra",
+      "nom": "Myra",
+      "position": [29.98, 36.26]
+    },
+    {
+      "id": "beaux-ports",
+      "nom": "Beaux Ports",
+      "position": [24.8, 34.93]
+    },
+    {
+      "id": "malte",
+      "nom": "Malte",
+      "position": [14.4, 35.93]
+    },
+    {
+      "id": "syracuse",
+      "nom": "Syracuse",
+      "position": [15.29, 37.06]
+    },
+    {
+      "id": "reggio",
+      "nom": "Reggio",
+      "position": [15.65, 38.11]
+    },
+    {
+      "id": "pouzzoles",
+      "nom": "Pouzzoles",
+      "position": [14.12, 40.82]
+    },
+    {
+      "id": "rome",
+      "nom": "Rome",
+      "position": [12.48, 41.89]
+    }
+  ],
+  "voyages": [
+    {
+      "id": "premier",
+      "titre": "Le premier voyage",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "salamine",
+          "facile": "Première escale sur l'île de Chypre.",
+          "difficile": "Paul et Barnabas annoncent la parole dans les synagogues, avec Jean pour aide.",
+          "reference": "Actes 13.5",
+          "par": [
+            [35.92, 36.12]
+          ]
+        },
+        {
+          "ville": "paphos",
+          "facile": "Élymas le magicien devient aveugle.",
+          "difficile": "Le proconsul Sergius Paulus veut entendre la parole de Dieu.",
+          "reference": "Actes 13.6-12"
+        },
+        {
+          "ville": "perge",
+          "facile": "Jean quitte le groupe et retourne à Jérusalem.",
+          "difficile": "Ils arrivent en Pamphylie, et l'un d'eux abandonne le voyage.",
+          "reference": "Actes 13.13"
+        },
+        {
+          "ville": "pisidie",
+          "facile": "Chassés de la ville, ils secouent la poussière de leurs pieds.",
+          "difficile": "Le sabbat suivant, presque toute la ville vient écouter la parole de Dieu.",
+          "reference": "Actes 13.14-51"
+        },
+        {
+          "ville": "icone",
+          "facile": "La ville se divise : les uns pour les Juifs, les autres pour les apôtres.",
+          "difficile": "Avertis qu'on veut les lapider, ils se réfugient en Lycaonie.",
+          "reference": "Actes 14.1-6"
+        },
+        {
+          "ville": "lystre",
+          "facile": "La foule prend Barnabas pour Jupiter et Paul pour Mercure.",
+          "difficile": "Un homme boiteux de naissance se lève d'un bond et marche.",
+          "reference": "Actes 14.8-19"
+        },
+        {
+          "ville": "derbe",
+          "facile": "Le lendemain de sa lapidation, Paul part pour cette ville avec Barnabas.",
+          "difficile": "Ils y font des disciples, puis reviennent sur leurs pas.",
+          "reference": "Actes 14.20-21"
+        },
+        {
+          "ville": "attalie",
+          "facile": "Ils s'embarquent dans ce port pour rentrer à Antioche.",
+          "difficile": "Ils y descendent après avoir annoncé la parole à Perge.",
+          "reference": "Actes 14.25-26",
+          "par": [
+            [32.34, 37.6],
+            [32.48, 37.87],
+            [31.19, 38.31],
+            [30.85, 36.96]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuxieme",
+      "titre": "Le deuxième voyage",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "lystre",
+          "facile": "Timothée part avec Paul et Silas.",
+          "difficile": "Les frères disent du bien d'un disciple, fils d'une mère juive et d'un père grec.",
+          "reference": "Actes 16.1-3",
+          "par": [
+            [34.9, 36.92],
+            [33.36, 37.35]
+          ],
+          "ambigues": [
+            "derbe",
+            "icone"
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "La nuit, un Macédonien apparaît à Paul : « Secours-nous ! »",
+          "difficile": "Après une vision, Paul cherche aussitôt un passage vers la Macédoine.",
+          "reference": "Actes 16.8-10",
+          "par": [
+            [31.19, 38.31],
+            [28.6, 39.5]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Paul et Silas chantent en prison, et la terre tremble.",
+          "difficile": "Au bord d'une rivière, une marchande de pourpre écoute Paul.",
+          "reference": "Actes 16.12-40",
+          "par": [
+            [25.6, 40.35],
+            [24.41, 40.93]
+          ]
+        },
+        {
+          "ville": "thessalonique",
+          "facile": "La foule cherche Paul et Silas dans la maison de Jason.",
+          "difficile": "Pendant trois sabbats, Paul discute dans la synagogue d'après les Écritures.",
+          "reference": "Actes 17.1-9"
+        },
+        {
+          "ville": "beree",
+          "facile": "On y examine chaque jour les Écritures pour vérifier ce que dit Paul.",
+          "difficile": "Paul part du côté de la mer, mais Silas et Timothée restent ici.",
+          "reference": "Actes 17.10-14"
+        },
+        {
+          "ville": "athenes",
+          "facile": "Paul parle d'un autel dédié « à un dieu inconnu ».",
+          "difficile": "Paul rencontre des philosophes épicuriens et stoïciens.",
+          "reference": "Actes 17.16-34",
+          "par": [
+            [22.65, 40.35],
+            [23.6, 39.3],
+            [24.8, 38.2],
+            [24.1, 37.6]
+          ]
+        },
+        {
+          "ville": "corinthe",
+          "facile": "Paul fabrique des tentes avec Aquilas et Priscille.",
+          "difficile": "Paul y reste un an et six mois, et Gallion refuse de le juger.",
+          "reference": "Actes 18.1-17"
+        },
+        {
+          "ville": "ephese",
+          "facile": "« Je reviendrai vers vous, si Dieu le veut », dit Paul en partant.",
+          "difficile": "Paul y laisse Aquilas et Priscille : il veut être à Jérusalem pour la fête.",
+          "reference": "Actes 18.19-21",
+          "par": [
+            [23.02, 37.86],
+            [23.6, 37.55],
+            [24.4, 37.65],
+            [26.3, 38.0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troisieme",
+      "titre": "Le troisième voyage",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "ephese",
+          "facile": "La foule crie pendant près de deux heures pour la déesse Diane.",
+          "difficile": "Paul enseigne chaque jour dans l'école de Tyrannus.",
+          "reference": "Actes 19.1-40",
+          "par": [
+            [34.9, 36.92],
+            [33.36, 37.35],
+            [31.19, 38.31]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Paul quitte la Macédoine en bateau, après les jours des pains sans levain.",
+          "difficile": "Paul s'y embarque et retrouve ses compagnons au bout de cinq jours.",
+          "reference": "Actes 20.6",
+          "par": [
+            [25.9, 39.2],
+            [24.41, 40.93],
+            [22.94, 40.64],
+            [22.88, 37.91],
+            [22.2, 40.52],
+            [22.94, 40.64]
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "Eutychus s'endort et tombe du troisième étage.",
+          "difficile": "Paul parle jusqu'à minuit dans une chambre haute pleine de lampes.",
+          "reference": "Actes 20.6-12",
+          "par": [
+            [24.41, 40.93],
+            [25.6, 40.35]
+          ]
+        },
+        {
+          "ville": "assos",
+          "facile": "Paul y arrive à pied, et ses compagnons en bateau.",
+          "difficile": "Paul remonte à bord ici, juste avant Mytilène.",
+          "reference": "Actes 20.13-14"
+        },
+        {
+          "ville": "milet",
+          "facile": "Paul fait venir les anciens d'Éphèse pour leur dire adieu.",
+          "difficile": "« Il y a plus de bonheur à donner qu'à recevoir », rappelle Paul avant d'embarquer.",
+          "reference": "Actes 20.17-38",
+          "par": [
+            [26.65, 39.1],
+            [26.25, 38.35],
+            [26.55, 37.6]
+          ]
+        },
+        {
+          "ville": "tyr",
+          "facile": "Le navire y décharge sa cargaison, et Paul reste sept jours.",
+          "difficile": "Hommes, femmes et enfants prient à genoux avec Paul sur le rivage.",
+          "reference": "Actes 21.3-6",
+          "par": [
+            [27.35, 36.9],
+            [28.3, 36.5],
+            [29.3, 36.2],
+            [32.2, 34.4]
+          ]
+        },
+        {
+          "ville": "cesaree",
+          "facile": "Agabus se lie les pieds et les mains avec la ceinture de Paul.",
+          "difficile": "Paul loge chez Philippe l'évangéliste, qui a quatre filles.",
+          "reference": "Actes 21.8-14",
+          "par": [
+            [35.05, 32.93]
+          ]
+        },
+        {
+          "ville": "jerusalem",
+          "facile": "Fin du voyage : Paul raconte à Jacques ce que Dieu a fait.",
+          "difficile": "Les frères reçoivent Paul avec joie, puis tous les anciens se réunissent.",
+          "reference": "Actes 21.17-19"
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "titre": "Le voyage vers Rome",
+      "depart": "cesaree",
+      "etapes": [
+        {
+          "ville": "sidon",
+          "facile": "Le centenier Julius permet à Paul d'aller voir ses amis.",
+          "difficile": "Première escale, dès le lendemain du départ.",
+          "reference": "Actes 27.3",
+          "par": [
+            [34.8, 32.85]
+          ]
+        },
+        {
+          "ville": "myra",
+          "facile": "Le centenier trouve un navire d'Alexandrie qui va en Italie.",
+          "difficile": "En Lycie, les prisonniers changent de bateau.",
+          "reference": "Actes 27.5-6",
+          "par": [
+            [35.0, 35.75],
+            [33.6, 35.75],
+            [31.0, 36.15]
+          ]
+        },
+        {
+          "ville": "beaux-ports",
+          "facile": "Paul avertit du danger, mais le centenier écoute le pilote.",
+          "difficile": "Un port de Crète qui n'est pas bon pour passer l'hiver.",
+          "reference": "Actes 27.8-12",
+          "par": [
+            [27.4, 36.6],
+            [26.45, 35.3],
+            [25.6, 34.85]
+          ]
+        },
+        {
+          "ville": "malte",
+          "facile": "Une vipère s'attache à la main de Paul, sans lui faire de mal.",
+          "difficile": "Paul guérit le père de Publius, malade de la fièvre.",
+          "reference": "Actes 28.1-10",
+          "par": [
+            [23.0, 34.7]
+          ]
+        },
+        {
+          "ville": "syracuse",
+          "facile": "Une escale de trois jours en Sicile.",
+          "difficile": "Première escale après trois mois passés sur une île.",
+          "reference": "Actes 28.11-12",
+          "par": [
+            [15.35, 36.55]
+          ]
+        },
+        {
+          "ville": "reggio",
+          "facile": "À la pointe de l'Italie, le vent du midi se lève le lendemain.",
+          "difficile": "Le vent se lève, et Pouzzoles n'est plus qu'à deux jours de mer.",
+          "reference": "Actes 28.13"
+        },
+        {
+          "ville": "pouzzoles",
+          "facile": "En Italie, des frères prient Paul de rester sept jours avec eux.",
+          "difficile": "Le trajet en mer s'arrête ici : la suite se fait par la route.",
+          "reference": "Actes 28.13-15",
+          "par": [
+            [15.63, 38.35],
+            [14.3, 40.4]
+          ]
+        },
+        {
+          "ville": "rome",
+          "facile": "Paul demeure dans une maison louée, gardé par un soldat.",
+          "difficile": "Pendant deux ans, Paul y reçoit tous ceux qui viennent le voir.",
+          "reference": "Actes 28.16-31",
+          "par": [
+            [13.6, 41.3]
+          ]
+        }
+      ]
+    }
+  ]
+}
