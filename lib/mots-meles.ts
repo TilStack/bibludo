@@ -1,3 +1,4 @@
+import type { Langue } from "./langues.ts";
 import { melanger, type Niveau } from "./quiz.ts";
 import { sansAccents } from "./texte.ts";
 
@@ -31,21 +32,26 @@ const DIAGONALES = [[1, 1], [1, -1]];
 const A_LENVERS = [[-1, 0], [0, -1], [-1, -1], [-1, 1]];
 
 /** `parmi` : le tirage se limite aux premiers mots du thème, les plus faciles. */
-export const REGLES: Record<Niveau, { lignes: number; mots: number; parmi: number; directions: number[][]; aide: string }> = {
-  0: { lignes: 9, mots: 6, parmi: 8, directions: DROITES, aide: "Les mots vont vers la droite ou vers le bas." },
-  1: { lignes: 10, mots: 8, parmi: 10, directions: [...DROITES, ...DIAGONALES], aide: "Les mots peuvent aussi être en diagonale." },
-  2: { lignes: 11, mots: 10, parmi: 10, directions: [...DROITES, ...DIAGONALES, ...A_LENVERS], aide: "Les mots vont dans tous les sens, même à l'envers." },
+export const REGLES: Record<Niveau, { lignes: number; mots: number; parmi: number; directions: number[][] }> = {
+  0: { lignes: 9, mots: 6, parmi: 8, directions: DROITES },
+  1: { lignes: 10, mots: 8, parmi: 10, directions: [...DROITES, ...DIAGONALES] },
+  2: { lignes: 11, mots: 10, parmi: 10, directions: [...DROITES, ...DIAGONALES, ...A_LENVERS] },
 };
 
 export const enLettres = (mot: string) => sansAccents(mot).toUpperCase();
 
-/** Lettres de remplissage, à peu près dans les proportions du français. */
-const REMPLISSAGE = "EEEEEEAAAAIIIISSSNNNRRRTTTOOOLLLUUUDDCCMMPPGBVHFQJXYZ";
+/** Lettres de remplissage, à peu près dans les proportions de chaque langue. */
+const REMPLISSAGE: Record<Langue, string> = {
+  fr: "EEEEEEAAAAIIIISSSNNNRRRTTTOOOLLLUUUDDCCMMPPGBVHFQJXYZ",
+  en: "EEEEEEAAAAOOOOIIITTTTNNNSSSRRRHHHLLLDDUUCCMMWWFFGGYYPPBBVKJXQZ",
+};
 
-/** Mots que le remplissage ne doit pas former par accident sur un site familial. */
-export const MOTS_EXCLUS = [
+/** Mots que le remplissage ne doit pas former par accident sur un site familial, toutes langues réunies. */
+const MOTS_EXCLUS = [
   "BITE", "CHIER", "COCU", "CONNE", "CUL", "ENCULE", "MERDE", "NAZI", "NEGRE", "NIQUE",
-  "PENIS", "PISSE", "PORNO", "PUTE", "SALOPE", "SATAN", "SEIN", "SEXE", "VIOL",
+  "PENIS", "PUTE", "SALOPE", "SATAN", "SEIN", "SEX", "VIOL",
+  "ANUS", "ARSE", "ASS", "BITCH", "COCK", "CRAP", "CUNT", "DICK", "DYKE", "FAG", "FUCK", "HELL", "NIGG", "PISS",
+  "PORN", "PUSSY", "RAPE", "SHIT", "SLUT", "TITS", "WANK", "WHORE",
 ];
 
 const DIRECTIONS = [...DROITES, ...DIAGONALES, ...A_LENVERS];
@@ -64,7 +70,7 @@ function tracer(depart: number, [dx, dy]: number[], longueur: number, lignes: nu
 export function trouver(lettres: readonly string[], mot: string) {
   const lignes = lettres.length / COLONNES;
   return lettres.flatMap((_, depart) =>
-    DIRECTIONS.flatMap((direction) => {
+    lettres[depart] !== mot[0] ? [] : DIRECTIONS.flatMap((direction) => {
       const cases = tracer(depart, direction, mot.length, lignes);
       return cases?.every((c, i) => lettres[c] === mot[i]) ? [cases] : [];
     }),
@@ -91,16 +97,24 @@ function placer(mots: MotCache[], niveau: Niveau, hasard: Hasard) {
   return { lettres, places };
 }
 
+/** Vrai si un mot exclu se lit dans la grille, sauf à l'intérieur d'un mot caché : « Tarse » reste permis. */
+export function contientMotExclu(lettres: readonly string[], mots: readonly { cases: number[] }[]) {
+  return MOTS_EXCLUS.some((exclu) =>
+    trouver(lettres, exclu).some((cases) => !mots.some((m) => cases.every((c) => m.cases.includes(c)))),
+  );
+}
+
 /** Tire les mots du thème, les cache et complète la grille. */
-export function creerGrille(theme: Theme, niveau: Niveau, hasard: Hasard = Math.random): Grille {
+export function creerGrille(theme: Theme, niveau: Niveau, langue: Langue, hasard: Hasard = Math.random): Grille {
   const regle = REGLES[niveau];
+  const remplissage = REMPLISSAGE[langue];
   const mots = melanger(theme.mots.slice(0, regle.parmi), hasard).slice(0, regle.mots);
   for (let essai = 0; essai < 500; essai++) {
     const base = placer(mots, niveau, hasard);
     if (!base) continue;
-    const lettres = base.lettres.map((l) => l || REMPLISSAGE[Math.floor(hasard() * REMPLISSAGE.length)]);
+    const lettres = base.lettres.map((l) => l || remplissage[Math.floor(hasard() * remplissage.length)]);
     const uniques = mots.every((m) => trouver(lettres, enLettres(m.mot)).length === 1);
-    if (!uniques || MOTS_EXCLUS.some((m) => trouver(lettres, m).length > 0)) continue;
+    if (!uniques || contientMotExclu(lettres, base.places)) continue;
     return { lettres, mots: mots.map((m) => base.places.find((p) => p.mot === m.mot)!) };
   }
   throw new Error(`Grille impossible : ${theme.id}, niveau ${niveau}`);

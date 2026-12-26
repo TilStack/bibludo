@@ -16,7 +16,6 @@ type AChoix = Pick<Question, "id" | "niveau" | "bonne" | "mauvaises">;
 export type Tiree<T extends AChoix> = T & { reponses: string[] };
 export type QuestionTiree = Tiree<Question>;
 
-export const NIVEAUX = ["Facile", "Moyen", "Difficile"] as const;
 export const POINTS: Record<Palier, number> = { 1: 10, 2: 20, 3: 30 };
 export const QUESTIONS_PAR_PARTIE = 10;
 

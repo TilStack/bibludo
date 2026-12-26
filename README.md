@@ -1,6 +1,6 @@
 # Bibludo
 
-Jeux bibliques gratuits, en français, pour les jeunes et les familles.
+Jeux bibliques gratuits, en français et en anglais, pour les jeunes et les familles.
 Next.js (App Router), TypeScript, sans base de données ni compte joueur.
 
 ## Démarrer
@@ -19,22 +19,40 @@ npm run dev      # http://localhost:3000
 | `npm run lint` | ESLint |
 | `npm run build` | Version de production, entièrement statique |
 
+## Langues
+
+Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
+
+- **Langues du site :** `lib/langues.ts`.
+- **Textes de l'interface :** `textes/<langue>.ts`. `textes/fr.ts` sert de modèle : TypeScript signale tout texte oublié dans une autre langue.
+- **Contenu des jeux :** `content/<langue>/`. Mêmes fichiers, mêmes `id` et même ordre dans chaque langue, ce que `npm test` vérifie. Seuls les versets à trous peuvent choisir d'autres versets.
+
+Pour ajouter une langue :
+
+1. l'ajouter à `LANGUES`, dans `lib/langues.ts` ;
+2. traduire `textes/fr.ts` et le dossier `content/fr/`, avec une Bible du domaine public dans cette langue ;
+3. compléter les fichiers que TypeScript signale, comme les lettres des mots mêlés (`lib/mots-meles.ts`) et les noms des portraits (`lib/portraits.ts`) ;
+4. dessiner `public/decors/mots-meles.<langue>.svg` et `mots-croises.<langue>.svg`, qui contiennent des mots ;
+5. lancer `npm test`.
+
 ## Où modifier quoi
 
-- **Questions du quiz :** `content/quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
-- **Grilles de mots mêlés :** `content/mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
-- **Personnages de « Qui suis-je ? » :** `content/personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
-- **Affirmations de « Vrai ou faux » :** `content/vrai-faux.json`. `vrai` vaut `true` ou `false`, avec une explication et une référence. Garder autant de vraies que de fausses à chaque niveau.
-- **Livres de la Bible :** `content/livres.json`, par section et dans l'ordre de la Bible.
-- **Événements de la frise :** `content/frise.json`, du plus ancien au plus récent : c'est la place dans le fichier qui fait la bonne réponse. `icone` est un des dessins de `components/decors/IconeFrise.tsx`.
-- **Paroles de « Qui a dit ça ? » :** `content/paroles.json`. Une parole, un contexte, la bonne personne et trois autres. Chaque nom doit avoir son portrait dans `lib/portraits.ts`.
-- **Versets à trous :** `content/versets.json`. Les mots à trouver sont entre crochets dans `texte`, `\n` va à la ligne, et `intrus` liste les mots en trop.
-- **Mots croisés :** `content/mots-croises.json`. De 4 à 9 lettres, avec un indice et une référence. Les grilles se composent toutes seules, et deux mots dont l'un figure dans l'indice de l'autre ne sortent jamais ensemble.
-- **Versets du labyrinthe :** `content/eaux.json`, un par cruche ramassée.
-- **Voyages de Paul :** `content/voyages.json`. Huit étapes par voyage, chacune avec un indice facile et un difficile. `position` et `par` sont des longitudes et latitudes ; `par` fait passer la route par la mer. Les côtes sont dans `lib/carte.ts`.
-- **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Louis Segond 1910 (domaine public). Toute correction doit suivre ce texte.
-- **Animaux du Memory :** noms dans `lib/memory.ts`, dessins dans `components/decors/Animal.tsx`.
-- **Contacts, comptes de don, vœux :** `lib/site.ts`.
+Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction en français se fait dans `content/fr/`.
+
+- **Questions du quiz :** `quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
+- **Grilles de mots mêlés :** `mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
+- **Personnages de « Qui suis-je ? » :** `personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
+- **Affirmations de « Vrai ou faux » :** `vrai-faux.json`. `vrai` vaut `true` ou `false`, avec une explication et une référence. Garder autant de vraies que de fausses à chaque niveau.
+- **Livres de la Bible :** `livres.json`, par section et dans l'ordre de la Bible.
+- **Événements de la frise :** `frise.json`, du plus ancien au plus récent : c'est la place dans le fichier qui fait la bonne réponse. `icone` est un des dessins de `components/decors/IconeFrise.tsx`.
+- **Paroles de « Qui a dit ça ? » :** `paroles.json`. Une parole, un contexte, la bonne personne et trois autres. Chaque nom doit avoir son portrait dans `lib/portraits.ts`.
+- **Versets à trous :** `versets.json`. Les mots à trouver sont entre crochets dans `texte`, `\n` va à la ligne, et `intrus` liste les mots en trop.
+- **Mots croisés :** `mots-croises.json`. De 4 à 9 lettres, avec un indice et une référence. Les grilles se composent toutes seules, et deux mots dont l'un figure dans l'indice de l'autre ne sortent jamais ensemble.
+- **Versets du labyrinthe :** `eaux.json`, un par cruche ramassée.
+- **Voyages de Paul :** `voyages.json`. Huit étapes par voyage, chacune avec un indice facile et un difficile. `position` et `par` sont des longitudes et latitudes ; `par` fait passer la route par la mer. Les côtes sont dans `lib/carte.ts`.
+- **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Louis Segond 1910 (domaine public) en français, et de la King James (domaine public) en anglais. Toute correction doit suivre ce texte.
+- **Animaux du Memory :** liste dans `lib/memory.ts`, noms dans `textes/<langue>.ts`, dessins dans `components/decors/Animal.tsx`.
+- **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
 - **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts` et `lib/voyages.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
 - **Couleurs et mise en page :** `app/globals.css`.

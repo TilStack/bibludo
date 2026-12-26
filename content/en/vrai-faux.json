@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "In Genesis, the forbidden fruit is an apple.",
+    "vrai": false,
+    "explication": "The text only speaks of the fruit of the tree. The apple comes from tradition.",
+    "reference": "Genesis 3:3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "Moses led the people all the way into the promised land.",
+    "vrai": false,
+    "explication": "He only saw it from a distance. Joshua is the one who leads the people in.",
+    "reference": "Deuteronomy 34:4-5; Joshua 1:1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "The book of Jonah says that Jonah is swallowed by a whale.",
+    "vrai": false,
+    "explication": "It speaks of a great fish, without saying what kind.",
+    "reference": "Jonah 1:17"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "David was the eldest of his brothers.",
+    "vrai": false,
+    "explication": "He was the youngest of Jesse's sons. He was looking after the sheep when Samuel came.",
+    "reference": "1 Samuel 16:11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "God rests on the sixth day of creation.",
+    "vrai": false,
+    "explication": "On the sixth day he creates human beings. He rests on the seventh.",
+    "reference": "Genesis 1:27-31; 2:2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "Abel killed his brother Cain.",
+    "vrai": false,
+    "explication": "It's the other way round: Cain, who is jealous, attacks Abel.",
+    "reference": "Genesis 4:8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "Jesus turns water into wine at a wedding in Jerusalem.",
+    "vrai": false,
+    "explication": "The wedding takes place in Cana, in Galilee.",
+    "reference": "John 2:1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "The first book of the Bible is Exodus.",
+    "vrai": false,
+    "explication": "It's Genesis. Exodus comes right after it.",
+    "reference": "Genesis 1:1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "The bush that Moses sees burns down to ashes.",
+    "vrai": false,
+    "explication": "It is on fire but is not burned up, and that is what draws Moses closer.",
+    "reference": "Exodus 3:2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "In the parable, the shepherd gives up on the lost sheep to look after the others.",
+    "vrai": false,
+    "explication": "He leaves the other ninety-nine and looks for the hundredth until he finds it.",
+    "reference": "Luke 15:4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "David faces Goliath without armour.",
+    "vrai": true,
+    "explication": "He tried on Saul's, then took it off, because he wasn't used to it.",
+    "reference": "1 Samuel 17:38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "Jesus grew up in Nazareth.",
+    "vrai": true,
+    "explication": "He was born in Bethlehem, then his family settled in Nazareth.",
+    "reference": "Luke 2:39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "The rain of the flood falls for forty days and forty nights.",
+    "vrai": true,
+    "explication": "After that, the water takes much longer to go down.",
+    "reference": "Genesis 7:12, 24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "Joseph was sold by his own brothers.",
+    "vrai": true,
+    "explication": "He reminds them of it in Egypt, then he forgives them.",
+    "reference": "Genesis 45:4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "Daniel spends a whole night in the lions' den.",
+    "vrai": true,
+    "explication": "The king, who hasn't slept, hurries there at dawn and finds him alive.",
+    "reference": "Daniel 6:16-23"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "Peter denied Jesus three times.",
+    "vrai": true,
+    "explication": "Then the cock crows, as Jesus had said, and Peter weeps bitterly.",
+    "reference": "Matthew 26:69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "Peter walked on water.",
+    "vrai": true,
+    "explication": "He goes towards Jesus, then he is afraid of the wind and begins to sink.",
+    "reference": "Matthew 14:28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "Judas Iscariot was one of the twelve apostles.",
+    "vrai": true,
+    "explication": "He is on the list of the twelve, in last place.",
+    "reference": "Matthew 10:2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "Jesus rose again on the third day.",
+    "vrai": true,
+    "explication": "Paul reminds the Christians in Corinth of this as the heart of the Gospel.",
+    "reference": "1 Corinthians 15:3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "Zacchaeus climbs a tree because he is short.",
+    "vrai": true,
+    "explication": "The crowd was blocking his view, so he climbed a sycomore.",
+    "reference": "Luke 19:3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "According to Matthew, there were three wise men.",
+    "vrai": false,
+    "explication": "He names three gifts, but he doesn't say how many wise men came.",
+    "reference": "Matthew 2:1, 11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "The Bible says that Saul falls off a horse on the road to Damascus.",
+    "vrai": false,
+    "explication": "He falls to the ground, but no horse is mentioned. Painters added it later.",
+    "reference": "Acts 9:3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "“God helps those who help themselves” is a verse from the Bible.",
+    "vrai": false,
+    "explication": "It's a famous old saying, but it isn't in the Bible. The psalm says that help comes from the Lord.",
+    "reference": "Psalm 121:2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "Paul writes that money is the root of all evil.",
+    "vrai": false,
+    "explication": "He writes that it is the love of money. That makes all the difference.",
+    "reference": "1 Timothy 6:10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "Solomon had a child cut in two.",
+    "vrai": false,
+    "explication": "He gives the order to find out who the real mother is, then he gives her the child alive.",
+    "reference": "1 Kings 3:24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "Noah is the one who shuts the door of the ark.",
+    "vrai": false,
+    "explication": "The text says that the Lord shut him in.",
+    "reference": "Genesis 7:16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "Ruth was born among the people of Israel.",
+    "vrai": false,
+    "explication": "She is a Moabite. She chooses Naomi's people and Naomi's God.",
+    "reference": "Ruth 1:4, 16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "In Philippi, Paul and Silas escape as soon as the prison doors open.",
+    "vrai": false,
+    "explication": "They stay where they are, and the jailer comes to believe.",
+    "reference": "Acts 16:26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "The Gospel of Luke puts an ox and a donkey beside the manger.",
+    "vrai": false,
+    "explication": "It mentions no animal near Jesus. The ox and the donkey come from tradition.",
+    "reference": "Luke 2:7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "A star leads the shepherds to Jesus.",
+    "vrai": false,
+    "explication": "An angel tells them the news. The star leads the wise men.",
+    "reference": "Luke 2:8-16; Matthew 2:9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "Noah takes more clean animals than unclean ones into the ark.",
+    "vrai": true,
+    "explication": "The clean animals go in by sevens, the others only by twos.",
+    "reference": "Genesis 7:2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "Methuselah lived for 969 years.",
+    "vrai": true,
+    "explication": "It is the longest life recorded in the Bible.",
+    "reference": "Genesis 5:27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "When the wise men find Jesus, he is in a house.",
+    "vrai": true,
+    "explication": "Matthew speaks of a house. The manger is in the story of the shepherds.",
+    "reference": "Matthew 2:11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "Mary Magdalene takes the risen Jesus for the gardener.",
+    "vrai": true,
+    "explication": "She recognises him when he calls her by name.",
+    "reference": "John 20:14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "Moses tells God that he isn't a good speaker.",
+    "vrai": true,
+    "explication": "His brother Aaron will speak to the people for him.",
+    "reference": "Exodus 4:10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "John the Baptist ate locusts.",
+    "vrai": true,
+    "explication": "Locusts and wild honey: that was his food in the wilderness.",
+    "reference": "Matthew 3:4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "Aaron, the brother of Moses, is the one who makes the golden calf.",
+    "vrai": true,
+    "explication": "The people grow impatient, and Aaron melts down their gold earrings.",
+    "reference": "Exodus 32:1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "The apostle Peter was married.",
+    "vrai": true,
+    "explication": "Jesus heals his mother-in-law, who is in bed with a fever.",
+    "reference": "Matthew 8:14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "Lazarus has been in the tomb for four days when Jesus arrives.",
+    "vrai": true,
+    "explication": "Martha even fears the smell when it is time to open the tomb.",
+    "reference": "John 11:17, 39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "Queen Esther was an orphan.",
+    "vrai": true,
+    "explication": "Her cousin Mordecai had adopted her when her parents died.",
+    "reference": "Esther 2:7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "Elijah goes up to heaven sitting in a chariot of fire.",
+    "vrai": false,
+    "explication": "The chariot separates him from Elisha, but it is in a whirlwind that he goes up.",
+    "reference": "2 Kings 2:11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "According to the Gospel of John, Jesus himself baptised people.",
+    "vrai": false,
+    "explication": "John makes it clear that it was his disciples who baptised.",
+    "reference": "John 4:1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "Jesus changes Saul's name to Paul on the road to Damascus.",
+    "vrai": false,
+    "explication": "Jesus calls him Saul. Much later, the book of Acts says that Saul “also is called Paul”.",
+    "reference": "Acts 9:4; 13:9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "Jacob's twelve sons all have the same mother.",
+    "vrai": false,
+    "explication": "They have four mothers: Leah, Rachel, Bilhah and Zilpah.",
+    "reference": "Genesis 35:22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "The Bible tells of the death of Enoch, the father of Methuselah.",
+    "vrai": false,
+    "explication": "He walks with God, then God takes him. The letter to the Hebrews says that he did not see death.",
+    "reference": "Genesis 5:24; Hebrews 11:5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "Mark and Luke were among the twelve apostles.",
+    "vrai": false,
+    "explication": "Neither of them is on the list. Matthew and John are.",
+    "reference": "Luke 6:13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "Naaman is healed after dipping three times in the Jordan.",
+    "vrai": false,
+    "explication": "Elisha had told him to wash there seven times.",
+    "reference": "2 Kings 5:10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "Moses is older than his brother Aaron.",
+    "vrai": false,
+    "explication": "When they stand before Pharaoh, Moses is eighty and Aaron eighty-three.",
+    "reference": "Exodus 7:7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "Paul wrote the whole letter to the Romans with his own hand.",
+    "vrai": false,
+    "explication": "He dictated it. Tertius, who held the pen, even slips in his own greeting.",
+    "reference": "Romans 16:22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "Isaac is Abraham's only son.",
+    "vrai": false,
+    "explication": "There is also Ishmael, the son of Hagar, and six sons born to Keturah.",
+    "reference": "Genesis 16:15; 25:1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "In Hebrew, the book of Esther never names God.",
+    "vrai": true,
+    "explication": "Mordecai only speaks of deliverance that will come “from another place”.",
+    "reference": "Esther 4:14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "Nehemiah and the people rebuild the wall of Jerusalem in less than two months.",
+    "vrai": true,
+    "explication": "The work is finished in fifty-two days, in spite of threats.",
+    "reference": "Nehemiah 6:15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "The longest chapter in the Bible is a psalm.",
+    "vrai": true,
+    "explication": "It is Psalm 119, with its 176 verses.",
+    "reference": "Psalm 119:1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "In the Bible, a donkey speaks to her master.",
+    "vrai": true,
+    "explication": "Balaam's donkey asks him why he has hit her three times.",
+    "reference": "Numbers 22:28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "Barnabas is a nickname: his real name was Joseph.",
+    "vrai": true,
+    "explication": "The apostles gave this nickname to a Levite from Cyprus. The King James Bible spells his name Joses.",
+    "reference": "Acts 4:36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "Jeremiah buys a field while the enemy is besieging Jerusalem.",
+    "vrai": true,
+    "explication": "Through this act, God announces that the people will come back to live in the land.",
+    "reference": "Jeremiah 32:2, 9, 15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "At eighty-five, Caleb says he is still ready to fight.",
+    "vrai": true,
+    "explication": "He asks Joshua for the mountain that God had promised him.",
+    "reference": "Joshua 14:10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "Josiah becomes king at the age of eight.",
+    "vrai": true,
+    "explication": "He reigns for thirty-one years in Jerusalem.",
+    "reference": "2 Kings 22:1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "One saying of Jesus is quoted in Acts but is not found in the Gospels.",
+    "vrai": true,
+    "explication": "“It is more blessed to give than to receive”: Paul is the one who passes it on.",
+    "reference": "Acts 20:35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "Timothy's father was Greek.",
+    "vrai": true,
+    "explication": "His mother was a Jewish woman who had become a Christian.",
+    "reference": "Acts 16:1"
+  }
+]

@@ -1,6 +1,9 @@
+import { useTextes } from "../Langue";
+
 export function Tasse() {
+  const t = useTextes().decors;
   return (
-    <svg className="tasse" viewBox="0 0 420 420" role="img" aria-label="Une tasse de café décorée du livre ouvert de Bibludo">
+    <svg className="tasse" viewBox="0 0 420 420" role="img" aria-label={t.tasse}>
       <circle cx="210" cy="215" r="196" fill="#ffd04a" />
       <ellipse cx="205" cy="352" rx="150" ry="22" fill="#e0a51f" />
       <ellipse cx="205" cy="340" rx="150" ry="22" fill="#ffffff" />

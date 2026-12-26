@@ -1,21 +1,20 @@
 "use client";
 
 import { type CSSProperties, useEffect, useRef, useState } from "react";
-import sectionsJson from "@/content/livres.json";
 import {
   bienPlaces, COUT_VERIFICATION, echanger, pointsEtagere, preparerEtageres, SCORE_MAXIMUM, type Section,
 } from "@/lib/livres";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { enregistrerScore } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const SECTIONS = sectionsJson as Section[];
 const PAGE = {
   id: "livres",
-  titre: "Les livres en ordre",
+  jeu: "livres",
   decor: ["M0 100Q360 60 720 95T1440 80V170H0Z", "M0 135Q400 105 800 132T1440 120V170H0Z"],
 } as const;
 
@@ -23,18 +22,20 @@ const PAGE = {
 const COULEURS = ["#a3281a", "#24407c", "#1f6b48", "#7a4fa3", "#8a4a10", "#176a74", "#8c2f5c"];
 const HAUTEURS = [330, 305, 345, 318, 338, 310, 326];
 
-export function Livres() {
+export function Livres({ sections }: { sections: Section[] }) {
+  const t = useTextes().livres;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Les étagères sont tirées au hasard : seulement dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="livres-titre">On sort les livres…</h1></PageJeu>;
-  return <Partie key={`${numero}-${niveau}`} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="livres-titre">{t.attente}</h1></PageJeu>;
+  return <Partie key={`${numero}-${niveau}`} sections={sections} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [etageres] = useState(() => preparerEtageres(SECTIONS, niveau));
+function Partie({ sections, niveau, rejouer }: { sections: Section[]; niveau: Niveau; rejouer: () => void }) {
+  const { livres: t, partie: commun, auNiveau } = useTextes();
+  const [etageres] = useState(() => preparerEtageres(sections, t.etageres, niveau));
   const [index, setIndex] = useState(0);
   const [livres, setLivres] = useState(etageres[0].depart);
   const [pris, setPris] = useState<number | null>(null);
@@ -104,28 +105,25 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {etageres.length} étagères rangées, niveau {NIVEAUX[niveau].toLowerCase()},{" "}
-          {total === 0 ? "sans aucune erreur" : `avec ${total} ${total > 1 ? "vérifications ratées" : "vérification ratée"}`}.
+          {t.fin(etageres.length, auNiveau(niveau), total)}
         </Resultat>
       </PageJeu>
     );
   }
 
-  const pluriel = bons > 1;
   const message =
-    pris !== null ? `Touche maintenant le livre à échanger avec ${livres[pris]}.`
-    : !verifie ? "Touche deux livres pour les échanger. Le premier de la Bible va à gauche."
-    : bons === 0 ? "Aucun livre n'est à la bonne place."
-    : niveau === 0 ? `${bons} ${pluriel ? "livres sont" : "livre est"} à la bonne place\u00a0: ${pluriel ? "ceux marqués" : "celui marqué"} d'une coche.`
-    : `${bons} ${pluriel ? "livres sont" : "livre est"} à la bonne place, mais je ne te dis pas ${pluriel ? "lesquels" : "lequel"}.`;
+    pris !== null ? t.echanger(livres[pris])
+    : !verifie ? t.depart
+    : bons === 0 ? t.aucun
+    : niveau === 0 ? t.bonsMarques(bons) : t.bonsCaches(bons);
 
   return (
     <PageJeu {...PAGE} points={points}>
       <div>
         <h1 className="livres-titre" ref={titreRef} tabIndex={-1}>{etagere.titre}</h1>
         <div className="progression">
-          <span>Étagère {index + 1} sur {etageres.length}</span>
-          <strong>{rangee ? "Rangée" : `${pointsEtagere(ratees[index])} points en jeu`}</strong>
+          <span>{t.rang(index + 1, etageres.length)}</span>
+          <strong>{rangee ? t.rangee : commun.enJeu(pointsEtagere(ratees[index]))}</strong>
         </div>
       </div>
       <div className="etagere">
@@ -136,7 +134,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
             return (
               <button
                 key={i} type="button" aria-pressed={pris === i} aria-disabled={rangee}
-                aria-label={`${livre}, place ${i + 1}${coche ? ", bien placé" : ""}`} data-rangee={rangee || undefined}
+                aria-label={t.place(livre, i + 1, coche)} data-rangee={rangee || undefined}
                 style={{ height: HAUTEURS[origine], background: COULEURS[origine] }} onClick={() => toucher(i)}
               >
                 <span className={livre.length > 14 ? "dos dos-long" : "dos"}>{livre}</span>
@@ -150,22 +148,22 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
       {rangee ? (
         <div role="status" className="verdict">
           <div>
-            <h2>L&apos;étagère est bien rangée, +{"\u00a0"}{pointsEtagere(ratees[index])} points</h2>
+            <h2>{t.gagnee(pointsEtagere(ratees[index]))}</h2>
             {etagere.section && etagere.section.length > livres.length && (
-              <p>Toute la section, dans l&apos;ordre{"\u00a0"}: {etagere.section.map((livre) => livre.replace(" ", "\u00a0")).join(", ")}.</p>
+              <p>{t.section(etagere.section.map((livre) => livre.replaceAll(" ", "\u00a0")).join(", "))}</p>
             )}
           </div>
           <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
-            {derniere ? "Mon résultat" : "Étagère suivante"}
+            {derniere ? commun.resultat : t.suivante}
           </button>
         </div>
       ) : (
         <div className="verdict">
           <div>
             <p role="status">{message}</p>
-            <p className="note">Une vérification ratée coûte {COUT_VERIFICATION} points.</p>
+            <p className="note">{t.cout(COUT_VERIFICATION)}</p>
           </div>
-          <button type="button" className="bouton bouton-rouge" aria-disabled={verifie} onClick={() => !verifie && verifier()}>Vérifier</button>
+          <button type="button" className="bouton bouton-rouge" aria-disabled={verifie} onClick={() => !verifie && verifier()}>{t.verifier}</button>
         </div>
       )}
     </PageJeu>

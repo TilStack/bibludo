@@ -1,38 +1,39 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState } from "react";
-import versetsJson from "@/content/versets.json";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import {
   decouper, ESSAIS_AVANT_REPONSE, malPlaces, pointsVerset, SCORE_MAXIMUM, solution, tirerVersets, type Verset,
 } from "@/lib/versets";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const VERSETS = versetsJson as Verset[];
 const PAGE = {
   id: "verset",
-  titre: "Verset à trous",
+  jeu: "verset-a-trous",
   decor: ["M0 90Q240 20 560 80T1100 70T1440 40V170H0Z", "M0 130Q360 70 760 125T1440 105V170H0Z"],
 } as const;
 
-export function VersetATrous() {
+export function VersetATrous({ versets }: { versets: Verset[] }) {
+  const t = useTextes().verset;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Le tirage est aléatoire : il n'a lieu que dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="question">On déroule le parchemin…</h1></PageJeu>;
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  return <Partie key={numero} versets={versets} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
 const vides = (texte: string): (string | null)[] => solution(texte).map(() => null);
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [partie] = useState(() => tirerVersets(VERSETS, niveau, dejaVus("verset-a-trous")));
+function Partie({ versets, niveau, rejouer }: { versets: Verset[]; niveau: Niveau; rejouer: () => void }) {
+  const { verset: t, partie: commun, niveaux, auNiveau } = useTextes();
+  const [partie] = useState(() => tirerVersets(versets, niveau, dejaVus("verset-a-trous")));
   const [index, setIndex] = useState(0);
   const [reponses, setReponses] = useState(() => vides(partie[0].texte));
   const [erreurs, setErreurs] = useState(0);
@@ -117,17 +118,13 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {reussis} {reussis > 1 ? "versets complétés" : "verset complété"} sur {partie.length}, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Un verset juste du premier coup rapporte le plus de points.
+          {t.fin(reussis, partie.length)}, {auNiveau(niveau)}. {t.conseil}
         </Resultat>
       </PageJeu>
     );
   }
 
-  let message = plein ? "Relis bien avant de valider." : "Choisis un mot, il remplit le premier trou libre.";
-  if (faux.length > 0) {
-    message = `${faux.length > 1 ? `${faux.length} mots sont mal placés` : "Un mot est mal placé"}. Touche un mot du verset pour le retirer.`;
-  }
+  const message = faux.length > 0 ? t.malPlaces(faux.length) : plein ? t.plein : t.depart;
 
   return (
     <PageJeu {...PAGE} points={points}>
@@ -138,8 +135,8 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           ))}
         </div>
         <div className="progression">
-          <h1 ref={titreRef} tabIndex={-1}>Verset {index + 1} sur {partie.length}</h1>
-          <strong>{termine ? NIVEAUX[verset.niveau - 1] : `${pointsVerset(erreurs)} points en jeu`}</strong>
+          <h1 ref={titreRef} tabIndex={-1}>{t.rang(index + 1, partie.length)}</h1>
+          <strong>{termine ? niveaux[verset.niveau - 1] : commun.enJeu(pointsVerset(erreurs))}</strong>
         </div>
       </div>
       <div key={verset.id} className="parchemin">
@@ -155,7 +152,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                         {avant}
                         <button
                           type="button" className="trou" aria-disabled={termine || !reponses[trou]}
-                          aria-label={reponses[trou] ? (termine ? reponses[trou] : `Retirer ${reponses[trou]}`) : `Trou ${trou + 1}`}
+                          aria-label={reponses[trou] ? (termine ? reponses[trou] : t.retirer(reponses[trou])) : t.trou(trou + 1)}
                           data-etat={termine ? "juste" : montrerFaux && faux.includes(trou) ? "faux" : reponses[trou] ? "rempli" : undefined}
                           onClick={() => remplir(trou, null)}
                         >
@@ -175,16 +172,16 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
       {termine ? (
         <div role="status" className="verdict">
           <div>
-            <h2>{resultats[index] ? `Exact, le verset est complet, +\u00a0${pointsVerset(erreurs)} points` : "Voici le verset complet"}</h2>
-            <p>{resultats[index] ? "Tu peux le relire une fois pour le retenir." : "Relis-le tranquillement, il reviendra dans une autre partie."}</p>
+            <h2>{resultats[index] ? t.exact(pointsVerset(erreurs)) : t.voici}</h2>
+            <p>{resultats[index] ? t.retenir : t.relire}</p>
           </div>
           <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
-            {derniere ? "Mon résultat" : "Verset suivant"}
+            {derniere ? commun.resultat : t.suivant}
           </button>
         </div>
       ) : (
         <>
-          <div className="mots-libres" role="group" aria-label="Mots proposés, certains sont en trop">
+          <div className="mots-libres" role="group" aria-label={t.mots}>
             {verset.mots.map((mot) => {
               const place = reponses.includes(mot);
               return (
@@ -194,9 +191,9 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           </div>
           <p key={erreurs} role="status" className="verset-message" data-etat={faux.length > 0 ? "faux" : undefined}>{message}</p>
           <div className="actions verset-actions">
-            <button type="button" className="bouton bouton-rouge" aria-disabled={!plein} onClick={valider}>Valider</button>
+            <button type="button" className="bouton bouton-rouge" aria-disabled={!plein} onClick={valider}>{t.valider}</button>
             {erreurs >= ESSAIS_AVANT_REPONSE && (
-              <button type="button" className="bouton bouton-doux" onClick={montrerReponse}>Voir la réponse</button>
+              <button type="button" className="bouton bouton-doux" onClick={montrerReponse}>{t.voirReponse}</button>
             )}
           </div>
         </>

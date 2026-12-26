@@ -1,6 +1,9 @@
+import { useTextes } from "../Langue";
+
 export function Creche() {
+  const t = useTextes().decors;
   return (
-    <svg className="creche" viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="La crèche de Bethléhem sous l'étoile : Marie, Joseph et l'enfant Jésus">
+    <svg className="creche" viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label={t.creche}>
     <defs><linearGradient id="c4" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="810"><stop offset="0" stopColor="#9fcbef" /><stop offset=".75" stopColor="#ffe9c9" /></linearGradient></defs>
     <rect y="-400" width="1440" height="1210" fill="url(#c4)" />
     <path d="M0 600 Q240 500 520 580 T1000 560 T1440 530 V810 H0Z" fill="#d9c79a" />

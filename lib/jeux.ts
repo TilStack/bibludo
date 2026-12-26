@@ -1,14 +1,15 @@
+import type { Textes } from "../textes/index.ts";
+import type { Langue } from "./langues.ts";
 import { sansAccents } from "./texte.ts";
 
 export const TYPES = ["Quiz", "Mots", "Réflexion", "Mémoire"] as const;
 export type TypeJeu = (typeof TYPES)[number];
+export type IdJeu = keyof Textes["jeux"];
 
+/** Le nom du jeu et sa présentation sont dans `textes/`, langue par langue. */
 export interface Jeu {
-  id: string;
-  nom: string;
+  id: IdJeu;
   type: TypeJeu;
-  /** Une phrase qui donne envie de jouer. */
-  texte: string;
   /** Couleur claire derrière le texte, accordée au décor. */
   teinte: string;
   /** Adresse du jeu. Absente tant que le jeu n'est pas sorti. */
@@ -20,27 +21,34 @@ export interface Jeu {
  * Pour sortir un jeu, il suffit de lui donner un `lien`.
  */
 export const JEUX: Jeu[] = [
-  { id: "quiz", nom: "Quiz biblique", type: "Quiz", teinte: "#dff3f3", texte: "Dix questions, de plus en plus difficiles. Les pièges aussi.", lien: "/jeux/quiz" },
-  { id: "mots-meles", nom: "Mots mêlés", type: "Mots", teinte: "#ffe9b8", texte: "Pas de liste de mots\u00a0: seulement des indices à déchiffrer.", lien: "/jeux/mots-meles" },
-  { id: "qui-suis-je", nom: "Qui suis-je\u00a0?", type: "Quiz", teinte: "#fbdccb", texte: "Cinq indices, huit suspects. Devine le plus tôt possible.", lien: "/jeux/qui-suis-je" },
-  { id: "mots-croises", nom: "Mots croisés", type: "Mots", teinte: "#dfeaff", texte: "Neuf mots de la Bible à croiser, avec des indices malins.", lien: "/jeux/mots-croises" },
-  { id: "memory", nom: "Memory de l'arche", type: "Mémoire", teinte: "#dff4f3", texte: "Retrouve les animaux deux par deux et fais-les monter à bord.", lien: "/jeux/memory" },
-  { id: "vrai-faux", nom: "Vrai ou faux", type: "Quiz", teinte: "#e2f5ea", texte: "On croit le savoir, et pourtant. Attention aux idées reçues.", lien: "/jeux/vrai-faux" },
-  { id: "verset-a-trous", nom: "Verset à trous", type: "Mots", teinte: "#ffe7ea", texte: "Complète le parchemin, mais des mots sont en trop.", lien: "/jeux/verset-a-trous" },
-  { id: "livres", nom: "Les livres en ordre", type: "Réflexion", teinte: "#f7e6cb", texte: "Range l'étagère de la Bible en échangeant les livres.", lien: "/jeux/livres" },
-  { id: "labyrinthe", nom: "Labyrinthe du désert", type: "Réflexion", teinte: "#ffecc0", texte: "Trouve trois cruches d'eau, puis rejoins l'oasis.", lien: "/jeux/labyrinthe" },
-  { id: "frise", nom: "La frise de la Bible", type: "Réflexion", teinte: "#e0ecfa", texte: "Place les événements dans l'ordre. Tu as trois vies.", lien: "/jeux/frise" },
-  { id: "qui-a-dit", nom: "Qui a dit ça\u00a0?", type: "Quiz", teinte: "#ffe3de", texte: "Une parole, quatre personnages. À qui est-elle\u00a0?", lien: "/jeux/qui-a-dit" },
-  { id: "voyages-paul", nom: "Les voyages de Paul", type: "Réflexion", teinte: "#e2f3f0", texte: "Suis l'apôtre de ville en ville et trace sa route.", lien: "/jeux/voyages-paul" },
+  { id: "quiz", type: "Quiz", teinte: "#dff3f3", lien: "/jeux/quiz" },
+  { id: "mots-meles", type: "Mots", teinte: "#ffe9b8", lien: "/jeux/mots-meles" },
+  { id: "qui-suis-je", type: "Quiz", teinte: "#fbdccb", lien: "/jeux/qui-suis-je" },
+  { id: "mots-croises", type: "Mots", teinte: "#dfeaff", lien: "/jeux/mots-croises" },
+  { id: "memory", type: "Mémoire", teinte: "#dff4f3", lien: "/jeux/memory" },
+  { id: "vrai-faux", type: "Quiz", teinte: "#e2f5ea", lien: "/jeux/vrai-faux" },
+  { id: "verset-a-trous", type: "Mots", teinte: "#ffe7ea", lien: "/jeux/verset-a-trous" },
+  { id: "livres", type: "Réflexion", teinte: "#f7e6cb", lien: "/jeux/livres" },
+  { id: "labyrinthe", type: "Réflexion", teinte: "#ffecc0", lien: "/jeux/labyrinthe" },
+  { id: "frise", type: "Réflexion", teinte: "#e0ecfa", lien: "/jeux/frise" },
+  { id: "qui-a-dit", type: "Quiz", teinte: "#ffe3de", lien: "/jeux/qui-a-dit" },
+  { id: "voyages-paul", type: "Réflexion", teinte: "#e2f3f0", lien: "/jeux/voyages-paul" },
 ];
+
+/** Décors où des mots sont dessinés : ils ont un fichier par langue, `<id>.<langue>.svg`. */
+const DECORS_TRADUITS: readonly IdJeu[] = ["mots-meles", "mots-croises"];
+
+export const decorDe = (id: IdJeu, langue: Langue) =>
+  DECORS_TRADUITS.includes(id) ? `/decors/${id}.${langue}.svg` : `/decors/${id}.svg`;
 
 const simplifier = (texte: string) => sansAccents(texte).toLowerCase().trim();
 
-export function chercherJeux(jeux: Jeu[], texte: string, type: TypeJeu | null) {
+/** `nom` donne le nom d'un jeu dans la langue du joueur. */
+export function chercherJeux(jeux: Jeu[], nom: (jeu: Jeu) => string, texte: string, type: TypeJeu | null) {
   const cherche = simplifier(texte);
   return jeux.filter(
     (jeu) =>
       (type === null || jeu.type === type) &&
-      simplifier(jeu.nom).includes(cherche),
+      simplifier(nom(jeu)).includes(cherche),
   );
 }

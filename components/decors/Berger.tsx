@@ -1,6 +1,9 @@
+import { useTextes } from "../Langue";
+
 export function Berger() {
+  const t = useTextes().decors;
   return (
-    <svg viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="La silhouette mystère d'un berger et de ses moutons devant un grand soleil">
+    <svg viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label={t.berger}>
     <defs><linearGradient id="c3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f7b9b4" /><stop offset=".8" stopColor="#ffe9cf" /></linearGradient></defs>
     <rect width="1440" height="810" fill="url(#c3)" /><circle className="soleil" cx="1120" cy="390" r="270" fill="#ffd25e" /><circle cx="1120" cy="390" r="215" fill="#ffe08b" />
     <path d="M0 620 Q220 520 460 600 T900 580 T1440 540 V810 H0Z" fill="#a9cf9a" />

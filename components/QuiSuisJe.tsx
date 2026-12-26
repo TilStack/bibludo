@@ -1,35 +1,36 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import personnagesJson from "@/content/personnages.json";
 import { enjeu, INDICES, type Personnage, POINTS_INDICE, SCORE_MAXIMUM, tirerPersonnages } from "@/lib/qui-suis-je";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const PERSONNAGES = personnagesJson as Personnage[];
 const PAGE = {
   id: "qui",
-  titre: "Qui suis-je\u00a0?",
+  jeu: "qui-suis-je",
   decor: ["M0 60Q300 0 640 50T1440 20V170H0Z", "M0 110Q360 60 760 105T1440 80V170H0Z"],
 } as const;
 
-export function QuiSuisJe() {
+export function QuiSuisJe({ personnages }: { personnages: Personnage[] }) {
+  const t = useTextes().quiSuisJe;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Le tirage est aléatoire : il n'a lieu que dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="question">Les personnages arrivent…</h1></PageJeu>;
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  return <Partie key={numero} personnages={personnages} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [partie] = useState(() => tirerPersonnages(PERSONNAGES, niveau, dejaVus("qui-suis-je")));
+function Partie({ personnages, niveau, rejouer }: { personnages: Personnage[]; niveau: Niveau; rejouer: () => void }) {
+  const { quiSuisJe: t, partie: commun, niveaux, auNiveau } = useTextes();
+  const [partie] = useState(() => tirerPersonnages(personnages, niveau, dejaVus("qui-suis-je")));
   const [index, setIndex] = useState(0);
   const [visibles, setVisibles] = useState(1);
   const [ecartes, setEcartes] = useState<string[]>([]);
@@ -92,8 +93,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {bons} {bons > 1 ? "personnages trouvés" : "personnage trouvé"} sur {partie.length}, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Moins tu demandes d&apos;indices, plus tu gagnes de points.
+          {t.fin(bons, partie.length)}, {auNiveau(niveau)}. {t.conseil}
         </Resultat>
       </PageJeu>
     );
@@ -108,8 +108,8 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           ))}
         </div>
         <div className="progression">
-          <h1 ref={titreRef} tabIndex={-1}>Personnage {index + 1} sur {partie.length}</h1>
-          <strong>{repondu ? NIVEAUX[personnage.niveau - 1] : `${valeur} points en jeu`}</strong>
+          <h1 ref={titreRef} tabIndex={-1}>{t.rang(index + 1, partie.length)}</h1>
+          <strong>{repondu ? niveaux[personnage.niveau - 1] : commun.enJeu(valeur)}</strong>
         </div>
       </div>
       <div className="qui-duo">
@@ -122,7 +122,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         <ol key={personnage.id} className="qui-indices" aria-live="polite">
           {personnage.indices.map((indice, i) => (
             <li key={indice.texte} data-cache={(!repondu && i >= visibles) || undefined}>
-              {!repondu && i >= visibles ? `Indice ${i + 1} caché` : typo(indice.texte)}
+              {!repondu && i >= visibles ? t.cache(i + 1) : typo(indice.texte)}
               {repondu && <small>{indice.reference}</small>}
             </li>
           ))}
@@ -131,19 +131,17 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
       {repondu ? (
         <div role="status" className="verdict">
           <div>
-            <h2>{trouve ? `C'est bien ${personnage.nom}, +\u00a0${valeur} points` : `C'était ${personnage.nom}`}</h2>
+            <h2>{trouve ? t.trouve(personnage.nom, valeur) : t.rate(personnage.nom)}</h2>
             <p>{typo(personnage.explication)}</p>
           </div>
           <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
-            {index === partie.length - 1 ? "Mon résultat" : "Suivant"}
+            {index === partie.length - 1 ? commun.resultat : commun.suivant}
           </button>
         </div>
       ) : (
         <>
           <p role="status">
-            {ecartes.length > 0
-              ? `Ce n'est pas ${ecartes[ecartes.length - 1]}. Voici un nouvel indice.`
-              : "Choisis un nom dès que tu as une idée. Une erreur dévoile l'indice suivant."}
+            {ecartes.length > 0 ? t.erreur(ecartes[ecartes.length - 1]) : t.aide}
           </p>
           <div className="qui-noms">
             {personnage.noms.map((nom) => (
@@ -153,7 +151,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           {visibles < INDICES && (
             <div>
               <button type="button" className="bouton bouton-bleu" onClick={() => setVisibles(visibles + 1)}>
-                Indice suivant, {POINTS_INDICE} points de moins
+                {t.indiceSuivant(POINTS_INDICE)}
               </button>
             </div>
           )}

@@ -1,3 +1,5 @@
+import type { Langue } from "./langues.ts";
+
 export interface Traits {
   peau: string;
   cheveux: string;
@@ -22,7 +24,7 @@ const ROUX = "#8a3f1c";
 const GRIS = "#8b8f99";
 const BLANC = "#f1f3f7";
 
-/** Un portrait par personnage cité dans `content/paroles.json`. */
+/** Un portrait par personnage cité dans `content/fr/paroles.json`, sous son nom français. */
 export const PORTRAITS: Record<string, Traits> = {
   Abraham: { peau: MOYEN, cheveux: BLANC, robe: "#8a4fb8", barbe: 262, voile: "#f2dfb4" },
   Adam: { peau: BRUN, cheveux: NOIR, robe: "#4f8a3a", longs: true, barbe: 208 },
@@ -81,3 +83,18 @@ export const PORTRAITS: Record<string, Traits> = {
   Thomas: { peau: CLAIR, cheveux: CHATAIN, robe: "#2f8f9d", barbe: 225 },
   "Zachée": { peau: MOYEN, cheveux: CHATAIN, robe: "#d9961a", barbe: 208, turban: "#1f7a4d" },
 };
+
+/** Noms des personnages dans les autres langues, quand ils diffèrent du français. */
+export const NOMS_TRADUITS: Record<Exclude<Langue, "fr">, Record<string, string>> = {
+  en: {
+    Cain: "Caïn", Delilah: "Dalila", Deborah: "Débora", Elijah: "Élie", Elisabeth: "Élisabeth", Elisha: "Élisée",
+    Esau: "Ésaü", Eve: "Ève", Gideon: "Gédéon", Hagar: "Agar", Hannah: "Anne", Isaiah: "Ésaïe", Jeremiah: "Jérémie",
+    "John the Baptist": "Jean-Baptiste", Jonah: "Jonas", Joshua: "Josué", Martha: "Marthe", Mary: "Marie",
+    Mordecai: "Mardochée", Moses: "Moïse", Nathanael: "Nathanaël", Nebuchadnezzar: "Nebucadnetsar",
+    Nehemiah: "Néhémie", Nicodemus: "Nicodème", Peter: "Pierre", Pharaoh: "Pharaon", Sarah: "Sara", Saul: "Saül",
+    Simeon: "Siméon", Solomon: "Salomon", Stephen: "Étienne", Zacchaeus: "Zachée",
+  },
+};
+
+/** Nom sous lequel trouver le portrait d'un personnage, écrit dans la langue donnée. */
+export const clePortrait = (nom: string, langue: Langue) => (langue === "fr" ? nom : NOMS_TRADUITS[langue][nom] ?? nom);
