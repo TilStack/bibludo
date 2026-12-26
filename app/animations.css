@@ -125,6 +125,23 @@
   .voyages-carte [data-etat="ici"] { transform-box: fill-box; transform-origin: center; animation: surgit .5s ease-out; }
   .voyages-choix [data-etat="juste"] { animation: bravo .45s ease-out; }
   .voyages-choix [data-etat="faux"] { animation: secoue .4s; }
+  .avis[data-etat="juste"], .motjour-cote .verdict { animation: bravo .45s ease-out; }
+  .avis[data-etat="faux"] { animation: secoue .4s; }
+  .motjour-grille [data-etat="saisie"] { animation: surgit .2s ease-out; }
+  .motjour-grille :is([data-etat="absente"], [data-etat="ailleurs"], [data-etat="juste"]) { animation: retourne .3s calc(var(--rang) * .09s) ease-out backwards; }
+  .deviner-carte { animation: carte .35s ease-out; }
+  .deviner-temps span { transition: width .3s linear; }
+  .deviner-tour[data-alerte] [role="timer"] { animation: appel 1s ease-in-out infinite; }
+  .deviner-trouve, .deviner-autres button, .charge-quai button { transition: scale .12s, opacity .2s; }
+  .deviner-trouve:active, .deviner-autres button:active, .charge-quai button:active { scale: .95; }
+  .david-goliath { transition: rotate .7s ease-in; }
+  .david-bouclier { transition: translate .5s ease-in-out; }
+  .peche-barque { transform-origin: 50% 100%; animation: flotte 5s ease-in-out infinite alternate; }
+  .peche-poisson[data-etat] svg { animation: bravo .4s ease-out; }
+  .jericho-pierre { transition: translate .8s ease-in, rotate .8s ease-in, scale .8s ease-in; }
+  .jericho-cors button { transition: translate .08s, background-color .1s; }
+  .charge-cale svg { animation: surgit .35s ease-out; }
+  .charge-cale [data-possible]::after { animation: goutte 1.2s ease-in-out infinite alternate; }
 
   /* Résultat */
   .resultat { position: relative; overflow: hidden; }

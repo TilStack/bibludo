@@ -1,0 +1,12 @@
+[
+  {"id": "apotres", "titre": "Pesca los doce apóstoles", "reference": "Mateo 10:2-4", "bons": ["Pedro", "Andrés", "Tomás", "Mateo", "Tadeo", "Felipe"], "intrus": ["Lucas", "Marcos", "Timoteo", "Bernabé", "Silas"]},
+  {"id": "esprit", "titre": "Pesca el fruto del Espíritu", "reference": "Gálatas 5:22-23", "bons": ["Caridad", "Gozo", "Paz", "Bondad", "Fe", "Templanza"], "intrus": ["Riqueza", "Fama", "Poder", "Belleza", "Éxito"]},
+  {"id": "moise", "titre": "Pesca los libros de Moisés", "reference": "Los cinco primeros libros de la Biblia", "bons": ["Génesis", "Éxodo", "Levítico", "Números", "Deuteronomio"], "intrus": ["Josué", "Jueces", "Salmos", "Rut", "Daniel", "Isaías"]},
+  {"id": "lettres", "titre": "Pesca las cartas de Pablo", "reference": "Las trece cartas firmadas por Pablo", "bons": ["Romanos", "Gálatas", "Efesios", "Filipenses", "Tito", "Filemón"], "intrus": ["Hechos", "Santiago", "Judas", "Marcos", "Jueces"]},
+  {"id": "rois", "titre": "Pesca los reyes de Israel y de Judá", "reference": "1 y 2 Samuel, 1 y 2 Reyes", "bons": ["Saúl", "David", "Salomón", "Josías", "Ezequías", "Acab"], "intrus": ["Moisés", "Aarón", "Josué", "Gedeón", "Abraham"]},
+  {"id": "tribus", "titre": "Pesca los hijos de Jacob", "reference": "Éxodo 1:1-5", "bons": ["Rubén", "Simeón", "Leví", "Judá", "Benjamín", "José"], "intrus": ["Esaú", "Isaac", "Moisés", "Josué", "Samuel"]},
+  {"id": "plaies", "titre": "Pesca las plagas de Egipto", "reference": "Éxodo 7 a 12", "bons": ["Sangre", "Ranas", "Moscas", "Granizo", "Langostas", "Tinieblas"], "intrus": ["Leones", "Nieve", "Lobos", "Diluvio", "Serpientes"]},
+  {"id": "armure", "titre": "Pesca la armadura de Dios", "reference": "Efesios 6:14-17", "bons": ["Cinturón", "Coraza", "Calzado", "Escudo", "Yelmo", "Espada"], "intrus": ["Lanza", "Arco", "Honda", "Carro", "Corona"]},
+  {"id": "creation", "titre": "Pesca lo que Dios crea en el principio", "reference": "Génesis 1", "bons": ["Luz", "Mares", "Hierba", "Estrellas", "Peces", "Aves"], "intrus": ["Torre", "Barco", "Espada", "Carro", "Corona"]},
+  {"id": "prophetes", "titre": "Pesca los profetas", "reference": "De Isaías a Malaquías", "bons": ["Isaías", "Jeremías", "Ezequiel", "Oseas", "Amós", "Joel"], "intrus": ["Mateo", "Salomón", "Caín", "Lucas", "Goliat"]}
+]

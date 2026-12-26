@@ -1,0 +1,12 @@
+[
+  {"id": "apotres", "titre": "Pesca i dodici apostoli", "reference": "Matteo 10:2-4", "bons": ["Pietro", "Andrea", "Tommaso", "Matteo", "Taddeo", "Filippo"], "intrus": ["Luca", "Marco", "Timoteo", "Barnaba", "Sila"]},
+  {"id": "esprit", "titre": "Pesca il frutto dello Spirito", "reference": "Galati 5:22", "bons": ["Amore", "Allegrezza", "Pace", "Bontà", "Fedeltà", "Dolcezza"], "intrus": ["Ricchezza", "Gloria", "Forza", "Bellezza", "Successo"]},
+  {"id": "moise", "titre": "Pesca i libri di Mosè", "reference": "I primi cinque libri della Bibbia", "bons": ["Genesi", "Esodo", "Levitico", "Numeri", "Deuteronomio"], "intrus": ["Giosuè", "Giudici", "Salmi", "Ruth", "Daniele", "Isaia"]},
+  {"id": "lettres", "titre": "Pesca le lettere di Paolo", "reference": "Le tredici lettere firmate da Paolo", "bons": ["Romani", "Galati", "Efesini", "Filippesi", "Tito", "Filemone"], "intrus": ["Atti", "Giacomo", "Giuda", "Marco", "Giudici"]},
+  {"id": "rois", "titre": "Pesca i re d'Israele e di Giuda", "reference": "1 e 2 Samuele, 1 e 2 Re", "bons": ["Saul", "Davide", "Salomone", "Giosia", "Ezechia", "Achab"], "intrus": ["Mosè", "Aronne", "Giosuè", "Gedeone", "Abramo"]},
+  {"id": "tribus", "titre": "Pesca i figli di Giacobbe", "reference": "Esodo 1:1-5", "bons": ["Ruben", "Simeone", "Levi", "Giuda", "Beniamino", "Giuseppe"], "intrus": ["Esaù", "Isacco", "Mosè", "Giosuè", "Samuele"]},
+  {"id": "plaies", "titre": "Pesca le piaghe d'Egitto", "reference": "Esodo 7 a 12", "bons": ["Sangue", "Rane", "Mosche", "Grandine", "Locuste", "Tenebre"], "intrus": ["Leoni", "Neve", "Lupi", "Diluvio", "Serpenti"]},
+  {"id": "armure", "titre": "Pesca l'armatura di Dio", "reference": "Efesini 6:14-17", "bons": ["Cintura", "Corazza", "Calzari", "Scudo", "Elmo", "Spada"], "intrus": ["Lancia", "Arco", "Fionda", "Carro", "Corona"]},
+  {"id": "creation", "titre": "Pesca ciò che Dio crea nel principio", "reference": "Genesi 1", "bons": ["Luce", "Mari", "Erba", "Stelle", "Pesci", "Uccelli"], "intrus": ["Torre", "Barca", "Spada", "Carro", "Corona"]},
+  {"id": "prophetes", "titre": "Pesca i profeti", "reference": "Da Isaia a Malachia", "bons": ["Isaia", "Geremia", "Ezechiele", "Osea", "Amos", "Gioele"], "intrus": ["Matteo", "Salomone", "Caino", "Luca", "Golia"]}
+]

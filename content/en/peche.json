@@ -1,0 +1,12 @@
+[
+  {"id": "apotres", "titre": "Catch the twelve apostles", "reference": "Matthew 10:2-4", "bons": ["Peter", "Andrew", "Thomas", "Matthew", "Thaddaeus", "Philip"], "intrus": ["Luke", "Mark", "Timothy", "Barnabas", "Silas"]},
+  {"id": "esprit", "titre": "Catch the fruit of the Spirit", "reference": "Galatians 5:22-23", "bons": ["Love", "Joy", "Peace", "Goodness", "Faith", "Meekness"], "intrus": ["Wealth", "Fame", "Power", "Beauty", "Success"]},
+  {"id": "moise", "titre": "Catch the books of Moses", "reference": "The first five books of the Bible", "bons": ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"], "intrus": ["Joshua", "Judges", "Psalms", "Ruth", "Daniel", "Isaiah"]},
+  {"id": "lettres", "titre": "Catch the letters of Paul", "reference": "The thirteen letters signed by Paul", "bons": ["Romans", "Galatians", "Ephesians", "Philippians", "Titus", "Philemon"], "intrus": ["Acts", "James", "Jude", "Mark", "Judges"]},
+  {"id": "rois", "titre": "Catch the kings of Israel and Judah", "reference": "1 and 2 Samuel, 1 and 2 Kings", "bons": ["Saul", "David", "Solomon", "Josiah", "Hezekiah", "Ahab"], "intrus": ["Moses", "Aaron", "Joshua", "Gideon", "Abraham"]},
+  {"id": "tribus", "titre": "Catch the sons of Jacob", "reference": "Exodus 1:1-5", "bons": ["Reuben", "Simeon", "Levi", "Judah", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaac", "Moses", "Joshua", "Samuel"]},
+  {"id": "plaies", "titre": "Catch the plagues of Egypt", "reference": "Exodus 7 to 12", "bons": ["Blood", "Frogs", "Flies", "Hail", "Locusts", "Darkness"], "intrus": ["Lions", "Snow", "Wolves", "Flood", "Serpents"]},
+  {"id": "armure", "titre": "Catch the armour of God", "reference": "Ephesians 6:14-17", "bons": ["Belt", "Breastplate", "Shoes", "Shield", "Helmet", "Sword"], "intrus": ["Spear", "Bow", "Sling", "Chariot", "Crown"]},
+  {"id": "creation", "titre": "Catch what God creates in the beginning", "reference": "Genesis 1", "bons": ["Light", "Seas", "Grass", "Stars", "Fish", "Birds"], "intrus": ["Tower", "Boat", "Sword", "Chariot", "Crown"]},
+  {"id": "prophetes", "titre": "Catch the prophets", "reference": "From Isaiah to Malachi", "bons": ["Isaiah", "Jeremiah", "Ezekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthew", "Solomon", "Cain", "Luke", "Goliath"]}
+]

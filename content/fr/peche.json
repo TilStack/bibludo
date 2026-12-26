@@ -1,0 +1,12 @@
+[
+  {"id": "apotres", "titre": "Pêche les douze apôtres", "reference": "Matthieu 10.2-4", "bons": ["Pierre", "André", "Thomas", "Matthieu", "Thaddée", "Philippe"], "intrus": ["Luc", "Marc", "Timothée", "Barnabas", "Silas"]},
+  {"id": "esprit", "titre": "Pêche le fruit de l'Esprit", "reference": "Galates 5.22", "bons": ["Amour", "Joie", "Paix", "Patience", "Bonté", "Douceur"], "intrus": ["Richesse", "Gloire", "Force", "Beauté", "Succès"]},
+  {"id": "moise", "titre": "Pêche les livres de Moïse", "reference": "Les cinq premiers livres de la Bible", "bons": ["Genèse", "Exode", "Lévitique", "Nombres", "Deutéronome"], "intrus": ["Josué", "Juges", "Psaumes", "Ruth", "Daniel", "Ésaïe"]},
+  {"id": "lettres", "titre": "Pêche les lettres de Paul", "reference": "Les treize lettres signées de Paul", "bons": ["Romains", "Galates", "Éphésiens", "Philippiens", "Tite", "Philémon"], "intrus": ["Actes", "Jacques", "Jude", "Marc", "Juges"]},
+  {"id": "rois", "titre": "Pêche les rois d'Israël et de Juda", "reference": "1 et 2 Samuel, 1 et 2 Rois", "bons": ["Saül", "David", "Salomon", "Josias", "Ézéchias", "Achab"], "intrus": ["Moïse", "Aaron", "Josué", "Gédéon", "Abraham"]},
+  {"id": "tribus", "titre": "Pêche les fils de Jacob", "reference": "Exode 1.1-5", "bons": ["Ruben", "Siméon", "Lévi", "Juda", "Benjamin", "Joseph"], "intrus": ["Ésaü", "Isaac", "Moïse", "Josué", "Samuel"]},
+  {"id": "plaies", "titre": "Pêche les plaies d'Égypte", "reference": "Exode 7 à 12", "bons": ["Sang", "Grenouilles", "Mouches", "Grêle", "Sauterelles", "Ténèbres"], "intrus": ["Lions", "Neige", "Loups", "Déluge", "Serpents"]},
+  {"id": "armure", "titre": "Pêche l'armure de Dieu", "reference": "Éphésiens 6.14-17", "bons": ["Ceinture", "Cuirasse", "Chaussures", "Bouclier", "Casque", "Épée"], "intrus": ["Lance", "Arc", "Fronde", "Char", "Couronne"]},
+  {"id": "creation", "titre": "Pêche ce que Dieu crée au commencement", "reference": "Genèse 1", "bons": ["Lumière", "Mers", "Herbe", "Étoiles", "Poissons", "Oiseaux"], "intrus": ["Tour", "Bateau", "Épée", "Char", "Couronne"]},
+  {"id": "prophetes", "titre": "Pêche les prophètes", "reference": "D'Ésaïe à Malachie", "bons": ["Ésaïe", "Jérémie", "Ézéchiel", "Osée", "Amos", "Joël"], "intrus": ["Matthieu", "Salomon", "Caïn", "Luc", "Goliath"]}
+]
