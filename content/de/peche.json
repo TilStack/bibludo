@@ -1,12 +1,66 @@
 [
-  {"id": "apotres", "titre": "Fische die zwölf Apostel", "reference": "Matthäus 10,2-4", "bons": ["Petrus", "Andreas", "Thomas", "Matthäus", "Thaddäus", "Philippus"], "intrus": ["Lukas", "Markus", "Timotheus", "Barnabas", "Silas"]},
-  {"id": "esprit", "titre": "Fische die Frucht des Geistes", "reference": "Galater 5,22", "bons": ["Liebe", "Freude", "Friede", "Geduld", "Glaube", "Sanftmut"], "intrus": ["Reichtum", "Ruhm", "Macht", "Schönheit", "Erfolg"]},
-  {"id": "moise", "titre": "Fische die Bücher Mose", "reference": "1. bis 5. Mose", "bons": ["Genesis", "Exodus", "Levitikus", "Numeri", "Deuteronomium"], "intrus": ["Josua", "Richter", "Psalmen", "Ruth", "Daniel", "Jesaja"]},
-  {"id": "lettres", "titre": "Fische die Briefe des Paulus", "reference": "Die dreizehn Briefe mit dem Namen des Paulus", "bons": ["Römer", "Galater", "Epheser", "Philipper", "Titus", "Philemon"], "intrus": ["Psalmen", "Jakobus", "Judas", "Markus", "Richter"]},
-  {"id": "rois", "titre": "Fische die Könige von Israel und Juda", "reference": "1. und 2. Samuel, 1. und 2. Könige", "bons": ["Saul", "David", "Salomo", "Josia", "Hiskia", "Ahab"], "intrus": ["Mose", "Aaron", "Josua", "Gideon", "Abraham"]},
-  {"id": "tribus", "titre": "Fische die Söhne Jakobs", "reference": "2. Mose 1,1-5", "bons": ["Ruben", "Simeon", "Levi", "Juda", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaak", "Mose", "Josua", "Samuel"]},
-  {"id": "plaies", "titre": "Fische die Plagen in Ägypten", "reference": "2. Mose 7 bis 12", "bons": ["Blut", "Frösche", "Ungeziefer", "Hagel", "Heuschrecken", "Finsternis"], "intrus": ["Löwen", "Schnee", "Wölfe", "Sintflut", "Schlangen"]},
-  {"id": "armure", "titre": "Fische die Waffenrüstung Gottes", "reference": "Epheser 6,14-17", "bons": ["Gürtel", "Panzer", "Schuhe", "Schild", "Helm", "Schwert"], "intrus": ["Speer", "Bogen", "Schleuder", "Wagen", "Krone"]},
-  {"id": "creation", "titre": "Fische was Gott am Anfang schafft", "reference": "1. Mose 1", "bons": ["Licht", "Meer", "Gras", "Sterne", "Fische", "Vögel"], "intrus": ["Turm", "Schiff", "Schwert", "Wagen", "Krone"]},
-  {"id": "prophetes", "titre": "Fische die Propheten", "reference": "Von Jesaja bis Maleachi", "bons": ["Jesaja", "Jeremia", "Hesekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthäus", "Salomo", "Kain", "Lukas", "Goliath"]}
+  {"id": "apotres", "titre": "Fische die zwölf Apostel", "reference": "Matthäus 10,2-4", "bons": ["Petrus", "Andreas", "Thomas", "Matthäus", "Thaddäus", "Philippus"], "intrus": ["Lukas", "Markus", "Timotheus", "Barnabas", "Silas"], "versets": [
+    {"reference": "Matthäus 10,2", "texte": "Die Namen aber der zwölf Apostel sind diese: der erste Simon, genannt Petrus, und Andreas, sein Bruder…", "bons": ["Petrus", "Andreas"]},
+    {"reference": "Matthäus 10,3", "texte": "Philippus und Bartholomäus; Thomas und Matthäus, der Zöllner; Jakobus, des Alphäus Sohn, Lebbäus, mit dem Zunamen Thaddäus…", "bons": ["Thomas", "Matthäus", "Thaddäus", "Philippus"]}
+  ]},
+  {"id": "esprit", "titre": "Fische die Frucht des Geistes", "reference": "Galater 5,22", "bons": ["Liebe", "Freude", "Friede", "Geduld", "Glaube", "Sanftmut"], "intrus": ["Reichtum", "Ruhm", "Macht", "Schönheit", "Erfolg"], "versets": [
+    {"reference": "Galater 5,22", "texte": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit.", "bons": ["Liebe", "Freude", "Friede", "Geduld", "Glaube", "Sanftmut"]}
+  ]},
+  {"id": "moise", "titre": "Fische die Bücher Mose", "reference": "1. bis 5. Mose", "bons": ["Genesis", "Exodus", "Levitikus", "Numeri", "Deuteronomium"], "intrus": ["Josua", "Richter", "Psalmen", "Ruth", "Daniel", "Jesaja"], "versets": [
+    {"reference": "1. Mose 1,1", "texte": "Am Anfang schuf Gott Himmel und Erde.", "bons": ["Genesis"]},
+    {"reference": "2. Mose 1,1", "texte": "Dies sind die Namen der Kinder Israel, die mit Jakob nach Ägypten kamen; ein jeglicher kam mit seinem Hause hinein…", "bons": ["Exodus"]},
+    {"reference": "3. Mose 1,1", "texte": "Und der HERR rief Mose und redete mit ihm aus der Hütte des Stifts und sprach…", "bons": ["Levitikus"]},
+    {"reference": "4. Mose 1,1", "texte": "Und der HERR redete mit Mose in der Wüste Sinai in der Hütte des Stifts…", "bons": ["Numeri"]},
+    {"reference": "5. Mose 1,1", "texte": "Das sind die Worte die Mose redete zum ganzen Israel jenseit des Jordans…", "bons": ["Deuteronomium"]}
+  ]},
+  {"id": "lettres", "titre": "Fische die Briefe des Paulus", "reference": "Die dreizehn Briefe mit dem Namen des Paulus", "bons": ["Römer", "Galater", "Epheser", "Philipper", "Titus", "Philemon"], "intrus": ["Psalmen", "Jakobus", "Judas", "Markus", "Richter"], "versets": [
+    {"reference": "Römer 1,1", "texte": "Paulus, ein Knecht Jesu Christi, berufen zum Apostel, ausgesondert, zu predigen das Evangelium Gottes…", "bons": ["Römer"]},
+    {"reference": "Galater 1,1", "texte": "Paulus, ein Apostel (nicht von Menschen, auch nicht durch Menschen, sondern durch Jesum Christum und Gott, den Vater, der ihn auferweckt hat von den Toten)…", "bons": ["Galater"]},
+    {"reference": "Epheser 1,1", "texte": "Paulus, ein Apostel Jesu Christi durch den Willen Gottes, den Heiligen zu Ephesus und Gläubigen an Christum Jesum…", "bons": ["Epheser"]},
+    {"reference": "Philipper 1,1", "texte": "Paulus und Timotheus, Knechte Jesu Christi, allen Heiligen in Christo Jesu zu Philippi samt den Bischöfen und Dienern…", "bons": ["Philipper"]},
+    {"reference": "Titus 1,1", "texte": "Paulus, ein Knecht Gottes und ein Apostel Jesu Christi, nach dem Glauben der Auserwählten Gottes und der Erkenntnis der Wahrheit zur Gottseligkeit…", "bons": ["Titus"]},
+    {"reference": "Philemon 1,1", "texte": "Paulus, der Gebundene Christi Jesu, und Timotheus, der Bruder, Philemon, dem Lieben und unserm Gehilfen…", "bons": ["Philemon"]}
+  ]},
+  {"id": "rois", "titre": "Fische die Könige von Israel und Juda", "reference": "1. und 2. Samuel, 1. und 2. Könige", "bons": ["Saul", "David", "Salomo", "Josia", "Hiskia", "Ahab"], "intrus": ["Mose", "Aaron", "Josua", "Gideon", "Abraham"], "versets": [
+    {"reference": "1. Samuel 11,15", "texte": "Da ging alles Volk gen Gilgal und machten daselbst Saul zum König vor dem HERRN zu Gilgal…", "bons": ["Saul"]},
+    {"reference": "2. Samuel 5,4", "texte": "Dreißig Jahre war David alt, da er König ward, und regierte vierzig Jahre.", "bons": ["David"]},
+    {"reference": "1. Könige 4,1", "texte": "Also war Salomo König über ganz Israel.", "bons": ["Salomo"]},
+    {"reference": "2. Könige 22,1", "texte": "Josia war acht Jahre alt, da er König ward, und regierte einunddreißig Jahre zu Jerusalem.", "bons": ["Josia"]},
+    {"reference": "2. Könige 18,1", "texte": "Im dritten Jahr Hoseas, des Sohnes Elas, des Königs über Israel, ward König Hiskia, der Sohn Ahas, des Königs in Juda.", "bons": ["Hiskia"]},
+    {"reference": "1. Könige 16,29", "texte": "Im achunddreißigsten Jahr Asas, des Königs Juda's, ward Ahab, der Sohn Omris, König über Israel…", "bons": ["Ahab"]}
+  ]},
+  {"id": "tribus", "titre": "Fische die Söhne Jakobs", "reference": "2. Mose 1,1-5", "bons": ["Ruben", "Simeon", "Levi", "Juda", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaak", "Mose", "Josua", "Samuel"], "versets": [
+    {"reference": "2. Mose 1,2", "texte": "Ruben, Simeon, Levi, Juda…", "bons": ["Ruben", "Simeon", "Levi", "Juda"]},
+    {"reference": "2. Mose 1,3", "texte": "Isaschar, Sebulon, Benjamin…", "bons": ["Benjamin"]},
+    {"reference": "2. Mose 1,5", "texte": "Und aller Seelen, die aus den Lenden Jakobs gekommen waren, deren waren siebzig. Joseph aber war zuvor in Ägypten.", "bons": ["Joseph"]}
+  ]},
+  {"id": "plaies", "titre": "Fische die Plagen in Ägypten", "reference": "2. Mose 7 bis 12", "bons": ["Blut", "Frösche", "Ungeziefer", "Hagel", "Heuschrecken", "Finsternis"], "intrus": ["Löwen", "Schnee", "Wölfe", "Sintflut", "Schlangen"], "versets": [
+    {"reference": "Psalm 105,29", "texte": "Er verwandelte ihre Wasser in Blut und tötete ihre Fische.", "bons": ["Blut"]},
+    {"reference": "Psalm 105,30", "texte": "Ihr Land wimmelte Frösche heraus in den Kammern ihrer Könige.", "bons": ["Frösche"]},
+    {"reference": "Psalm 105,31", "texte": "Er sprach: da kam Ungeziefer, Stechmücken in all ihr Gebiet.", "bons": ["Ungeziefer"]},
+    {"reference": "Psalm 105,32", "texte": "Er gab ihnen Hagel zum Regen, Feuerflammen in ihrem Lande.", "bons": ["Hagel"]},
+    {"reference": "Psalm 105,34", "texte": "Er sprach: da kamen Heuschrecken und Käfer ohne Zahl.", "bons": ["Heuschrecken"]},
+    {"reference": "Psalm 105,28", "texte": "Er ließ Finsternis kommen und machte es finster; und sie waren nicht ungehorsam seinen Worten.", "bons": ["Finsternis"]}
+  ]},
+  {"id": "armure", "titre": "Fische die Waffenrüstung Gottes", "reference": "Epheser 6,14-17", "bons": ["Gürtel", "Panzer", "Schuhe", "Schild", "Helm", "Schwert"], "intrus": ["Speer", "Bogen", "Schleuder", "Wagen", "Krone"], "versets": [
+    {"reference": "Epheser 6,14", "texte": "So stehet nun, umgürtet an euren Lenden mit Wahrheit und angezogen mit dem Panzer der Gerechtigkeit.", "bons": ["Gürtel", "Panzer"]},
+    {"reference": "Epheser 6,15", "texte": "Und an den Beinen gestiefelt, als fertig, zu treiben das Evangelium des Friedens.", "bons": ["Schuhe"]},
+    {"reference": "Epheser 6,16", "texte": "Vor allen Dingen aber ergreifet den Schild des Glaubens, mit welchem ihr auslöschen könnt alle feurigen Pfeile des Bösewichtes…", "bons": ["Schild"]},
+    {"reference": "Epheser 6,17", "texte": "Und nehmet den Helm des Heils und das Schwert des Geistes, welches ist das Wort Gottes.", "bons": ["Helm", "Schwert"]}
+  ]},
+  {"id": "creation", "titre": "Fische was Gott am Anfang schafft", "reference": "1. Mose 1", "bons": ["Licht", "Meer", "Gras", "Sterne", "Fische", "Vögel"], "intrus": ["Turm", "Schiff", "Schwert", "Wagen", "Krone"], "versets": [
+    {"reference": "1. Mose 1,3", "texte": "Und Gott sprach: Es werde Licht! und es ward Licht.", "bons": ["Licht"]},
+    {"reference": "1. Mose 1,10", "texte": "Und Gott nannte das Trockene Erde, und die Sammlung der Wasser nannte er Meer. Und Gott sah, daß es gut war.", "bons": ["Meer"]},
+    {"reference": "1. Mose 1,12", "texte": "Und die Erde ließ aufgehen Gras und Kraut, das sich besamte, ein jegliches nach seiner Art…", "bons": ["Gras"]},
+    {"reference": "1. Mose 1,16", "texte": "Und Gott machte zwei große Lichter … dazu auch Sterne.", "bons": ["Sterne"]},
+    {"reference": "1. Mose 1,26", "texte": "Und Gott sprach: Laßt uns Menschen machen … die da herrschen über die Fische im Meer und über die Vögel unter dem Himmel…", "bons": ["Fische", "Vögel"]}
+  ]},
+  {"id": "prophetes", "titre": "Fische die Propheten", "reference": "Von Jesaja bis Maleachi", "bons": ["Jesaja", "Jeremia", "Hesekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthäus", "Salomo", "Kain", "Lukas", "Goliath"], "versets": [
+    {"reference": "Jesaja 1,1", "texte": "Dies ist die Geschichte Jesaja's, des Sohnes des Amoz, welches er sah von Juda und Jerusalem…", "bons": ["Jesaja"]},
+    {"reference": "Jeremia 1,1", "texte": "Dies sind die Reden Jeremia's, des Sohnes Hilkias, aus den Priestern zu Anathoth im Lande Benjamin…", "bons": ["Jeremia"]},
+    {"reference": "Hesekiel 1,3", "texte": "Da geschah das Wort des HERRN zu Hesekiel, dem Sohn Busis, dem Priester…", "bons": ["Hesekiel"]},
+    {"reference": "Hosea 1,1", "texte": "Dies ist das Wort des HERRN, das geschehen ist zu Hosea, dem Sohn Beeris…", "bons": ["Hosea"]},
+    {"reference": "Amos 1,1", "texte": "Dies ist's, was Amos, der unter den Hirten zu Thekoa war, gesehen hat über Israel…", "bons": ["Amos"]},
+    {"reference": "Joel 1,1", "texte": "Dies ist das Wort des HERRN, das geschehen ist zu Joel, dem Sohn Pethuels.", "bons": ["Joel"]}
+  ]}
 ]

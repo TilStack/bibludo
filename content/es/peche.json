@@ -1,12 +1,66 @@
 [
-  {"id": "apotres", "titre": "Pesca los doce apóstoles", "reference": "Mateo 10:2-4", "bons": ["Pedro", "Andrés", "Tomás", "Mateo", "Tadeo", "Felipe"], "intrus": ["Lucas", "Marcos", "Timoteo", "Bernabé", "Silas"]},
-  {"id": "esprit", "titre": "Pesca el fruto del Espíritu", "reference": "Gálatas 5:22-23", "bons": ["Caridad", "Gozo", "Paz", "Bondad", "Fe", "Templanza"], "intrus": ["Riqueza", "Fama", "Poder", "Belleza", "Éxito"]},
-  {"id": "moise", "titre": "Pesca los libros de Moisés", "reference": "Los cinco primeros libros de la Biblia", "bons": ["Génesis", "Éxodo", "Levítico", "Números", "Deuteronomio"], "intrus": ["Josué", "Jueces", "Salmos", "Rut", "Daniel", "Isaías"]},
-  {"id": "lettres", "titre": "Pesca las cartas de Pablo", "reference": "Las trece cartas firmadas por Pablo", "bons": ["Romanos", "Gálatas", "Efesios", "Filipenses", "Tito", "Filemón"], "intrus": ["Hechos", "Santiago", "Judas", "Marcos", "Jueces"]},
-  {"id": "rois", "titre": "Pesca los reyes de Israel y de Judá", "reference": "1 y 2 Samuel, 1 y 2 Reyes", "bons": ["Saúl", "David", "Salomón", "Josías", "Ezequías", "Acab"], "intrus": ["Moisés", "Aarón", "Josué", "Gedeón", "Abraham"]},
-  {"id": "tribus", "titre": "Pesca los hijos de Jacob", "reference": "Éxodo 1:1-5", "bons": ["Rubén", "Simeón", "Leví", "Judá", "Benjamín", "José"], "intrus": ["Esaú", "Isaac", "Moisés", "Josué", "Samuel"]},
-  {"id": "plaies", "titre": "Pesca las plagas de Egipto", "reference": "Éxodo 7 a 12", "bons": ["Sangre", "Ranas", "Moscas", "Granizo", "Langostas", "Tinieblas"], "intrus": ["Leones", "Nieve", "Lobos", "Diluvio", "Serpientes"]},
-  {"id": "armure", "titre": "Pesca la armadura de Dios", "reference": "Efesios 6:14-17", "bons": ["Cinturón", "Coraza", "Calzado", "Escudo", "Yelmo", "Espada"], "intrus": ["Lanza", "Arco", "Honda", "Carro", "Corona"]},
-  {"id": "creation", "titre": "Pesca lo que Dios crea en el principio", "reference": "Génesis 1", "bons": ["Luz", "Mares", "Hierba", "Estrellas", "Peces", "Aves"], "intrus": ["Torre", "Barco", "Espada", "Carro", "Corona"]},
-  {"id": "prophetes", "titre": "Pesca los profetas", "reference": "De Isaías a Malaquías", "bons": ["Isaías", "Jeremías", "Ezequiel", "Oseas", "Amós", "Joel"], "intrus": ["Mateo", "Salomón", "Caín", "Lucas", "Goliat"]}
+  {"id": "apotres", "titre": "Pesca los doce apóstoles", "reference": "Mateo 10:2-4", "bons": ["Pedro", "Andrés", "Tomás", "Mateo", "Tadeo", "Felipe"], "intrus": ["Lucas", "Marcos", "Timoteo", "Bernabé", "Silas"], "versets": [
+    {"reference": "Mateo 10:2", "texte": "Y los nombres de los doce apóstoles son estos: el primero, Simón, que es dicho Pedro, y Andrés su hermano…", "bons": ["Pedro", "Andrés"]},
+    {"reference": "Mateo 10:3", "texte": "Felipe, y Bartolomé; Tomás, y Mateo el publicano; Jacobo hijo de Alfeo, y Lebeo, por sobrenombre Tadeo…", "bons": ["Tomás", "Mateo", "Tadeo", "Felipe"]}
+  ]},
+  {"id": "esprit", "titre": "Pesca el fruto del Espíritu", "reference": "Gálatas 5:22-23", "bons": ["Caridad", "Gozo", "Paz", "Bondad", "Fe", "Templanza"], "intrus": ["Riqueza", "Fama", "Poder", "Belleza", "Éxito"], "versets": [
+    {"reference": "Gálatas 5:22-23", "texte": "Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe, mansedumbre, templanza: contra tales cosas no hay ley.", "bons": ["Caridad", "Gozo", "Paz", "Bondad", "Fe", "Templanza"]}
+  ]},
+  {"id": "moise", "titre": "Pesca los libros de Moisés", "reference": "Los cinco primeros libros de la Biblia", "bons": ["Génesis", "Éxodo", "Levítico", "Números", "Deuteronomio"], "intrus": ["Josué", "Jueces", "Salmos", "Rut", "Daniel", "Isaías"], "versets": [
+    {"reference": "Génesis 1:1", "texte": "En el principio crió Dios los cielos y la tierra.", "bons": ["Génesis"]},
+    {"reference": "Éxodo 1:1", "texte": "Estos son los nombres de los hijos de Israel, que entraron en Egipto con Jacob; cada uno entró con su familia.", "bons": ["Éxodo"]},
+    {"reference": "Levítico 1:1", "texte": "Y llamó Jehová á Moisés, y habló con él desde el tabernáculo del testimonio, diciendo…", "bons": ["Levítico"]},
+    {"reference": "Números 1:1", "texte": "Y habló Jehová á Moisés en el desierto de Sinaí, en el tabernáculo del testimonio…", "bons": ["Números"]},
+    {"reference": "Deuteronomio 1:1", "texte": "Estas son las palabras que habló Moisés á todo Israel de esta parte del Jordán…", "bons": ["Deuteronomio"]}
+  ]},
+  {"id": "lettres", "titre": "Pesca las cartas de Pablo", "reference": "Las trece cartas firmadas por Pablo", "bons": ["Romanos", "Gálatas", "Efesios", "Filipenses", "Tito", "Filemón"], "intrus": ["Hechos", "Santiago", "Judas", "Marcos", "Jueces"], "versets": [
+    {"reference": "Romanos 1:1", "texte": "Pablo, siervo de Jesucristo, llamado á ser apóstol, apartado para el evangelio de Dios…", "bons": ["Romanos"]},
+    {"reference": "Gálatas 1:1", "texte": "Pablo, apóstol, (no de los hombres, ni por hombre, mas por Jesucristo y por Dios el Padre, que lo resucitó de los muertos)…", "bons": ["Gálatas"]},
+    {"reference": "Efesios 1:1", "texte": "Pablo, apóstol de Jesucristo por la voluntad de Dios, á los santos y fieles en Cristo Jesús que están en Efeso…", "bons": ["Efesios"]},
+    {"reference": "Filipenses 1:1", "texte": "Pablo y Timoteo, siervos de Jesucristo, á todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos…", "bons": ["Filipenses"]},
+    {"reference": "Tito 1:1", "texte": "Pablo, siervo de Dios, y apóstol de Jesucristo, según la fe de los escogidos de Dios, y el conocimiento de la verdad que es según la piedad…", "bons": ["Tito"]},
+    {"reference": "Filemón 1:1", "texte": "Pablo, prisionero de Jesucristo, y el hermano Timoteo, á Filemón amado, y coadjutor nuestro…", "bons": ["Filemón"]}
+  ]},
+  {"id": "rois", "titre": "Pesca los reyes de Israel y de Judá", "reference": "1 y 2 Samuel, 1 y 2 Reyes", "bons": ["Saúl", "David", "Salomón", "Josías", "Ezequías", "Acab"], "intrus": ["Moisés", "Aarón", "Josué", "Gedeón", "Abraham"], "versets": [
+    {"reference": "1 Samuel 11:15", "texte": "Y fué todo el pueblo á Gilgal, é invistieron allí á Saúl por rey delante de Jehová en Gilgal.", "bons": ["Saúl"]},
+    {"reference": "2 Samuel 5:4", "texte": "Era David de treinta años cuando comenzó á reinar, y reinó cuarenta años.", "bons": ["David"]},
+    {"reference": "1 Reyes 4:1", "texte": "Fué pues el rey Salomón rey sobre todo Israel.", "bons": ["Salomón"]},
+    {"reference": "2 Reyes 22:1", "texte": "Cuando Josías comenzó á reinar era de ocho años, y reinó en Jerusalem treinta y un años.", "bons": ["Josías"]},
+    {"reference": "2 Reyes 18:1", "texte": "En el tercer año de Oseas hijo de Ela rey de Israel, comenzó á reinar Ezechîas hijo de Achâz rey de Judá.", "bons": ["Ezequías"]},
+    {"reference": "1 Reyes 16:29", "texte": "Y comenzó á reinar Achâb hijo de Omri sobre Israel el año treinta y ocho de Asa rey de Judá.", "bons": ["Acab"]}
+  ]},
+  {"id": "tribus", "titre": "Pesca los hijos de Jacob", "reference": "Éxodo 1:1-5", "bons": ["Rubén", "Simeón", "Leví", "Judá", "Benjamín", "José"], "intrus": ["Esaú", "Isaac", "Moisés", "Josué", "Samuel"], "versets": [
+    {"reference": "Éxodo 1:2", "texte": "Rubén, Simeón, Leví y Judá…", "bons": ["Rubén", "Simeón", "Leví", "Judá"]},
+    {"reference": "Éxodo 1:3", "texte": "Issachâr, Zabulón y Benjamín…", "bons": ["Benjamín"]},
+    {"reference": "Éxodo 1:5", "texte": "Y todas las almas de los que salieron del muslo de Jacob, fueron setenta. Y José estaba en Egipto.", "bons": ["José"]}
+  ]},
+  {"id": "plaies", "titre": "Pesca las plagas de Egipto", "reference": "Éxodo 7 a 12", "bons": ["Sangre", "Ranas", "Moscas", "Granizo", "Langostas", "Tinieblas"], "intrus": ["Leones", "Nieve", "Lobos", "Diluvio", "Serpientes"], "versets": [
+    {"reference": "Salmo 105:29", "texte": "Volvió sus aguas en sangre, y mató sus pescados.", "bons": ["Sangre"]},
+    {"reference": "Salmo 105:30", "texte": "Produjo su tierra ranas, aun en las cámaras de sus reyes.", "bons": ["Ranas"]},
+    {"reference": "Salmo 105:31", "texte": "Dijo, y vinieron enjambres de moscas, y piojos en todo su término.", "bons": ["Moscas"]},
+    {"reference": "Salmo 105:32", "texte": "Volvió en su tierra sus lluvias en granizo, y en fuego de llamaradas.", "bons": ["Granizo"]},
+    {"reference": "Salmo 105:34", "texte": "Dijo, y vinieron langostas, y pulgón sin número…", "bons": ["Langostas"]},
+    {"reference": "Salmo 105:28", "texte": "Echó tinieblas, é hizo oscuridad; y no fueron rebeldes á su palabra.", "bons": ["Tinieblas"]}
+  ]},
+  {"id": "armure", "titre": "Pesca la armadura de Dios", "reference": "Efesios 6:14-17", "bons": ["Cinturón", "Coraza", "Calzado", "Escudo", "Yelmo", "Espada"], "intrus": ["Lanza", "Arco", "Honda", "Carro", "Corona"], "versets": [
+    {"reference": "Efesios 6:14", "texte": "Estad pues firmes, ceñidos vuestros lomos de verdad, y vestidos de la cota de justicia…", "bons": ["Cinturón", "Coraza"]},
+    {"reference": "Efesios 6:15", "texte": "Y calzados los pies con el apresto del evangelio de paz…", "bons": ["Calzado"]},
+    {"reference": "Efesios 6:16", "texte": "Sobre todo, tomando el escudo de la fe, con que podáis apagar todos los dardos de fuego del maligno.", "bons": ["Escudo"]},
+    {"reference": "Efesios 6:17", "texte": "Y tomad el yelmo de salud, y la espada del Espíritu; que es la palabra de Dios…", "bons": ["Yelmo", "Espada"]}
+  ]},
+  {"id": "creation", "titre": "Pesca lo que Dios crea en el principio", "reference": "Génesis 1", "bons": ["Luz", "Mares", "Hierba", "Estrellas", "Peces", "Aves"], "intrus": ["Torre", "Barco", "Espada", "Carro", "Corona"], "versets": [
+    {"reference": "Génesis 1:3", "texte": "Y dijo Dios: Sea la luz: y fué la luz.", "bons": ["Luz"]},
+    {"reference": "Génesis 1:10", "texte": "Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.", "bons": ["Mares"]},
+    {"reference": "Génesis 1:12", "texte": "Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza…", "bons": ["Hierba"]},
+    {"reference": "Génesis 1:16", "texte": "E hizo Dios las dos grandes lumbreras … hizo también las estrellas.", "bons": ["Estrellas"]},
+    {"reference": "Génesis 1:26", "texte": "Y dijo Dios: Hagamos al hombre á nuestra imagen … señoree en los peces de la mar, y en las aves de los cielos…", "bons": ["Peces", "Aves"]}
+  ]},
+  {"id": "prophetes", "titre": "Pesca los profetas", "reference": "De Isaías a Malaquías", "bons": ["Isaías", "Jeremías", "Ezequiel", "Oseas", "Amós", "Joel"], "intrus": ["Mateo", "Salomón", "Caín", "Lucas", "Goliat"], "versets": [
+    {"reference": "Isaías 1:1", "texte": "Visión de Isaías hijo de Amoz, la cual vió sobre Judá y Jerusalem…", "bons": ["Isaías"]},
+    {"reference": "Jeremías 1:1", "texte": "Las palabras de Jeremías hijo de Hilcías, de los sacerdotes que estuvieron en Anathoth, en tierra de Benjamín.", "bons": ["Jeremías"]},
+    {"reference": "Ezequiel 1:3", "texte": "Fué palabra de Jehová á Ezequiel sacerdote, hijo de Buzi…", "bons": ["Ezequiel"]},
+    {"reference": "Oseas 1:1", "texte": "Palabra de Jehová que fué á Oseas hijo de Beeri…", "bons": ["Oseas"]},
+    {"reference": "Amós 1:1", "texte": "Las palabras de Amós, que fué entre los pastores de Tecoa, las cuales vió acerca de Israel…", "bons": ["Amós"]},
+    {"reference": "Joel 1:1", "texte": "Palabra de Jehová que fué á Joel hijo de Pethuel.", "bons": ["Joel"]}
+  ]}
 ]

@@ -1,23 +1,32 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { composer, FREQUENCES, notesDuTour, PIERRES, pointsApres, scoreMaximum, TOURS } from "../lib/jericho.ts";
+import { AIRS, airsPossibles, choisirAir, FREQUENCES, notesDuTour, PIERRES, pointsApres, REGLES, scoreMaximum, TOURS } from "../lib/jericho.ts";
 import type { Niveau } from "../lib/quiz.ts";
 
 const NIVEAUX: Niveau[] = [0, 1, 2];
 
-test("la sonnerie suffit au dernier tour et s'allonge d'une note à chaque tour", () => {
+test("au moins trois airs par niveau, jouables avec ses trompettes et assez longs", () => {
   for (const niveau of NIVEAUX) {
-    const sonnerie = composer(niveau);
-    assert.equal(sonnerie.length, notesDuTour(TOURS, niveau));
-    assert.ok(sonnerie.every((note) => note in FREQUENCES));
+    const airs = airsPossibles(niveau);
+    assert.ok(airs.length >= 3, String(niveau));
+    for (const air of airs) {
+      assert.ok(AIRS[air].length >= notesDuTour(TOURS, niveau));
+      assert.ok(AIRS[air].every(({ note, duree }) => note >= 0 && note < REGLES[niveau].trompettes && duree >= 0.5), air);
+    }
     assert.equal(notesDuTour(2, niveau) - notesDuTour(1, niveau), 1);
   }
+  assert.equal(FREQUENCES.length, 8);
+});
+
+test("un air jamais joué passe avant les autres", () => {
+  const [nouveau, ...vus] = airsPossibles(1);
+  assert.equal(choisirAir(1, vus), nouveau);
 });
 
 test("chaque note réussie compte", () => {
   assert.equal(pointsApres(0, 1), 0);
-  assert.equal(pointsApres(2, 1), 50);
-  assert.deepEqual(NIVEAUX.map(scoreMaximum), [280, 350, 420]);
+  assert.equal(pointsApres(2, 1), 110);
+  assert.deepEqual(NIVEAUX.map(scoreMaximum), [420, 560, 770]);
 });
 
 test("des pierres tombent à chaque tour, et toutes au septième", () => {

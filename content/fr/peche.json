@@ -1,12 +1,66 @@
 [
-  {"id": "apotres", "titre": "Pêche les douze apôtres", "reference": "Matthieu 10.2-4", "bons": ["Pierre", "André", "Thomas", "Matthieu", "Thaddée", "Philippe"], "intrus": ["Luc", "Marc", "Timothée", "Barnabas", "Silas"]},
-  {"id": "esprit", "titre": "Pêche le fruit de l'Esprit", "reference": "Galates 5.22", "bons": ["Amour", "Joie", "Paix", "Patience", "Bonté", "Douceur"], "intrus": ["Richesse", "Gloire", "Force", "Beauté", "Succès"]},
-  {"id": "moise", "titre": "Pêche les livres de Moïse", "reference": "Les cinq premiers livres de la Bible", "bons": ["Genèse", "Exode", "Lévitique", "Nombres", "Deutéronome"], "intrus": ["Josué", "Juges", "Psaumes", "Ruth", "Daniel", "Ésaïe"]},
-  {"id": "lettres", "titre": "Pêche les lettres de Paul", "reference": "Les treize lettres signées de Paul", "bons": ["Romains", "Galates", "Éphésiens", "Philippiens", "Tite", "Philémon"], "intrus": ["Actes", "Jacques", "Jude", "Marc", "Juges"]},
-  {"id": "rois", "titre": "Pêche les rois d'Israël et de Juda", "reference": "1 et 2 Samuel, 1 et 2 Rois", "bons": ["Saül", "David", "Salomon", "Josias", "Ézéchias", "Achab"], "intrus": ["Moïse", "Aaron", "Josué", "Gédéon", "Abraham"]},
-  {"id": "tribus", "titre": "Pêche les fils de Jacob", "reference": "Exode 1.1-5", "bons": ["Ruben", "Siméon", "Lévi", "Juda", "Benjamin", "Joseph"], "intrus": ["Ésaü", "Isaac", "Moïse", "Josué", "Samuel"]},
-  {"id": "plaies", "titre": "Pêche les plaies d'Égypte", "reference": "Exode 7 à 12", "bons": ["Sang", "Grenouilles", "Mouches", "Grêle", "Sauterelles", "Ténèbres"], "intrus": ["Lions", "Neige", "Loups", "Déluge", "Serpents"]},
-  {"id": "armure", "titre": "Pêche l'armure de Dieu", "reference": "Éphésiens 6.14-17", "bons": ["Ceinture", "Cuirasse", "Chaussures", "Bouclier", "Casque", "Épée"], "intrus": ["Lance", "Arc", "Fronde", "Char", "Couronne"]},
-  {"id": "creation", "titre": "Pêche ce que Dieu crée au commencement", "reference": "Genèse 1", "bons": ["Lumière", "Mers", "Herbe", "Étoiles", "Poissons", "Oiseaux"], "intrus": ["Tour", "Bateau", "Épée", "Char", "Couronne"]},
-  {"id": "prophetes", "titre": "Pêche les prophètes", "reference": "D'Ésaïe à Malachie", "bons": ["Ésaïe", "Jérémie", "Ézéchiel", "Osée", "Amos", "Joël"], "intrus": ["Matthieu", "Salomon", "Caïn", "Luc", "Goliath"]}
+  {"id": "apotres", "titre": "Pêche les douze apôtres", "reference": "Matthieu 10.2-4", "bons": ["Pierre", "André", "Thomas", "Matthieu", "Thaddée", "Philippe"], "intrus": ["Luc", "Marc", "Timothée", "Barnabas", "Silas"], "versets": [
+    {"reference": "Matthieu 10.2", "texte": "Voici les noms des douze apôtres. Le premier, Simon appelé Pierre, et André, son frère…", "bons": ["Pierre", "André"]},
+    {"reference": "Matthieu 10.3", "texte": "Philippe, et Barthélemy; Thomas, et Matthieu, le publicain; Jacques, fils d'Alphée, et Thaddée…", "bons": ["Thomas", "Matthieu", "Thaddée", "Philippe"]}
+  ]},
+  {"id": "esprit", "titre": "Pêche le fruit de l'Esprit", "reference": "Galates 5.22", "bons": ["Amour", "Joie", "Paix", "Patience", "Bonté", "Douceur"], "intrus": ["Richesse", "Gloire", "Force", "Beauté", "Succès"], "versets": [
+    {"reference": "Galates 5.22", "texte": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance…", "bons": ["Amour", "Joie", "Paix", "Patience", "Bonté", "Douceur"]}
+  ]},
+  {"id": "moise", "titre": "Pêche les livres de Moïse", "reference": "Les cinq premiers livres de la Bible", "bons": ["Genèse", "Exode", "Lévitique", "Nombres", "Deutéronome"], "intrus": ["Josué", "Juges", "Psaumes", "Ruth", "Daniel", "Ésaïe"], "versets": [
+    {"reference": "Genèse 1.1", "texte": "Au commencement, Dieu créa les cieux et la terre.", "bons": ["Genèse"]},
+    {"reference": "Exode 1.1", "texte": "Voici les noms des fils d'Israël, venus en Égypte avec Jacob et la famille de chacun d'eux…", "bons": ["Exode"]},
+    {"reference": "Lévitique 1.1", "texte": "L'Éternel appela Moïse; de la tente d'assignation, il lui parla et dit…", "bons": ["Lévitique"]},
+    {"reference": "Nombres 1.1", "texte": "L'Éternel parla à Moïse dans le désert de Sinaï, dans la tente d'assignation…", "bons": ["Nombres"]},
+    {"reference": "Deutéronome 1.1", "texte": "Voici les paroles que Moïse adressa à tout Israël, de l'autre côté du Jourdain…", "bons": ["Deutéronome"]}
+  ]},
+  {"id": "lettres", "titre": "Pêche les lettres de Paul", "reference": "Les treize lettres signées de Paul", "bons": ["Romains", "Galates", "Éphésiens", "Philippiens", "Tite", "Philémon"], "intrus": ["Actes", "Jacques", "Jude", "Marc", "Juges"], "versets": [
+    {"reference": "Romains 1.1", "texte": "Paul, serviteur de Jésus-Christ, appelé à être apôtre, mis à part pour annoncer l'Évangile de Dieu…", "bons": ["Romains"]},
+    {"reference": "Galates 1.1", "texte": "Paul, apôtre, non de la part des hommes, ni par un homme, mais par Jésus-Christ et Dieu le Père…", "bons": ["Galates"]},
+    {"reference": "Éphésiens 1.1", "texte": "Paul, apôtre de Jésus-Christ par la volonté de Dieu, aux saints qui sont à Éphèse et aux fidèles en Jésus-Christ…", "bons": ["Éphésiens"]},
+    {"reference": "Philippiens 1.1", "texte": "Paul et Timothée, serviteurs de Jésus-Christ, à tous les saints en Jésus-Christ qui sont à Philippes, aux évêques et aux diacres…", "bons": ["Philippiens"]},
+    {"reference": "Tite 1.1", "texte": "Paul, serviteur de Dieu, et apôtre de Jésus-Christ pour la foi des élus de Dieu et la connaissance de la vérité qui est selon la piété…", "bons": ["Tite"]},
+    {"reference": "Philémon 1.1", "texte": "Paul, prisonnier de Jésus-Christ, et le frère Timothée, à Philémon, notre bien-aimé et notre compagnon d'œuvre…", "bons": ["Philémon"]}
+  ]},
+  {"id": "rois", "titre": "Pêche les rois d'Israël et de Juda", "reference": "1 et 2 Samuel, 1 et 2 Rois", "bons": ["Saül", "David", "Salomon", "Josias", "Ézéchias", "Achab"], "intrus": ["Moïse", "Aaron", "Josué", "Gédéon", "Abraham"], "versets": [
+    {"reference": "1 Samuel 11.15", "texte": "Tout le peuple se rendit à Guilgal, et ils établirent Saül pour roi, devant l'Éternel, à Guilgal.", "bons": ["Saül"]},
+    {"reference": "2 Samuel 5.4", "texte": "David était âgé de trente ans lorsqu'il devint roi, et il régna quarante ans.", "bons": ["David"]},
+    {"reference": "1 Rois 4.1", "texte": "Le roi Salomon était roi sur tout Israël.", "bons": ["Salomon"]},
+    {"reference": "2 Rois 22.1", "texte": "Josias avait huit ans lorsqu'il devint roi, et il régna trente et un ans à Jérusalem.", "bons": ["Josias"]},
+    {"reference": "2 Rois 18.1", "texte": "La troisième année d'Osée, fils d'Éla, roi d'Israël, Ézéchias, fils d'Achaz, roi de Juda, régna.", "bons": ["Ézéchias"]},
+    {"reference": "1 Rois 16.29", "texte": "Achab, fils d'Omri, régna sur Israël, la trente-huitième année d'Asa, roi de Juda.", "bons": ["Achab"]}
+  ]},
+  {"id": "tribus", "titre": "Pêche les fils de Jacob", "reference": "Exode 1.1-5", "bons": ["Ruben", "Siméon", "Lévi", "Juda", "Benjamin", "Joseph"], "intrus": ["Ésaü", "Isaac", "Moïse", "Josué", "Samuel"], "versets": [
+    {"reference": "Exode 1.2", "texte": "Ruben, Siméon, Lévi, Juda…", "bons": ["Ruben", "Siméon", "Lévi", "Juda"]},
+    {"reference": "Exode 1.3", "texte": "Issacar, Zabulon, Benjamin…", "bons": ["Benjamin"]},
+    {"reference": "Exode 1.5", "texte": "Les personnes issues de Jacob étaient au nombre de soixante-dix en tout. Joseph était alors en Égypte.", "bons": ["Joseph"]}
+  ]},
+  {"id": "plaies", "titre": "Pêche les plaies d'Égypte", "reference": "Exode 7 à 12", "bons": ["Sang", "Grenouilles", "Mouches", "Grêle", "Sauterelles", "Ténèbres"], "intrus": ["Lions", "Neige", "Loups", "Déluge", "Serpents"], "versets": [
+    {"reference": "Psaume 105.29", "texte": "Il changea leurs eaux en sang,\nEt fit périr leurs poissons.", "bons": ["Sang"]},
+    {"reference": "Psaume 105.30", "texte": "Le pays fourmilla de grenouilles,\nJusque dans les chambres de leurs rois.", "bons": ["Grenouilles"]},
+    {"reference": "Psaume 105.31", "texte": "Il dit, et parurent les mouches venimeuses,\nLes poux sur tout leur territoire.", "bons": ["Mouches"]},
+    {"reference": "Psaume 105.32", "texte": "Il leur donna pour pluie de la grêle,\nDes flammes de feu dans leur pays.", "bons": ["Grêle"]},
+    {"reference": "Psaume 105.34", "texte": "Il dit, et parurent les sauterelles,\nDes sauterelles sans nombre…", "bons": ["Sauterelles"]},
+    {"reference": "Psaume 105.28", "texte": "Il envoya des ténèbres et amena l'obscurité,\nEt ils ne furent pas rebelles à sa parole.", "bons": ["Ténèbres"]}
+  ]},
+  {"id": "armure", "titre": "Pêche l'armure de Dieu", "reference": "Éphésiens 6.14-17", "bons": ["Ceinture", "Cuirasse", "Chaussures", "Bouclier", "Casque", "Épée"], "intrus": ["Lance", "Arc", "Fronde", "Char", "Couronne"], "versets": [
+    {"reference": "Éphésiens 6.14", "texte": "Tenez donc ferme: ayez à vos reins la vérité pour ceinture; revêtez la cuirasse de la justice…", "bons": ["Ceinture", "Cuirasse"]},
+    {"reference": "Éphésiens 6.15", "texte": "Mettez pour chaussure à vos pieds le zèle que donne l'Évangile de paix…", "bons": ["Chaussures"]},
+    {"reference": "Éphésiens 6.16", "texte": "Prenez par-dessus tout cela le bouclier de la foi, avec lequel vous pourrez éteindre tous les traits enflammés du malin…", "bons": ["Bouclier"]},
+    {"reference": "Éphésiens 6.17", "texte": "Prenez aussi le casque du salut, et l'épée de l'Esprit, qui est la parole de Dieu.", "bons": ["Casque", "Épée"]}
+  ]},
+  {"id": "creation", "titre": "Pêche ce que Dieu crée au commencement", "reference": "Genèse 1", "bons": ["Lumière", "Mers", "Herbe", "Étoiles", "Poissons", "Oiseaux"], "intrus": ["Tour", "Bateau", "Épée", "Char", "Couronne"], "versets": [
+    {"reference": "Genèse 1.3", "texte": "Dieu dit: Que la lumière soit! Et la lumière fut.", "bons": ["Lumière"]},
+    {"reference": "Genèse 1.10", "texte": "Dieu appela le sec terre, et il appela l'amas des eaux mers. Dieu vit que cela était bon.", "bons": ["Mers"]},
+    {"reference": "Genèse 1.12", "texte": "La terre produisit de la verdure, de l'herbe portant de la semence selon son espèce…", "bons": ["Herbe"]},
+    {"reference": "Genèse 1.16", "texte": "Dieu fit les deux grands luminaires … il fit aussi les étoiles.", "bons": ["Étoiles"]},
+    {"reference": "Genèse 1.26", "texte": "Puis Dieu dit: Faisons l'homme à notre image … qu'il domine sur les poissons de la mer, sur les oiseaux du ciel…", "bons": ["Poissons", "Oiseaux"]}
+  ]},
+  {"id": "prophetes", "titre": "Pêche les prophètes", "reference": "D'Ésaïe à Malachie", "bons": ["Ésaïe", "Jérémie", "Ézéchiel", "Osée", "Amos", "Joël"], "intrus": ["Matthieu", "Salomon", "Caïn", "Luc", "Goliath"], "versets": [
+    {"reference": "Ésaïe 1.1", "texte": "Prophétie d'Ésaïe, fils d'Amots, sur Juda et Jérusalem…", "bons": ["Ésaïe"]},
+    {"reference": "Jérémie 1.1", "texte": "Paroles de Jérémie, fils de Hilkija, l'un des sacrificateurs d'Anathoth, dans le pays de Benjamin.", "bons": ["Jérémie"]},
+    {"reference": "Ézéchiel 1.3", "texte": "La parole de l'Éternel fut adressée à Ézéchiel, fils de Buzi, le sacrificateur…", "bons": ["Ézéchiel"]},
+    {"reference": "Osée 1.1", "texte": "La parole de l'Éternel qui fut adressée à Osée, fils de Beéri…", "bons": ["Osée"]},
+    {"reference": "Amos 1.1", "texte": "Paroles d'Amos, l'un des bergers de Tekoa, visions qu'il eut sur Israël…", "bons": ["Amos"]},
+    {"reference": "Joël 1.1", "texte": "La parole de l'Éternel qui fut adressée à Joël, fils de Pethuel.", "bons": ["Joël"]}
+  ]}
 ]

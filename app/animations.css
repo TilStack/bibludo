@@ -134,10 +134,15 @@
   .deviner-tour[data-alerte] [role="timer"] { animation: appel 1s ease-in-out infinite; }
   .deviner-trouve, .deviner-autres button, .charge-quai button { transition: scale .12s, opacity .2s; }
   .deviner-trouve:active, .deviner-autres button:active, .charge-quai button:active { scale: .95; }
-  .david-goliath { transition: rotate .7s ease-in; }
-  .david-bouclier { transition: translate .5s ease-in-out; }
+  .visee-goliath { transition: rotate .7s ease-in; }
   .peche-barque { transform-origin: 50% 100%; animation: flotte 5s ease-in-out infinite alternate; }
   .peche-poisson[data-etat] svg { animation: bravo .4s ease-out; }
+  @keyframes remonte { from { translate: -50% 320px; } 70% { translate: -50% -10px; } to { translate: -50% 0; } }
+  @keyframes nage-vers { from { opacity: 0; translate: 60px 0; } }
+  .peche-prises { animation: remonte .8s ease-out backwards; }
+  .peche-prises .peche-poisson { animation: surgit .35s calc(.5s + var(--rang) * .1s) ease-out backwards; }
+  .peche-bilan h2 { animation: surgit .45s .5s ease-out backwards; }
+  .peche-bilan li { animation: nage-vers .4s calc(.7s + var(--rang) * .12s) ease-out backwards; }
   .jericho-pierre { transition: translate .8s ease-in, rotate .8s ease-in, scale .8s ease-in; }
   .jericho-cors button { transition: translate .08s, background-color .1s; }
   .charge-cale svg { animation: surgit .35s ease-out; }
