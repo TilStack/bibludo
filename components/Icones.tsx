@@ -10,7 +10,7 @@ export function Logo({ taille = 48 }: { taille?: number }) {
 }
 
 const TRACES = {
-  retour: "M19 12H5M11 6l-6 6l6 6",
+  retour: "M15 5l-7 7l7 7",
   son: "M4 9v6h4l5 4V5L8 9zM17 9q2.5 3 0 6M20 6q5 6 0 12",
   muet: "M4 9v6h4l5 4V5L8 9zM17 9.5l5 5M22 9.5l-5 5",
   soleil: "M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 2v1M12 21v1M2 12h1M21 12h1M5 5l.6.6M18.4 18.4l.6.6M5 19l.6-.6M18.4 5.6l.6-.6",

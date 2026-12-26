@@ -78,6 +78,7 @@ export function Accueil() {
           >
             <Icone nom={sombre ? "soleil" : "lune"} />
           </button>
+          <Link href="/don" className="rond rond-cafe" aria-label="Offrir un café"><Icone nom="tasse" /></Link>
           <Link href="/reglages" className="rond" aria-label="Réglages"><Icone nom="curseurs" /></Link>
         </div>
       </header>
@@ -101,7 +102,7 @@ export function Accueil() {
         </nav>
 
         <section className="detail" aria-live="polite">
-          <div>
+          <div key={jeu.id}>
             <h1>{jeu.nom}</h1>
             <p>{jeu.texte}</p>
           </div>

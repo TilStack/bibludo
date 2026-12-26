@@ -105,7 +105,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         </div>
       </div>
       <div className="vrai-pile">
-        <h1 className="vrai-carte" ref={titreRef} tabIndex={-1}>{typo(affirmation.affirmation)}</h1>
+        <h1 key={affirmation.id} className="vrai-carte" ref={titreRef} tabIndex={-1}>{typo(affirmation.affirmation)}</h1>
       </div>
       {repondu ? (
         <div role="status" className="verdict">

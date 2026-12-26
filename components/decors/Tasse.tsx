@@ -10,7 +10,7 @@ export function Tasse() {
       <path d="M262 160 H306 V252 Q306 338 220 338 H200 Q262 330 262 252Z" fill="#b8301b" />
       <ellipse cx="205" cy="160" rx="101" ry="24" fill="#f3e3d3" />
       <ellipse cx="205" cy="163" rx="86" ry="17" fill="#6b3a1e" />
-      <g fill="none" stroke="#ffffff" strokeWidth="11" strokeLinecap="round">
+      <g className="vapeur" fill="none" stroke="#ffffff" strokeWidth="11" strokeLinecap="round">
       <path d="M165 122 q-18-22 0-42 t0-40" />
       <path d="M206 116 q-18-22 0-42 t0-44" />
       <path d="M247 122 q-18-22 0-42 t0-40" />

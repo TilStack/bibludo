@@ -11,6 +11,7 @@ import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { EnTete } from "./EnTete";
+import { Points } from "./Points";
 import { Resultat } from "./Resultat";
 
 const QUESTIONS = questionsJson as Question[];
@@ -95,7 +96,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         <path d="M0 60Q180 0 360 50T720 50T1080 50T1440 40V170H0Z" />
         <path d="M0 105Q90 80 180 105T360 105T540 105T720 105T900 105T1080 105T1260 105T1440 105V170H0Z" />
       </svg>
-      <EnTete titre="Quiz biblique" retour="/jeux"><div className="points">{points} pts</div></EnTete>
+      <EnTete titre="Quiz biblique" retour="/jeux"><Points valeur={points} /></EnTete>
       <main className="contenu">
         {fini ? (
           <Resultat titreRef={titreRef} points={points} maximum={maximum} record={record} rejouer={rejouer}>
@@ -118,8 +119,8 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                 <strong>{NIVEAUX[question.niveau - 1]}, {valeur} points</strong>
               </div>
             </div>
-            <h1 className="question" ref={titreRef} tabIndex={-1}>{typo(question.question)}</h1>
-            <div className="reponses">
+            <h1 key={question.id} className="question" ref={titreRef} tabIndex={-1}>{typo(question.question)}</h1>
+            <div key={`reponses-${question.id}`} className="reponses">
               {question.reponses.map((reponse) => {
                 const retiree = retirees.includes(reponse);
                 const etat = repondu && reponse === question.bonne ? "juste"

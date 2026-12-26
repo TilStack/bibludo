@@ -119,7 +119,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           <path d="M72 196Q60 52 130 50Q200 52 188 196Q160 214 130 214Q100 214 72 196Z" fill="#3a2358" />
           <text x="130" y="176" textAnchor="middle" fontFamily="var(--titre)" fontSize="120" fill="#ffd25e">?</text>
         </svg>
-        <ol className="qui-indices" aria-live="polite">
+        <ol key={personnage.id} className="qui-indices" aria-live="polite">
           {personnage.indices.map((indice, i) => (
             <li key={indice.texte} data-cache={(!repondu && i >= visibles) || undefined}>
               {!repondu && i >= visibles ? `Indice ${i + 1} caché` : typo(indice.texte)}

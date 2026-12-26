@@ -22,9 +22,8 @@ export function Retour({ vers }: { vers?: string }) {
   }
 
   return (
-    <Link href={vers ?? "/"} className="bouton bouton-clair retour" aria-label="Retour" onClick={revenir}>
-      <Icone nom="retour" />
-      <span>Retour</span>
+    <Link href={vers ?? "/"} className="retour" aria-label="Retour" onClick={revenir}>
+      <Icone nom="retour" taille={22} />
     </Link>
   );
 }
