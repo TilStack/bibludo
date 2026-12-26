@@ -25,10 +25,12 @@ npm run dev      # http://localhost:3000
 - **Grilles de mots mêlés :** `content/mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
 - **Personnages de « Qui suis-je ? » :** `content/personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
 - **Affirmations de « Vrai ou faux » :** `content/vrai-faux.json`. `vrai` vaut `true` ou `false`, avec une explication et une référence. Garder autant de vraies que de fausses à chaque niveau.
+- **Livres de la Bible :** `content/livres.json`, par section et dans l'ordre de la Bible.
+- **Événements de la frise :** `content/frise.json`, du plus ancien au plus récent : c'est la place dans le fichier qui fait la bonne réponse. `icone` est un des dessins de `components/decors/IconeFrise.tsx`.
 - **Animaux du Memory :** noms dans `lib/memory.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts, comptes de don, vœux :** `lib/site.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
-- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts` et `lib/memory.ts`.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts` et `lib/frise.ts`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
 ## Logo de l'église
@@ -37,4 +39,4 @@ npm run dev      # http://localhost:3000
 
 ## Données des joueurs
 
-Réglages, records, questions, grilles, personnages et affirmations déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.
+Réglages, records, questions, grilles, personnages, affirmations et événements déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.

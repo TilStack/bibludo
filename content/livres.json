@@ -1,0 +1,10 @@
+[
+  { "section": "Les livres de la Loi", "testament": "ancien", "livres": ["Genèse", "Exode", "Lévitique", "Nombres", "Deutéronome"] },
+  { "section": "Les livres d'histoire", "testament": "ancien", "livres": ["Josué", "Juges", "Ruth", "1 Samuel", "2 Samuel", "1 Rois", "2 Rois", "1 Chroniques", "2 Chroniques", "Esdras", "Néhémie", "Esther"] },
+  { "section": "Poésie et sagesse", "testament": "ancien", "livres": ["Job", "Psaumes", "Proverbes", "Ecclésiaste", "Cantique des cantiques"] },
+  { "section": "Les grands prophètes", "testament": "ancien", "livres": ["Ésaïe", "Jérémie", "Lamentations", "Ézéchiel", "Daniel"] },
+  { "section": "Les petits prophètes", "testament": "ancien", "livres": ["Osée", "Joël", "Amos", "Abdias", "Jonas", "Michée", "Nahum", "Habacuc", "Sophonie", "Aggée", "Zacharie", "Malachie"] },
+  { "section": "Les Évangiles et les Actes", "testament": "nouveau", "livres": ["Matthieu", "Marc", "Luc", "Jean", "Actes"] },
+  { "section": "Les lettres de Paul", "testament": "nouveau", "livres": ["Romains", "1 Corinthiens", "2 Corinthiens", "Galates", "Éphésiens", "Philippiens", "Colossiens", "1 Thessaloniciens", "2 Thessaloniciens", "1 Timothée", "2 Timothée", "Tite", "Philémon"] },
+  { "section": "La fin du Nouveau Testament", "testament": "nouveau", "livres": ["Hébreux", "Jacques", "1 Pierre", "2 Pierre", "1 Jean", "2 Jean", "3 Jean", "Jude", "Apocalypse"] }
+]

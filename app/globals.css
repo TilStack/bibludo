@@ -382,6 +382,73 @@ h1:focus { outline: none; }
   .arche-pont button { aspect-ratio: 1; border-radius: 15px; }
 }
 
+/* Les livres en ordre */
+.page-livres { --fond: #f6e6cf; --vague1: #e6cda4; --vague2: #d9b27c; }
+[data-theme="sombre"] .page-livres { --fond: #2b2140; --vague1: #46324a; --vague2: #5f4044; }
+.livres-titre { font-size: clamp(30px, 4vw, 38px); line-height: 1.08; }
+.etagere { border-radius: 24px 24px 12px 12px; background: #5a3418; box-shadow: inset 0 0 0 14px #8b5a2b; }
+.rayon { display: grid; grid-template-columns: repeat(var(--livres), minmax(0, 1fr)); gap: 12px; align-items: end; padding: 44px 44px 0; }
+.rayon button { position: relative; padding: 0; border-radius: 10px 10px 4px 4px; color: #fff; display: grid; place-items: center; }
+.rayon button::before, .rayon button::after { content: ""; position: absolute; left: 0; right: 0; height: 8px; background: #ffd04a; }
+.rayon button::before { top: 20px; }
+.rayon button::after { bottom: 20px; }
+.rayon button:focus-visible { outline-color: #fff; }
+.rayon [aria-pressed="true"] { margin-bottom: 26px; box-shadow: 0 0 0 5px #ffd04a; }
+.rayon [data-rangee] { background: #1f6b48 !important; cursor: default; }
+.dos { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font: 400 30px/1 var(--titre); }
+.dos-long { font-size: 24px; }
+.coche { position: absolute; top: 36px; width: 26px; height: 26px; border-radius: 50%; background: #fff; fill: none; stroke: #1f6b48; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.planche { height: 34px; border-radius: 0 0 12px 12px; background: #a8713a; }
+.page-livres [aria-disabled="true"].bouton-rouge { opacity: .7; cursor: default; }
+@media (max-width: 700px) {
+  .page-livres .contenu { gap: 16px; padding-top: 18px; }
+  .etagere { margin: 0 -10px; box-shadow: inset 0 0 0 8px #8b5a2b; }
+  .rayon { gap: 5px; padding: 38px 14px 0; }
+  .dos { font-size: 22px; }
+  .dos-long { font-size: 20px; }
+}
+
+/* La frise de la Bible */
+.page-frise { --fond: #dde8f6; --vague1: #a9c4e4; --vague2: #6f98c9; --rail: #35659b; --perdue: #b9c6d6; }
+[data-theme="sombre"] .page-frise { --fond: #0f2247; --vague1: #1d3d6e; --vague2: #28538a; --rail: #6f98c9; --perdue: #35549a; }
+.frise-attente { font-size: 34px; }
+.frise-tete, .frise-sens { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; }
+.vies { display: flex; gap: 6px; }
+.vie { fill: #d23a22; }
+[data-theme="sombre"] .vie { fill: #ec6a53; }
+.vie.perdue { fill: var(--perdue); }
+.frise-carte { align-self: center; width: 100%; max-width: 560px; padding: 22px; border-radius: 26px; background: #14305f; color: #fff; display: flex; align-items: center; gap: 20px; }
+[data-theme="sombre"] .frise-carte { background: #35549a; }
+.frise-carte svg { flex: none; color: #ffd04a; }
+.frise-carte p { font-size: 16px; }
+.frise-carte h1 { font-size: 30px; line-height: 1.1; text-wrap: balance; }
+.frise-message { min-height: 56px; padding: 12px 20px; border-radius: 18px; background: var(--pan); font-weight: 800; display: flex; align-items: center; }
+.frise-message[data-etat="juste"], .frise-evenement[data-etat="juste"] { background: var(--vert); color: #fff; }
+.frise-message[data-etat="faux"], .frise-evenement[data-etat="faux"] { background: var(--erreur); color: #fff; }
+.frise-ligne { position: relative; min-height: 220px; display: flex; align-items: center; gap: 6px; }
+.frise-rail { position: absolute; left: 0; right: 0; top: 50%; height: 14px; margin-top: -7px; border-radius: 7px; background: var(--rail); }
+.frise-place { position: relative; flex: none; width: 44px; height: 44px; padding: 0; border-radius: 50%; background: var(--jaune); box-shadow: 0 5px 0 #c08a12; color: var(--nuit); display: grid; place-items: center; }
+.frise-place svg { fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; }
+.frise-evenement { position: relative; flex: 1 1 0; max-width: 210px; min-height: 190px; padding: 14px 4px; border-radius: 22px; background: var(--pan); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
+.frise-evenement svg { flex: none; }
+.frise-evenement strong, .frise-evenement span { display: block; font-size: 15px; line-height: 1.18; }
+.frise-evenement span { margin-top: 4px; }
+/* Sous cette largeur, six événements et sept boutons ne tiennent plus sur une ligne */
+@media (max-width: 1159px) {
+  .page-frise .contenu { gap: 14px; padding-top: 18px; }
+  .frise-carte { padding: 14px 18px; gap: 16px; }
+  .frise-carte svg { width: 54px; height: 54px; }
+  .frise-carte h1 { font-size: 25px; }
+  .frise-sens { flex-direction: column; }
+  .frise-sens span:last-child { display: none; }
+  .frise-ligne { flex-direction: column; align-items: stretch; min-height: 0; margin-top: 8px; gap: 7px; }
+  .frise-rail { left: 23px; right: auto; top: 0; bottom: 0; width: 14px; height: auto; margin: 0; }
+  .frise-place { align-self: flex-start; margin-left: 6px; width: 48px; height: 48px; }
+  .frise-evenement { flex: none; max-width: none; min-height: 60px; padding: 8px 14px; flex-direction: row; justify-content: flex-start; text-align: left; }
+  .frise-evenement svg { width: 40px; height: 40px; }
+  .frise-evenement strong { font-size: 18px; }
+}
+
 /* Réglages */
 .page-reglages { --fond: #ffe9bd; --creux: #dfe9f2; }
 [data-theme="sombre"] .page-reglages { --fond: #0f1d44; --creux: #122450; }
