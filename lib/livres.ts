@@ -17,6 +17,9 @@ export interface Etagere {
   section?: string[];
 }
 
+/** Titres des étagères qui mélangent plusieurs sections. */
+export type TitresEtageres = Record<"nouveau" | "ancien" | "tout", string>;
+
 type Hasard = () => number;
 
 export const ETAGERES_PAR_PARTIE = 3;
@@ -47,7 +50,12 @@ function choisir(livres: readonly string[], nombre: number, hasard: Hasard) {
  * Facile : des livres qui se suivent. Moyen : des livres pris dans une longue section.
  * Difficile : des livres pris dans un testament entier, puis dans toute la Bible.
  */
-export function preparerEtageres(sections: readonly Section[], niveau: Niveau, hasard: Hasard = Math.random): Etagere[] {
+export function preparerEtageres(
+  sections: readonly Section[],
+  titres: TitresEtageres,
+  niveau: Niveau,
+  hasard: Hasard = Math.random,
+): Etagere[] {
   const nombre = LIVRES_PAR_ETAGERE[niveau];
   const etagere = (titre: string, ordre: string[], section?: string[]): Etagere =>
     ({ titre, ordre, depart: deranger(ordre, hasard), section });
@@ -56,9 +64,9 @@ export function preparerEtageres(sections: readonly Section[], niveau: Niveau, h
     const livres = (testament?: Section["testament"]) =>
       sections.filter((s) => !testament || s.testament === testament).flatMap((s) => s.livres);
     return [
-      etagere("Dans le Nouveau Testament", choisir(livres("nouveau"), nombre, hasard)),
-      etagere("Dans l'Ancien Testament", choisir(livres("ancien"), nombre, hasard)),
-      etagere("Dans toute la Bible", choisir(livres(), nombre, hasard)),
+      etagere(titres.nouveau, choisir(livres("nouveau"), nombre, hasard)),
+      etagere(titres.ancien, choisir(livres("ancien"), nombre, hasard)),
+      etagere(titres.tout, choisir(livres(), nombre, hasard)),
     ];
   }
   // Au niveau moyen, une section doit être plus longue que l'étagère.

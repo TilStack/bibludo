@@ -1,24 +1,17 @@
 "use client";
 
-import Link from "next/link";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import NextLink from "next/link";
+import { adresse, CODES, LANGUES } from "@/lib/langues";
+import type { Niveau } from "@/lib/quiz";
 import { changerReglages, decorActif, type Theme, useMonte, useReglages } from "@/lib/reglages";
 import { sonJuste } from "@/lib/son";
 import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
 import { Icone } from "./Icones";
+import { Lien, useLangue, useTextes } from "./Langue";
 import { Signature } from "./Signature";
 
-const AIDE_NIVEAU = [
-  "Surtout de grands récits, pour découvrir la Bible en famille.",
-  "Un mélange équilibré, pour ceux qui connaissent déjà les grands récits.",
-  "Des pièges et des détails peu connus.",
-];
-const THEMES: { valeur: Theme; texte: string }[] = [
-  { valeur: "clair", texte: "Clair" },
-  { valeur: "sombre", texte: "Sombre" },
-  { valeur: "auto", texte: "Auto" },
-];
+const THEMES: Theme[] = ["clair", "sombre", "auto"];
 
 function Interrupteur({ texte, actif, onClick }: { texte: string; actif: boolean; onClick: () => void }) {
   return (
@@ -31,50 +24,63 @@ function Interrupteur({ texte, actif, onClick }: { texte: string; actif: boolean
 export function PageReglages() {
   const reglages = useReglages();
   const monte = useMonte();
+  const langue = useLangue();
+  const { reglages: t, site, niveaux } = useTextes();
   const decor = monte && decorActif(reglages);
 
   return (
     <div className="page page-reglages">
       <EnTete />
       <main className="contenu contenu-etroit">
-        <h1 className="titre">Réglages</h1>
+        <h1 className="titre">{site.reglages}</h1>
         <div className="panneau">
+          <section id="langue">
+            <h2><Icone nom="globe" taille={26} />{site.langue}</h2>
+            <nav aria-label={site.langue} className="choix choix-langues">
+              {CODES.map((code) => (
+                <NextLink
+                  key={code} href={adresse(code, "/reglages")} lang={code} hrefLang={code} replace
+                  aria-current={code === langue ? "true" : undefined} onClick={() => changerReglages({ langue: code })}
+                >
+                  {LANGUES[code].nom}
+                </NextLink>
+              ))}
+            </nav>
+            <p>{t.aideLangue}</p>
+          </section>
           <section>
-            <h2><Icone nom="barres" taille={26} />Niveau</h2>
+            <h2><Icone nom="barres" taille={26} />{site.niveau}</h2>
             <Choix
-              nom="Niveau" valeur={monte ? reglages.niveau : undefined}
-              options={NIVEAUX.map((texte, i) => ({ valeur: i as Niveau, texte }))}
+              nom={site.niveau} valeur={monte ? reglages.niveau : undefined}
+              options={niveaux.map((texte, i) => ({ valeur: i as Niveau, texte }))}
               onChange={(niveau) => changerReglages({ niveau })}
             />
-            <p>{AIDE_NIVEAU[reglages.niveau]}</p>
+            <p>{t.aideNiveau[reglages.niveau]}</p>
           </section>
           <section>
-            <h2><Icone nom="soleil" taille={26} />Apparence</h2>
+            <h2><Icone nom="soleil" taille={26} />{t.apparence}</h2>
             <Choix
-              nom="Apparence" valeur={monte ? reglages.theme : undefined} options={THEMES}
+              nom={t.apparence} valeur={monte ? reglages.theme : undefined}
+              options={THEMES.map((valeur) => ({ valeur, texte: t.themes[valeur] }))}
               onChange={(theme) => changerReglages({ theme })}
             />
-            <Interrupteur texte="Décor de Noël et de fin d'année" actif={decor} onClick={() => changerReglages({ decor: !decor })} />
+            <Interrupteur texte={t.decor} actif={decor} onClick={() => changerReglages({ decor: !decor })} />
           </section>
           <section>
-            <h2><Icone nom="son" taille={26} />Son</h2>
+            <h2><Icone nom="son" taille={26} />{t.son}</h2>
             <Interrupteur
-              texte="Effets sonores" actif={reglages.son}
+              texte={t.effets} actif={reglages.son}
               onClick={() => { changerReglages({ son: !reglages.son }); sonJuste(); }}
             />
           </section>
           <section>
-            <h2><Icone nom="globe" taille={26} />Langue</h2>
-            <p>Bibludo est en français. L&apos;anglais arrive bientôt.</p>
+            <h2><Icone nom="mobile" taille={26} />{t.mobile}</h2>
+            <p>{t.mobileBientot}</p>
           </section>
           <section>
-            <h2><Icone nom="mobile" taille={26} />Application mobile</h2>
-            <p>Bientôt sur Android et iPhone.</p>
-          </section>
-          <section>
-            <h2><Icone nom="bulle" taille={26} />Contacter le développeur</h2>
+            <h2><Icone nom="bulle" taille={26} />{t.contacter}</h2>
             <div className="actions">
-              <Link href="/contact" className="bouton bouton-rouge">Proposer un jeu</Link>
+              <Lien href="/contact" className="bouton bouton-rouge">{t.proposer}</Lien>
             </div>
           </section>
         </div>

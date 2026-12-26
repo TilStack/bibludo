@@ -1,0 +1,562 @@
+[
+  {
+    "id": "commencement",
+    "titre": "In principio",
+    "mots": [
+      {
+        "mot": "Adamo",
+        "indice": "Dà un nome a ogni animale",
+        "reference": "Genesi 2:19-20"
+      },
+      {
+        "mot": "Arca",
+        "indice": "Noè la costruisce prima della grande pioggia",
+        "reference": "Genesi 6:14"
+      },
+      {
+        "mot": "Serpente",
+        "indice": "Inganna Eva nel giardino",
+        "reference": "Genesi 3:1-5"
+      },
+      {
+        "mot": "Colomba",
+        "indice": "Torna con una foglia d'ulivo",
+        "reference": "Genesi 8:11"
+      },
+      {
+        "mot": "Luce",
+        "indice": "La prima cosa che Dio chiama all'esistenza",
+        "reference": "Genesi 1:3"
+      },
+      {
+        "mot": "Diluvio",
+        "indice": "Quaranta giorni e quaranta notti di pioggia",
+        "reference": "Genesi 7:12"
+      },
+      {
+        "mot": "Eden",
+        "indice": "Il giardino che l'uomo doveva lavorare e custodire",
+        "reference": "Genesi 2:15"
+      },
+      {
+        "mot": "Babele",
+        "indice": "La torre incompiuta dove si confondono le lingue",
+        "reference": "Genesi 11:9"
+      },
+      {
+        "mot": "Caino",
+        "indice": "Il primo assassino della Bibbia",
+        "reference": "Genesi 4:8"
+      },
+      {
+        "mot": "Enoc",
+        "indice": "Cammina con Dio, poi Dio lo prende",
+        "reference": "Genesi 5:24"
+      }
+    ]
+  },
+  {
+    "id": "sortie-egypte",
+    "titre": "L'uscita dall'Egitto",
+    "mots": [
+      {
+        "mot": "Mosè",
+        "indice": "Fa uscire il popolo dall'Egitto",
+        "reference": "Esodo 3:10"
+      },
+      {
+        "mot": "Faraone",
+        "indice": "Il re che non vuole lasciar partire Israele",
+        "reference": "Esodo 5:2"
+      },
+      {
+        "mot": "Manna",
+        "indice": "Il pane che veniva dal cielo",
+        "reference": "Esodo 16:31"
+      },
+      {
+        "mot": "Deserto",
+        "indice": "Israele vi cammina per quarant'anni",
+        "reference": "Numeri 14:33"
+      },
+      {
+        "mot": "Sinai",
+        "indice": "Il monte dove Dio dà i Dieci Comandamenti",
+        "reference": "Esodo 19:20"
+      },
+      {
+        "mot": "Vitello",
+        "indice": "Il popolo ne fabbrica uno d'oro",
+        "reference": "Esodo 32:4"
+      },
+      {
+        "mot": "Pruno",
+        "indice": "Brucia senza consumarsi",
+        "reference": "Esodo 3:2"
+      },
+      {
+        "mot": "Aronne",
+        "indice": "Parla al popolo al posto di suo fratello",
+        "reference": "Esodo 4:14-16"
+      },
+      {
+        "mot": "Quaglie",
+        "indice": "Gli uccelli che una sera coprono il campo",
+        "reference": "Esodo 16:13"
+      },
+      {
+        "mot": "Ietro",
+        "indice": "Il suocero di Mosè",
+        "reference": "Esodo 3:1"
+      }
+    ]
+  },
+  {
+    "id": "rois-reines",
+    "titre": "Re e regine",
+    "mots": [
+      {
+        "mot": "Davide",
+        "indice": "Il pastore che diventa re",
+        "reference": "1 Samuele 16:11-13"
+      },
+      {
+        "mot": "Ester",
+        "indice": "La regina che salva il suo popolo",
+        "reference": "Ester 7:3"
+      },
+      {
+        "mot": "Salomone",
+        "indice": "Chiede a Dio la sapienza invece delle ricchezze",
+        "reference": "1 Re 3:9-11"
+      },
+      {
+        "mot": "Saul",
+        "indice": "Il primo re d'Israele",
+        "reference": "1 Samuele 10:24"
+      },
+      {
+        "mot": "Erode",
+        "indice": "Il re turbato dalla nascita di Gesù",
+        "reference": "Matteo 2:3"
+      },
+      {
+        "mot": "Acab",
+        "indice": "Il marito di Izebel",
+        "reference": "1 Re 16:30-31"
+      },
+      {
+        "mot": "Giosia",
+        "indice": "Re a otto anni, fa leggere il libro ritrovato nel tempio",
+        "reference": "2 Re 22:1, 23:2"
+      },
+      {
+        "mot": "Ciro",
+        "indice": "Il re di Persia che lascia ricostruire il tempio agli Ebrei",
+        "reference": "Esdra 1:1-3"
+      },
+      {
+        "mot": "Vasti",
+        "indice": "La regina che si rifiuta di andare al banchetto del re",
+        "reference": "Ester 1:12"
+      },
+      {
+        "mot": "Ezechia",
+        "indice": "Si ammala e riceve altri quindici anni di vita",
+        "reference": "2 Re 20:6"
+      }
+    ]
+  },
+  {
+    "id": "prophetes",
+    "titre": "I profeti",
+    "mots": [
+      {
+        "mot": "Giona",
+        "indice": "Passa tre giorni nel ventre di un grande pesce",
+        "reference": "Giona 2:1"
+      },
+      {
+        "mot": "Daniele",
+        "indice": "Esce vivo dalla fossa dei leoni",
+        "reference": "Daniele 6:22-23"
+      },
+      {
+        "mot": "Samuele",
+        "indice": "Da bambino sente Dio che lo chiama nella notte",
+        "reference": "1 Samuele 3:4-10"
+      },
+      {
+        "mot": "Elia",
+        "indice": "Dei corvi gli portano da mangiare",
+        "reference": "1 Re 17:6"
+      },
+      {
+        "mot": "Eliseo",
+        "indice": "Raccoglie il mantello del suo maestro, salito al cielo",
+        "reference": "2 Re 2:11-13"
+      },
+      {
+        "mot": "Isaia",
+        "indice": "«Eccomi, manda me!», risponde a Dio",
+        "reference": "Isaia 6:8"
+      },
+      {
+        "mot": "Geremia",
+        "indice": "Si sente troppo giovane, ma Dio lo manda a parlare",
+        "reference": "Geremia 1:6-7"
+      },
+      {
+        "mot": "Ezechiele",
+        "indice": "Vede delle ossa secche tornare in vita",
+        "reference": "Ezechiele 37:1-10"
+      },
+      {
+        "mot": "Amos",
+        "indice": "Un pastore di Tecoa diventato profeta",
+        "reference": "Amos 1:1"
+      },
+      {
+        "mot": "Osea",
+        "indice": "Dio gli dice di sposarsi, e lui prende in moglie Gomer",
+        "reference": "Osea 1:2-3"
+      }
+    ]
+  },
+  {
+    "id": "autour-de-jesus",
+    "titre": "Intorno a Gesù",
+    "mots": [
+      {
+        "mot": "Pietro",
+        "indice": "Cammina sull'acqua, poi ha paura",
+        "reference": "Matteo 14:29-30"
+      },
+      {
+        "mot": "Giuda",
+        "indice": "Tradisce Gesù per trenta monete d'argento",
+        "reference": "Matteo 26:14-16"
+      },
+      {
+        "mot": "Tommaso",
+        "indice": "Vuole vedere il segno dei chiodi prima di credere",
+        "reference": "Giovanni 20:25"
+      },
+      {
+        "mot": "Zaccheo",
+        "indice": "Troppo basso per vedere, sale su un albero",
+        "reference": "Luca 19:3-4"
+      },
+      {
+        "mot": "Lazzaro",
+        "indice": "Esce dalla tomba dopo quattro giorni",
+        "reference": "Giovanni 11:39-44"
+      },
+      {
+        "mot": "Matteo",
+        "indice": "Lascia il banco delle tasse per seguire Gesù",
+        "reference": "Matteo 9:9"
+      },
+      {
+        "mot": "Marta",
+        "indice": "È occupata a servire mentre sua sorella ascolta",
+        "reference": "Luca 10:39-40"
+      },
+      {
+        "mot": "Andrea",
+        "indice": "Porta suo fratello Simone da Gesù",
+        "reference": "Giovanni 1:40-42"
+      },
+      {
+        "mot": "Nicodemo",
+        "indice": "Viene a trovare Gesù di notte",
+        "reference": "Giovanni 3:1-2"
+      },
+      {
+        "mot": "Filippo",
+        "indice": "Dice a Natanaele: «Vieni a vedere»",
+        "reference": "Giovanni 1:46"
+      }
+    ]
+  },
+  {
+    "id": "noel",
+    "titre": "La nascita di Gesù",
+    "mots": [
+      {
+        "mot": "Maria",
+        "indice": "Dà alla luce Gesù",
+        "reference": "Luca 2:5-7"
+      },
+      {
+        "mot": "Fasce",
+        "indice": "Avvolgono il bambino appena nato",
+        "reference": "Luca 2:7"
+      },
+      {
+        "mot": "Stella",
+        "indice": "Guida i visitatori fino al bambino",
+        "reference": "Matteo 2:9"
+      },
+      {
+        "mot": "Pastori",
+        "indice": "Un angelo parla loro mentre fanno la guardia al gregge",
+        "reference": "Luca 2:8-10"
+      },
+      {
+        "mot": "Magi",
+        "indice": "Vengono dall'oriente con dei doni",
+        "reference": "Matteo 2:1-11"
+      },
+      {
+        "mot": "Betlemme",
+        "indice": "La città della Giudea dove nasce Gesù",
+        "reference": "Matteo 2:1"
+      },
+      {
+        "mot": "Gabriele",
+        "indice": "L'angelo mandato a Nazaret",
+        "reference": "Luca 1:26"
+      },
+      {
+        "mot": "Egitto",
+        "indice": "Il paese dove la famiglia si mette al sicuro",
+        "reference": "Matteo 2:14"
+      },
+      {
+        "mot": "Mirra",
+        "indice": "Viene offerta con l'oro e l'incenso",
+        "reference": "Matteo 2:11"
+      },
+      {
+        "mot": "Simeone",
+        "indice": "Prende il bambino tra le braccia nel tempio",
+        "reference": "Luca 2:25-28"
+      }
+    ]
+  },
+  {
+    "id": "paraboles",
+    "titre": "Le parabole",
+    "mots": [
+      {
+        "mot": "Pecora",
+        "indice": "Il pastore ne lascia novantanove per cercare quella smarrita",
+        "reference": "Luca 15:4"
+      },
+      {
+        "mot": "Seme",
+        "indice": "Cade lungo la strada, tra i sassi e nella terra buona",
+        "reference": "Matteo 13:3-8"
+      },
+      {
+        "mot": "Perla",
+        "indice": "Un mercante vende tutto ciò che ha per comprarla",
+        "reference": "Matteo 13:45-46"
+      },
+      {
+        "mot": "Talenti",
+        "indice": "Un servo nasconde il suo sotto terra",
+        "reference": "Matteo 25:18-25"
+      },
+      {
+        "mot": "Lampada",
+        "indice": "Senza olio, si spegne prima che arrivi lo sposo",
+        "reference": "Matteo 25:3-10"
+      },
+      {
+        "mot": "Senape",
+        "indice": "Il suo granello minuscolo diventa un albero per gli uccelli",
+        "reference": "Matteo 13:31-32"
+      },
+      {
+        "mot": "Lievito",
+        "indice": "Una donna lo nasconde in tre misure di farina",
+        "reference": "Matteo 13:33"
+      },
+      {
+        "mot": "Locanda",
+        "indice": "Il buon samaritano vi porta il ferito",
+        "reference": "Luca 10:34"
+      },
+      {
+        "mot": "Zizzania",
+        "indice": "Un nemico la semina in mezzo al grano",
+        "reference": "Matteo 13:25"
+      },
+      {
+        "mot": "Moneta",
+        "indice": "Una donna spazza la casa per trovare quella perduta",
+        "reference": "Luca 15:8"
+      }
+    ]
+  },
+  {
+    "id": "lieux",
+    "titre": "I luoghi della Bibbia",
+    "mots": [
+      {
+        "mot": "Giordano",
+        "indice": "Il fiume dove Gesù viene battezzato",
+        "reference": "Matteo 3:13"
+      },
+      {
+        "mot": "Nazaret",
+        "indice": "La città dove è cresciuto Gesù",
+        "reference": "Luca 4:16"
+      },
+      {
+        "mot": "Gerico",
+        "indice": "Le sue mura crollano al suono delle trombe",
+        "reference": "Giosuè 6:20"
+      },
+      {
+        "mot": "Ninive",
+        "indice": "Giona alla fine ci va a predicare",
+        "reference": "Giona 3:3"
+      },
+      {
+        "mot": "Golgota",
+        "indice": "Il suo nome significa «luogo del teschio»",
+        "reference": "Matteo 27:33"
+      },
+      {
+        "mot": "Damasco",
+        "indice": "Saulo è quasi arrivato quando una luce lo avvolge",
+        "reference": "Atti 9:3"
+      },
+      {
+        "mot": "Babilonia",
+        "indice": "Nabucodonosor vi porta gli abitanti di Gerusalemme",
+        "reference": "2 Re 24:11-15"
+      },
+      {
+        "mot": "Carmelo",
+        "indice": "Il monte dove il fuoco cade sul sacrificio di Elia",
+        "reference": "1 Re 18:20-38"
+      },
+      {
+        "mot": "Betel",
+        "indice": "Lì Giacobbe sogna una scala",
+        "reference": "Genesi 28:12-19"
+      },
+      {
+        "mot": "Patmo",
+        "indice": "L'isola dove si trova Giovanni all'inizio dell'Apocalisse",
+        "reference": "Apocalisse 1:9"
+      }
+    ]
+  },
+  {
+    "id": "premiers-chretiens",
+    "titre": "I primi cristiani",
+    "mots": [
+      {
+        "mot": "Stefano",
+        "indice": "Prega per quelli che lo lapidano",
+        "reference": "Atti 7:59-60"
+      },
+      {
+        "mot": "Sila",
+        "indice": "Canta con Paolo nella prigione di Filippi",
+        "reference": "Atti 16:25"
+      },
+      {
+        "mot": "Timoteo",
+        "indice": "Il giovane discepolo a cui Paolo scrive due lettere",
+        "reference": "1 Timoteo 1:2, 2 Timoteo 1:2"
+      },
+      {
+        "mot": "Malta",
+        "indice": "L'isola dove arriva Paolo dopo un naufragio",
+        "reference": "Atti 28:1"
+      },
+      {
+        "mot": "Lidia",
+        "indice": "La venditrice di porpora battezzata con la sua famiglia",
+        "reference": "Atti 16:14-15"
+      },
+      {
+        "mot": "Tarso",
+        "indice": "La città dove è nato Paolo",
+        "reference": "Atti 22:3"
+      },
+      {
+        "mot": "Anania",
+        "indice": "Impone le mani a Saulo, che torna a vedere",
+        "reference": "Atti 9:17-18"
+      },
+      {
+        "mot": "Cornelio",
+        "indice": "Il centurione che accoglie Pietro in casa sua",
+        "reference": "Atti 10:24-25"
+      },
+      {
+        "mot": "Efeso",
+        "indice": "Lì la folla grida per la dea Diana",
+        "reference": "Atti 19:28"
+      },
+      {
+        "mot": "Barnaba",
+        "indice": "Il suo nome significa «figlio di consolazione»",
+        "reference": "Atti 4:36"
+      }
+    ]
+  },
+  {
+    "id": "vie-avec-dieu",
+    "titre": "La vita con Dio",
+    "mots": [
+      {
+        "mot": "Preghiera",
+        "indice": "Gesù ne dà un esempio: «Padre nostro»",
+        "reference": "Matteo 6:9"
+      },
+      {
+        "mot": "Croce",
+        "indice": "Gesù chiede a ciascuno di prendere la propria",
+        "reference": "Luca 9:23"
+      },
+      {
+        "mot": "Salmi",
+        "indice": "Il grande libro dei canti della Bibbia",
+        "reference": "Luca 20:42"
+      },
+      {
+        "mot": "Amore",
+        "indice": "È più grande della fede e della speranza",
+        "reference": "1 Corinzi 13:13"
+      },
+      {
+        "mot": "Battesimo",
+        "indice": "Giovanni lo predica vicino al Giordano",
+        "reference": "Marco 1:4-5"
+      },
+      {
+        "mot": "Pace",
+        "indice": "Nel frutto dello Spirito viene dopo l'amore e l'allegrezza",
+        "reference": "Galati 5:22"
+      },
+      {
+        "mot": "Grazia",
+        "indice": "Per mezzo di essa siamo salvati, mediante la fede",
+        "reference": "Efesini 2:8"
+      },
+      {
+        "mot": "Sapienza",
+        "indice": "Comincia con il timore del Signore",
+        "reference": "Proverbi 9:10"
+      },
+      {
+        "mot": "Scudo",
+        "indice": "Nell'armatura di Dio rappresenta la fede",
+        "reference": "Efesini 6:16"
+      },
+      {
+        "mot": "Elmo",
+        "indice": "Nell'armatura di Dio rappresenta la salvezza",
+        "reference": "Efesini 6:17"
+      }
+    ]
+  }
+]

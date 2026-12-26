@@ -1,0 +1,512 @@
+[
+  {
+    "id": "genese-1-1",
+    "niveau": 1,
+    "texte": "In the [beginning] God created the [heaven] and the [earth].",
+    "intrus": [
+      "morning",
+      "waters",
+      "light"
+    ],
+    "reference": "Genesis 1:1"
+  },
+  {
+    "id": "psaume-23-1",
+    "niveau": 1,
+    "texte": "The LORD is my [shepherd]; I [shall] not [want].",
+    "intrus": [
+      "refuge",
+      "fear",
+      "bread"
+    ],
+    "reference": "Psalm 23:1"
+  },
+  {
+    "id": "psaume-23-2",
+    "niveau": 1,
+    "texte": "He maketh me to lie down in green [pastures]:\nhe leadeth me beside the [still] [waters].",
+    "intrus": [
+      "gardens",
+      "deep",
+      "springs"
+    ],
+    "reference": "Psalm 23:2"
+  },
+  {
+    "id": "psaume-119-105",
+    "niveau": 1,
+    "texte": "Thy word is a [lamp] unto my [feet],\nand a [light] unto my path.",
+    "intrus": [
+      "star",
+      "hands",
+      "road"
+    ],
+    "reference": "Psalm 119:105"
+  },
+  {
+    "id": "jean-3-16",
+    "niveau": 1,
+    "texte": "For God so loved the [world], that he gave his only [begotten] Son, that whosoever believeth in him should not [perish], but have everlasting life.",
+    "intrus": [
+      "people",
+      "beloved",
+      "fall"
+    ],
+    "reference": "John 3:16"
+  },
+  {
+    "id": "philippiens-4-13",
+    "niveau": 1,
+    "texte": "I can do [all] things through [Christ] which [strengtheneth] me.",
+    "intrus": [
+      "many",
+      "faith",
+      "comforteth"
+    ],
+    "reference": "Philippians 4:13"
+  },
+  {
+    "id": "matthieu-7-7",
+    "niveau": 1,
+    "texte": "[Ask], and it shall be given you; [seek], and ye shall find; [knock], and it shall be opened unto you.",
+    "intrus": [
+      "speak",
+      "run",
+      "wait"
+    ],
+    "reference": "Matthew 7:7"
+  },
+  {
+    "id": "jean-14-6",
+    "niveau": 1,
+    "texte": "I am the [way], the [truth], and the [life]: no man cometh unto the Father, but by me.",
+    "intrus": [
+      "shepherd",
+      "door",
+      "light"
+    ],
+    "reference": "John 14:6"
+  },
+  {
+    "id": "matthieu-5-14",
+    "niveau": 1,
+    "texte": "Ye are the [light] of the [world]. A city that is set on an [hill] cannot be hid.",
+    "intrus": [
+      "joy",
+      "temple",
+      "rock"
+    ],
+    "reference": "Matthew 5:14"
+  },
+  {
+    "id": "matthieu-11-28",
+    "niveau": 1,
+    "texte": "Come unto me, all ye that [labour] and are heavy [laden], and I will give you [rest].",
+    "intrus": [
+      "hunger",
+      "hearted",
+      "bread"
+    ],
+    "reference": "Matthew 11:28"
+  },
+  {
+    "id": "luc-2-11",
+    "niveau": 1,
+    "texte": "For unto you is born this day in the [city] of David a [Saviour], which is Christ the [Lord].",
+    "intrus": [
+      "house",
+      "prophet",
+      "king"
+    ],
+    "reference": "Luke 2:11"
+  },
+  {
+    "id": "luc-2-14",
+    "niveau": 1,
+    "texte": "Glory to God in the [highest], and on earth [peace], good [will] toward men.",
+    "intrus": [
+      "temple",
+      "joy",
+      "news"
+    ],
+    "reference": "Luke 2:14"
+  },
+  {
+    "id": "psaume-121-2",
+    "niveau": 1,
+    "texte": "My [help] cometh from the LORD, which made [heaven] and [earth].",
+    "intrus": [
+      "joy",
+      "mountains",
+      "sea"
+    ],
+    "reference": "Psalm 121:2"
+  },
+  {
+    "id": "matthieu-19-14",
+    "niveau": 1,
+    "texte": "Suffer little [children], and [forbid] them not, to come unto me: for of such is the [kingdom] of heaven.",
+    "intrus": [
+      "lambs",
+      "scold",
+      "treasure"
+    ],
+    "reference": "Matthew 19:14"
+  },
+  {
+    "id": "1-jean-4-8",
+    "niveau": 1,
+    "texte": "He that [loveth] not [knoweth] not God; for God is [love].",
+    "intrus": [
+      "heareth",
+      "seeketh",
+      "light"
+    ],
+    "reference": "1 John 4:8"
+  },
+  {
+    "id": "exode-20-12",
+    "niveau": 2,
+    "texte": "Honour thy [father] and thy [mother]: that thy [days] may be long upon the land which the LORD thy God giveth thee.",
+    "intrus": [
+      "brother",
+      "sister",
+      "years"
+    ],
+    "reference": "Exodus 20:12"
+  },
+  {
+    "id": "josue-1-9",
+    "niveau": 2,
+    "texte": "Be [strong] and of a good [courage]; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou [goest].",
+    "intrus": [
+      "patient",
+      "heart",
+      "fightest"
+    ],
+    "reference": "Joshua 1:9"
+  },
+  {
+    "id": "psaume-23-4",
+    "niveau": 2,
+    "texte": "Yea, though I walk through the [valley] of the shadow of death, I will fear no [evil]: for thou art with me; thy rod and thy [staff] they comfort me.",
+    "intrus": [
+      "night",
+      "danger",
+      "hand"
+    ],
+    "reference": "Psalm 23:4"
+  },
+  {
+    "id": "psaume-46-2",
+    "niveau": 2,
+    "texte": "God is our [refuge] and [strength], a very present help in [trouble].",
+    "intrus": [
+      "rock",
+      "shelter",
+      "storm"
+    ],
+    "reference": "Psalm 46:1"
+  },
+  {
+    "id": "proverbes-3-5",
+    "niveau": 2,
+    "texte": "Trust in the LORD with all thine [heart]; and [lean] not unto thine own [understanding].",
+    "intrus": [
+      "spirit",
+      "stop",
+      "riches"
+    ],
+    "reference": "Proverbs 3:5"
+  },
+  {
+    "id": "proverbes-15-1",
+    "niveau": 2,
+    "texte": "A [soft] answer turneth away [wrath]: but [grievous] words stir up anger.",
+    "intrus": [
+      "wise",
+      "storms",
+      "false"
+    ],
+    "reference": "Proverbs 15:1"
+  },
+  {
+    "id": "romains-8-28",
+    "niveau": 2,
+    "texte": "And we know that all things [work] together for [good] to them that [love] God, to them who are the called according to his purpose.",
+    "intrus": [
+      "serve",
+      "salvation",
+      "seek"
+    ],
+    "reference": "Romans 8:28"
+  },
+  {
+    "id": "romains-12-12",
+    "niveau": 2,
+    "texte": "[Rejoicing] in hope; [patient] in tribulation; continuing instant in [prayer].",
+    "intrus": [
+      "Trusting",
+      "silent",
+      "fasting"
+    ],
+    "reference": "Romans 12:12"
+  },
+  {
+    "id": "1-corinthiens-13-13",
+    "niveau": 2,
+    "texte": "And now abideth [faith], [hope], charity, these three; but the [greatest] of these is charity.",
+    "intrus": [
+      "peace",
+      "joy",
+      "fairest"
+    ],
+    "reference": "1 Corinthians 13:13"
+  },
+  {
+    "id": "matthieu-5-9",
+    "niveau": 2,
+    "texte": "Blessed are the [peacemakers]: for they shall be [called] the [children] of God.",
+    "intrus": [
+      "merciful",
+      "made",
+      "friends"
+    ],
+    "reference": "Matthew 5:9"
+  },
+  {
+    "id": "matthieu-5-16",
+    "niveau": 2,
+    "texte": "Let your [light] so shine before men, that they may see your good [works], and [glorify] your Father which is in heaven.",
+    "intrus": [
+      "lamp",
+      "hearts",
+      "worship"
+    ],
+    "reference": "Matthew 5:16"
+  },
+  {
+    "id": "jeremie-29-11",
+    "niveau": 2,
+    "texte": "For I know the thoughts that I think toward you, saith the LORD, thoughts of [peace], and not of [evil], to give you an [expected] end.",
+    "intrus": [
+      "early",
+      "anger",
+      "plenty"
+    ],
+    "reference": "Jeremiah 29:11"
+  },
+  {
+    "id": "jean-8-12",
+    "niveau": 2,
+    "texte": "I am the light of the [world]: he that [followeth] me shall not walk in [darkness], but shall have the light of life.",
+    "intrus": [
+      "people",
+      "seeketh",
+      "deserts"
+    ],
+    "reference": "John 8:12"
+  },
+  {
+    "id": "2-corinthiens-5-17",
+    "niveau": 2,
+    "texte": "Therefore if any man be in Christ, he is a new [creature]: [old] things are passed away; behold, all things are [become] new.",
+    "intrus": [
+      "person",
+      "evil",
+      "made"
+    ],
+    "reference": "2 Corinthians 5:17"
+  },
+  {
+    "id": "psaume-133-1",
+    "niveau": 2,
+    "texte": "Behold, how [good] and how [pleasant] it is for [brethren] to dwell together in unity!",
+    "intrus": [
+      "rare",
+      "lovely",
+      "friends"
+    ],
+    "reference": "Psalm 133:1"
+  },
+  {
+    "id": "psaume-1-3",
+    "niveau": 3,
+    "texte": "And he shall be like a [tree] planted by the rivers of water, that bringeth forth his [fruit] in his [season]; his [leaf] also shall not wither; and whatsoever he doeth shall prosper.",
+    "intrus": [
+      "cedar",
+      "shade",
+      "strength",
+      "branch"
+    ],
+    "reference": "Psalm 1:3"
+  },
+  {
+    "id": "psaume-139-14",
+    "niveau": 3,
+    "texte": "I will [praise] thee; for I am fearfully and [wonderfully] made: marvellous are thy [works]; and that my [soul] knoweth right well.",
+    "intrus": [
+      "bless",
+      "perfectly",
+      "thoughts",
+      "heart"
+    ],
+    "reference": "Psalm 139:14"
+  },
+  {
+    "id": "proverbes-17-22",
+    "niveau": 3,
+    "texte": "A [merry] heart doeth good like a [medicine]: but a [broken] spirit drieth the [bones].",
+    "intrus": [
+      "patient",
+      "feast",
+      "jealous",
+      "eyes"
+    ],
+    "reference": "Proverbs 17:22"
+  },
+  {
+    "id": "proverbes-22-6",
+    "niveau": 3,
+    "texte": "Train up a [child] in the [way] he should go: and when he is [old], he will not [depart] from it.",
+    "intrus": [
+      "man",
+      "law",
+      "tall",
+      "learn"
+    ],
+    "reference": "Proverbs 22:6"
+  },
+  {
+    "id": "esaie-9-5",
+    "niveau": 3,
+    "texte": "For unto us a [child] is born, unto us a [son] is given: and the [government] shall be upon his [shoulder]: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+    "intrus": [
+      "king",
+      "saviour",
+      "crown",
+      "throne"
+    ],
+    "reference": "Isaiah 9:6"
+  },
+  {
+    "id": "esaie-40-31",
+    "niveau": 3,
+    "texte": "But they that wait upon the LORD shall [renew] their [strength]; they shall mount up with wings as [eagles]; they shall run, and not be [weary]; and they shall walk, and not faint.",
+    "intrus": [
+      "lose",
+      "youth",
+      "doves",
+      "lost"
+    ],
+    "reference": "Isaiah 40:31"
+  },
+  {
+    "id": "esaie-53-5",
+    "niveau": 3,
+    "texte": "But he was [wounded] for our transgressions, he was [bruised] for our [iniquities]: the chastisement of our peace was upon him; and with his [stripes] we are healed.",
+    "intrus": [
+      "smitten",
+      "judged",
+      "sorrows",
+      "tears"
+    ],
+    "reference": "Isaiah 53:5"
+  },
+  {
+    "id": "lamentations-3-22",
+    "niveau": 3,
+    "texte": "It is of the LORD's [mercies] that we are not consumed, because his [compassions] fail not. They are new every [morning]: great is thy [faithfulness].",
+    "intrus": [
+      "promises",
+      "riches",
+      "day",
+      "power"
+    ],
+    "reference": "Lamentations 3:22-23"
+  },
+  {
+    "id": "michee-6-8",
+    "niveau": 3,
+    "texte": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do [justly], and to love [mercy], and to [walk] [humbly] with thy God?",
+    "intrus": [
+      "quickly",
+      "peace",
+      "speak",
+      "faithfully"
+    ],
+    "reference": "Micah 6:8"
+  },
+  {
+    "id": "sophonie-3-17",
+    "niveau": 3,
+    "texte": "The LORD thy God in the midst of thee is [mighty]; he will save, he will [rejoice] over thee with joy; he will [rest] in his love, he will joy over thee with [singing].",
+    "intrus": [
+      "gentle",
+      "watch",
+      "hide",
+      "trumpets"
+    ],
+    "reference": "Zephaniah 3:17"
+  },
+  {
+    "id": "philippiens-4-6",
+    "niveau": 3,
+    "texte": "Be careful for nothing; but in every thing by [prayer] and [supplication] with [thanksgiving] let your [requests] be made known unto God.",
+    "intrus": [
+      "fasting",
+      "patience",
+      "tears",
+      "sins"
+    ],
+    "reference": "Philippians 4:6"
+  },
+  {
+    "id": "ephesiens-2-8",
+    "niveau": 3,
+    "texte": "For by [grace] are ye [saved] through [faith]; and that not of yourselves: it is the [gift] of God.",
+    "intrus": [
+      "law",
+      "forgiven",
+      "works",
+      "choice"
+    ],
+    "reference": "Ephesians 2:8"
+  },
+  {
+    "id": "2-timothee-1-7",
+    "niveau": 3,
+    "texte": "For God hath not given us the spirit of [fear]; but of [power], and of [love], and of a sound [mind].",
+    "intrus": [
+      "anger",
+      "peace",
+      "hope",
+      "body"
+    ],
+    "reference": "2 Timothy 1:7"
+  },
+  {
+    "id": "hebreux-4-12",
+    "niveau": 3,
+    "texte": "For the word of God is [quick], and powerful, and sharper than any twoedged [sword], piercing even to the dividing asunder of soul and [spirit], and of the joints and marrow, and is a discerner of the [thoughts] and intents of the heart.",
+    "intrus": [
+      "holy",
+      "knife",
+      "body",
+      "secrets"
+    ],
+    "reference": "Hebrews 4:12"
+  },
+  {
+    "id": "hebreux-11-1",
+    "niveau": 3,
+    "texte": "Now faith is the [substance] of things [hoped] for, the [evidence] of things not [seen].",
+    "intrus": [
+      "shadow",
+      "asked",
+      "promise",
+      "understood"
+    ],
+    "reference": "Hebrews 11:1"
+  }
+]

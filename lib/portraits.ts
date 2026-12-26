@@ -1,3 +1,5 @@
+import type { Langue } from "./langues.ts";
+
 export interface Traits {
   peau: string;
   cheveux: string;
@@ -22,7 +24,7 @@ const ROUX = "#8a3f1c";
 const GRIS = "#8b8f99";
 const BLANC = "#f1f3f7";
 
-/** Un portrait par personnage cité dans `content/paroles.json`. */
+/** Un portrait par personnage cité dans `content/fr/paroles.json`, sous son nom français. */
 export const PORTRAITS: Record<string, Traits> = {
   Abraham: { peau: MOYEN, cheveux: BLANC, robe: "#8a4fb8", barbe: 262, voile: "#f2dfb4" },
   Adam: { peau: BRUN, cheveux: NOIR, robe: "#4f8a3a", longs: true, barbe: 208 },
@@ -81,3 +83,57 @@ export const PORTRAITS: Record<string, Traits> = {
   Thomas: { peau: CLAIR, cheveux: CHATAIN, robe: "#2f8f9d", barbe: 225 },
   "Zachée": { peau: MOYEN, cheveux: CHATAIN, robe: "#d9961a", barbe: 208, turban: "#1f7a4d" },
 };
+
+/** Noms des personnages dans les autres langues, quand ils diffèrent du français. */
+export const NOMS_TRADUITS: Record<Exclude<Langue, "fr">, Record<string, string>> = {
+  en: {
+    Cain: "Caïn", Delilah: "Dalila", Deborah: "Débora", Elijah: "Élie", Elisabeth: "Élisabeth", Elisha: "Élisée",
+    Esau: "Ésaü", Eve: "Ève", Gideon: "Gédéon", Hagar: "Agar", Hannah: "Anne", Isaiah: "Ésaïe", Jeremiah: "Jérémie",
+    "John the Baptist": "Jean-Baptiste", Jonah: "Jonas", Joshua: "Josué", Martha: "Marthe", Mary: "Marie",
+    Mordecai: "Mardochée", Moses: "Moïse", Nathanael: "Nathanaël", Nebuchadnezzar: "Nebucadnetsar",
+    Nehemiah: "Néhémie", Nicodemus: "Nicodème", Peter: "Pierre", Pharaoh: "Pharaon", Sarah: "Sara", Saul: "Saül",
+    Simeon: "Siméon", Solomon: "Salomon", Stephen: "Étienne", Zacchaeus: "Zachée",
+  },
+  de: {
+    Debora: "Débora", Delila: "Dalila", Elia: "Élie", Elisa: "Élisée", Elisabeth: "Élisabeth", Esau: "Ésaü", Eva: "Ève",
+    Gideon: "Gédéon", Hagar: "Agar", Hanna: "Anne", Hiob: "Job", Isaak: "Isaac", Jakob: "Jacob", Jeremia: "Jérémie",
+    Jesaja: "Ésaïe", "Johannes der Täufer": "Jean-Baptiste", Jona: "Jonas", Josua: "Josué", Kain: "Caïn",
+    Kaleb: "Caleb", Mardochai: "Mardochée", Maria: "Marie", Martha: "Marthe", Mose: "Moïse", Naeman: "Naaman",
+    Naemi: "Naomi", Nathanael: "Nathanaël", Nebukadnezar: "Nebucadnetsar", Nehemia: "Néhémie", Nikodemus: "Nicodème",
+    Paulus: "Paul", Petrus: "Pierre", Pharao: "Pharaon", Pilatus: "Pilate", Salomo: "Salomon", Saul: "Saül",
+    Simeon: "Siméon", Simson: "Samson", Stephanus: "Étienne", Zachäus: "Zachée",
+  },
+  es: {
+    Adán: "Adam", Agripa: "Agrippa", Ana: "Anne", Caín: "Caïn", Elisabet: "Élisabeth", Eliseo: "Élisée", Elías: "Élie",
+    Esaú: "Ésaü", Esteban: "Étienne", Ester: "Esther", Eva: "Ève", Faraón: "Pharaon", Gedeón: "Gédéon",
+    Goliat: "Goliath", Isaías: "Ésaïe", Jeremías: "Jérémie", Jonatán: "Jonathan", Jonás: "Jonas", José: "Joseph",
+    "Juan el Bautista": "Jean-Baptiste", Mardoqueo: "Mardochée", Marta: "Marthe", María: "Marie", Moisés: "Moïse",
+    Naamán: "Naaman", Nabucodonosor: "Nebucadnetsar", Natanael: "Nathanaël", Natán: "Nathan", Nehemías: "Néhémie",
+    Nicodemo: "Nicodème", Noemí: "Naomi", Pablo: "Paul", Pedro: "Pierre", Pilato: "Pilate", Rut: "Ruth",
+    Salomón: "Salomon", Sansón: "Samson", Saúl: "Saül", Simeón: "Siméon", Tomás: "Thomas", Zaqueo: "Zachée",
+  },
+  it: {
+    Abramo: "Abraham", Adamo: "Adam", Anna: "Anne", Caino: "Caïn", Daniele: "Daniel", Davide: "David", Debora: "Débora",
+    Elia: "Élie", Elisabetta: "Élisabeth", Eliseo: "Élisée", Esaù: "Ésaü", Ester: "Esther", Eva: "Ève",
+    Faraone: "Pharaon", Gamaliele: "Gamaliel", Gedeone: "Gédéon", Geremia: "Jérémie", Giacobbe: "Jacob", Giobbe: "Job",
+    Giona: "Jonas", Gionatan: "Jonathan", Giosuè: "Josué", "Giovanni Battista": "Jean-Baptiste", Giuseppe: "Joseph",
+    Golia: "Goliath", Isacco: "Isaac", Isaia: "Ésaïe", Mardocheo: "Mardochée", Maria: "Marie", Marta: "Marthe",
+    Mosè: "Moïse", Nabucodonosor: "Nebucadnetsar", Natan: "Nathan", Natanaele: "Nathanaël", Neemia: "Néhémie",
+    Nicodemo: "Nicodème", Paolo: "Paul", Pietro: "Pierre", Pilato: "Pilate", Raab: "Rahab", Rut: "Ruth",
+    Salomone: "Salomon", Samuele: "Samuel", Sansone: "Samson", Saul: "Saül", Simeone: "Siméon", Stefano: "Étienne",
+    Tommaso: "Thomas", Zaccheo: "Zachée",
+  },
+  zh: {
+    乃缦: "Naaman", 亚伯拉罕: "Abraham", 亚基帕: "Agrippa", 亚当: "Adam", 以利亚: "Élie", 以利沙: "Élisée", 以扫: "Ésaü", 以撒: "Isaac",
+    以斯帖: "Esther", 以赛亚: "Ésaïe", 伊利莎白: "Élisabeth", 但以理: "Daniel", 保罗: "Paul", 参孙: "Samson", 司提反: "Étienne", 哈拿: "Anne",
+    喇合: "Rahab", 基甸: "Gédéon", 夏娃: "Ève", 夏甲: "Agar", 多马: "Thomas", 大利拉: "Dalila", 大卫: "David", 尼哥德慕: "Nicodème",
+    尼布甲尼撒: "Nebucadnetsar", 尼希米: "Néhémie", 底波拉: "Débora", 彼得: "Pierre", 彼拉多: "Pilate", 所罗门: "Salomon", 扫罗: "Saül",
+    拿但业: "Nathanaël", 拿俄米: "Naomi", 拿单: "Nathan", 摩西: "Moïse", 撒拉: "Sara", 撒母耳: "Samuel", 撒该: "Zachée",
+    施洗约翰: "Jean-Baptiste", 末底改: "Mardochée", 歌利亚: "Goliath", 法老: "Pharaon", 约书亚: "Josué", 约伯: "Job", 约拿: "Jonas",
+    约拿单: "Jonathan", 约瑟: "Joseph", 耶利米: "Jérémie", 西面: "Siméon", 该隐: "Caïn", 路得: "Ruth", 迦勒: "Caleb", 迦玛列: "Gamaliel",
+    雅各: "Jacob", 马利亚: "Marie", 马大: "Marthe",
+  },
+};
+
+/** Nom sous lequel trouver le portrait d'un personnage, écrit dans la langue donnée. */
+export const clePortrait = (nom: string, langue: Langue) => (langue === "fr" ? nom : NOMS_TRADUITS[langue][nom] ?? nom);

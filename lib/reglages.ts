@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import type { Langue } from "./langues";
 import type { Niveau } from "./quiz";
 import { CLE_REGLAGES as CLE } from "./script-initial";
 import { ecrire, lire } from "./stockage";
@@ -11,6 +12,8 @@ export interface Reglages {
   /** `null` : le décor de fête suit le calendrier. */
   decor: boolean | null;
   son: boolean;
+  /** Absente tant que le joueur n'a pas choisi : l'adresse de la page décide. */
+  langue?: Langue;
 }
 
 const DEFAUT: Reglages = { niveau: 0, theme: "clair", decor: null, son: true };

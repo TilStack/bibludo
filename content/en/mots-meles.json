@@ -1,0 +1,562 @@
+[
+  {
+    "id": "commencement",
+    "titre": "In the beginning",
+    "mots": [
+      {
+        "mot": "Adam",
+        "indice": "He gives every animal a name",
+        "reference": "Genesis 2:19-20"
+      },
+      {
+        "mot": "Rainbow",
+        "indice": "The sign that God sets in the clouds after the flood",
+        "reference": "Genesis 9:13"
+      },
+      {
+        "mot": "Serpent",
+        "indice": "It deceives Eve in the garden",
+        "reference": "Genesis 3:1-5"
+      },
+      {
+        "mot": "Dove",
+        "indice": "It comes back with an olive leaf",
+        "reference": "Genesis 8:11"
+      },
+      {
+        "mot": "Light",
+        "indice": "The first thing that God calls into being",
+        "reference": "Genesis 1:3"
+      },
+      {
+        "mot": "Flood",
+        "indice": "Forty days and forty nights of rain",
+        "reference": "Genesis 7:12"
+      },
+      {
+        "mot": "Eden",
+        "indice": "The garden that man was to work and look after",
+        "reference": "Genesis 2:15"
+      },
+      {
+        "mot": "Babel",
+        "indice": "The unfinished tower where languages get mixed up",
+        "reference": "Genesis 11:9"
+      },
+      {
+        "mot": "Cain",
+        "indice": "The first murderer in the Bible",
+        "reference": "Genesis 4:8"
+      },
+      {
+        "mot": "Enoch",
+        "indice": "He walks with God, then God takes him",
+        "reference": "Genesis 5:24"
+      }
+    ]
+  },
+  {
+    "id": "sortie-egypte",
+    "titre": "Out of Egypt",
+    "mots": [
+      {
+        "mot": "Moses",
+        "indice": "He leads the people out of Egypt",
+        "reference": "Exodus 3:10"
+      },
+      {
+        "mot": "Pharaoh",
+        "indice": "The king who refuses to let Israel go",
+        "reference": "Exodus 5:2"
+      },
+      {
+        "mot": "Manna",
+        "indice": "The bread that came from heaven",
+        "reference": "Exodus 16:31"
+      },
+      {
+        "mot": "Desert",
+        "indice": "Israel walks there for forty years",
+        "reference": "Numbers 14:33"
+      },
+      {
+        "mot": "Sinai",
+        "indice": "The mountain where God gives the Ten Commandments",
+        "reference": "Exodus 19:20"
+      },
+      {
+        "mot": "Calf",
+        "indice": "The people make one out of gold",
+        "reference": "Exodus 32:4"
+      },
+      {
+        "mot": "Bush",
+        "indice": "It burns without burning up",
+        "reference": "Exodus 3:2"
+      },
+      {
+        "mot": "Aaron",
+        "indice": "He speaks to the people for his brother",
+        "reference": "Exodus 4:14-16"
+      },
+      {
+        "mot": "Quails",
+        "indice": "The birds that cover the camp one evening",
+        "reference": "Exodus 16:13"
+      },
+      {
+        "mot": "Jethro",
+        "indice": "The father-in-law of Moses",
+        "reference": "Exodus 3:1"
+      }
+    ]
+  },
+  {
+    "id": "rois-reines",
+    "titre": "Kings and queens",
+    "mots": [
+      {
+        "mot": "David",
+        "indice": "The shepherd who becomes king",
+        "reference": "1 Samuel 16:11-13"
+      },
+      {
+        "mot": "Esther",
+        "indice": "The queen who saves her people",
+        "reference": "Esther 7:3"
+      },
+      {
+        "mot": "Solomon",
+        "indice": "He asks God for wisdom rather than riches",
+        "reference": "1 Kings 3:9-11"
+      },
+      {
+        "mot": "Saul",
+        "indice": "The first king of Israel",
+        "reference": "1 Samuel 10:24"
+      },
+      {
+        "mot": "Herod",
+        "indice": "The king who is troubled by the birth of Jesus",
+        "reference": "Matthew 2:3"
+      },
+      {
+        "mot": "Ahab",
+        "indice": "The husband of Jezebel",
+        "reference": "1 Kings 16:30-31"
+      },
+      {
+        "mot": "Josiah",
+        "indice": "King at eight, he has the book found in the temple read aloud",
+        "reference": "2 Kings 22:1, 23:2"
+      },
+      {
+        "mot": "Cyrus",
+        "indice": "The king of Persia who lets the Jews rebuild the temple",
+        "reference": "Ezra 1:1-3"
+      },
+      {
+        "mot": "Vashti",
+        "indice": "The queen who refuses to come to the king's feast",
+        "reference": "Esther 1:12"
+      },
+      {
+        "mot": "Hezekiah",
+        "indice": "He falls ill and is given fifteen more years of life",
+        "reference": "2 Kings 20:6"
+      }
+    ]
+  },
+  {
+    "id": "prophetes",
+    "titre": "The prophets",
+    "mots": [
+      {
+        "mot": "Jonah",
+        "indice": "He spends three days in the belly of a great fish",
+        "reference": "Jonah 1:17"
+      },
+      {
+        "mot": "Daniel",
+        "indice": "He comes out of the lions' den alive",
+        "reference": "Daniel 6:22-23"
+      },
+      {
+        "mot": "Samuel",
+        "indice": "As a child, he hears God calling him in the night",
+        "reference": "1 Samuel 3:4-10"
+      },
+      {
+        "mot": "Elijah",
+        "indice": "Ravens bring him food",
+        "reference": "1 Kings 17:6"
+      },
+      {
+        "mot": "Elisha",
+        "indice": "He picks up the cloak of his master, taken up to heaven",
+        "reference": "2 Kings 2:11-13"
+      },
+      {
+        "mot": "Isaiah",
+        "indice": "“Here am I; send me”, he answers God",
+        "reference": "Isaiah 6:8"
+      },
+      {
+        "mot": "Jeremiah",
+        "indice": "He feels too young, but God sends him to speak",
+        "reference": "Jeremiah 1:6-7"
+      },
+      {
+        "mot": "Ezekiel",
+        "indice": "He sees dry bones come back to life",
+        "reference": "Ezekiel 37:1-10"
+      },
+      {
+        "mot": "Amos",
+        "indice": "A herdsman from Tekoa who became a prophet",
+        "reference": "Amos 1:1"
+      },
+      {
+        "mot": "Hosea",
+        "indice": "God tells him to marry, and he marries Gomer",
+        "reference": "Hosea 1:2-3"
+      }
+    ]
+  },
+  {
+    "id": "autour-de-jesus",
+    "titre": "Around Jesus",
+    "mots": [
+      {
+        "mot": "Peter",
+        "indice": "He walks on water, then is afraid",
+        "reference": "Matthew 14:29-30"
+      },
+      {
+        "mot": "Judas",
+        "indice": "He betrays Jesus for thirty pieces of silver",
+        "reference": "Matthew 26:14-16"
+      },
+      {
+        "mot": "Thomas",
+        "indice": "He wants to see the print of the nails before he believes",
+        "reference": "John 20:25"
+      },
+      {
+        "mot": "Zacchaeus",
+        "indice": "Too short to see, he climbs a tree",
+        "reference": "Luke 19:3-4"
+      },
+      {
+        "mot": "Lazarus",
+        "indice": "He comes out of the tomb after four days",
+        "reference": "John 11:39-44"
+      },
+      {
+        "mot": "Matthew",
+        "indice": "He leaves his tax office to follow Jesus",
+        "reference": "Matthew 9:9"
+      },
+      {
+        "mot": "Martha",
+        "indice": "She is busy serving while her sister listens",
+        "reference": "Luke 10:39-40"
+      },
+      {
+        "mot": "Andrew",
+        "indice": "He brings his brother Simon to Jesus",
+        "reference": "John 1:40-42"
+      },
+      {
+        "mot": "Nicodemus",
+        "indice": "He comes to find Jesus by night",
+        "reference": "John 3:1-2"
+      },
+      {
+        "mot": "Philip",
+        "indice": "He says to Nathanael: “Come and see”",
+        "reference": "John 1:46"
+      }
+    ]
+  },
+  {
+    "id": "noel",
+    "titre": "The birth of Jesus",
+    "mots": [
+      {
+        "mot": "Mary",
+        "indice": "She gives birth to Jesus",
+        "reference": "Luke 2:5-7"
+      },
+      {
+        "mot": "Manger",
+        "indice": "The first bed of Jesus",
+        "reference": "Luke 2:7"
+      },
+      {
+        "mot": "Star",
+        "indice": "It leads the visitors to the child",
+        "reference": "Matthew 2:9"
+      },
+      {
+        "mot": "Shepherds",
+        "indice": "An angel speaks to them while they watch their flocks",
+        "reference": "Luke 2:8-10"
+      },
+      {
+        "mot": "Magi",
+        "indice": "Another name for the wise men from the east",
+        "reference": "Matthew 2:1-11"
+      },
+      {
+        "mot": "Bethlehem",
+        "indice": "The town in Judaea where Jesus is born",
+        "reference": "Matthew 2:1"
+      },
+      {
+        "mot": "Gabriel",
+        "indice": "The angel sent to Nazareth",
+        "reference": "Luke 1:26"
+      },
+      {
+        "mot": "Egypt",
+        "indice": "The country where the family finds safety",
+        "reference": "Matthew 2:14"
+      },
+      {
+        "mot": "Myrrh",
+        "indice": "It is given with the gold and the frankincense",
+        "reference": "Matthew 2:11"
+      },
+      {
+        "mot": "Simeon",
+        "indice": "He takes the child in his arms in the temple",
+        "reference": "Luke 2:25-28"
+      }
+    ]
+  },
+  {
+    "id": "paraboles",
+    "titre": "The parables",
+    "mots": [
+      {
+        "mot": "Sheep",
+        "indice": "The shepherd leaves ninety-nine of them to find the lost one",
+        "reference": "Luke 15:4"
+      },
+      {
+        "mot": "Sower",
+        "indice": "His seed falls by the wayside, on stony ground and on good soil",
+        "reference": "Matthew 13:3-8"
+      },
+      {
+        "mot": "Pearl",
+        "indice": "A merchant sells all he has to buy it",
+        "reference": "Matthew 13:45-46"
+      },
+      {
+        "mot": "Talents",
+        "indice": "A servant hides his in the ground",
+        "reference": "Matthew 25:18-25"
+      },
+      {
+        "mot": "Lamp",
+        "indice": "Without oil, it goes out before the bridegroom arrives",
+        "reference": "Matthew 25:3-10"
+      },
+      {
+        "mot": "Mustard",
+        "indice": "Its tiny seed becomes a tree for the birds",
+        "reference": "Matthew 13:31-32"
+      },
+      {
+        "mot": "Leaven",
+        "indice": "A woman hides it in three measures of flour",
+        "reference": "Matthew 13:33"
+      },
+      {
+        "mot": "Samaritan",
+        "indice": "He stops to help a wounded man on the road",
+        "reference": "Luke 10:33-34"
+      },
+      {
+        "mot": "Tares",
+        "indice": "The weeds an enemy sows among the wheat",
+        "reference": "Matthew 13:25"
+      },
+      {
+        "mot": "Coin",
+        "indice": "A woman sweeps her house to find the one she lost",
+        "reference": "Luke 15:8"
+      }
+    ]
+  },
+  {
+    "id": "lieux",
+    "titre": "Places in the Bible",
+    "mots": [
+      {
+        "mot": "Jordan",
+        "indice": "The river where Jesus is baptised",
+        "reference": "Matthew 3:13"
+      },
+      {
+        "mot": "Nazareth",
+        "indice": "The town where Jesus was brought up",
+        "reference": "Luke 4:16"
+      },
+      {
+        "mot": "Jericho",
+        "indice": "Its walls fall at the sound of the trumpets",
+        "reference": "Joshua 6:20"
+      },
+      {
+        "mot": "Nineveh",
+        "indice": "Jonah finally goes there to preach",
+        "reference": "Jonah 3:3"
+      },
+      {
+        "mot": "Golgotha",
+        "indice": "Its name means “the place of a skull”",
+        "reference": "Matthew 27:33"
+      },
+      {
+        "mot": "Damascus",
+        "indice": "Saul is getting close to it when a light shines around him",
+        "reference": "Acts 9:3"
+      },
+      {
+        "mot": "Babylon",
+        "indice": "Nebuchadnezzar takes the people of Jerusalem there",
+        "reference": "2 Kings 24:11-15"
+      },
+      {
+        "mot": "Carmel",
+        "indice": "The mountain where fire falls on Elijah's sacrifice",
+        "reference": "1 Kings 18:20-38"
+      },
+      {
+        "mot": "Bethel",
+        "indice": "Jacob dreams of a ladder there",
+        "reference": "Genesis 28:12-19"
+      },
+      {
+        "mot": "Patmos",
+        "indice": "The island where John is at the start of Revelation",
+        "reference": "Revelation 1:9"
+      }
+    ]
+  },
+  {
+    "id": "premiers-chretiens",
+    "titre": "The first Christians",
+    "mots": [
+      {
+        "mot": "Stephen",
+        "indice": "He prays for those who are stoning him",
+        "reference": "Acts 7:59-60"
+      },
+      {
+        "mot": "Silas",
+        "indice": "He sings with Paul in the prison at Philippi",
+        "reference": "Acts 16:25"
+      },
+      {
+        "mot": "Timothy",
+        "indice": "The young disciple to whom Paul writes two letters",
+        "reference": "1 Timothy 1:2, 2 Timothy 1:2"
+      },
+      {
+        "mot": "Malta",
+        "indice": "The island that Paul reaches after a shipwreck",
+        "reference": "Acts 28:1"
+      },
+      {
+        "mot": "Lydia",
+        "indice": "The seller of purple who is baptised with her household",
+        "reference": "Acts 16:14-15"
+      },
+      {
+        "mot": "Tarsus",
+        "indice": "The city where Paul was born",
+        "reference": "Acts 22:3"
+      },
+      {
+        "mot": "Ananias",
+        "indice": "He lays his hands on Saul, who can see again",
+        "reference": "Acts 9:17-18"
+      },
+      {
+        "mot": "Cornelius",
+        "indice": "The centurion who welcomes Peter into his home",
+        "reference": "Acts 10:24-25"
+      },
+      {
+        "mot": "Ephesus",
+        "indice": "The crowd there shouts for the goddess Diana",
+        "reference": "Acts 19:28"
+      },
+      {
+        "mot": "Barnabas",
+        "indice": "His name means “the son of consolation”",
+        "reference": "Acts 4:36"
+      }
+    ]
+  },
+  {
+    "id": "vie-avec-dieu",
+    "titre": "Life with God",
+    "mots": [
+      {
+        "mot": "Prayer",
+        "indice": "Jesus gives an example of one: “Our Father”",
+        "reference": "Matthew 6:9"
+      },
+      {
+        "mot": "Cross",
+        "indice": "Jesus asks each of us to take up our own",
+        "reference": "Luke 9:23"
+      },
+      {
+        "mot": "Psalms",
+        "indice": "The great songbook of the Bible",
+        "reference": "Luke 20:42"
+      },
+      {
+        "mot": "Love",
+        "indice": "It is greater than faith and hope",
+        "reference": "1 Corinthians 13:13"
+      },
+      {
+        "mot": "Baptism",
+        "indice": "John preaches it by the Jordan",
+        "reference": "Mark 1:4-5"
+      },
+      {
+        "mot": "Peace",
+        "indice": "In the fruit of the Spirit, it comes right after love and joy",
+        "reference": "Galatians 5:22"
+      },
+      {
+        "mot": "Grace",
+        "indice": "By it we are saved, through faith",
+        "reference": "Ephesians 2:8"
+      },
+      {
+        "mot": "Wisdom",
+        "indice": "It begins with the fear of the Lord",
+        "reference": "Proverbs 9:10"
+      },
+      {
+        "mot": "Shield",
+        "indice": "In the armour of God, it stands for faith",
+        "reference": "Ephesians 6:16"
+      },
+      {
+        "mot": "Helmet",
+        "indice": "In the armour of God, it stands for salvation",
+        "reference": "Ephesians 6:17"
+      }
+    ]
+  }
+]

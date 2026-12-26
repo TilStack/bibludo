@@ -1,47 +1,51 @@
 "use client";
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import motsJson from "@/content/mots-croises.json";
 import {
-  creerCroises, type MotACroiser, motTrouve, pointsCroises, POINTS_MOT, premieresLettresOffertes, PRIX_LETTRE, SCORE_MAXIMUM,
+  clavierDe, creerCroises, type MotACroiser, motTrouve, pointsCroises, POINTS_MOT, premieresLettresOffertes, PRIX_LETTRE, SCORE_MAXIMUM,
 } from "@/lib/mots-croises";
 import { enLettres } from "@/lib/mots-meles";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const MOTS = motsJson as MotACroiser[];
-const CLAVIER = [..."AZERTYUIOPQSDFGHJKLMWXCVBN"];
 const PAGE = {
   id: "croises",
-  titre: "Mots croisés",
+  jeu: "mots-croises",
   decor: ["M0 90Q240 20 560 80T1100 70T1440 40V170H0Z", "M0 130Q360 70 760 125T1440 105V170H0Z"],
 } as const;
 
-export function MotsCroises() {
+export function MotsCroises({ mots }: { mots: MotACroiser[] }) {
+  const t = useTextes().motsCroises;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Le tirage est aléatoire : il n'a lieu que dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="question">On croise les mots…</h1></PageJeu>;
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  return <Partie key={numero} mots={mots} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [{ grille, offertes }] = useState(() => {
-    const creee = creerCroises(MOTS, niveau, dejaVus("mots-croises"));
-    return { grille: creee, offertes: premieresLettresOffertes(niveau) ? creee.mots.map((m) => m.cases[0]) : [] };
+function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau; rejouer: () => void }) {
+  const { motsCroises: t, partie: commun, auNiveau, ponctuation } = useTextes();
+  const [{ grille, offertes, clavier }] = useState(() => {
+    const creee = creerCroises(mots, niveau, dejaVus("mots-croises"));
+    return {
+      grille: creee,
+      offertes: premieresLettresOffertes(niveau) ? creee.mots.map((m) => m.cases[0]) : [],
+      clavier: t.clavier ? [...t.clavier] : clavierDe(creee, mots),
+    };
   });
   const [lettres, setLettres] = useState(() => grille.lettres.map((l, c) => (offertes.includes(c) ? l : "")));
   const [devoilees, setDevoilees] = useState<number[]>([]);
   const [actif, setActif] = useState(0);
   const [curseur, setCurseur] = useState(() => grille.mots[0].cases[offertes.length > 0 ? 1 : 0]);
-  const [message, setMessage] = useState("Touche deux fois une case pour changer de sens.");
+  const [message, setMessage] = useState(t.depart);
   /** Réponses du joueur au moment où il a demandé la solution. */
   const [abandon, setAbandon] = useState<string[] | null>(null);
   const [record, setRecord] = useState<number | null>(null);
@@ -91,7 +95,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     const nouveaux = grille.mots.filter((m) => juste(m) && !trouves.includes(m));
     if (nouveaux.length > 0) {
       for (const m of nouveaux) marquerVu("mots-croises", m.mot);
-      setMessage(`${nouveaux.map((m) => `${m.mot}, ${m.reference}`).join(". ")}. Bravo\u00a0!`);
+      setMessage(t.bravo(nouveaux.map((m) => `${m.mot}${ponctuation.virgule}${m.reference}`).join(ponctuation.point)));
       sonJuste();
     }
     if (juste(mot)) {
@@ -101,7 +105,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     const rang = mot.cases.indexOf(c);
     const vide = mot.cases.slice(rang + 1).find((x) => !reponses[x]);
     if (vide === undefined && mot.cases.every((x) => reponses[x])) {
-      setMessage("Ce n'est pas encore le bon mot. Change les lettres qui te font douter.");
+      setMessage(t.pasEncore);
       sonFaux();
     } else if (nouveaux.length === 0) setMessage("");
     setCurseur(vide ?? mot.cases[Math.min(rang + 1, mot.cases.length - 1)]);
@@ -126,16 +130,16 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
   function devoiler() {
     const faux = (c: number) => lettres[c] !== grille.lettres[c];
     const c = faux(curseur) ? curseur : mot.cases.find(faux);
-    if (c === undefined) return setMessage("Ce mot est déjà trouvé. Choisis-en un autre.");
+    if (c === undefined) return setMessage(t.dejaTrouve);
     setDevoilees([...devoilees, c]);
-    setMessage(`La lettre ${grille.lettres[c]} est en place, ${PRIX_LETTRE} points de moins.`);
+    setMessage(t.devoilee(grille.lettres[c], PRIX_LETTRE));
     avancer(lettres.map((l, i) => (i === c ? grille.lettres[c] : l)), c);
   }
 
   function abandonner() {
     setAbandon(lettres);
     setLettres(grille.lettres);
-    setMessage("Voici la grille complète.");
+    setMessage(t.complete);
     for (const m of grille.mots) marquerVu("mots-croises", m.mot);
   }
 
@@ -177,21 +181,18 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {trouves.length} {trouves.length > 1 ? "mots trouvés" : "mot trouvé"} sur {grille.mots.length}, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Un mot vaut {POINTS_MOT} points, et une lettre dévoilée en retire {PRIX_LETTRE}.
+          {commun.motsTrouves(trouves.length, grille.mots.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil(POINTS_MOT, PRIX_LETTRE)}
         </Resultat>
       </PageJeu>
     );
   }
 
-  const sens = (m: typeof mot) => `${m.numero} ${m.vertical ? "vertical" : "horizontal"}`;
-
   return (
     <PageJeu {...PAGE} points={points}>
-      <h1 className="invisible">Grille de {grille.mots.length} mots à croiser</h1>
+      <h1 className="invisible">{t.titre(grille.mots.length)}</h1>
       <div className="croises-duo">
         <div
-          ref={grilleRef} className="croises-grille" role="group" aria-label="Grille"
+          ref={grilleRef} className="croises-grille" role="group" aria-label={t.grille}
           style={{ "--colonnes": grille.largeur } as React.CSSProperties}
         >
           {grille.lettres.map((solution, c) => {
@@ -203,7 +204,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
               <button
                 key={c} type="button" data-case={c} data-etat={etat} data-mot={(!termine && mot.cases.includes(c)) || undefined}
                 aria-current={!termine && c === curseur ? "true" : undefined} tabIndex={c === curseur ? 0 : -1} onClick={() => toucher(c)}
-                aria-label={`${lettres[c] || "Case vide"}, ligne ${Math.floor(c / grille.largeur) + 1}, colonne ${(c % grille.largeur) + 1}`}
+                aria-label={commun.caseGrille(lettres[c] || t.vide, Math.floor(c / grille.largeur) + 1, (c % grille.largeur) + 1)}
               >
                 {numero && <small>{numero}</small>}
                 {lettres[c]}
@@ -215,7 +216,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
           <div role="status" className="croises-indice">
             {!termine && (
               <>
-                <div>{sens(mot)}, {mot.cases.length} lettres</div>
+                <div>{t.sens(mot.numero, mot.vertical)}{ponctuation.virgule}{commun.lettres(mot.cases.length)}</div>
                 <p key={actif}>{typo(mot.indice)}</p>
               </>
             )}
@@ -226,29 +227,29 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
               type="button" className="bouton bouton-rouge" ref={finRef}
               onClick={() => { setRecord(enregistrerScore("mots-croises", niveau, points)); sonFin(); }}
             >
-              Mon résultat
+              {commun.resultat}
             </button>
           ) : (
             <>
-              <div className="clavier" role="group" aria-label="Clavier">
-                {CLAVIER.map((l) => <button key={l} type="button" onClick={() => ecrire(l)}>{l}</button>)}
-                <button type="button" className="clavier-effacer" onClick={effacer}>Effacer</button>
+              <div className="clavier" role="group" aria-label={t.nomClavier}>
+                {clavier.map((l) => <button key={l} type="button" onClick={() => ecrire(l)}>{l}</button>)}
+                <button type="button" className="clavier-effacer" onClick={effacer}>{t.effacer}</button>
               </div>
               <div className="actions">
-                <button type="button" className="bouton bouton-jaune" onClick={devoiler}>Dévoiler une lettre (−{PRIX_LETTRE})</button>
-                <button type="button" className="bouton bouton-clair" onClick={abandonner}>Voir les réponses</button>
+                <button type="button" className="bouton bouton-jaune" onClick={devoiler}>{t.devoiler(PRIX_LETTRE)}</button>
+                <button type="button" className="bouton bouton-clair" onClick={abandonner}>{t.reponses}</button>
               </div>
             </>
           )}
           {[false, true].map((vertical) => (
             <section key={String(vertical)} className="croises-liste">
-              <h2>{vertical ? "Verticalement" : "Horizontalement"}</h2>
+              <h2>{vertical ? t.verticalement : t.horizontalement}</h2>
               {grille.mots.map((m, i) => m.vertical === vertical && (
                 <button key={m.mot} type="button" data-trouve={trouves.includes(m) || undefined} aria-pressed={!termine && i === actif} disabled={termine} onClick={() => choisirMot(i)}>
                   <strong>{m.numero}</strong>
                   <span>
                     {typo(m.indice)}
-                    {(trouves.includes(m) || abandon) && <small>{m.mot}, {m.reference}</small>}
+                    {(trouves.includes(m) || abandon) && <small>{m.mot}{ponctuation.virgule}{m.reference}</small>}
                   </span>
                 </button>
               ))}

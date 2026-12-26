@@ -1,40 +1,46 @@
 "use client";
 
 import { type CSSProperties, useEffect, useRef, useState } from "react";
-import voyagesJson from "@/content/voyages.json";
 import { COTES, projeter } from "@/lib/carte";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { cadrer, choisirVoyage, POINTS_ETAPE, preparerVoyage, SCORE_MAXIMUM, type Ville, type Voyage } from "@/lib/voyages";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const VILLES: Ville[] = voyagesJson.villes;
-const VOYAGES: Voyage[] = voyagesJson.voyages;
 const PAGE = {
   id: "voyages",
-  titre: "Les voyages de Paul",
+  jeu: "voyages-paul",
   decor: ["M0 90Q240 20 560 80T1100 70T1440 40V170H0Z", "M0 130Q360 70 760 125T1440 105V170H0Z"],
 } as const;
 
-const ville = (id: string) => VILLES.find((v) => v.id === id)!;
+export interface Contenu {
+  villes: Ville[];
+  voyages: Voyage[];
+}
 
-export function VoyagesPaul() {
+const trouverVille = (villes: Ville[], id: string) => villes.find((v) => v.id === id)!;
+
+export function VoyagesPaul({ contenu }: { contenu: Contenu }) {
+  const t = useTextes().voyages;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Le tirage est aléatoire : il n'a lieu que dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="question">On hisse les voiles…</h1></PageJeu>;
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  return <Partie key={numero} contenu={contenu} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
 /** La route déjà faite. Les villes à venir sont des points sans nom. */
-function Carte({ voyage, arret }: { voyage: Voyage; arret: number }) {
-  const { x, y, largeur, hauteur } = cadrer(voyage, VILLES);
+function Carte({ villes, voyage, arret }: { villes: Ville[]; voyage: Voyage; arret: number }) {
+  const t = useTextes().voyages;
+  const ville = (id: string) => trouverVille(villes, id);
+  const { x, y, largeur, hauteur } = cadrer(voyage, villes);
   const lieux = [voyage.depart, ...voyage.etapes.map((e) => e.ville)];
   const ici = ville(lieux[arret]);
   const [ix, iy] = projeter(ici.position);
@@ -46,7 +52,7 @@ function Carte({ voyage, arret }: { voyage: Voyage; arret: number }) {
   return (
     <svg
       className="voyages-carte" viewBox={`${x} ${y} ${largeur} ${hauteur}`} role="img"
-      aria-label={`Carte\u00a0: Paul est à ${ici.nom}`} style={{ "--echelle": largeur / 912 } as CSSProperties}
+      aria-label={t.carte(ici.nom)} style={{ "--echelle": largeur / 912 } as CSSProperties}
     >
       <path className="voyages-terre" d={COTES} />
       {trajets.map((d, i) => <path key={i} className="voyages-route" d={d} />)}
@@ -65,10 +71,11 @@ function Carte({ voyage, arret }: { voyage: Voyage; arret: number }) {
   );
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
+function Partie({ contenu, niveau, rejouer }: { contenu: Contenu; niveau: Niveau; rejouer: () => void }) {
+  const { voyages: t, partie: commun, auNiveau } = useTextes();
   const [{ voyage, etapes }] = useState(() => {
-    const choisi = choisirVoyage(VOYAGES, dejaVus("voyages-paul"));
-    return { voyage: choisi, etapes: preparerVoyage(choisi, VILLES, niveau) };
+    const choisi = choisirVoyage(contenu.voyages, dejaVus("voyages-paul"));
+    return { voyage: choisi, etapes: preparerVoyage(choisi, contenu.villes, niveau) };
   });
   const [index, setIndex] = useState(0);
   const [reponse, setReponse] = useState<string | null>(null);
@@ -79,6 +86,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
   const suivantRef = useRef<HTMLButtonElement>(null);
   const premierAffichage = useRef(true);
 
+  const nomVille = (id: string) => trouverVille(contenu.villes, id).nom;
   const etape = etapes[index];
   const repondu = reponse !== null;
   const juste = reponse === etape.ville;
@@ -122,8 +130,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {voyage.titre} est terminé&nbsp;: {reussies} {reussies > 1 ? "étapes trouvées" : "étape trouvée"} sur {etapes.length}, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Rejoue pour partir sur un autre voyage.
+          {t.fin(voyage.titre, reussies, etapes.length)}, {auNiveau(niveau)}. {t.conseil}
         </Resultat>
       </PageJeu>
     );
@@ -139,15 +146,15 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         </div>
         <div className="progression">
           <strong>{voyage.titre}</strong>
-          <strong>Étape {index + 1} sur {etapes.length}</strong>
+          <strong>{t.rang(index + 1, etapes.length)}</strong>
         </div>
       </div>
       <div className="voyages-duo">
-        <Carte voyage={voyage} arret={repondu ? index + 1 : index} />
+        <Carte villes={contenu.villes} voyage={voyage} arret={repondu ? index + 1 : index} />
         <div className="voyages-cote">
           <div>
             <h1 key={index} ref={titreRef} tabIndex={-1}>{typo(etape.indice)}</h1>
-            <p>Où se passe la scène&nbsp;?</p>
+            <p>{t.question}</p>
           </div>
           <div className="voyages-choix">
             {etape.choix.map((id) => (
@@ -155,18 +162,18 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                 key={id} type="button" disabled={repondu} onClick={() => repondre(id)}
                 data-etat={repondu ? (id === etape.ville ? "juste" : id === reponse ? "faux" : "autre") : undefined}
               >
-                {ville(id).nom}
+                {nomVille(id)}
               </button>
             ))}
           </div>
           {repondu && (
             <div role="status" className="verdict">
               <div>
-                <h2>{juste ? `Bonne route, +\u00a0${POINTS_ETAPE} points` : `C'était ${ville(etape.ville).nom}`}</h2>
-                <p>À relire dans {etape.reference}.</p>
+                <h2>{juste ? t.exact(POINTS_ETAPE) : t.rate(nomVille(etape.ville))}</h2>
+                <p>{t.relire(etape.reference)}</p>
               </div>
               <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
-                {derniere ? "Mon résultat" : "Continuer"}
+                {derniere ? commun.resultat : t.continuer}
               </button>
             </div>
           )}

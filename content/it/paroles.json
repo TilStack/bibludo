@@ -1,0 +1,842 @@
+[
+  {
+    "id": "cain-gardien",
+    "niveau": 1,
+    "parole": "Sono io forse il guardiano di mio fratello?",
+    "contexte": "In risposta a una domanda di Dio",
+    "bonne": "Caino",
+    "mauvaises": [
+      "Esaù",
+      "Giuseppe",
+      "Adamo"
+    ],
+    "explication": "Caino ha appena ucciso Abele, e Dio gli chiede dov'è suo fratello.",
+    "reference": "Genesi 4:9"
+  },
+  {
+    "id": "ruth-iras",
+    "niveau": 1,
+    "parole": "Dove andrai tu, andrò anch’io; e dove starai tu, io pure starò.",
+    "contexte": "A una persona che voleva partire senza compagnia",
+    "bonne": "Rut",
+    "mauvaises": [
+      "Ester",
+      "Naomi",
+      "Raab"
+    ],
+    "explication": "Rut non vuole lasciare che Naomi, sua suocera, torni da sola a Betlemme.",
+    "reference": "Rut 1:16"
+  },
+  {
+    "id": "goliath-chien",
+    "niveau": 1,
+    "parole": "Son io un cane, che tu vieni contro a me col bastone?",
+    "contexte": "Poco prima di un combattimento",
+    "bonne": "Golia",
+    "mauvaises": [
+      "Sansone",
+      "Faraone",
+      "Saul"
+    ],
+    "explication": "Il gigante si fa beffe di Davide, che arriva con il bastone e la fionda.",
+    "reference": "1 Samuele 17:43"
+  },
+  {
+    "id": "david-javelot",
+    "niveau": 1,
+    "parole": "Tu vieni a me con la spada, con la lancia e col giavellotto; ma io vengo a te nel nome dell’Eterno degli eserciti.",
+    "contexte": "Davanti a un nemico molto meglio armato",
+    "bonne": "Davide",
+    "mauvaises": [
+      "Sansone",
+      "Gedeone",
+      "Giosuè"
+    ],
+    "explication": "Davide risponde a Golia prima di batterlo con una fionda e una pietra.",
+    "reference": "1 Samuele 17:45"
+  },
+  {
+    "id": "marie-servante",
+    "niveau": 1,
+    "parole": "Ecco, io son l’ancella del Signore; siami fatto secondo la tua parola.",
+    "contexte": "A un messaggero",
+    "bonne": "Maria",
+    "mauvaises": [
+      "Elisabetta",
+      "Anna",
+      "Marta"
+    ],
+    "explication": "Maria risponde all'angelo Gabriele, che le annuncia la nascita di Gesù.",
+    "reference": "Luca 1:38"
+  },
+  {
+    "id": "thomas-seigneur",
+    "niveau": 1,
+    "parole": "Signor mio e Dio mio!",
+    "contexte": "Dopo essersi rifiutato di credere senza vedere",
+    "bonne": "Tommaso",
+    "mauvaises": [
+      "Pietro",
+      "Paolo",
+      "Natanaele"
+    ],
+    "explication": "Otto giorni prima, Tommaso non credeva che Gesù fosse risorto.",
+    "reference": "Giovanni 20:28"
+  },
+  {
+    "id": "samuel-ecoute",
+    "niveau": 1,
+    "parole": "Parla, poiché il tuo servo ascolta.",
+    "contexte": "Durante la notte",
+    "bonne": "Samuele",
+    "mauvaises": [
+      "Davide",
+      "Isaia",
+      "Giuseppe"
+    ],
+    "explication": "Il giovane Samuele pensava che lo chiamasse il sacerdote Eli. Era Dio.",
+    "reference": "1 Samuele 3:10"
+  },
+  {
+    "id": "pierre-christ",
+    "niveau": 1,
+    "parole": "Tu sei il Cristo, il Figliuol dell’Iddio vivente.",
+    "contexte": "In risposta a una domanda di Gesù",
+    "bonne": "Pietro",
+    "mauvaises": [
+      "Tommaso",
+      "Zaccheo",
+      "Paolo"
+    ],
+    "explication": "Gesù ha appena chiesto ai discepoli chi dicono che lui sia.",
+    "reference": "Matteo 16:16"
+  },
+  {
+    "id": "pierre-connais",
+    "niveau": 1,
+    "parole": "Non conosco quell’uomo!",
+    "contexte": "Di notte, in un cortile",
+    "bonne": "Pietro",
+    "mauvaises": [
+      "Pilato",
+      "Tommaso",
+      "Nicodemo"
+    ],
+    "explication": "È la terza volta che Pietro rinnega Gesù. Subito il gallo canta.",
+    "reference": "Matteo 26:74"
+  },
+  {
+    "id": "adam-femme",
+    "niveau": 1,
+    "parole": "La donna che tu m’hai messa accanto, è lei che m’ha dato del frutto dell’albero, e io n’ho mangiato.",
+    "contexte": "Cercando una scusa",
+    "bonne": "Adamo",
+    "mauvaises": [
+      "Sansone",
+      "Abramo",
+      "Caino"
+    ],
+    "explication": "Quando Dio lo interroga, Adamo dà la colpa a Eva.",
+    "reference": "Genesi 3:12"
+  },
+  {
+    "id": "eve-serpent",
+    "niveau": 1,
+    "parole": "Il serpente mi ha sedotta, ed io ne ho mangiato.",
+    "contexte": "Cercando di spiegarsi",
+    "bonne": "Eva",
+    "mauvaises": [
+      "Sara",
+      "Dalila",
+      "Agar"
+    ],
+    "explication": "Dopo Adamo, anche Eva dà la colpa a qualcun altro.",
+    "reference": "Genesi 3:13"
+  },
+  {
+    "id": "joseph-bien",
+    "niveau": 1,
+    "parole": "Voi avevate pensato del male contro a me; ma Dio ha pensato di convertirlo in bene.",
+    "contexte": "A persone che chiedono perdono",
+    "bonne": "Giuseppe",
+    "mauvaises": [
+      "Davide",
+      "Mosè",
+      "Giacobbe"
+    ],
+    "explication": "Giuseppe perdona i suoi fratelli, che l'avevano venduto come schiavo.",
+    "reference": "Genesi 50:20"
+  },
+  {
+    "id": "moise-qui",
+    "niveau": 1,
+    "parole": "Chi son io per andare da Faraone e per trarre i figliuoli d’Israele dall’Egitto?",
+    "contexte": "Ai piedi di un monte",
+    "bonne": "Mosè",
+    "mauvaises": [
+      "Giuseppe",
+      "Giosuè",
+      "Abramo"
+    ],
+    "explication": "Dio parla a Mosè dal pruno ardente e lo manda a liberare il suo popolo.",
+    "reference": "Esodo 3:11"
+  },
+  {
+    "id": "pharaon-eternel",
+    "niveau": 1,
+    "parole": "Chi è l’Eterno ch’io debba ubbidire alla sua voce e lasciar andare Israele?",
+    "contexte": "A due fratelli venuti a parlargli",
+    "bonne": "Faraone",
+    "mauvaises": [
+      "Golia",
+      "Nabucodonosor",
+      "Pilato"
+    ],
+    "explication": "Il Faraone respinge la richiesta di Mosè e Aronne. Le piaghe stanno per cominciare.",
+    "reference": "Esodo 5:2"
+  },
+  {
+    "id": "isaac-agneau",
+    "niveau": 1,
+    "parole": "Ecco il fuoco e le legna; ma dov’è l’agnello per l’olocausto?",
+    "contexte": "Camminando con suo padre",
+    "bonne": "Isacco",
+    "mauvaises": [
+      "Giacobbe",
+      "Samuele",
+      "Giuseppe"
+    ],
+    "explication": "Isacco fa una domanda ad Abramo sulla strada per il paese di Moria.",
+    "reference": "Genesi 22:7"
+  },
+  {
+    "id": "jean-agneau",
+    "niveau": 1,
+    "parole": "Ecco l’Agnello di Dio, che toglie il peccato del mondo!",
+    "contexte": "Vedendo arrivare qualcuno",
+    "bonne": "Giovanni Battista",
+    "mauvaises": [
+      "Pietro",
+      "Simeone",
+      "Paolo"
+    ],
+    "explication": "Giovanni Battista indica Gesù a chi gli sta intorno.",
+    "reference": "Giovanni 1:29"
+  },
+  {
+    "id": "pilate-verite",
+    "niveau": 1,
+    "parole": "Che cos’è verità?",
+    "contexte": "Durante un interrogatorio",
+    "bonne": "Pilato",
+    "mauvaises": [
+      "Tommaso",
+      "Agrippa",
+      "Nicodemo"
+    ],
+    "explication": "Pilato interroga Gesù, ma esce senza aspettare la risposta.",
+    "reference": "Giovanni 18:38"
+  },
+  {
+    "id": "zachee-pauvres",
+    "niveau": 1,
+    "parole": "Ecco, Signore, la metà de’ miei beni la do ai poveri.",
+    "contexte": "Dopo aver accolto Gesù in casa sua",
+    "bonne": "Zaccheo",
+    "mauvaises": [
+      "Nicodemo",
+      "Pietro",
+      "Salomone"
+    ],
+    "explication": "Questo capo dei pubblicani era salito su un sicomoro per vedere Gesù.",
+    "reference": "Luca 19:8"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "parole": "Il mio Dio ha mandato il suo angelo e ha chiuso la bocca de’ leoni.",
+    "contexte": "Di primo mattino, a un re",
+    "bonne": "Daniele",
+    "mauvaises": [
+      "Sansone",
+      "Davide",
+      "Giona"
+    ],
+    "explication": "Daniele ha passato la notte nella fossa dei leoni senza un graffio.",
+    "reference": "Daniele 6:22"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 1,
+    "parole": "Dividete il bambino vivo in due parti, e datene la metà all’una, e la metà all’altra.",
+    "contexte": "Per risolvere una lite",
+    "bonne": "Salomone",
+    "mauvaises": [
+      "Faraone",
+      "Saul",
+      "Pilato"
+    ],
+    "explication": "Così Salomone scopre la vera madre: quella che preferisce lasciare il bambino all'altra.",
+    "reference": "1 Re 3:25"
+  },
+  {
+    "id": "esaie-envoie",
+    "niveau": 2,
+    "parole": "Eccomi, manda me!",
+    "contexte": "Durante una visione",
+    "bonne": "Isaia",
+    "mauvaises": [
+      "Geremia",
+      "Giona",
+      "Samuele"
+    ],
+    "explication": "Il Signore chiedeva: «Chi manderò?» Isaia si offre.",
+    "reference": "Isaia 6:8"
+  },
+  {
+    "id": "esther-perirai",
+    "niveau": 2,
+    "parole": "Dopo entrerò dal re, quantunque ciò sia contro la legge; e, s’io debbo perire, ch’io perisca!",
+    "contexte": "Dopo aver chiesto tre giorni di digiuno",
+    "bonne": "Ester",
+    "mauvaises": [
+      "Rut",
+      "Debora",
+      "Raab"
+    ],
+    "explication": "Nessuno poteva andare dal re senza essere chiamato.",
+    "reference": "Ester 4:16"
+  },
+  {
+    "id": "job-donne",
+    "niveau": 2,
+    "parole": "L’Eterno ha dato, l’Eterno ha tolto; sia benedetto il nome dell’Eterno.",
+    "contexte": "Il giorno in cui tutto crolla",
+    "bonne": "Giobbe",
+    "mauvaises": [
+      "Abramo",
+      "Davide",
+      "Giacobbe"
+    ],
+    "explication": "Giobbe ha appena perso le greggi, i servi e i figli.",
+    "reference": "Giobbe 1:21"
+  },
+  {
+    "id": "josue-maison",
+    "niveau": 2,
+    "parole": "Quanto a me e alla casa mia, serviremo all’Eterno.",
+    "contexte": "Davanti a tutto il popolo riunito",
+    "bonne": "Giosuè",
+    "mauvaises": [
+      "Mosè",
+      "Caleb",
+      "Gedeone"
+    ],
+    "explication": "Alla fine della sua vita, Giosuè chiede a Israele di scegliere chi vuole servire.",
+    "reference": "Giosuè 24:15"
+  },
+  {
+    "id": "jacob-beni",
+    "niveau": 2,
+    "parole": "Non ti lascerò andare prima che tu m’abbia benedetto!",
+    "contexte": "All'alba, dopo una notte di lotta",
+    "bonne": "Giacobbe",
+    "mauvaises": [
+      "Esaù",
+      "Sansone",
+      "Isacco"
+    ],
+    "explication": "Giacobbe ha lottato tutta la notte. Quel giorno riceve il nome d'Israele.",
+    "reference": "Genesi 32:26"
+  },
+  {
+    "id": "jacob-lieu",
+    "niveau": 2,
+    "parole": "Certo, l’Eterno è in questo luogo ed io non lo sapevo!",
+    "contexte": "Al risveglio",
+    "bonne": "Giacobbe",
+    "mauvaises": [
+      "Giuseppe",
+      "Samuele",
+      "Elia"
+    ],
+    "explication": "Giacobbe ha appena visto in sogno una scala che arriva al cielo.",
+    "reference": "Genesi 28:16"
+  },
+  {
+    "id": "jean-croisse",
+    "niveau": 2,
+    "parole": "Bisogna che egli cresca, e che io diminuisca.",
+    "contexte": "Ai suoi discepoli preoccupati",
+    "bonne": "Giovanni Battista",
+    "mauvaises": [
+      "Pietro",
+      "Paolo",
+      "Elia"
+    ],
+    "explication": "Ora la folla va da Gesù, e Giovanni Battista ne è felice.",
+    "reference": "Giovanni 3:30"
+  },
+  {
+    "id": "elisabeth-benie",
+    "niveau": 2,
+    "parole": "Benedetta sei tu fra le donne, e benedetto è il frutto del tuo seno!",
+    "contexte": "All'arrivo di una visita",
+    "bonne": "Elisabetta",
+    "mauvaises": [
+      "Anna",
+      "Marta",
+      "Naomi"
+    ],
+    "explication": "Elisabetta, che aspetta Giovanni Battista, accoglie la sua parente Maria.",
+    "reference": "Luca 1:42"
+  },
+  {
+    "id": "simeon-salut",
+    "niveau": 2,
+    "parole": "Ora, o mio Signore, tu lasci andare in pace il tuo servo, secondo la tua parola; poiché gli occhi miei han veduto la tua salvezza.",
+    "contexte": "Con un bambino piccolo tra le braccia",
+    "bonne": "Simeone",
+    "mauvaises": [
+      "Abramo",
+      "Nicodemo",
+      "Giovanni Battista"
+    ],
+    "explication": "Simeone aspettava di vedere il Cristo prima di morire. Lo incontra nel tempio.",
+    "reference": "Luca 2:29-30"
+  },
+  {
+    "id": "marthe-seule",
+    "niveau": 2,
+    "parole": "Signore, non t’importa che mia sorella m’abbia lasciata sola a servire?",
+    "contexte": "In mezzo alle faccende di casa",
+    "bonne": "Marta",
+    "mauvaises": [
+      "Maria",
+      "Elisabetta",
+      "Rut"
+    ],
+    "explication": "Mentre Marta si affanna, sua sorella Maria ascolta Gesù.",
+    "reference": "Luca 10:40"
+  },
+  {
+    "id": "etienne-peche",
+    "niveau": 2,
+    "parole": "Signore, non imputar loro questo peccato.",
+    "contexte": "In ginocchio, sotto le pietre",
+    "bonne": "Stefano",
+    "mauvaises": [
+      "Paolo",
+      "Pietro",
+      "Geremia"
+    ],
+    "explication": "Stefano prega per quelli che lo lapidano. Saulo, il futuro Paolo, approvava la sua uccisione.",
+    "reference": "Atti 7:60"
+  },
+  {
+    "id": "pierre-argent",
+    "niveau": 2,
+    "parole": "Dell’argento e dell’oro io non ne ho; ma quello che ho, te lo do.",
+    "contexte": "Alla porta del tempio",
+    "bonne": "Pietro",
+    "mauvaises": [
+      "Paolo",
+      "Stefano",
+      "Zaccheo"
+    ],
+    "explication": "Pietro parla a uno zoppo che chiedeva l'elemosina, e l'uomo si mette a camminare.",
+    "reference": "Atti 3:6"
+  },
+  {
+    "id": "elie-clocherez",
+    "niveau": 2,
+    "parole": "Fino a quando zoppicherete voi dai due lati?",
+    "contexte": "Su un monte, davanti al popolo",
+    "bonne": "Elia",
+    "mauvaises": [
+      "Mosè",
+      "Giosuè",
+      "Eliseo"
+    ],
+    "explication": "Sul monte Carmelo, Elia chiede di scegliere tra il Signore e Baal.",
+    "reference": "1 Re 18:21"
+  },
+  {
+    "id": "paul-combat",
+    "niveau": 2,
+    "parole": "Io ho combattuto il buon combattimento, ho finito la corsa, ho serbata la fede.",
+    "contexte": "In una lettera, verso la fine della vita",
+    "bonne": "Paolo",
+    "mauvaises": [
+      "Pietro",
+      "Davide",
+      "Stefano"
+    ],
+    "explication": "Paolo scrive a Timoteo, che chiama suo diletto figlio.",
+    "reference": "2 Timoteo 4:7"
+  },
+  {
+    "id": "jeremie-enfant",
+    "niveau": 2,
+    "parole": "Io non so parlare, poiché non sono che un fanciullo.",
+    "contexte": "Quando Dio lo chiama",
+    "bonne": "Geremia",
+    "mauvaises": [
+      "Mosè",
+      "Samuele",
+      "Daniele"
+    ],
+    "explication": "Anche Mosè diceva di parlare male, ma è Geremia che si sente troppo giovane.",
+    "reference": "Geremia 1:6"
+  },
+  {
+    "id": "gedeon-pauvre",
+    "niveau": 2,
+    "parole": "Ecco, il mio migliaio è il più povero di Manasse, e io sono il più piccolo nella casa di mio padre.",
+    "contexte": "Quando gli viene chiesto di salvare Israele",
+    "bonne": "Gedeone",
+    "mauvaises": [
+      "Davide",
+      "Saul",
+      "Sansone"
+    ],
+    "explication": "Eppure Gedeone sconfiggerà i Madianiti con trecento uomini.",
+    "reference": "Giudici 6:15"
+  },
+  {
+    "id": "nathan-homme",
+    "niveau": 2,
+    "parole": "Tu sei quell’uomo!",
+    "contexte": "A un re, dopo la storia di un'agnella rubata",
+    "bonne": "Natan",
+    "mauvaises": [
+      "Samuele",
+      "Elia",
+      "Daniele"
+    ],
+    "explication": "Il profeta Natan fa capire a Davide il male che ha fatto.",
+    "reference": "2 Samuele 12:7"
+  },
+  {
+    "id": "esau-ainesse",
+    "niveau": 2,
+    "parole": "Ecco io sto per morire; che mi giova la primogenitura?",
+    "contexte": "Tornando dai campi, sfinito",
+    "bonne": "Esaù",
+    "mauvaises": [
+      "Giacobbe",
+      "Giuseppe",
+      "Caino"
+    ],
+    "explication": "Esaù cede la primogenitura a Giacobbe per una minestra di lenticchie.",
+    "reference": "Genesi 25:32"
+  },
+  {
+    "id": "jonas-mer",
+    "niveau": 2,
+    "parole": "Pigliatemi e gettatemi in mare, e il mare si calmerà per voi.",
+    "contexte": "In piena tempesta",
+    "bonne": "Giona",
+    "mauvaises": [
+      "Paolo",
+      "Pietro",
+      "Giobbe"
+    ],
+    "explication": "Giona fuggiva dalla missione che Dio gli aveva dato a Ninive.",
+    "reference": "Giona 1:12"
+  },
+  {
+    "id": "abraham-agneau",
+    "niveau": 2,
+    "parole": "Figliuol mio, Iddio se lo provvederà l’agnello per l’olocausto.",
+    "contexte": "A un ragazzo perplesso",
+    "bonne": "Abramo",
+    "mauvaises": [
+      "Isacco",
+      "Giacobbe",
+      "Adamo"
+    ],
+    "explication": "Isacco chiedeva dov'era l'agnello. Al suo posto verrà offerto un montone.",
+    "reference": "Genesi 22:8"
+  },
+  {
+    "id": "naomi-vides",
+    "niveau": 3,
+    "parole": "Io partii nell’abbondanza, e l’Eterno mi riconduce spoglia di tutto.",
+    "contexte": "Tornata nella sua città",
+    "bonne": "Naomi",
+    "mauvaises": [
+      "Rut",
+      "Agar",
+      "Sara"
+    ],
+    "explication": "Naomi ha perso il marito e i due figli nel paese di Moab.",
+    "reference": "Rut 1:21"
+  },
+  {
+    "id": "naaman-fleuves",
+    "niveau": 3,
+    "parole": "I fiumi di Damasco, l’Abanah e il Farpar, non son essi migliori di tutte le acque d’Israele?",
+    "contexte": "Arrabbiato per un consiglio troppo semplice",
+    "bonne": "Naaman",
+    "mauvaises": [
+      "Nabucodonosor",
+      "Golia",
+      "Faraone"
+    ],
+    "explication": "Eliseo gli ha detto di lavarsi sette volte nel Giordano per guarire dalla lebbra.",
+    "reference": "2 Re 5:12"
+  },
+  {
+    "id": "rahab-bonte",
+    "niveau": 3,
+    "parole": "Giuratemi per l’Eterno, giacché vi ho trattati con bontà, che anche voi tratterete con bontà la casa di mio padre.",
+    "contexte": "A due uomini nascosti in casa sua",
+    "bonne": "Raab",
+    "mauvaises": [
+      "Debora",
+      "Rut",
+      "Ester"
+    ],
+    "explication": "Raab protegge gli esploratori mandati a Gerico. La sua famiglia sarà risparmiata.",
+    "reference": "Giosuè 2:12"
+  },
+  {
+    "id": "anne-enfant",
+    "niveau": 3,
+    "parole": "Pregai per aver questo fanciullo; e l’Eterno mi ha concesso quel che io gli avevo domandato.",
+    "contexte": "Portando suo figlio dal sacerdote",
+    "bonne": "Anna",
+    "mauvaises": [
+      "Sara",
+      "Elisabetta",
+      "Maria"
+    ],
+    "explication": "Anna affida il piccolo Samuele a Eli, come aveva promesso.",
+    "reference": "1 Samuele 1:27"
+  },
+  {
+    "id": "nehemie-ouvrage",
+    "niveau": 3,
+    "parole": "Io sto facendo un gran lavoro, e non posso scendere.",
+    "contexte": "A nemici che vogliono allontanarlo",
+    "bonne": "Neemia",
+    "mauvaises": [
+      "Salomone",
+      "Mosè",
+      "Daniele"
+    ],
+    "explication": "Neemia sta ricostruendo le mura di Gerusalemme e intuisce la trappola.",
+    "reference": "Neemia 6:3"
+  },
+  {
+    "id": "nebucadnetsar-quatre",
+    "niveau": 3,
+    "parole": "Ecco, io vedo quattro uomini, sciolti, che camminano in mezzo al fuoco.",
+    "contexte": "Stupito, davanti a una fornace",
+    "bonne": "Nabucodonosor",
+    "mauvaises": [
+      "Daniele",
+      "Faraone",
+      "Agrippa"
+    ],
+    "explication": "Aveva fatto gettare nella fornace solo tre uomini.",
+    "reference": "Daniele 3:25"
+  },
+  {
+    "id": "sara-rire",
+    "niveau": 3,
+    "parole": "Iddio m’ha dato di che ridere; chiunque l’udrà riderà con me.",
+    "contexte": "Dopo una nascita",
+    "bonne": "Sara",
+    "mauvaises": [
+      "Elisabetta",
+      "Anna",
+      "Agar"
+    ],
+    "explication": "Sara dà alla luce Isacco in vecchiaia. Il suo nome ricorda il riso.",
+    "reference": "Genesi 21:6"
+  },
+  {
+    "id": "elisee-nombre",
+    "niveau": 3,
+    "parole": "Non temere, perché quelli che son con noi son più numerosi di quelli che son con loro.",
+    "contexte": "A un servo spaventato",
+    "bonne": "Eliseo",
+    "mauvaises": [
+      "Elia",
+      "Gedeone",
+      "Giosuè"
+    ],
+    "explication": "Un esercito circonda la città, ma Eliseo vede cavalli e carri di fuoco.",
+    "reference": "2 Re 6:16"
+  },
+  {
+    "id": "samson-force",
+    "niveau": 3,
+    "parole": "Ti prego, ricordati di me! Dammi forza per questa volta soltanto, o Dio.",
+    "contexte": "In un'ultima preghiera",
+    "bonne": "Sansone",
+    "mauvaises": [
+      "Gedeone",
+      "Davide",
+      "Golia"
+    ],
+    "explication": "Cieco e incatenato, Sansone sta per far crollare l'edificio sui Filistei.",
+    "reference": "Giudici 16:28"
+  },
+  {
+    "id": "dalila-aime",
+    "niveau": 3,
+    "parole": "Come fai a dirmi: T’amo! mentre il tuo cuore non è con me?",
+    "contexte": "Per strappare un segreto a qualcuno",
+    "bonne": "Dalila",
+    "mauvaises": [
+      "Sara",
+      "Eva",
+      "Ester"
+    ],
+    "explication": "Dalila vuole sapere da dove viene la forza di Sansone.",
+    "reference": "Giudici 16:15"
+  },
+  {
+    "id": "saul-juste",
+    "niveau": 3,
+    "parole": "Tu sei più giusto di me, poiché tu m’hai reso bene per male, mentre io t’ho reso male per bene.",
+    "contexte": "A chi gli ha appena risparmiato la vita",
+    "bonne": "Saul",
+    "mauvaises": [
+      "Esaù",
+      "Caino",
+      "Gionatan"
+    ],
+    "explication": "Davide poteva uccidere Saul in una grotta. Gli ha solo tagliato un lembo del mantello.",
+    "reference": "1 Samuele 24:18"
+  },
+  {
+    "id": "jonathan-nombre",
+    "niveau": 3,
+    "parole": "Nulla può impedire all’Eterno di salvare con molta o con poca gente.",
+    "contexte": "Prima di attaccare in due un avamposto",
+    "bonne": "Gionatan",
+    "mauvaises": [
+      "Gedeone",
+      "Davide",
+      "Caleb"
+    ],
+    "explication": "Viene in mente Gedeone con i suoi trecento uomini, ma è Gionatan, solo con il suo scudiero.",
+    "reference": "1 Samuele 14:6"
+  },
+  {
+    "id": "caleb-montons",
+    "niveau": 3,
+    "parole": "Saliamo pure e conquistiamo il paese; poiché possiamo benissimo soggiogarlo.",
+    "contexte": "Quando gli altri hanno paura",
+    "bonne": "Caleb",
+    "mauvaises": [
+      "Giosuè",
+      "Mosè",
+      "Gedeone"
+    ],
+    "explication": "Caleb è appena tornato dall'esplorazione di Canaan. Ci credeva anche Giosuè, ma qui parla Caleb.",
+    "reference": "Numeri 13:30"
+  },
+  {
+    "id": "agar-enfant",
+    "niveau": 3,
+    "parole": "Ch’io non vegga morire il fanciullo!",
+    "contexte": "Smarrita nel deserto",
+    "bonne": "Agar",
+    "mauvaises": [
+      "Naomi",
+      "Anna",
+      "Raab"
+    ],
+    "explication": "Agar e Ismaele non hanno più acqua. Allora Dio le mostra un pozzo.",
+    "reference": "Genesi 21:16"
+  },
+  {
+    "id": "mardochee-temps",
+    "niveau": 3,
+    "parole": "Chi sa se non sei pervenuta ad esser regina appunto per un tempo come questo?",
+    "contexte": "A una regina che esita",
+    "bonne": "Mardocheo",
+    "mauvaises": [
+      "Neemia",
+      "Natan",
+      "Daniele"
+    ],
+    "explication": "Mardocheo incoraggia Ester a parlare al re per salvare gli Ebrei.",
+    "reference": "Ester 4:14"
+  },
+  {
+    "id": "debora-leve",
+    "niveau": 3,
+    "parole": "Lèvati, perché questo è il giorno in cui l’Eterno ha dato Sisera nelle tue mani.",
+    "contexte": "Al capo di un esercito",
+    "bonne": "Debora",
+    "mauvaises": [
+      "Samuele",
+      "Giosuè",
+      "Ester"
+    ],
+    "explication": "La profetessa Debora dà a Barac il segnale dell'attacco.",
+    "reference": "Giudici 4:14"
+  },
+  {
+    "id": "nathanael-nazareth",
+    "niveau": 3,
+    "parole": "Può forse venir qualcosa di buono da Nazaret?",
+    "contexte": "Quando gli parlano di Gesù",
+    "bonne": "Natanaele",
+    "mauvaises": [
+      "Tommaso",
+      "Pilato",
+      "Gamaliele"
+    ],
+    "explication": "Filippo gli risponde: «Vieni a vedere».",
+    "reference": "Giovanni 1:46"
+  },
+  {
+    "id": "gamaliel-oeuvre",
+    "niveau": 3,
+    "parole": "Se questo disegno o quest’opera è dagli uomini, sarà distrutta.",
+    "contexte": "Per calmare un consiglio furioso",
+    "bonne": "Gamaliele",
+    "mauvaises": [
+      "Pilato",
+      "Nicodemo",
+      "Stefano"
+    ],
+    "explication": "Il fariseo Gamaliele consiglia di lasciare liberi gli apostoli.",
+    "reference": "Atti 5:38"
+  },
+  {
+    "id": "agrippa-chretien",
+    "niveau": 3,
+    "parole": "Per poco non mi persuadi a diventar cristiano.",
+    "contexte": "A un prigioniero che si difende",
+    "bonne": "Agrippa",
+    "mauvaises": [
+      "Pilato",
+      "Gamaliele",
+      "Naaman"
+    ],
+    "explication": "Il re Agrippa ha appena sentito Paolo raccontare il suo incontro con Gesù.",
+    "reference": "Atti 26:28"
+  },
+  {
+    "id": "nicodeme-naitre",
+    "niveau": 3,
+    "parole": "Come può un uomo nascere quand’è vecchio?",
+    "contexte": "Di notte, durante una conversazione",
+    "bonne": "Nicodemo",
+    "mauvaises": [
+      "Abramo",
+      "Zaccheo",
+      "Simeone"
+    ],
+    "explication": "Gesù ha appena detto a Nicodemo che bisogna nascere di nuovo.",
+    "reference": "Giovanni 3:4"
+  }
+]

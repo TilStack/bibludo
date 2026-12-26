@@ -1,0 +1,562 @@
+[
+  {
+    "id": "commencement",
+    "titre": "Am Anfang",
+    "mots": [
+      {
+        "mot": "Adam",
+        "indice": "Er gibt allen Tieren einen Namen",
+        "reference": "1. Mose 2,19-20"
+      },
+      {
+        "mot": "Noah",
+        "indice": "Er baut die Arche",
+        "reference": "1. Mose 6,14"
+      },
+      {
+        "mot": "Schlange",
+        "indice": "Sie verführt Eva im Garten",
+        "reference": "1. Mose 3,1-5"
+      },
+      {
+        "mot": "Taube",
+        "indice": "Sie kommt mit einem Ölblatt zurück",
+        "reference": "1. Mose 8,11"
+      },
+      {
+        "mot": "Licht",
+        "indice": "Das Erste, was Gott ins Dasein ruft",
+        "reference": "1. Mose 1,3"
+      },
+      {
+        "mot": "Sintflut",
+        "indice": "Vierzig Tage und vierzig Nächte Regen",
+        "reference": "1. Mose 7,12"
+      },
+      {
+        "mot": "Eden",
+        "indice": "Der Garten, den der Mensch bebauen und bewahren soll",
+        "reference": "1. Mose 2,15"
+      },
+      {
+        "mot": "Babel",
+        "indice": "Der unvollendete Turm, an dem sich die Sprachen verwirren",
+        "reference": "1. Mose 11,9"
+      },
+      {
+        "mot": "Kain",
+        "indice": "Der erste Mörder der Bibel",
+        "reference": "1. Mose 4,8"
+      },
+      {
+        "mot": "Henoch",
+        "indice": "Er wandelt mit Gott, dann nimmt Gott ihn weg",
+        "reference": "1. Mose 5,24"
+      }
+    ]
+  },
+  {
+    "id": "sortie-egypte",
+    "titre": "Der Auszug aus Ägypten",
+    "mots": [
+      {
+        "mot": "Mose",
+        "indice": "Er führt das Volk aus Ägypten",
+        "reference": "2. Mose 3,10"
+      },
+      {
+        "mot": "Pharao",
+        "indice": "Der König, der Israel nicht ziehen lässt",
+        "reference": "2. Mose 5,2"
+      },
+      {
+        "mot": "Manna",
+        "indice": "Das Brot, das vom Himmel kam",
+        "reference": "2. Mose 16,31"
+      },
+      {
+        "mot": "Passah",
+        "indice": "Das Fest erinnert an den Auszug aus Ägypten",
+        "reference": "2. Mose 12,26-27"
+      },
+      {
+        "mot": "Sinai",
+        "indice": "Der Berg, auf dem Gott die Zehn Gebote gibt",
+        "reference": "2. Mose 19,20"
+      },
+      {
+        "mot": "Kalb",
+        "indice": "Das Volk macht sich eins aus Gold",
+        "reference": "2. Mose 32,4"
+      },
+      {
+        "mot": "Dornbusch",
+        "indice": "Er brennt, ohne zu verbrennen",
+        "reference": "2. Mose 3,2"
+      },
+      {
+        "mot": "Aaron",
+        "indice": "Er spricht für seinen Bruder zum Volk",
+        "reference": "2. Mose 4,14-16"
+      },
+      {
+        "mot": "Wachteln",
+        "indice": "Die Vögel, die eines Abends das Lager bedecken",
+        "reference": "2. Mose 16,13"
+      },
+      {
+        "mot": "Jethro",
+        "indice": "Der Schwiegervater von Mose",
+        "reference": "2. Mose 3,1"
+      }
+    ]
+  },
+  {
+    "id": "rois-reines",
+    "titre": "Könige und Königinnen",
+    "mots": [
+      {
+        "mot": "David",
+        "indice": "Der Hirte, der König wird",
+        "reference": "1. Samuel 16,11-13"
+      },
+      {
+        "mot": "Esther",
+        "indice": "Die Königin, die ihr Volk rettet",
+        "reference": "Esther 7,3"
+      },
+      {
+        "mot": "Salomo",
+        "indice": "Er bittet Gott um Weisheit statt um Reichtum",
+        "reference": "1. Könige 3,9-11"
+      },
+      {
+        "mot": "Saul",
+        "indice": "Der erste König von Israel",
+        "reference": "1. Samuel 10,24"
+      },
+      {
+        "mot": "Herodes",
+        "indice": "Der König, der über die Geburt von Jesus erschrickt",
+        "reference": "Matthäus 2,3"
+      },
+      {
+        "mot": "Ahab",
+        "indice": "Der Mann von Isebel",
+        "reference": "1. Könige 16,30-31"
+      },
+      {
+        "mot": "Josia",
+        "indice": "Mit acht Jahren König, lässt er das im Tempel gefundene Buch vorlesen",
+        "reference": "2. Könige 22,1, 23,2"
+      },
+      {
+        "mot": "Kores",
+        "indice": "Der König von Persien, der die Juden den Tempel bauen lässt",
+        "reference": "Esra 1,1-3"
+      },
+      {
+        "mot": "Vasthi",
+        "indice": "Die Königin, die nicht zum Fest des Königs kommen will",
+        "reference": "Esther 1,12"
+      },
+      {
+        "mot": "Hiskia",
+        "indice": "Er wird krank und bekommt noch fünfzehn Lebensjahre",
+        "reference": "2. Könige 20,6"
+      }
+    ]
+  },
+  {
+    "id": "prophetes",
+    "titre": "Die Propheten",
+    "mots": [
+      {
+        "mot": "Jona",
+        "indice": "Er ist drei Tage im Bauch eines großen Fisches",
+        "reference": "Jona 2,1"
+      },
+      {
+        "mot": "Daniel",
+        "indice": "Er kommt lebend aus der Löwengrube",
+        "reference": "Daniel 6,23-24"
+      },
+      {
+        "mot": "Samuel",
+        "indice": "Als Kind hört er nachts, wie Gott ihn ruft",
+        "reference": "1. Samuel 3,4-10"
+      },
+      {
+        "mot": "Elia",
+        "indice": "Raben bringen ihm Nahrung",
+        "reference": "1. Könige 17,6"
+      },
+      {
+        "mot": "Elisa",
+        "indice": "Er hebt den Mantel seines Meisters auf, der zum Himmel fuhr",
+        "reference": "2. Könige 2,11-13"
+      },
+      {
+        "mot": "Jesaja",
+        "indice": "„Hier bin ich; sende mich!“, antwortet er Gott",
+        "reference": "Jesaja 6,8"
+      },
+      {
+        "mot": "Jeremia",
+        "indice": "Er fühlt sich zu jung, aber Gott schickt ihn zum Reden",
+        "reference": "Jeremia 1,6-7"
+      },
+      {
+        "mot": "Hesekiel",
+        "indice": "Er sieht, wie verdorrte Gebeine lebendig werden",
+        "reference": "Hesekiel 37,1-10"
+      },
+      {
+        "mot": "Amos",
+        "indice": "Ein Hirte aus Thekoa, der Prophet wurde",
+        "reference": "Amos 1,1"
+      },
+      {
+        "mot": "Hosea",
+        "indice": "Gott sagt ihm, dass er heiraten soll, und er nimmt Gomer",
+        "reference": "Hosea 1,2-3"
+      }
+    ]
+  },
+  {
+    "id": "autour-de-jesus",
+    "titre": "Rund um Jesus",
+    "mots": [
+      {
+        "mot": "Petrus",
+        "indice": "Er geht auf dem Wasser, dann bekommt er Angst",
+        "reference": "Matthäus 14,29-30"
+      },
+      {
+        "mot": "Judas",
+        "indice": "Er verrät Jesus für dreißig Silberlinge",
+        "reference": "Matthäus 26,14-16"
+      },
+      {
+        "mot": "Thomas",
+        "indice": "Er will die Nägelmale sehen, bevor er glaubt",
+        "reference": "Johannes 20,25"
+      },
+      {
+        "mot": "Johannes",
+        "indice": "Er tauft Jesus im Jordan",
+        "reference": "Matthäus 3,13"
+      },
+      {
+        "mot": "Lazarus",
+        "indice": "Er kommt nach vier Tagen aus dem Grab",
+        "reference": "Johannes 11,39-44"
+      },
+      {
+        "mot": "Maria",
+        "indice": "Sie sitzt zu Jesu Füßen und hört ihm zu",
+        "reference": "Lukas 10,39"
+      },
+      {
+        "mot": "Martha",
+        "indice": "Sie ist mit Dienen beschäftigt, während ihre Schwester zuhört",
+        "reference": "Lukas 10,39-40"
+      },
+      {
+        "mot": "Andreas",
+        "indice": "Er bringt seinen Bruder Simon zu Jesus",
+        "reference": "Johannes 1,40-42"
+      },
+      {
+        "mot": "Nikodemus",
+        "indice": "Er kommt bei Nacht zu Jesus",
+        "reference": "Johannes 3,1-2"
+      },
+      {
+        "mot": "Philippus",
+        "indice": "Er sagt zu Nathanael: „Komm und sieh es!“",
+        "reference": "Johannes 1,46"
+      }
+    ]
+  },
+  {
+    "id": "noel",
+    "titre": "Die Geburt von Jesus",
+    "mots": [
+      {
+        "mot": "Maria",
+        "indice": "Sie bringt Jesus zur Welt",
+        "reference": "Lukas 2,5-7"
+      },
+      {
+        "mot": "Krippe",
+        "indice": "Das erste Bett von Jesus",
+        "reference": "Lukas 2,7"
+      },
+      {
+        "mot": "Stern",
+        "indice": "Er führt die Besucher zum Kind",
+        "reference": "Matthäus 2,9"
+      },
+      {
+        "mot": "Hirten",
+        "indice": "Ein Engel spricht zu ihnen, während sie ihre Herde hüten",
+        "reference": "Lukas 2,8-10"
+      },
+      {
+        "mot": "Joseph",
+        "indice": "Er geht mit Maria zur Schätzung",
+        "reference": "Lukas 2,4-5"
+      },
+      {
+        "mot": "Bethlehem",
+        "indice": "Die Stadt in Judäa, in der Jesus geboren wird",
+        "reference": "Matthäus 2,1"
+      },
+      {
+        "mot": "Gabriel",
+        "indice": "Der Engel, der nach Nazareth geschickt wird",
+        "reference": "Lukas 1,26"
+      },
+      {
+        "mot": "Weihrauch",
+        "indice": "Er wird mit Gold und Myrrhe geschenkt",
+        "reference": "Matthäus 2,11"
+      },
+      {
+        "mot": "Myrrhe",
+        "indice": "Sie wird mit Gold und Weihrauch geschenkt",
+        "reference": "Matthäus 2,11"
+      },
+      {
+        "mot": "Simeon",
+        "indice": "Er nimmt das Kind im Tempel auf seine Arme",
+        "reference": "Lukas 2,25-28"
+      }
+    ]
+  },
+  {
+    "id": "paraboles",
+    "titre": "Die Gleichnisse",
+    "mots": [
+      {
+        "mot": "Schaf",
+        "indice": "Der Hirte lässt neunundneunzig zurück, um das verlorene zu finden",
+        "reference": "Lukas 15,4"
+      },
+      {
+        "mot": "Samen",
+        "indice": "Er fällt auf den Weg, auf steinigen und auf guten Boden",
+        "reference": "Matthäus 13,3-8"
+      },
+      {
+        "mot": "Perle",
+        "indice": "Ein Kaufmann verkauft alles, um sie zu kaufen",
+        "reference": "Matthäus 13,45-46"
+      },
+      {
+        "mot": "Talente",
+        "indice": "Ein Knecht vergräbt das, was ihm anvertraut war",
+        "reference": "Matthäus 25,18-25"
+      },
+      {
+        "mot": "Lampe",
+        "indice": "Ohne Öl geht sie aus, bevor der Bräutigam kommt",
+        "reference": "Matthäus 25,3-10"
+      },
+      {
+        "mot": "Senfkorn",
+        "indice": "Aus dem winzigen Samen wird ein Baum für die Vögel",
+        "reference": "Matthäus 13,31-32"
+      },
+      {
+        "mot": "Sauerteig",
+        "indice": "Eine Frau mischt ihn unter drei Scheffel Mehl",
+        "reference": "Matthäus 13,33"
+      },
+      {
+        "mot": "Samariter",
+        "indice": "Er hilft einem Verletzten am Weg",
+        "reference": "Lukas 10,33-34"
+      },
+      {
+        "mot": "Unkraut",
+        "indice": "Ein Feind sät es zwischen den Weizen",
+        "reference": "Matthäus 13,25"
+      },
+      {
+        "mot": "Groschen",
+        "indice": "Eine Frau fegt ihr Haus, um den verlorenen zu finden",
+        "reference": "Lukas 15,8"
+      }
+    ]
+  },
+  {
+    "id": "lieux",
+    "titre": "Orte der Bibel",
+    "mots": [
+      {
+        "mot": "Jordan",
+        "indice": "Der Fluss, in dem Jesus getauft wird",
+        "reference": "Matthäus 3,13"
+      },
+      {
+        "mot": "Nazareth",
+        "indice": "Die Stadt, in der Jesus aufgewachsen ist",
+        "reference": "Lukas 4,16"
+      },
+      {
+        "mot": "Jericho",
+        "indice": "Seine Mauern fallen beim Klang der Posaunen",
+        "reference": "Josua 6,20"
+      },
+      {
+        "mot": "Ninive",
+        "indice": "Jona geht am Ende doch dorthin, um zu predigen",
+        "reference": "Jona 3,3"
+      },
+      {
+        "mot": "Golgatha",
+        "indice": "Der Name bedeutet „Schädelstätte“",
+        "reference": "Matthäus 27,33"
+      },
+      {
+        "mot": "Damaskus",
+        "indice": "Saulus ist kurz davor, als ihn ein Licht umstrahlt",
+        "reference": "Apostelgeschichte 9,3"
+      },
+      {
+        "mot": "Babylon",
+        "indice": "Dorthin führt Nebukadnezar die Leute aus Jerusalem",
+        "reference": "2. Könige 24,11-15"
+      },
+      {
+        "mot": "Karmel",
+        "indice": "Der Berg, auf dem Feuer auf Elias Opfer fällt",
+        "reference": "1. Könige 18,20-38"
+      },
+      {
+        "mot": "Bethel",
+        "indice": "Dort träumt Jakob von einer Leiter",
+        "reference": "1. Mose 28,12-19"
+      },
+      {
+        "mot": "Patmos",
+        "indice": "Die Insel, auf der Johannes am Anfang der Offenbarung ist",
+        "reference": "Offenbarung 1,9"
+      }
+    ]
+  },
+  {
+    "id": "premiers-chretiens",
+    "titre": "Die ersten Christen",
+    "mots": [
+      {
+        "mot": "Stephanus",
+        "indice": "Er betet für die, die ihn steinigen",
+        "reference": "Apostelgeschichte 7,59-60"
+      },
+      {
+        "mot": "Silas",
+        "indice": "Er singt mit Paulus im Gefängnis von Philippi",
+        "reference": "Apostelgeschichte 16,25"
+      },
+      {
+        "mot": "Timotheus",
+        "indice": "Der junge Jünger, dem Paulus zwei Briefe schreibt",
+        "reference": "1. Timotheus 1,2, 2. Timotheus 1,2"
+      },
+      {
+        "mot": "Malta",
+        "indice": "Die Insel, die Paulus nach einem Schiffbruch erreicht",
+        "reference": "Apostelgeschichte 28,1"
+      },
+      {
+        "mot": "Lydia",
+        "indice": "Die Purpurhändlerin, die mit ihrem Haus getauft wird",
+        "reference": "Apostelgeschichte 16,14-15"
+      },
+      {
+        "mot": "Tarsus",
+        "indice": "Die Stadt, in der Paulus geboren wurde",
+        "reference": "Apostelgeschichte 22,3"
+      },
+      {
+        "mot": "Ananias",
+        "indice": "Er legt Saulus die Hände auf, und dieser kann wieder sehen",
+        "reference": "Apostelgeschichte 9,17-18"
+      },
+      {
+        "mot": "Kornelius",
+        "indice": "Der Hauptmann, der Petrus bei sich empfängt",
+        "reference": "Apostelgeschichte 10,24-25"
+      },
+      {
+        "mot": "Ephesus",
+        "indice": "Dort schreit die Menge für die Göttin Diana",
+        "reference": "Apostelgeschichte 19,28"
+      },
+      {
+        "mot": "Barnabas",
+        "indice": "Sein Name bedeutet „Sohn des Trostes“",
+        "reference": "Apostelgeschichte 4,36"
+      }
+    ]
+  },
+  {
+    "id": "vie-avec-dieu",
+    "titre": "Leben mit Gott",
+    "mots": [
+      {
+        "mot": "Gebet",
+        "indice": "Jesus gibt ein Beispiel dafür: „Unser Vater“",
+        "reference": "Matthäus 6,9"
+      },
+      {
+        "mot": "Kreuz",
+        "indice": "Jesus sagt, dass jeder seines auf sich nehmen soll",
+        "reference": "Lukas 9,23"
+      },
+      {
+        "mot": "Psalmen",
+        "indice": "Das große Liederbuch der Bibel",
+        "reference": "Lukas 20,42"
+      },
+      {
+        "mot": "Liebe",
+        "indice": "Sie ist größer als Glaube und Hoffnung",
+        "reference": "1. Korinther 13,13"
+      },
+      {
+        "mot": "Taufe",
+        "indice": "Johannes predigt sie am Jordan",
+        "reference": "Markus 1,4-5"
+      },
+      {
+        "mot": "Friede",
+        "indice": "Frucht des Geistes, gleich nach Liebe und Freude",
+        "reference": "Galater 5,22"
+      },
+      {
+        "mot": "Gnade",
+        "indice": "Aus ihr werden wir gerettet, durch den Glauben",
+        "reference": "Epheser 2,8"
+      },
+      {
+        "mot": "Weisheit",
+        "indice": "Sie beginnt mit der Furcht des Herrn",
+        "reference": "Sprüche 9,10"
+      },
+      {
+        "mot": "Schild",
+        "indice": "In der Waffenrüstung Gottes steht er für den Glauben",
+        "reference": "Epheser 6,16"
+      },
+      {
+        "mot": "Helm",
+        "indice": "In der Waffenrüstung Gottes steht er für das Heil",
+        "reference": "Epheser 6,17"
+      }
+    ]
+  }
+]

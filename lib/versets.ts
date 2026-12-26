@@ -1,5 +1,5 @@
 import { melanger, type Niveau, type Palier } from "./quiz.ts";
-import { typo } from "./texte.ts";
+import { CHINOIS, typo } from "./texte.ts";
 
 export interface Verset {
   id: string;
@@ -16,7 +16,7 @@ export interface VersetTire extends Verset {
   mots: string[];
 }
 
-/** Un mot du verset. `trou` est le rang du trou, entouré de ce qui doit rester collé à lui. */
+/** Un mot du verset, ou un bout de phrase en chinois. `trou` est le rang du trou, entouré de ce qui doit rester collé à lui. */
 export interface Morceau {
   avant: string;
   trou?: number;
@@ -43,11 +43,14 @@ export const pointsVerset = (erreurs: number) => Math.max(POINTS_PERDUS, POINTS_
 /** Les mots à trouver, dans l'ordre du verset. */
 export const solution = (texte: string) => [...texte.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1]);
 
-/** Découpe le verset en lignes, puis en mots. */
+/** Ce qui sépare deux morceaux du verset à l'écran. */
+export const separateur = (texte: string) => (CHINOIS.test(texte) ? "" : " ");
+
+/** Découpe le verset en lignes, puis en mots. Le chinois n'a pas d'espaces : il se coupe autour des trous. */
 export function decouper(texte: string): Morceau[][] {
   let trou = 0;
   return texte.split("\n").map((ligne) =>
-    typo(ligne).split(" ").map((mot) => {
+    (CHINOIS.test(ligne) ? ligne.match(/\[[^\]]+\][^\p{Script=Han}[]*|[^[]+/gu)! : typo(ligne).split(" ")).map((mot) => {
       const m = mot.match(/^(.*)\[[^\]]+\](.*)$/);
       return m ? { avant: m[1], trou: trou++, apres: m[2] } : { avant: mot, apres: "" };
     }),

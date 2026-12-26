@@ -1,0 +1,572 @@
+[
+  {
+    "mot": "摩西",
+    "niveau": 1,
+    "indice": "神从燃烧的荆棘中对他说话",
+    "reference": "出埃及记 3:4"
+  },
+  {
+    "mot": "大卫",
+    "niveau": 1,
+    "indice": "他弹琴，使扫罗王舒畅",
+    "reference": "撒母耳记上 16:23"
+  },
+  {
+    "mot": "挪亚",
+    "niveau": 1,
+    "indice": "神用虹与他立约",
+    "reference": "创世记 9:12-17"
+  },
+  {
+    "mot": "约拿",
+    "niveau": 1,
+    "indice": "他坐船逃跑，引来大风暴",
+    "reference": "约拿书 1:3-4"
+  },
+  {
+    "mot": "马利亚",
+    "niveau": 1,
+    "indice": "她怀着身孕到伯利恒去",
+    "reference": "路加福音 2:4-5"
+  },
+  {
+    "mot": "彼得",
+    "niveau": 1,
+    "indice": "鸡叫以前，他三次不认耶稣",
+    "reference": "马太福音 26:74-75"
+  },
+  {
+    "mot": "亚当",
+    "niveau": 1,
+    "indice": "第一个人",
+    "reference": "哥林多前书 15:45"
+  },
+  {
+    "mot": "以斯帖",
+    "niveau": 1,
+    "indice": "末底改养大的孤女，后来作了王后",
+    "reference": "以斯帖记 2:7-17"
+  },
+  {
+    "mot": "拿撒勒",
+    "niveau": 1,
+    "indice": "耶稣长大的地方",
+    "reference": "路加福音 4:16"
+  },
+  {
+    "mot": "歌利亚",
+    "niveau": 1,
+    "indice": "被一块石子打倒的巨人",
+    "reference": "撒母耳记上 17:49"
+  },
+  {
+    "mot": "亚伯",
+    "niveau": 1,
+    "indice": "被哥哥该隐杀死的人",
+    "reference": "创世记 4:8"
+  },
+  {
+    "mot": "哈利路亚",
+    "niveau": 1,
+    "indice": "这句欢呼的意思是“赞美耶和华”",
+    "reference": "启示录 19:1"
+  },
+  {
+    "mot": "以色列",
+    "niveau": 1,
+    "indice": "雅各摔跤以后得到的新名字",
+    "reference": "创世记 32:28"
+  },
+  {
+    "mot": "伯利恒",
+    "niveau": 1,
+    "indice": "耶稣出生的小城",
+    "reference": "马太福音 2:1"
+  },
+  {
+    "mot": "但以理",
+    "niveau": 1,
+    "indice": "天使为他封住狮子的口",
+    "reference": "但以理书 6:22"
+  },
+  {
+    "mot": "约瑟",
+    "niveau": 1,
+    "indice": "哥哥们以二十块银钱把他卖掉",
+    "reference": "创世记 37:28"
+  },
+  {
+    "mot": "马槽",
+    "niveau": 1,
+    "indice": "婴孩耶稣用布包着，放在这里",
+    "reference": "路加福音 2:7"
+  },
+  {
+    "mot": "牧羊人",
+    "niveau": 1,
+    "indice": "大卫作王以前的工作",
+    "reference": "撒母耳记上 17:34"
+  },
+  {
+    "mot": "犹大",
+    "niveau": 1,
+    "indice": "他用亲嘴出卖耶稣",
+    "reference": "路加福音 22:47-48"
+  },
+  {
+    "mot": "加利利",
+    "niveau": 1,
+    "indice": "耶稣在这里的海边呼召渔夫",
+    "reference": "马太福音 4:18"
+  },
+  {
+    "mot": "所罗门",
+    "niveau": 1,
+    "indice": "他建造了耶路撒冷的圣殿",
+    "reference": "列王纪上 6:1"
+  },
+  {
+    "mot": "保罗",
+    "niveau": 1,
+    "indice": "他又名扫罗",
+    "reference": "使徒行传 13:9"
+  },
+  {
+    "mot": "罗马",
+    "niveau": 1,
+    "indice": "皇帝所在的京城",
+    "reference": "使徒行传 28:16"
+  },
+  {
+    "mot": "约旦河",
+    "niveau": 1,
+    "indice": "耶稣在这条河里受洗",
+    "reference": "马太福音 3:13"
+  },
+  {
+    "mot": "马太",
+    "niveau": 1,
+    "indice": "他离开税关，跟从耶稣",
+    "reference": "马太福音 9:9"
+  },
+  {
+    "mot": "巴比伦",
+    "niveau": 1,
+    "indice": "尼布甲尼撒王的京城",
+    "reference": "但以理书 4:30"
+  },
+  {
+    "mot": "撒该",
+    "niveau": 1,
+    "indice": "个子矮小的税吏长",
+    "reference": "路加福音 19:2-3"
+  },
+  {
+    "mot": "多马",
+    "niveau": 1,
+    "indice": "“我的主！我的神！”是这位门徒说的",
+    "reference": "约翰福音 20:28"
+  },
+  {
+    "mot": "耶路撒冷",
+    "niveau": 1,
+    "indice": "十二岁的耶稣留在这座城的圣殿里",
+    "reference": "路加福音 2:43-46"
+  },
+  {
+    "mot": "加百列",
+    "niveau": 1,
+    "indice": "报告耶稣降生的天使",
+    "reference": "路加福音 1:26-31"
+  },
+  {
+    "mot": "亚伯拉罕",
+    "niveau": 1,
+    "indice": "神应许他的后裔像天上的星",
+    "reference": "创世记 15:5"
+  },
+  {
+    "mot": "撒马利亚",
+    "niveau": 1,
+    "indice": "耶稣在这地的井旁和一个妇人谈话",
+    "reference": "约翰福音 4:4-7"
+  },
+  {
+    "mot": "西奈山",
+    "niveau": 2,
+    "indice": "神赐下律法的山",
+    "reference": "出埃及记 19:20"
+  },
+  {
+    "mot": "以扫",
+    "niveau": 2,
+    "indice": "为了一碗红豆汤，他卖掉长子的名分",
+    "reference": "创世记 25:33-34"
+  },
+  {
+    "mot": "迦密山",
+    "niveau": 2,
+    "indice": "先知在这里祷告，火就从天降下",
+    "reference": "列王纪上 18:20-38"
+  },
+  {
+    "mot": "路得",
+    "niveau": 2,
+    "indice": "她在波阿斯的田里拾麦穗",
+    "reference": "路得记 2:3"
+  },
+  {
+    "mot": "利未人",
+    "niveau": 2,
+    "indice": "这个支派没有分到土地",
+    "reference": "申命记 10:9"
+  },
+  {
+    "mot": "西拉",
+    "niveau": 2,
+    "indice": "保罗第二次旅行的同伴",
+    "reference": "使徒行传 15:40"
+  },
+  {
+    "mot": "马大",
+    "niveau": 2,
+    "indice": "她接待耶稣，忙着伺候",
+    "reference": "路加福音 10:38-40"
+  },
+  {
+    "mot": "拉撒路",
+    "niveau": 2,
+    "indice": "耶稣在他的坟墓前哭了",
+    "reference": "约翰福音 11:35-38"
+  },
+  {
+    "mot": "撒母耳",
+    "niveau": 2,
+    "indice": "他把油倒在大卫头上",
+    "reference": "撒母耳记上 16:13"
+  },
+  {
+    "mot": "亚伦",
+    "niveau": 2,
+    "indice": "摩西的哥哥",
+    "reference": "出埃及记 4:14"
+  },
+  {
+    "mot": "耶利哥",
+    "niveau": 2,
+    "indice": "以色列人绕着这座城走了七天",
+    "reference": "约书亚记 6:14-15"
+  },
+  {
+    "mot": "以利亚",
+    "niveau": 2,
+    "indice": "他乘旋风升天",
+    "reference": "列王纪下 2:11"
+  },
+  {
+    "mot": "利百加",
+    "niveau": 2,
+    "indice": "她打水给骆驼喝",
+    "reference": "创世记 24:19"
+  },
+  {
+    "mot": "拉结",
+    "niveau": 2,
+    "indice": "雅各为娶她做了七年工",
+    "reference": "创世记 29:20"
+  },
+  {
+    "mot": "以撒",
+    "niveau": 2,
+    "indice": "他出生的时候，亚伯拉罕一百岁",
+    "reference": "创世记 21:5"
+  },
+  {
+    "mot": "哈拿",
+    "niveau": 2,
+    "indice": "她默默祷告，求神赐她儿子",
+    "reference": "撒母耳记上 1:13"
+  },
+  {
+    "mot": "巴别塔",
+    "niveau": 2,
+    "indice": "人们用砖造它，想要通天",
+    "reference": "创世记 11:3-9"
+  },
+  {
+    "mot": "拿俄米",
+    "niveau": 2,
+    "indice": "她在摩押失去了丈夫和两个儿子",
+    "reference": "路得记 1:3-5"
+  },
+  {
+    "mot": "希律王",
+    "niveau": 2,
+    "indice": "他叫博士找到孩子以后回来报信",
+    "reference": "马太福音 2:7-8"
+  },
+  {
+    "mot": "彼拉多",
+    "niveau": 2,
+    "indice": "他在众人面前洗手",
+    "reference": "马太福音 27:24"
+  },
+  {
+    "mot": "巴拉巴",
+    "niveau": 2,
+    "indice": "众人选择释放他，不释放耶稣",
+    "reference": "马太福音 27:21"
+  },
+  {
+    "mot": "迦拿",
+    "niveau": 2,
+    "indice": "婚宴上，水在这里变成了酒",
+    "reference": "约翰福音 2:1-11"
+  },
+  {
+    "mot": "司提反",
+    "niveau": 2,
+    "indice": "他被石头打的时候，看见天开了",
+    "reference": "使徒行传 7:56-59"
+  },
+  {
+    "mot": "吕底亚",
+    "niveau": 2,
+    "indice": "她卖紫色布，接待保罗到家里",
+    "reference": "使徒行传 16:14-15"
+  },
+  {
+    "mot": "约书亚",
+    "niveau": 2,
+    "indice": "他接替了摩西",
+    "reference": "申命记 34:9"
+  },
+  {
+    "mot": "迦勒",
+    "niveau": 2,
+    "indice": "他对百姓说：“我们立刻上去得那地吧！”",
+    "reference": "民数记 13:30"
+  },
+  {
+    "mot": "约翰",
+    "niveau": 2,
+    "indice": "他在拔摩岛写下启示录",
+    "reference": "启示录 1:9"
+  },
+  {
+    "mot": "撒拉",
+    "niveau": 2,
+    "indice": "她听说自己要生儿子，就暗笑",
+    "reference": "创世记 18:12"
+  },
+  {
+    "mot": "拉班",
+    "niveau": 2,
+    "indice": "他先后把两个女儿嫁给同一个外甥",
+    "reference": "创世记 29:21-28"
+  },
+  {
+    "mot": "扫罗",
+    "niveau": 2,
+    "indice": "他用枪刺大卫，想把他钉在墙上",
+    "reference": "撒母耳记上 18:11"
+  },
+  {
+    "mot": "伯特利",
+    "niveau": 2,
+    "indice": "有人在这里梦见通天的梯子",
+    "reference": "创世记 28:12-19"
+  },
+  {
+    "mot": "以利沙",
+    "niveau": 3,
+    "indice": "他使掉在水里的斧头漂上来",
+    "reference": "列王纪下 6:5-6"
+  },
+  {
+    "mot": "以弗所",
+    "niveau": 3,
+    "indice": "这里的众人为女神亚底米呼喊",
+    "reference": "使徒行传 19:28"
+  },
+  {
+    "mot": "亚比该",
+    "niveau": 3,
+    "indice": "她带食物去见大卫，平息了他的怒气",
+    "reference": "撒母耳记上 25:18-35"
+  },
+  {
+    "mot": "波阿斯",
+    "niveau": 3,
+    "indice": "他买赎了拿俄米的田地",
+    "reference": "路得记 4:9"
+  },
+  {
+    "mot": "底波拉",
+    "niveau": 3,
+    "indice": "她坐在棕树下，作以色列的士师",
+    "reference": "士师记 4:4-5"
+  },
+  {
+    "mot": "以笏",
+    "niveau": 3,
+    "indice": "左手便利的士师",
+    "reference": "士师记 3:15"
+  },
+  {
+    "mot": "拿单",
+    "niveau": 3,
+    "indice": "他用小母羊羔的故事责备大卫",
+    "reference": "撒母耳记下 12:1-7"
+  },
+  {
+    "mot": "约拿单",
+    "niveau": 3,
+    "indice": "他爱大卫如同爱自己的性命",
+    "reference": "撒母耳记上 18:1"
+  },
+  {
+    "mot": "西坡拉",
+    "niveau": 3,
+    "indice": "摩西的妻子",
+    "reference": "出埃及记 2:21"
+  },
+  {
+    "mot": "尼布甲尼撒",
+    "niveau": 3,
+    "indice": "他叫人把三个人扔进火窑",
+    "reference": "但以理书 3:19-20"
+  },
+  {
+    "mot": "尼希米",
+    "niveau": 3,
+    "indice": "王的酒政，重修了城墙",
+    "reference": "尼希米记 1:11、2:17"
+  },
+  {
+    "mot": "以斯拉",
+    "niveau": 3,
+    "indice": "他从清早到晌午向百姓宣读律法",
+    "reference": "尼希米记 8:3"
+  },
+  {
+    "mot": "阿摩司",
+    "niveau": 3,
+    "indice": "修理桑树的牧人，被神差去作先知",
+    "reference": "阿摩司书 7:14"
+  },
+  {
+    "mot": "何西阿",
+    "niveau": 3,
+    "indice": "备利的儿子，作了先知",
+    "reference": "何西阿书 1:1"
+  },
+  {
+    "mot": "弥迦",
+    "niveau": 3,
+    "indice": "他预言以色列的掌权者要从伯利恒出来",
+    "reference": "弥迦书 5:2"
+  },
+  {
+    "mot": "巴兰",
+    "niveau": 3,
+    "indice": "他的驴对他说话",
+    "reference": "民数记 22:28"
+  },
+  {
+    "mot": "撒迦利亚",
+    "niveau": 3,
+    "indice": "施洗约翰的父亲",
+    "reference": "路加福音 1:13"
+  },
+  {
+    "mot": "尼波山",
+    "niveau": 3,
+    "indice": "摩西在那里观看应许之地",
+    "reference": "申命记 34:1"
+  },
+  {
+    "mot": "拔摩",
+    "niveau": 3,
+    "indice": "写启示录的约翰所在的海岛",
+    "reference": "启示录 1:9"
+  },
+  {
+    "mot": "大马士革",
+    "niveau": 3,
+    "indice": "保罗夜里坐着筐子逃出这座城",
+    "reference": "使徒行传 9:25"
+  },
+  {
+    "mot": "大比大",
+    "niveau": 3,
+    "indice": "约帕的女徒，会做衣服，彼得使她复活",
+    "reference": "使徒行传 9:36-41"
+  },
+  {
+    "mot": "腓利",
+    "niveau": 3,
+    "indice": "他上了衣索匹亚太监的车",
+    "reference": "使徒行传 8:29-31"
+  },
+  {
+    "mot": "腓立比",
+    "niveau": 3,
+    "indice": "保罗和西拉在这城的监里唱诗",
+    "reference": "使徒行传 16:12-25"
+  },
+  {
+    "mot": "伯大尼",
+    "niveau": 3,
+    "indice": "马大、马利亚和拉撒路的村庄",
+    "reference": "约翰福音 11:1"
+  },
+  {
+    "mot": "亚利马太",
+    "niveau": 3,
+    "indice": "把新坟墓让给耶稣的财主是这里的人",
+    "reference": "马太福音 27:57-60"
+  },
+  {
+    "mot": "尼哥德慕",
+    "niveau": 3,
+    "indice": "他带着约一百斤香料到坟墓来",
+    "reference": "约翰福音 19:39"
+  },
+  {
+    "mot": "马提亚",
+    "niveau": 3,
+    "indice": "摇签选出来，代替犹大",
+    "reference": "使徒行传 1:26"
+  },
+  {
+    "mot": "亚拿尼亚",
+    "niveau": 3,
+    "indice": "他不敢去见扫罗，因为听说过他的事",
+    "reference": "使徒行传 9:10-14"
+  },
+  {
+    "mot": "提摩太",
+    "niveau": 3,
+    "indice": "保罗称他为信心里的真儿子",
+    "reference": "提摩太前书 1:2"
+  },
+  {
+    "mot": "以实玛利",
+    "niveau": 3,
+    "indice": "亚伯拉罕的使女所生的儿子",
+    "reference": "创世记 16:15"
+  },
+  {
+    "mot": "以弗得",
+    "niveau": 3,
+    "indice": "童子撒母耳穿的细麻布衣服",
+    "reference": "撒母耳记上 2:18"
+  },
+  {
+    "mot": "约西亚",
+    "niveau": 3,
+    "indice": "他八岁就登基作王",
+    "reference": "列王纪下 22:1"
+  }
+]

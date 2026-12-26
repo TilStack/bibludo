@@ -1,3 +1,4 @@
+import type { Textes } from "../textes/index.ts";
 import { SITE } from "./site.ts";
 
 export type Sujet = "jeu" | "message";
@@ -10,12 +11,12 @@ export interface Message {
   message: string;
 }
 
-export function composerMessage({ sujet, prenom, titre, genre, message }: Message) {
+export function composerMessage({ sujet, prenom, titre, genre, message }: Message, textes: Textes["contact"]["envoi"]) {
   const lignes = [message.trim()];
-  if (sujet === "jeu") lignes.unshift(`Jeu : ${titre.trim() || "sans nom"} (${genre})`);
+  if (sujet === "jeu") lignes.unshift(textes.jeu(titre.trim(), genre));
   if (prenom.trim()) lignes.push(prenom.trim());
   return {
-    objet: sujet === "jeu" ? "Bibludo : proposition de jeu" : "Bibludo : message",
+    objet: textes.objets[sujet],
     texte: lignes.join("\n\n"),
   };
 }

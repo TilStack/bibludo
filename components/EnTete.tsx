@@ -1,5 +1,7 @@
-import Link from "next/link";
+"use client";
+
 import { Icone, Logo } from "./Icones";
+import { Lien, useTextes } from "./Langue";
 import { Retour } from "./Retour";
 
 interface Props {
@@ -12,19 +14,20 @@ interface Props {
 }
 
 export function EnTete({ titre = "Bibludo", retour, cafe = true, children }: Props) {
+  const t = useTextes().site;
   return (
     <header className="entete">
       <Retour vers={retour} />
-      <Link href="/" className="entete-lien" aria-label={`${titre}, revenir à l'accueil`}>
+      <Lien href="/" className="entete-lien" aria-label={t.versAccueil(titre)}>
         <Logo />
         <span>{titre}</span>
-      </Link>
+      </Lien>
       {children}
       {cafe && (
-        <Link href="/don" className={children ? "cafe cafe-court" : "cafe"} aria-label="Offrir un café">
+        <Lien href="/don" className={children ? "cafe cafe-court" : "cafe"} aria-label={t.cafe}>
           <Icone nom="tasse" taille={22} />
-          <span>Offrir un café</span>
-        </Link>
+          <span>{t.cafe}</span>
+        </Lien>
       )}
     </header>
   );

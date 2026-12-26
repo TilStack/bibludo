@@ -1,0 +1,392 @@
+[
+  {
+    "id": "noe-colombe",
+    "niveau": 1,
+    "question": "¿Qué ave le trae a Noé una hoja de olivo?",
+    "bonne": "Una paloma",
+    "mauvaises": [
+      "Un cuervo",
+      "Una tórtola",
+      "Un gorrión"
+    ],
+    "explication": "El cuervo salió primero, pero es la paloma la que vuelve con la hoja.",
+    "reference": "Génesis 8:6-11"
+  },
+  {
+    "id": "moise-panier",
+    "niveau": 1,
+    "question": "¿En qué esconde la madre de Moisés a su hijo junto al río?",
+    "bonne": "En una canasta de juncos",
+    "mauvaises": [
+      "En una vasija de barro",
+      "En un pozo seco",
+      "En una cueva"
+    ],
+    "explication": "La cubre con brea, pone dentro al niño y la deja entre los juncos.",
+    "reference": "Éxodo 2:3"
+  },
+  {
+    "id": "sortie-egypte",
+    "niveau": 1,
+    "question": "¿A quién envía Dios al Faraón para sacar a Israel de Egipto?",
+    "bonne": "A Moisés",
+    "mauvaises": [
+      "A Josué",
+      "A José",
+      "A Abraham"
+    ],
+    "explication": "Dios lo llama desde la zarza ardiente. Será Josué quien lleve al pueblo a Canaán.",
+    "reference": "Éxodo 3:1-10"
+  },
+  {
+    "id": "david-pierres",
+    "niveau": 1,
+    "question": "¿Cuántas piedras escoge David en el arroyo antes de enfrentarse a Goliat?",
+    "bonne": "Cinco",
+    "mauvaises": [
+      "Una",
+      "Tres",
+      "Siete"
+    ],
+    "explication": "Escoge cinco, pero le basta con una.",
+    "reference": "1 Samuel 17:40, 49"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "question": "¿A quién echan en el foso de los leones por seguir orando a Dios?",
+    "bonne": "A Daniel",
+    "mauvaises": [
+      "A Jeremías",
+      "A Elías",
+      "A Sansón"
+    ],
+    "explication": "Dios cierra la boca de los leones, y Daniel sale sin un rasguño.",
+    "reference": "Daniel 6:10-23"
+  },
+  {
+    "id": "jonas-jours",
+    "niveau": 1,
+    "question": "¿Cuánto tiempo pasa Jonás en el vientre del gran pez?",
+    "bonne": "Tres días y tres noches",
+    "mauvaises": [
+      "Un día y una noche",
+      "Siete días y siete noches",
+      "Cuarenta días y cuarenta noches"
+    ],
+    "explication": "Jesús recuerda esos tres días y tres noches cuando habla de sí mismo.",
+    "reference": "Jonás 2:1; Mateo 12:40"
+  },
+  {
+    "id": "bethleem",
+    "niveau": 1,
+    "question": "¿En qué ciudad nació Jesús?",
+    "bonne": "En Belén",
+    "mauvaises": [
+      "En Nazaret",
+      "En Jerusalén",
+      "En Capernaum"
+    ],
+    "explication": "Creció en Nazaret, pero nació en Belén.",
+    "reference": "Mateo 2:1, 23"
+  },
+  {
+    "id": "bapteme",
+    "niveau": 1,
+    "question": "¿Quién bautiza a Jesús en el Jordán?",
+    "bonne": "Juan el Bautista",
+    "mauvaises": [
+      "Pedro",
+      "El apóstol Juan",
+      "Felipe"
+    ],
+    "explication": "Juan el Bautista duda al principio: piensa que es él quien debería ser bautizado por Jesús.",
+    "reference": "Mateo 3:13-17"
+  },
+  {
+    "id": "douze",
+    "niveau": 1,
+    "question": "¿A cuántos apóstoles elige Jesús entre sus discípulos?",
+    "bonne": "A doce",
+    "mauvaises": [
+      "A siete",
+      "A diez",
+      "A cuarenta"
+    ],
+    "explication": "Los elige después de pasar toda la noche en oración.",
+    "reference": "Lucas 6:12-13"
+  },
+  {
+    "id": "cinq-pains",
+    "niveau": 1,
+    "question": "¿Con qué da de comer Jesús a cinco mil hombres?",
+    "bonne": "Con cinco panes y dos peces",
+    "mauvaises": [
+      "Con siete panes y unos pocos pececillos",
+      "Con doce panes y dos peces",
+      "Con cinco panes y siete peces"
+    ],
+    "explication": "Los siete panes son de otro relato, el de los cuatro mil.",
+    "reference": "Mateo 14:17-21; 15:34-38"
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "question": "¿Quién guía a Israel tras la muerte de Moisés?",
+    "bonne": "Josué",
+    "mauvaises": [
+      "Caleb",
+      "Aarón",
+      "Eleazar"
+    ],
+    "explication": "Caleb también había confiado en Dios, pero es Josué quien guía al pueblo.",
+    "reference": "Josué 1:1-2"
+  },
+  {
+    "id": "samuel-eli",
+    "niveau": 2,
+    "question": "¿Quién comprende que Dios llama al joven Samuel?",
+    "bonne": "Elí",
+    "mauvaises": [
+      "Elcana",
+      "Natán",
+      "Saúl"
+    ],
+    "explication": "Samuel corre tres veces hacia Elí antes de que el anciano sacerdote lo entienda.",
+    "reference": "1 Samuel 3:4-9"
+  },
+  {
+    "id": "salomon-sagesse",
+    "niveau": 2,
+    "question": "¿Qué le pide Salomón a Dios en Gabaón?",
+    "bonne": "Un corazón sabio para juzgar bien",
+    "mauvaises": [
+      "Una vida larga",
+      "La victoria sobre sus enemigos",
+      "Riquezas"
+    ],
+    "explication": "Dios le da también riquezas y gloria, que no había pedido.",
+    "reference": "1 Reyes 3:5-13"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "question": "¿Qué reina se presenta ante el rey sin ser llamada, arriesgando su vida?",
+    "bonne": "Ester",
+    "mauvaises": [
+      "Vasti",
+      "Jezabel",
+      "La reina de Saba"
+    ],
+    "explication": "Vasti se había negado a venir cuando el rey la llamó.",
+    "reference": "Ester 4:11 a 5:2"
+  },
+  {
+    "id": "jonas-ninive",
+    "niveau": 2,
+    "question": "¿A qué ciudad envía Dios a Jonás?",
+    "bonne": "A Nínive",
+    "mauvaises": [
+      "A Tarsis",
+      "A Jope",
+      "A Babilonia"
+    ],
+    "explication": "Jonás sube en Jope a un barco que va a Tarsis, para huir de su misión.",
+    "reference": "Jonás 1:1-3"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "question": "¿Cuál es el primer milagro de Jesús en el Evangelio de Juan?",
+    "bonne": "El agua convertida en vino",
+    "mauvaises": [
+      "La multiplicación de los panes",
+      "La resurrección de Lázaro",
+      "Caminar sobre el agua"
+    ],
+    "explication": "Ocurre en una boda, en Caná de Galilea.",
+    "reference": "Juan 2:1-11"
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "question": "¿A qué árbol sube Zaqueo para ver a Jesús?",
+    "bonne": "A un sicómoro",
+    "mauvaises": [
+      "A una higuera",
+      "A un olivo",
+      "A una palmera"
+    ],
+    "explication": "Era bajo de estatura, y la multitud no le dejaba ver.",
+    "reference": "Lucas 19:2-4"
+  },
+  {
+    "id": "judas-prix",
+    "niveau": 2,
+    "question": "¿Cuántas piezas de plata recibe Judas por entregar a Jesús?",
+    "bonne": "Treinta",
+    "mauvaises": [
+      "Veinte",
+      "Cuarenta",
+      "Cien"
+    ],
+    "explication": "Veinte es el precio por el que vendieron a José sus hermanos.",
+    "reference": "Mateo 26:14-15; Génesis 37:28"
+  },
+  {
+    "id": "thomas",
+    "niveau": 2,
+    "question": "¿Qué discípulo no quiere creer en la resurrección sin ver la señal de los clavos?",
+    "bonne": "Tomás",
+    "mauvaises": [
+      "Pedro",
+      "Felipe",
+      "Natanael"
+    ],
+    "explication": "Ocho días después ve a Jesús y responde: «¡Señor mío, y Dios mío!»",
+    "reference": "Juan 20:24-28"
+  },
+  {
+    "id": "damas",
+    "niveau": 2,
+    "question": "¿Cerca de qué ciudad rodea a Saulo una luz del cielo?",
+    "bonne": "Damasco",
+    "mauvaises": [
+      "Antioquía",
+      "Jerusalén",
+      "Éfeso"
+    ],
+    "explication": "Iba allí a detener a los discípulos. Saldrá de la ciudad predicando a Jesús.",
+    "reference": "Hechos 9:1-20"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "question": "¿Qué mujer juzga a Israel sentada bajo una palmera?",
+    "bonne": "Débora",
+    "mauvaises": [
+      "Jael",
+      "Hulda",
+      "Miriam"
+    ],
+    "explication": "Jael aparece en el mismo relato, pero la jueza es Débora.",
+    "reference": "Jueces 4:4-5"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "question": "¿Qué juez va a la batalla con solo trescientos hombres?",
+    "bonne": "Gedeón",
+    "mauvaises": [
+      "Barac",
+      "Jefté",
+      "Sansón"
+    ],
+    "explication": "Dios reduce dos veces su ejército. Al principio tenía treinta y dos mil hombres.",
+    "reference": "Jueces 7:2-7"
+  },
+  {
+    "id": "ezechias",
+    "niveau": 3,
+    "question": "¿Cuántos años de vida añade Dios al rey Ezequías, muy enfermo?",
+    "bonne": "Quince",
+    "mauvaises": [
+      "Siete",
+      "Diez",
+      "Cuarenta"
+    ],
+    "explication": "Como señal, la sombra retrocede diez grados.",
+    "reference": "2 Reyes 20:1-11"
+  },
+  {
+    "id": "belschatsar",
+    "niveau": 3,
+    "question": "¿Qué rey ve una mano que escribe en la pared de su palacio?",
+    "bonne": "Belsasar",
+    "mauvaises": [
+      "Nabucodonosor",
+      "Darío",
+      "Ciro"
+    ],
+    "explication": "Daniel lee la escritura durante el banquete de Belsasar.",
+    "reference": "Daniel 5:1-30"
+  },
+  {
+    "id": "osee",
+    "niveau": 3,
+    "question": "¿Qué profeta se casa con Gomer por orden de Dios?",
+    "bonne": "Oseas",
+    "mauvaises": [
+      "Amós",
+      "Joel",
+      "Miqueas"
+    ],
+    "explication": "Su matrimonio se convierte en imagen del amor de Dios por un pueblo infiel.",
+    "reference": "Oseas 1:2-3"
+  },
+  {
+    "id": "malchus",
+    "niveau": 3,
+    "question": "¿Cómo se llama el siervo al que Pedro le corta una oreja?",
+    "bonne": "Malco",
+    "mauvaises": [
+      "Barrabás",
+      "Cleofas",
+      "Simón de Cirene"
+    ],
+    "explication": "Solo el Evangelio de Juan da su nombre.",
+    "reference": "Juan 18:10"
+  },
+  {
+    "id": "matthias",
+    "niveau": 3,
+    "question": "¿Quién es elegido para reemplazar a Judas entre los doce apóstoles?",
+    "bonne": "Matías",
+    "mauvaises": [
+      "Bernabé",
+      "Silas",
+      "José Barsabás"
+    ],
+    "explication": "Presentan a dos hombres, José Barsabás y Matías. La suerte cae sobre Matías.",
+    "reference": "Hechos 1:23-26"
+  },
+  {
+    "id": "eutychus",
+    "niveau": 3,
+    "question": "¿Qué joven se duerme y cae por una ventana mientras habla Pablo?",
+    "bonne": "Eutico",
+    "mauvaises": [
+      "Tíquico",
+      "Trófimo",
+      "Onésimo"
+    ],
+    "explication": "Cae desde el tercer piso. Pablo baja, y al joven lo llevan de vuelta vivo.",
+    "reference": "Hechos 20:7-12"
+  },
+  {
+    "id": "malte",
+    "niveau": 3,
+    "question": "¿En qué isla se salva Pablo tras su naufragio?",
+    "bonne": "Malta",
+    "mauvaises": [
+      "Chipre",
+      "Creta",
+      "Patmos"
+    ],
+    "explication": "Una víbora se le prende de la mano, pero no sufre ningún daño. La Reina-Valera antigua llama a la isla Melita.",
+    "reference": "Hechos 28:1-5"
+  },
+  {
+    "id": "lois",
+    "niveau": 3,
+    "question": "¿Cómo se llama la abuela de Timoteo?",
+    "bonne": "Loida",
+    "mauvaises": [
+      "Eunice",
+      "Lidia",
+      "Febe"
+    ],
+    "explication": "Eunice es su madre. Pablo alaba la fe sincera de las dos mujeres.",
+    "reference": "2 Timoteo 1:5"
+  }
+]

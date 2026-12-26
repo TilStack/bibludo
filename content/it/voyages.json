@@ -1,0 +1,702 @@
+{
+  "villes": [
+    {
+      "id": "antioche",
+      "nom": "Antiochia di Siria",
+      "position": [
+        36.16,
+        36.2
+      ]
+    },
+    {
+      "id": "salamine",
+      "nom": "Salamina",
+      "position": [
+        33.9,
+        35.18
+      ]
+    },
+    {
+      "id": "paphos",
+      "nom": "Pafo",
+      "position": [
+        32.41,
+        34.76
+      ]
+    },
+    {
+      "id": "perge",
+      "nom": "Perga",
+      "position": [
+        30.85,
+        36.96
+      ]
+    },
+    {
+      "id": "pisidie",
+      "nom": "Antiochia di Pisidia",
+      "position": [
+        31.19,
+        38.31
+      ]
+    },
+    {
+      "id": "icone",
+      "nom": "Iconio",
+      "position": [
+        32.48,
+        37.87
+      ]
+    },
+    {
+      "id": "lystre",
+      "nom": "Listra",
+      "position": [
+        32.34,
+        37.6
+      ]
+    },
+    {
+      "id": "derbe",
+      "nom": "Derba",
+      "position": [
+        33.36,
+        37.35
+      ]
+    },
+    {
+      "id": "attalie",
+      "nom": "Attalia",
+      "position": [
+        30.7,
+        36.88
+      ]
+    },
+    {
+      "id": "troas",
+      "nom": "Troas",
+      "position": [
+        26.16,
+        39.75
+      ]
+    },
+    {
+      "id": "philippes",
+      "nom": "Filippi",
+      "position": [
+        24.28,
+        41.01
+      ]
+    },
+    {
+      "id": "thessalonique",
+      "nom": "Tessalonica",
+      "position": [
+        22.94,
+        40.64
+      ]
+    },
+    {
+      "id": "beree",
+      "nom": "Berea",
+      "position": [
+        22.2,
+        40.52
+      ]
+    },
+    {
+      "id": "athenes",
+      "nom": "Atene",
+      "position": [
+        23.73,
+        37.97
+      ]
+    },
+    {
+      "id": "corinthe",
+      "nom": "Corinto",
+      "position": [
+        22.88,
+        37.91
+      ]
+    },
+    {
+      "id": "ephese",
+      "nom": "Efeso",
+      "position": [
+        27.34,
+        37.94
+      ]
+    },
+    {
+      "id": "assos",
+      "nom": "Asso",
+      "position": [
+        26.34,
+        39.49
+      ]
+    },
+    {
+      "id": "milet",
+      "nom": "Mileto",
+      "position": [
+        27.28,
+        37.53
+      ]
+    },
+    {
+      "id": "tyr",
+      "nom": "Tiro",
+      "position": [
+        35.2,
+        33.27
+      ]
+    },
+    {
+      "id": "cesaree",
+      "nom": "Cesarea",
+      "position": [
+        34.89,
+        32.5
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "nom": "Gerusalemme",
+      "position": [
+        35.23,
+        31.78
+      ]
+    },
+    {
+      "id": "sidon",
+      "nom": "Sidone",
+      "position": [
+        35.37,
+        33.56
+      ]
+    },
+    {
+      "id": "myra",
+      "nom": "Mira",
+      "position": [
+        29.98,
+        36.26
+      ]
+    },
+    {
+      "id": "beaux-ports",
+      "nom": "Beiporti",
+      "position": [
+        24.8,
+        34.93
+      ]
+    },
+    {
+      "id": "malte",
+      "nom": "Malta",
+      "position": [
+        14.4,
+        35.93
+      ]
+    },
+    {
+      "id": "syracuse",
+      "nom": "Siracusa",
+      "position": [
+        15.29,
+        37.06
+      ]
+    },
+    {
+      "id": "reggio",
+      "nom": "Reggio",
+      "position": [
+        15.65,
+        38.11
+      ]
+    },
+    {
+      "id": "pouzzoles",
+      "nom": "Pozzuoli",
+      "position": [
+        14.12,
+        40.82
+      ]
+    },
+    {
+      "id": "rome",
+      "nom": "Roma",
+      "position": [
+        12.48,
+        41.89
+      ]
+    }
+  ],
+  "voyages": [
+    {
+      "id": "premier",
+      "titre": "Il primo viaggio",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "salamine",
+          "facile": "Prima tappa sull'isola di Cipro.",
+          "difficile": "Paolo e Barnaba annunciano la parola nelle sinagoghe, con Giovanni come aiutante.",
+          "reference": "Atti 13:5",
+          "par": [
+            [
+              35.92,
+              36.12
+            ]
+          ]
+        },
+        {
+          "ville": "paphos",
+          "facile": "Il mago Elima diventa cieco.",
+          "difficile": "Il proconsole Sergio Paolo vuole ascoltare la parola di Dio.",
+          "reference": "Atti 13:6-12"
+        },
+        {
+          "ville": "perge",
+          "facile": "Giovanni lascia il gruppo e torna a Gerusalemme.",
+          "difficile": "Arrivano in Panfilia, e uno di loro abbandona il viaggio.",
+          "reference": "Atti 13:13"
+        },
+        {
+          "ville": "pisidie",
+          "facile": "Cacciati dalla città, scuotono la polvere dai piedi.",
+          "difficile": "Il sabato dopo, quasi tutta la città viene ad ascoltare la parola di Dio.",
+          "reference": "Atti 13:14-51"
+        },
+        {
+          "ville": "icone",
+          "facile": "La città si divide: alcuni stanno con i Giudei, altri con gli apostoli.",
+          "difficile": "Avvertiti che vogliono lapidarli, fuggono in Licaonia.",
+          "reference": "Atti 14:1-6"
+        },
+        {
+          "ville": "lystre",
+          "facile": "La folla scambia Barnaba per Giove e Paolo per Mercurio.",
+          "difficile": "Un uomo zoppo dalla nascita balza in piedi e cammina.",
+          "reference": "Atti 14:8-19"
+        },
+        {
+          "ville": "derbe",
+          "facile": "Il giorno dopo essere stato lapidato, Paolo parte per questa città con Barnaba.",
+          "difficile": "Vi fanno dei discepoli, poi tornano per la stessa strada.",
+          "reference": "Atti 14:20-21"
+        },
+        {
+          "ville": "attalie",
+          "facile": "Si imbarcano in questo porto per tornare ad Antiochia.",
+          "difficile": "Vi scendono dopo aver annunciato la parola a Perga.",
+          "reference": "Atti 14:25-26",
+          "par": [
+            [
+              32.34,
+              37.6
+            ],
+            [
+              32.48,
+              37.87
+            ],
+            [
+              31.19,
+              38.31
+            ],
+            [
+              30.85,
+              36.96
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuxieme",
+      "titre": "Il secondo viaggio",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "lystre",
+          "facile": "Timoteo parte con Paolo e Sila.",
+          "difficile": "I fratelli parlano bene di un discepolo con madre ebrea e padre greco.",
+          "reference": "Atti 16:1-3",
+          "par": [
+            [
+              34.9,
+              36.92
+            ],
+            [
+              33.36,
+              37.35
+            ]
+          ],
+          "ambigues": [
+            "derbe",
+            "icone"
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "Di notte, un uomo della Macedonia appare a Paolo: «Soccorrici!»",
+          "difficile": "Dopo una visione, Paolo cerca subito di partire per la Macedonia.",
+          "reference": "Atti 16:8-10",
+          "par": [
+            [
+              31.19,
+              38.31
+            ],
+            [
+              28.6,
+              39.5
+            ]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Paolo e Sila cantano in prigione, e la terra trema.",
+          "difficile": "Vicino a un fiume, una venditrice di porpora ascolta Paolo.",
+          "reference": "Atti 16:12-40",
+          "par": [
+            [
+              25.6,
+              40.35
+            ],
+            [
+              24.41,
+              40.93
+            ]
+          ]
+        },
+        {
+          "ville": "thessalonique",
+          "facile": "La folla cerca Paolo e Sila a casa di Giasone.",
+          "difficile": "Per tre sabati Paolo discute nella sinagoga sulle Scritture.",
+          "reference": "Atti 17:1-9"
+        },
+        {
+          "ville": "beree",
+          "facile": "Lì ogni giorno si esaminano le Scritture per verificare ciò che dice Paolo.",
+          "difficile": "Paolo riparte verso il mare, ma Sila e Timoteo restano qui.",
+          "reference": "Atti 17:10-14"
+        },
+        {
+          "ville": "athenes",
+          "facile": "Paolo parla di un altare «al dio sconosciuto».",
+          "difficile": "Paolo incontra dei filosofi epicurei e stoici.",
+          "reference": "Atti 17:16-34",
+          "par": [
+            [
+              22.65,
+              40.35
+            ],
+            [
+              23.6,
+              39.3
+            ],
+            [
+              24.8,
+              38.2
+            ],
+            [
+              24.1,
+              37.6
+            ]
+          ]
+        },
+        {
+          "ville": "corinthe",
+          "facile": "Paolo fabbrica tende con Aquila e Priscilla.",
+          "difficile": "Paolo vi resta un anno e sei mesi, e Gallione si rifiuta di giudicarlo.",
+          "reference": "Atti 18:1-17"
+        },
+        {
+          "ville": "ephese",
+          "facile": "Dio volendo, tornerà da loro un'altra volta: lo promette Paolo partendo.",
+          "difficile": "Paolo lascia lì Aquila e Priscilla e riprende il mare verso la Siria.",
+          "reference": "Atti 18:19-21",
+          "par": [
+            [
+              23.02,
+              37.86
+            ],
+            [
+              23.6,
+              37.55
+            ],
+            [
+              24.4,
+              37.65
+            ],
+            [
+              26.3,
+              38.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troisieme",
+      "titre": "Il terzo viaggio",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "ephese",
+          "facile": "La folla grida per la dea Diana per circa due ore.",
+          "difficile": "Paolo insegna ogni giorno nella scuola di Tiranno.",
+          "reference": "Atti 19:1-41",
+          "par": [
+            [
+              34.9,
+              36.92
+            ],
+            [
+              33.36,
+              37.35
+            ],
+            [
+              31.19,
+              38.31
+            ]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Paolo lascia la Macedonia in nave, dopo i giorni degli azzimi.",
+          "difficile": "Paolo salpa da lì e raggiunge i suoi compagni cinque giorni dopo.",
+          "reference": "Atti 20:6",
+          "par": [
+            [
+              25.9,
+              39.2
+            ],
+            [
+              24.41,
+              40.93
+            ],
+            [
+              22.94,
+              40.64
+            ],
+            [
+              22.88,
+              37.91
+            ],
+            [
+              22.2,
+              40.52
+            ],
+            [
+              22.94,
+              40.64
+            ]
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "Eutico si addormenta e cade dal terzo piano.",
+          "difficile": "Paolo parla fino a mezzanotte in una sala piena di lampade.",
+          "reference": "Atti 20:6-12",
+          "par": [
+            [
+              24.41,
+              40.93
+            ],
+            [
+              25.6,
+              40.35
+            ]
+          ]
+        },
+        {
+          "ville": "assos",
+          "facile": "Paolo ci arriva a piedi, e i suoi compagni in nave.",
+          "difficile": "Paolo risale a bordo qui, poco prima di Mitilene.",
+          "reference": "Atti 20:13-14"
+        },
+        {
+          "ville": "milet",
+          "facile": "Paolo fa venire gli anziani di Efeso per salutarli.",
+          "difficile": "«Più felice cosa è il dare che il ricevere», ricorda loro Paolo prima di salpare.",
+          "reference": "Atti 20:17-38",
+          "par": [
+            [
+              26.65,
+              39.1
+            ],
+            [
+              26.25,
+              38.35
+            ],
+            [
+              26.55,
+              37.6
+            ]
+          ]
+        },
+        {
+          "ville": "tyr",
+          "facile": "La nave vi scarica le merci, e Paolo resta sette giorni.",
+          "difficile": "Uomini, donne e bambini si inginocchiano sulla spiaggia e pregano con Paolo.",
+          "reference": "Atti 21:3-6",
+          "par": [
+            [
+              27.35,
+              36.9
+            ],
+            [
+              28.3,
+              36.5
+            ],
+            [
+              29.3,
+              36.2
+            ],
+            [
+              32.2,
+              34.4
+            ]
+          ]
+        },
+        {
+          "ville": "cesaree",
+          "facile": "Agabo si lega i piedi e le mani con la cintura di Paolo.",
+          "difficile": "Paolo alloggia da Filippo l'evangelista, che ha quattro figlie.",
+          "reference": "Atti 21:8-14",
+          "par": [
+            [
+              35.05,
+              32.93
+            ]
+          ]
+        },
+        {
+          "ville": "jerusalem",
+          "facile": "La fine del viaggio: Paolo racconta a Giacomo ciò che Dio ha fatto.",
+          "difficile": "I fratelli accolgono Paolo con gioia, poi si riuniscono tutti gli anziani.",
+          "reference": "Atti 21:17-19"
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "titre": "Il viaggio verso Roma",
+      "depart": "cesaree",
+      "etapes": [
+        {
+          "ville": "sidon",
+          "facile": "Il centurione Giulio permette a Paolo di andare a trovare gli amici.",
+          "difficile": "Prima tappa, già il giorno dopo la partenza.",
+          "reference": "Atti 27:3",
+          "par": [
+            [
+              34.8,
+              32.85
+            ]
+          ]
+        },
+        {
+          "ville": "myra",
+          "facile": "Il centurione trova una nave di Alessandria diretta in Italia.",
+          "difficile": "In Licia, i prigionieri cambiano nave.",
+          "reference": "Atti 27:5-6",
+          "par": [
+            [
+              35.0,
+              35.75
+            ],
+            [
+              33.6,
+              35.75
+            ],
+            [
+              31.0,
+              36.15
+            ]
+          ]
+        },
+        {
+          "ville": "beaux-ports",
+          "facile": "Paolo avverte del pericolo, ma il centurione ascolta il pilota.",
+          "difficile": "Un luogo di Creta poco adatto per passare l'inverno.",
+          "reference": "Atti 27:8-12",
+          "par": [
+            [
+              27.4,
+              36.6
+            ],
+            [
+              26.45,
+              35.3
+            ],
+            [
+              25.6,
+              34.85
+            ]
+          ]
+        },
+        {
+          "ville": "malte",
+          "facile": "Una vipera si attacca alla mano di Paolo, senza fargli del male.",
+          "difficile": "Paolo guarisce il padre di Publio, malato di febbre.",
+          "reference": "Atti 28:1-10",
+          "par": [
+            [
+              23.0,
+              34.7
+            ]
+          ]
+        },
+        {
+          "ville": "syracuse",
+          "facile": "Una sosta di tre giorni in Sicilia.",
+          "difficile": "Prima sosta dopo tre mesi passati su un'isola.",
+          "reference": "Atti 28:11-12",
+          "par": [
+            [
+              15.35,
+              36.55
+            ]
+          ]
+        },
+        {
+          "ville": "reggio",
+          "facile": "Sulla punta dell'Italia, il giorno dopo si alza il vento del sud.",
+          "difficile": "Il vento si alza, e Pozzuoli è a soli due giorni di mare.",
+          "reference": "Atti 28:13"
+        },
+        {
+          "ville": "pouzzoles",
+          "facile": "In Italia, dei fratelli pregano Paolo di restare sette giorni con loro.",
+          "difficile": "Il viaggio per mare finisce qui: il resto si fa sulla strada.",
+          "reference": "Atti 28:13-15",
+          "par": [
+            [
+              15.63,
+              38.35
+            ],
+            [
+              14.3,
+              40.4
+            ]
+          ]
+        },
+        {
+          "ville": "rome",
+          "facile": "Paolo abita in una casa in affitto, sorvegliato da un soldato.",
+          "difficile": "Per due anni Paolo vi riceve tutti quelli che vengono a trovarlo.",
+          "reference": "Atti 28:16-31",
+          "par": [
+            [
+              13.6,
+              41.3
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

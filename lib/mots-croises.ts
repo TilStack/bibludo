@@ -1,5 +1,6 @@
 import { enLettres } from "./mots-meles.ts";
 import { melanger, type Niveau, type Palier } from "./quiz.ts";
+import { CHINOIS } from "./texte.ts";
 
 export interface MotACroiser {
   mot: string;
@@ -114,18 +115,19 @@ class Chantier {
   }
 }
 
-/** Un mot avec ce qu'il faut pour le placer vite : ses lettres et les mots de son indice. */
+/** Un mot avec ce qu'il faut pour le placer vite : ses lettres et de quoi savoir si son indice cite un autre mot. */
 interface Candidat {
   mot: MotACroiser;
   lettres: string;
-  cites: Set<string>;
+  cite: (lettres: string) => boolean;
 }
 
-const preparer = (mot: MotACroiser): Candidat => ({
-  mot,
-  lettres: enLettres(mot.mot),
-  cites: new Set(enLettres(mot.indice).split(/[^A-Z]+/)),
-});
+function preparer(mot: MotACroiser): Candidat {
+  const indice = enLettres(mot.indice);
+  const cites = new Set(indice.split(/[^A-Z]+/));
+  // Le chinois n'a pas d'espaces entre les mots.
+  return { mot, lettres: enLettres(mot.mot), cite: (lettres) => cites.has(lettres) || (CHINOIS.test(lettres) && indice.includes(lettres)) };
+}
 
 function essayer(candidats: Candidat[], dosage: readonly number[], hasard: Hasard) {
   const reste = [...dosage];
@@ -144,7 +146,7 @@ function essayer(candidats: Candidat[], dosage: readonly number[], hasard: Hasar
     for (const candidat of candidats) {
       if (reste[candidat.mot.niveau - 1] === 0 || choisis.includes(candidat)) continue;
       // Un indice ne doit pas contenir la réponse d'un autre mot de la grille.
-      if (choisis.some((c) => c.cites.has(candidat.lettres) || candidat.cites.has(c.lettres))) continue;
+      if (choisis.some((c) => c.cite(candidat.lettres) || candidat.cite(c.lettres))) continue;
       const possibles = chantier.croisements(candidat.mot, candidat.lettres);
       if (possibles.length > 0) poser(candidat, possibles[Math.floor(hasard() * possibles.length)]);
     }
@@ -195,6 +197,16 @@ export function creerCroises(
     if (chantier) return numeroter(chantier);
   }
   throw new Error(`Grille de mots croisés impossible, niveau ${niveau}`);
+}
+
+/** Trois rangées de dix touches, moins la place du bouton « Effacer ». */
+const TOUCHES = 26;
+
+/** Clavier d'une langue sans alphabet : les caractères de la grille, mélangés à d'autres tirés des mots du jeu. */
+export function clavierDe(grille: GrilleCroisee, mots: readonly MotACroiser[], hasard: Hasard = Math.random) {
+  const utiles = new Set(grille.lettres.filter(Boolean));
+  const autres = new Set(mots.flatMap((m) => [...enLettres(m.mot)]).filter((c) => !utiles.has(c)));
+  return melanger([...utiles, ...melanger([...autres], hasard).slice(0, Math.max(0, TOUCHES - utiles.size))], hasard);
 }
 
 export const motTrouve = (grille: GrilleCroisee, mot: MotCroise, reponses: readonly string[]) =>

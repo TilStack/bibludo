@@ -1,9 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { changerReglages, useMonte, useReglages } from "@/lib/reglages";
 import { SITE } from "@/lib/site";
 import { Choix } from "./Choix";
@@ -13,39 +12,38 @@ import { Creche } from "./decors/Creche";
 import { Tablette } from "./decors/Tablette";
 import { Guirlande } from "./Guirlande";
 import { Icone, Logo } from "./Icones";
+import { Lien, useLangue, useTextes } from "./Langue";
 import { Signature } from "./Signature";
 
 const JEUX_ACCUEIL = [
   {
     id: "quiz",
-    nom: "Quiz biblique",
-    texte: "Dix questions, de plus en plus difficiles. Les pièges aussi.",
+    jeu: "quiz",
     icone: "M11 11a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4M16 24v.1M16 2.5a13.5 13.5 0 1 1 0 27 13.5 13.5 0 0 1 0-27",
     lien: "/jeux/quiz",
   },
   {
     id: "mots",
-    nom: "Mots mêlés",
-    texte: "Pas de liste de mots : seulement des indices à déchiffrer.",
+    jeu: "mots-meles",
     icone: "M4 4h24v24H4zM12 4v24M20 4v24M4 12h24M4 20h24",
     lien: "/jeux/mots-meles",
   },
   {
     id: "qui",
-    nom: "Qui suis-je\u00a0?",
-    texte: "Cinq indices, huit suspects. Devine le plus tôt possible.",
+    jeu: "qui-suis-je",
     icone: "M16 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12M4 29c0-7 5-10 12-10s12 3 12 10",
     lien: "/jeux/qui-suis-je",
   },
 ] as const;
 
-const OPTIONS_NIVEAU = NIVEAUX.map((texte, i) => ({ valeur: i as Niveau, texte }));
-
 export function Accueil() {
   const [choisi, setChoisi] = useState(0);
   const reglages = useReglages();
   const monte = useMonte();
+  const langue = useLangue();
+  const t = useTextes();
   const jeu = JEUX_ACCUEIL[choisi];
+  const { nom, texte } = t.jeux[jeu.jeu];
   const sombre = monte && document.documentElement.dataset.theme === "sombre";
 
   return (
@@ -64,71 +62,72 @@ export function Accueil() {
 
       <header className="accueil-tete">
         <div className="marque"><Logo taille={52} /><span>{SITE.nom}</span></div>
-        <div className="voeux fetes">{SITE.voeux}</div>
+        <div className="voeux fetes">{t.site.voeux}</div>
         <div className="outils">
           <button
-            type="button" className="rond" aria-label={reglages.son ? "Couper le son" : "Activer le son"}
+            type="button" className="rond" aria-label={reglages.son ? t.accueil.couperSon : t.accueil.activerSon}
             onClick={() => changerReglages({ son: !reglages.son })}
           >
             <Icone nom={reglages.son ? "son" : "muet"} />
           </button>
           <button
-            type="button" className="rond" aria-label={sombre ? "Passer en mode clair" : "Passer en mode sombre"}
+            type="button" className="rond" aria-label={sombre ? t.accueil.modeClair : t.accueil.modeSombre}
             onClick={() => changerReglages({ theme: sombre ? "clair" : "sombre" })}
           >
             <Icone nom={sombre ? "soleil" : "lune"} />
           </button>
-          <Link href="/don" className="rond rond-cafe" aria-label="Offrir un café"><Icone nom="tasse" /></Link>
-          <Link href="/reglages" className="rond" aria-label="Réglages"><Icone nom="curseurs" /></Link>
+          <Lien href="/don" className="rond rond-cafe" aria-label={t.site.cafe}><Icone nom="tasse" /></Lien>
+          <Lien href="/reglages#langue" className="rond rond-langue" aria-label={t.site.changerLangue}>{langue.toUpperCase()}</Lien>
+          <Lien href="/reglages" className="rond" aria-label={t.site.reglages}><Icone nom="curseurs" /></Lien>
         </div>
       </header>
 
       <main className="accueil-corps">
-        <nav className="liste" aria-label="Choisir un jeu">
+        <nav className="liste" aria-label={t.accueil.choisir}>
           {JEUX_ACCUEIL.map((j, i) => (
             <button key={j.id} type="button" className="jeu" aria-pressed={i === choisi} onClick={() => setChoisi(i)}>
               <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d={j.icone} />
               </svg>
-              <span>{j.nom}</span>
+              <span>{t.jeux[j.jeu].nom}</span>
             </button>
           ))}
-          <Link className="jeu tous" href="/jeux">
+          <Lien className="jeu tous" href="/jeux">
             <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
               <path d="M6 3h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM21 3h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM6 18h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3zM21 18h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z" />
             </svg>
-            <span>Tous les jeux</span>
-          </Link>
+            <span>{t.site.tousLesJeux}</span>
+          </Lien>
         </nav>
 
         <section className="detail" aria-live="polite">
           <div key={jeu.id}>
-            <h1>{jeu.nom}</h1>
-            <p>{jeu.texte}</p>
+            <h1>{nom}</h1>
+            <p>{texte}</p>
           </div>
           <Choix
-            nom="Niveau" options={OPTIONS_NIVEAU} valeur={monte ? reglages.niveau : undefined}
+            nom={t.site.niveau} options={t.niveaux.map((niveau, i) => ({ valeur: i as Niveau, texte: niveau }))} valeur={monte ? reglages.niveau : undefined}
             onChange={(niveau) => changerReglages({ niveau })}
           />
-          <Link className="jouer" href={jeu.lien}>
+          <Lien className="jouer" href={jeu.lien}>
             <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
               <path d="M4 3L23 14 4 25Z" fill="#fff" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
             </svg>
-            Jouer
-          </Link>
+            {t.site.jouer}
+          </Lien>
         </section>
       </main>
 
       <footer className="accueil-pied">
         <div className="communaute">
           {SITE.communaute.logo && (
-            <Image src={SITE.communaute.logo} alt={`Logo de la ${SITE.communaute.nom}`} width={60} height={60} />
+            <Image src={SITE.communaute.logo} alt={t.accueil.logo(SITE.communaute.nom)} width={60} height={60} />
           )}
-          <div>Pour la communauté<br /><strong>{SITE.communaute.nom}</strong></div>
+          <div>{t.accueil.communaute}<br /><strong>{SITE.communaute.nom}</strong></div>
         </div>
         <div className="signature">
           <Signature />
-          <Link href="/don"><Icone nom="tasse" taille={22} />Offrir un café</Link>
+          <Lien href="/don"><Icone nom="tasse" taille={22} />{t.site.cafe}</Lien>
         </div>
       </footer>
     </div>

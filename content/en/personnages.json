@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "noe",
+    "niveau": 1,
+    "nom": "Noah",
+    "suspects": [
+      "Abraham",
+      "Moses",
+      "Adam",
+      "Jacob",
+      "Job",
+      "Enoch",
+      "Joshua"
+    ],
+    "indices": [
+      {
+        "texte": "I walked with God.",
+        "reference": "Genesis 6:9"
+      },
+      {
+        "texte": "I built an altar to thank the Lord.",
+        "reference": "Genesis 8:20"
+      },
+      {
+        "texte": "I had three sons.",
+        "reference": "Genesis 6:10"
+      },
+      {
+        "texte": "I waited a long time for the water to go down.",
+        "reference": "Genesis 8:6-12"
+      },
+      {
+        "texte": "I built an ark.",
+        "reference": "Genesis 6:14"
+      }
+    ],
+    "explication": "Enoch also walked with God, and Abraham also built altars."
+  },
+  {
+    "id": "moise",
+    "niveau": 1,
+    "nom": "Moses",
+    "suspects": [
+      "Joseph",
+      "Aaron",
+      "Joshua",
+      "David",
+      "Jacob",
+      "Elijah",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "I looked after my father-in-law's sheep.",
+        "reference": "Exodus 3:1"
+      },
+      {
+        "texte": "I grew up in the house of a king who was not of my people.",
+        "reference": "Exodus 2:10"
+      },
+      {
+        "texte": "I thought I was a poor speaker.",
+        "reference": "Exodus 4:10"
+      },
+      {
+        "texte": "God spoke to me from a burning bush.",
+        "reference": "Exodus 3:4"
+      },
+      {
+        "texte": "I received the Ten Commandments.",
+        "reference": "Exodus 34:28"
+      }
+    ],
+    "explication": "David and Jacob also looked after flocks, and Joseph also lived at Pharaoh's court."
+  },
+  {
+    "id": "david",
+    "niveau": 1,
+    "nom": "David",
+    "suspects": [
+      "Joseph",
+      "Saul",
+      "Solomon",
+      "Moses",
+      "Gideon",
+      "Samuel",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "I looked after my father's sheep.",
+        "reference": "1 Samuel 16:11"
+      },
+      {
+        "texte": "Samuel poured oil on my head.",
+        "reference": "1 Samuel 16:13"
+      },
+      {
+        "texte": "I played the harp to calm a king.",
+        "reference": "1 Samuel 16:23"
+      },
+      {
+        "texte": "Jonathan was my great friend.",
+        "reference": "1 Samuel 18:1"
+      },
+      {
+        "texte": "I defeated Goliath.",
+        "reference": "1 Samuel 17:49-50"
+      }
+    ],
+    "explication": "Joseph, Moses and Amos also looked after flocks, and Saul was also anointed by Samuel."
+  },
+  {
+    "id": "jonas",
+    "niveau": 1,
+    "nom": "Jonah",
+    "suspects": [
+      "Paul",
+      "Jeremiah",
+      "Elijah",
+      "Peter",
+      "Amos",
+      "Isaiah",
+      "Hosea"
+    ],
+    "indices": [
+      {
+        "texte": "God sent me to speak to foreigners.",
+        "reference": "Jonah 1:1-2"
+      },
+      {
+        "texte": "I went through a terrible storm at sea.",
+        "reference": "Jonah 1:4"
+      },
+      {
+        "texte": "I was so downhearted that I asked to die.",
+        "reference": "Jonah 4:3"
+      },
+      {
+        "texte": "I took a ship to run away from God.",
+        "reference": "Jonah 1:3"
+      },
+      {
+        "texte": "A great fish swallowed me.",
+        "reference": "Jonah 1:17"
+      }
+    ],
+    "explication": "Paul also went through a storm on a ship, and Elijah also asked to die."
+  },
+  {
+    "id": "marie",
+    "niveau": 1,
+    "nom": "Mary",
+    "suspects": [
+      "Elisabeth",
+      "Hannah",
+      "Sarah",
+      "Martha",
+      "Ruth",
+      "Rebekah",
+      "Rachel"
+    ],
+    "indices": [
+      {
+        "texte": "I praised God with beautiful words.",
+        "reference": "Luke 1:46-55"
+      },
+      {
+        "texte": "An angel told me about a birth.",
+        "reference": "Luke 1:30-31"
+      },
+      {
+        "texte": "I visited Elisabeth, my relative.",
+        "reference": "Luke 1:39-40"
+      },
+      {
+        "texte": "I had to flee to Egypt with my husband and my child.",
+        "reference": "Matthew 2:14"
+      },
+      {
+        "texte": "I laid my firstborn in a manger.",
+        "reference": "Luke 2:7"
+      }
+    ],
+    "explication": "Hannah and Elisabeth also blessed God for the birth of a child."
+  },
+  {
+    "id": "pierre",
+    "niveau": 1,
+    "nom": "Peter",
+    "suspects": [
+      "John",
+      "Andrew",
+      "James",
+      "Philip",
+      "Thomas",
+      "Matthew",
+      "Paul"
+    ],
+    "indices": [
+      {
+        "texte": "I was a fisherman when Jesus called me.",
+        "reference": "Matthew 4:18-19"
+      },
+      {
+        "texte": "I was on the mountain when the face of Jesus shone.",
+        "reference": "Matthew 17:1-2"
+      },
+      {
+        "texte": "Jesus healed my mother-in-law.",
+        "reference": "Matthew 8:14-15"
+      },
+      {
+        "texte": "I walked on water, then I was afraid.",
+        "reference": "Matthew 14:29-30"
+      },
+      {
+        "texte": "I denied Jesus three times before the cock crowed.",
+        "reference": "Matthew 26:74-75"
+      }
+    ],
+    "explication": "John, James and Andrew were also fishermen, and the first two were also on the mountain."
+  },
+  {
+    "id": "joseph",
+    "niveau": 1,
+    "nom": "Joseph",
+    "suspects": [
+      "Daniel",
+      "Jeremiah",
+      "Moses",
+      "Paul",
+      "Nehemiah",
+      "Jacob",
+      "David"
+    ],
+    "indices": [
+      {
+        "texte": "I was taken far from my country against my will.",
+        "reference": "Genesis 37:28"
+      },
+      {
+        "texte": "I ended up in prison without having done anything wrong.",
+        "reference": "Genesis 39:20"
+      },
+      {
+        "texte": "I explained a king's dreams.",
+        "reference": "Genesis 41:25"
+      },
+      {
+        "texte": "I had grain stored up during seven years of plenty.",
+        "reference": "Genesis 41:47-49"
+      },
+      {
+        "texte": "My own brothers had sold me.",
+        "reference": "Genesis 45:4"
+      }
+    ],
+    "explication": "Daniel was also taken far from home and explained dreams to a king."
+  },
+  {
+    "id": "daniel",
+    "niveau": 1,
+    "nom": "Daniel",
+    "suspects": [
+      "Joseph",
+      "Nehemiah",
+      "Ezekiel",
+      "Jeremiah",
+      "Isaiah",
+      "Elijah",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "I lived far from my country, in the service of a foreign king.",
+        "reference": "Daniel 1:3-6"
+      },
+      {
+        "texte": "I explained a king's dream.",
+        "reference": "Daniel 2:28"
+      },
+      {
+        "texte": "I refused the food from the king's table.",
+        "reference": "Daniel 1:8"
+      },
+      {
+        "texte": "I prayed three times a day, even though it was forbidden.",
+        "reference": "Daniel 6:10"
+      },
+      {
+        "texte": "I spent a night with lions.",
+        "reference": "Daniel 6:16-22"
+      }
+    ],
+    "explication": "Joseph and Nehemiah also served a foreign king, and Joseph also explained dreams."
+  },
+  {
+    "id": "esther",
+    "niveau": 1,
+    "nom": "Esther",
+    "suspects": [
+      "Ruth",
+      "Deborah",
+      "Vashti",
+      "Rahab",
+      "Abigail",
+      "Hannah",
+      "Rebekah"
+    ],
+    "indices": [
+      {
+        "texte": "I was beautiful, and the Bible says so.",
+        "reference": "Esther 2:7"
+      },
+      {
+        "texte": "I lived in the palace of the king of Persia.",
+        "reference": "Esther 2:16-17"
+      },
+      {
+        "texte": "I invited the king to a banquet.",
+        "reference": "Esther 5:4"
+      },
+      {
+        "texte": "My cousin Mordecai brought me up.",
+        "reference": "Esther 2:7"
+      },
+      {
+        "texte": "I risked my life by going to the king to save my people.",
+        "reference": "Esther 4:16"
+      }
+    ],
+    "explication": "Vashti was queen before her, in the same palace."
+  },
+  {
+    "id": "samson",
+    "niveau": 1,
+    "nom": "Samson",
+    "suspects": [
+      "Samuel",
+      "Gideon",
+      "David",
+      "Saul",
+      "Jephthah",
+      "Joshua",
+      "Isaac"
+    ],
+    "indices": [
+      {
+        "texte": "My mother could not have children before I was born.",
+        "reference": "Judges 13:2-3"
+      },
+      {
+        "texte": "I killed a lion.",
+        "reference": "Judges 14:5-6"
+      },
+      {
+        "texte": "I liked to ask riddles.",
+        "reference": "Judges 14:12"
+      },
+      {
+        "texte": "No razor was to touch my head.",
+        "reference": "Judges 13:5"
+      },
+      {
+        "texte": "Delilah found out the secret of my strength.",
+        "reference": "Judges 16:18-19"
+      }
+    ],
+    "explication": "Samuel didn't cut his hair either, and David also killed a lion."
+  },
+  {
+    "id": "ruth",
+    "niveau": 2,
+    "nom": "Ruth",
+    "suspects": [
+      "Rahab",
+      "Sarah",
+      "Esther",
+      "Hannah",
+      "Rebekah",
+      "Deborah",
+      "Rachel"
+    ],
+    "indices": [
+      {
+        "texte": "I am a foreigner, and Matthew names me among the ancestors of Jesus.",
+        "reference": "Matthew 1:5"
+      },
+      {
+        "texte": "I lost my first husband.",
+        "reference": "Ruth 1:4-5"
+      },
+      {
+        "texte": "I left my country to follow someone I loved.",
+        "reference": "Ruth 1:16"
+      },
+      {
+        "texte": "I gathered ears of grain behind the reapers.",
+        "reference": "Ruth 2:3"
+      },
+      {
+        "texte": "Naomi is my mother-in-law.",
+        "reference": "Ruth 1:22"
+      }
+    ],
+    "explication": "Rahab was also a foreigner named among the ancestors of Jesus."
+  },
+  {
+    "id": "abraham",
+    "niveau": 2,
+    "nom": "Abraham",
+    "suspects": [
+      "Jacob",
+      "Isaac",
+      "Noah",
+      "Moses",
+      "Lot",
+      "Joseph",
+      "Job"
+    ],
+    "indices": [
+      {
+        "texte": "I lived in tents, with large herds.",
+        "reference": "Genesis 13:2-5"
+      },
+      {
+        "texte": "God changed my name.",
+        "reference": "Genesis 17:5"
+      },
+      {
+        "texte": "I welcomed three visitors under a tree.",
+        "reference": "Genesis 18:1-4"
+      },
+      {
+        "texte": "I had a son when I was a hundred years old.",
+        "reference": "Genesis 21:5"
+      },
+      {
+        "texte": "God promised me as many descendants as the stars.",
+        "reference": "Genesis 15:5"
+      }
+    ],
+    "explication": "Jacob also had his name changed and left his country, and Isaac also had children late."
+  },
+  {
+    "id": "jacob",
+    "niveau": 2,
+    "nom": "Jacob",
+    "suspects": [
+      "Abraham",
+      "Isaac",
+      "Esau",
+      "Joseph",
+      "Moses",
+      "Laban",
+      "David"
+    ],
+    "indices": [
+      {
+        "texte": "I looked after my father-in-law's flocks.",
+        "reference": "Genesis 30:29-31"
+      },
+      {
+        "texte": "God gave me a new name.",
+        "reference": "Genesis 32:28"
+      },
+      {
+        "texte": "I worked for years to marry the woman I loved.",
+        "reference": "Genesis 29:20"
+      },
+      {
+        "texte": "I had twelve sons.",
+        "reference": "Genesis 35:23-26"
+      },
+      {
+        "texte": "I pretended to be my brother in front of my blind father.",
+        "reference": "Genesis 27:18-23"
+      }
+    ],
+    "explication": "Moses also looked after his father-in-law's flocks, and Abraham was also given a new name."
+  },
+  {
+    "id": "samuel",
+    "niveau": 2,
+    "nom": "Samuel",
+    "suspects": [
+      "Samson",
+      "David",
+      "Elijah",
+      "Nathan",
+      "Aaron",
+      "Joshua",
+      "Jeremiah"
+    ],
+    "indices": [
+      {
+        "texte": "My mother could not have children before I was born.",
+        "reference": "1 Samuel 1:5-20"
+      },
+      {
+        "texte": "I was a prophet and I judged Israel.",
+        "reference": "1 Samuel 3:20, 7:15"
+      },
+      {
+        "texte": "I grew up in the house of God, with an old priest.",
+        "reference": "1 Samuel 2:11"
+      },
+      {
+        "texte": "I poured oil on the heads of two kings.",
+        "reference": "1 Samuel 10:1, 16:13"
+      },
+      {
+        "texte": "As a child, I answered: “Speak; for thy servant heareth.”",
+        "reference": "1 Samuel 3:10"
+      }
+    ],
+    "explication": "Samson's mother also could not have children at first, and Nathan was also a prophet in the days of David."
+  },
+  {
+    "id": "salomon",
+    "niveau": 2,
+    "nom": "Solomon",
+    "suspects": [
+      "David",
+      "Saul",
+      "Hezekiah",
+      "Josiah",
+      "Rehoboam",
+      "Ahab",
+      "Herod"
+    ],
+    "indices": [
+      {
+        "texte": "I was king in Jerusalem.",
+        "reference": "1 Kings 2:12"
+      },
+      {
+        "texte": "I was very rich.",
+        "reference": "1 Kings 10:23"
+      },
+      {
+        "texte": "Many proverbs come from me.",
+        "reference": "1 Kings 4:32"
+      },
+      {
+        "texte": "A queen came from far away to ask me questions.",
+        "reference": "1 Kings 10:1"
+      },
+      {
+        "texte": "I built the first temple in Jerusalem.",
+        "reference": "1 Kings 6:1"
+      }
+    ],
+    "explication": "Hezekiah and Josiah had the temple repaired, but they did not build it."
+  },
+  {
+    "id": "elie",
+    "niveau": 2,
+    "nom": "Elijah",
+    "suspects": [
+      "Elisha",
+      "Moses",
+      "Jeremiah",
+      "Jonah",
+      "Samuel",
+      "Isaiah",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "I gave a mother back her dead son.",
+        "reference": "1 Kings 17:22-23"
+      },
+      {
+        "texte": "I was so downhearted that I wanted to die.",
+        "reference": "1 Kings 19:4"
+      },
+      {
+        "texte": "I appeared beside Jesus on the mountain.",
+        "reference": "Matthew 17:3"
+      },
+      {
+        "texte": "Ravens brought me bread and meat.",
+        "reference": "1 Kings 17:6"
+      },
+      {
+        "texte": "I went up to heaven in a whirlwind.",
+        "reference": "2 Kings 2:11"
+      }
+    ],
+    "explication": "Elisha also gave a child back to his mother, and Moses also appeared beside Jesus."
+  },
+  {
+    "id": "paul",
+    "niveau": 2,
+    "nom": "Paul",
+    "suspects": [
+      "Peter",
+      "Stephen",
+      "Barnabas",
+      "Silas",
+      "Philip",
+      "Luke",
+      "Timothy"
+    ],
+    "indices": [
+      {
+        "texte": "I preached Jesus in several countries.",
+        "reference": "Acts 13:4-5"
+      },
+      {
+        "texte": "I was put in prison because of my faith.",
+        "reference": "Acts 16:23"
+      },
+      {
+        "texte": "I knew how to make tents.",
+        "reference": "Acts 18:3"
+      },
+      {
+        "texte": "I survived a shipwreck.",
+        "reference": "Acts 27:41-44"
+      },
+      {
+        "texte": "Before I believed, I persecuted Christians.",
+        "reference": "Acts 9:1-5"
+      }
+    ],
+    "explication": "Peter was also put in prison, and Silas sang with Paul in the one at Philippi."
+  },
+  {
+    "id": "jean-baptiste",
+    "niveau": 2,
+    "nom": "John the Baptist",
+    "suspects": [
+      "Peter",
+      "John the apostle",
+      "Andrew",
+      "Elijah",
+      "Jesus",
+      "Stephen",
+      "Philip"
+    ],
+    "indices": [
+      {
+        "texte": "I told the truth, and I was killed for it.",
+        "reference": "Mark 6:18-27"
+      },
+      {
+        "texte": "I baptised many people.",
+        "reference": "Mark 1:5"
+      },
+      {
+        "texte": "An angel told my father that I would be born.",
+        "reference": "Luke 1:13"
+      },
+      {
+        "texte": "I ate locusts and wild honey.",
+        "reference": "Matthew 3:4"
+      },
+      {
+        "texte": "Jesus came to me to be baptised in the Jordan.",
+        "reference": "Matthew 3:13"
+      }
+    ],
+    "explication": "Stephen also died for telling the truth, and Philip also baptised."
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "nom": "Zacchaeus",
+    "suspects": [
+      "Matthew",
+      "Nicodemus",
+      "Lazarus",
+      "Bartimaeus",
+      "Simon the leper",
+      "Jairus",
+      "Joseph of Arimathaea"
+    ],
+    "indices": [
+      {
+        "texte": "Jesus came to my house to eat or to stay.",
+        "reference": "Luke 19:5-6"
+      },
+      {
+        "texte": "I was rich.",
+        "reference": "Luke 19:2"
+      },
+      {
+        "texte": "People called me a sinner.",
+        "reference": "Luke 19:7"
+      },
+      {
+        "texte": "I collected taxes in Jericho.",
+        "reference": "Luke 19:1-2"
+      },
+      {
+        "texte": "I climbed a sycomore to see Jesus.",
+        "reference": "Luke 19:4"
+      }
+    ],
+    "explication": "Matthew also collected taxes, and Bartimaeus also met Jesus in Jericho."
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "nom": "Joshua",
+    "suspects": [
+      "Caleb",
+      "Moses",
+      "Gideon",
+      "Aaron",
+      "Saul",
+      "Samson",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "I led my people into battle.",
+        "reference": "Exodus 17:9-10"
+      },
+      {
+        "texte": "I came out of Egypt with Israel.",
+        "reference": "Numbers 14:30"
+      },
+      {
+        "texte": "I explored the promised land with eleven other men.",
+        "reference": "Numbers 13:8-16"
+      },
+      {
+        "texte": "I took over from Moses.",
+        "reference": "Joshua 1:1-2"
+      },
+      {
+        "texte": "The walls of Jericho fell down in front of me.",
+        "reference": "Joshua 6:20"
+      }
+    ],
+    "explication": "Caleb also explored the promised land and went into it."
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "nom": "Gideon",
+    "suspects": [
+      "Moses",
+      "Samson",
+      "Jephthah",
+      "Barak",
+      "Saul",
+      "David",
+      "Joshua"
+    ],
+    "indices": [
+      {
+        "texte": "I felt too small for the mission God was giving me.",
+        "reference": "Judges 6:15"
+      },
+      {
+        "texte": "I freed Israel from its enemies.",
+        "reference": "Judges 8:28"
+      },
+      {
+        "texte": "An angel spoke to me while I was threshing wheat in secret.",
+        "reference": "Judges 6:11-12"
+      },
+      {
+        "texte": "I asked for a sign with a fleece of wool.",
+        "reference": "Judges 6:36-40"
+      },
+      {
+        "texte": "I defeated Midian with three hundred men.",
+        "reference": "Judges 7:7"
+      }
+    ],
+    "explication": "Moses also felt too small for his mission, and Saul also came from a humble family."
+  },
+  {
+    "id": "rahab",
+    "niveau": 3,
+    "nom": "Rahab",
+    "suspects": [
+      "Ruth",
+      "Deborah",
+      "Jael",
+      "Esther",
+      "Abigail",
+      "Tamar",
+      "Delilah"
+    ],
+    "indices": [
+      {
+        "texte": "I helped Israel, although I was not an Israelite.",
+        "reference": "Joshua 2:1-4"
+      },
+      {
+        "texte": "Matthew names me among the ancestors of Jesus.",
+        "reference": "Matthew 1:5"
+      },
+      {
+        "texte": "The letter to the Hebrews gives my faith as an example.",
+        "reference": "Hebrews 11:31"
+      },
+      {
+        "texte": "I hid some men on my roof.",
+        "reference": "Joshua 2:4-6"
+      },
+      {
+        "texte": "A red cord in my window saved my family.",
+        "reference": "Joshua 2:18"
+      }
+    ],
+    "explication": "Ruth and Tamar are also named among the ancestors of Jesus, and Jael also helped Israel without being an Israelite."
+  },
+  {
+    "id": "anne",
+    "niveau": 3,
+    "nom": "Hannah",
+    "suspects": [
+      "Sarah",
+      "Rachel",
+      "Rebekah",
+      "Elisabeth",
+      "Mary",
+      "Naomi",
+      "Ruth"
+    ],
+    "indices": [
+      {
+        "texte": "I waited a long time for a child.",
+        "reference": "1 Samuel 1:5"
+      },
+      {
+        "texte": "My husband had another wife, who had children.",
+        "reference": "1 Samuel 1:2"
+      },
+      {
+        "texte": "I sang my joy to God after a birth.",
+        "reference": "1 Samuel 2:1"
+      },
+      {
+        "texte": "Someone thought I was drunk when I was praying.",
+        "reference": "1 Samuel 1:13-15"
+      },
+      {
+        "texte": "I gave my son Samuel to the Lord.",
+        "reference": "1 Samuel 1:20-28"
+      }
+    ],
+    "explication": "Sarah, Rachel, Rebekah and Elisabeth also waited a long time for a child."
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "nom": "Nehemiah",
+    "suspects": [
+      "Ezra",
+      "Daniel",
+      "Joseph",
+      "Zerubbabel",
+      "Mordecai",
+      "Jeremiah",
+      "Ezekiel"
+    ],
+    "indices": [
+      {
+        "texte": "I lived far from Jerusalem, in a foreign empire.",
+        "reference": "Nehemiah 1:1-3"
+      },
+      {
+        "texte": "I worked for a king of Persia.",
+        "reference": "Nehemiah 2:1"
+      },
+      {
+        "texte": "I went to Jerusalem with the king's permission.",
+        "reference": "Nehemiah 2:5-6"
+      },
+      {
+        "texte": "I was a cupbearer: I served the king's wine.",
+        "reference": "Nehemiah 1:11, 2:1"
+      },
+      {
+        "texte": "I had the walls of Jerusalem rebuilt in fifty-two days.",
+        "reference": "Nehemiah 6:15"
+      }
+    ],
+    "explication": "Ezra also went to Jerusalem with the permission of a king of Persia, and Daniel and Mordecai also lived close to a foreign king."
+  },
+  {
+    "id": "elisee",
+    "niveau": 3,
+    "nom": "Elisha",
+    "suspects": [
+      "Elijah",
+      "Samuel",
+      "Moses",
+      "Nathan",
+      "Isaiah",
+      "Jonah",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "Thanks to me, a widow did not run out of oil.",
+        "reference": "2 Kings 4:1-7"
+      },
+      {
+        "texte": "I crossed the Jordan on dry ground.",
+        "reference": "2 Kings 2:14"
+      },
+      {
+        "texte": "I gave a mother back her dead son.",
+        "reference": "2 Kings 4:32-37"
+      },
+      {
+        "texte": "I was ploughing with oxen when a prophet called me.",
+        "reference": "1 Kings 19:19"
+      },
+      {
+        "texte": "I sent Naaman to wash seven times in the Jordan.",
+        "reference": "2 Kings 5:10"
+      }
+    ],
+    "explication": "Elijah also made a widow's oil last, gave a child back to his mother and crossed the Jordan on dry ground."
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "Deborah",
+    "suspects": [
+      "Jael",
+      "Esther",
+      "Hannah",
+      "Miriam",
+      "Huldah",
+      "Rahab",
+      "Abigail"
+    ],
+    "indices": [
+      {
+        "texte": "My story is linked to a great victory of Israel.",
+        "reference": "Judges 4:14-15"
+      },
+      {
+        "texte": "The Bible calls me a prophetess.",
+        "reference": "Judges 4:4"
+      },
+      {
+        "texte": "I sang a song after the victory.",
+        "reference": "Judges 5:1"
+      },
+      {
+        "texte": "Barak did not want to go into battle without me.",
+        "reference": "Judges 4:8"
+      },
+      {
+        "texte": "I judged Israel, sitting under a palm tree.",
+        "reference": "Judges 4:4-5"
+      }
+    ],
+    "explication": "Miriam and Huldah were also prophetesses, and Jael played a part in the same battle."
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "Stephen",
+    "suspects": [
+      "Philip",
+      "James",
+      "Peter",
+      "Paul",
+      "Barnabas",
+      "Silas",
+      "John the Baptist"
+    ],
+    "indices": [
+      {
+        "texte": "I was arrested because of my faith.",
+        "reference": "Acts 6:12"
+      },
+      {
+        "texte": "I did miracles among the people.",
+        "reference": "Acts 6:8"
+      },
+      {
+        "texte": "I was one of the seven men chosen to serve tables.",
+        "reference": "Acts 6:2-5"
+      },
+      {
+        "texte": "My face looked like the face of an angel.",
+        "reference": "Acts 6:15"
+      },
+      {
+        "texte": "I was stoned to death, praying for those who killed me.",
+        "reference": "Acts 7:59-60"
+      }
+    ],
+    "explication": "Philip was also one of the seven, and James and John the Baptist were also put to death."
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "nom": "Barnabas",
+    "suspects": [
+      "Silas",
+      "Timothy",
+      "Luke",
+      "Stephen",
+      "Philip",
+      "Mark",
+      "Apollos"
+    ],
+    "indices": [
+      {
+        "texte": "I travelled with Paul.",
+        "reference": "Acts 13:2-4"
+      },
+      {
+        "texte": "I was a Levite, born in Cyprus.",
+        "reference": "Acts 4:36"
+      },
+      {
+        "texte": "I sold a field to help the poor in the church.",
+        "reference": "Acts 4:37"
+      },
+      {
+        "texte": "In Lystra, the crowd took me for Jupiter.",
+        "reference": "Acts 14:12"
+      },
+      {
+        "texte": "The apostles gave me a name that means “the son of consolation”.",
+        "reference": "Acts 4:36"
+      }
+    ],
+    "explication": "Silas, Timothy and Luke also travelled with Paul."
+  },
+  {
+    "id": "lydie",
+    "niveau": 3,
+    "nom": "Lydia",
+    "suspects": [
+      "Priscilla",
+      "Dorcas",
+      "Phoebe",
+      "Martha",
+      "Mary Magdalene",
+      "Eunice",
+      "Damaris"
+    ],
+    "indices": [
+      {
+        "texte": "I welcomed Paul into my house.",
+        "reference": "Acts 16:15"
+      },
+      {
+        "texte": "I had a trade.",
+        "reference": "Acts 16:14"
+      },
+      {
+        "texte": "I prayed with other women by a river.",
+        "reference": "Acts 16:13"
+      },
+      {
+        "texte": "I was baptised with my household, in Philippi.",
+        "reference": "Acts 16:12-15"
+      },
+      {
+        "texte": "I sold purple cloth.",
+        "reference": "Acts 16:14"
+      }
+    ],
+    "explication": "Priscilla also had a trade and welcomed Paul into her home."
+  },
+  {
+    "id": "jeremie",
+    "niveau": 3,
+    "nom": "Jeremiah",
+    "suspects": [
+      "Isaiah",
+      "Ezekiel",
+      "Daniel",
+      "Amos",
+      "Hosea",
+      "Jonah",
+      "Micah"
+    ],
+    "indices": [
+      {
+        "texte": "God sent me to warn his people.",
+        "reference": "Jeremiah 1:7"
+      },
+      {
+        "texte": "I came from a family of priests.",
+        "reference": "Jeremiah 1:1"
+      },
+      {
+        "texte": "I thought I was too young to speak.",
+        "reference": "Jeremiah 1:6"
+      },
+      {
+        "texte": "I was thrown into a well full of mud.",
+        "reference": "Jeremiah 38:6"
+      },
+      {
+        "texte": "Baruch wrote down the words I spoke to him.",
+        "reference": "Jeremiah 36:4"
+      }
+    ],
+    "explication": "Ezekiel was also a priest, and God also sent Isaiah and Amos to warn his people."
+  }
+]

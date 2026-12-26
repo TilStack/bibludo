@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import eaux from "../content/eaux.json" with { type: "json" };
 import {
   avancer, creerLabyrinthe, CRUCHES, type Direction, distances, type EtatLabyrinthe, type Labyrinthe, ouvertures,
   partieFinie, plusCourt, pointsLabyrinthe, REGLES_LABYRINTHE, SCORE_MAXIMUM,
 } from "../lib/labyrinthe.ts";
 import type { Niveau } from "../lib/quiz.ts";
+import { chaqueLangue, lireContenu, VERSET } from "./langues.ts";
 
 const niveaux: Niveau[] = [0, 1, 2];
 
@@ -77,8 +77,12 @@ test("points : le trajet le plus court donne le maximum, et arriver donne toujou
   assert.equal(pointsLabyrinthe(1, 5, 40, false), 20);
 });
 
-test("il y a assez de versets pour plusieurs parties sans répétition", () => {
-  assert.equal(new Set(eaux.map((e) => e.id)).size, eaux.length);
-  assert.ok(eaux.length >= 5 * CRUCHES);
-  for (const e of eaux) assert.match(e.reference, /\d+\.\d+/);
+chaqueLangue((langue) => {
+  const eaux = lireContenu<{ id: string; texte: string; reference: string }[]>(langue, "eaux");
+
+  test("il y a assez de versets pour plusieurs parties sans répétition", () => {
+    assert.equal(new Set(eaux.map((e) => e.id)).size, eaux.length);
+    assert.ok(eaux.length >= 5 * CRUCHES);
+    for (const e of eaux) assert.match(e.reference, VERSET);
+  });
 });

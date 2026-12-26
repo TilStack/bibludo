@@ -1,0 +1,572 @@
+[
+  {
+    "mot": "Mose",
+    "niveau": 1,
+    "indice": "Gott spricht zu ihm aus einem brennenden Dornbusch",
+    "reference": "2. Mose 3,4"
+  },
+  {
+    "mot": "David",
+    "niveau": 1,
+    "indice": "Er beruhigt König Saul mit seiner Musik",
+    "reference": "1. Samuel 16,23"
+  },
+  {
+    "mot": "Noah",
+    "niveau": 1,
+    "indice": "Er baut ein riesiges Schiff an Land",
+    "reference": "1. Mose 6,14"
+  },
+  {
+    "mot": "Jona",
+    "niveau": 1,
+    "indice": "Er flieht mit dem Schiff und löst einen Sturm aus",
+    "reference": "Jona 1,3-4"
+  },
+  {
+    "mot": "Maria",
+    "niveau": 1,
+    "indice": "Sie reist nach Bethlehem und erwartet ein Kind",
+    "reference": "Lukas 2,4-5"
+  },
+  {
+    "mot": "Petrus",
+    "niveau": 1,
+    "indice": "Er verleugnet Jesus, bevor der Hahn kräht",
+    "reference": "Matthäus 26,74-75"
+  },
+  {
+    "mot": "Adam",
+    "niveau": 1,
+    "indice": "Der erste Mensch",
+    "reference": "1. Korinther 15,45"
+  },
+  {
+    "mot": "Esther",
+    "niveau": 1,
+    "indice": "Eine Waise, von Mardochai aufgezogen, wird Königin",
+    "reference": "Esther 2,7-17"
+  },
+  {
+    "mot": "Simson",
+    "niveau": 1,
+    "indice": "Er verliert seine Kraft mit seinen Haaren",
+    "reference": "Richter 16,19"
+  },
+  {
+    "mot": "Goliath",
+    "niveau": 1,
+    "indice": "Ein Riese, von einem einzigen Stein gefällt",
+    "reference": "1. Samuel 17,49"
+  },
+  {
+    "mot": "Abel",
+    "niveau": 1,
+    "indice": "Der Bruder, den Kain erschlägt",
+    "reference": "1. Mose 4,8"
+  },
+  {
+    "mot": "Kreuz",
+    "niveau": 1,
+    "indice": "Simon von Kyrene trägt es hinter Jesus her",
+    "reference": "Lukas 23,26"
+  },
+  {
+    "mot": "Stern",
+    "niveau": 1,
+    "indice": "Die Weisen folgen ihm nach Bethlehem",
+    "reference": "Matthäus 2,9"
+  },
+  {
+    "mot": "Manna",
+    "niveau": 1,
+    "indice": "Himmelsbrot, das nach Semmel mit Honig schmeckte",
+    "reference": "2. Mose 16,31"
+  },
+  {
+    "mot": "Daniel",
+    "niveau": 1,
+    "indice": "Ein Engel hält den Löwen für ihn das Maul zu",
+    "reference": "Daniel 6,23"
+  },
+  {
+    "mot": "Joseph",
+    "niveau": 1,
+    "indice": "Seine Brüder verkaufen ihn für zwanzig Silberlinge",
+    "reference": "1. Mose 37,28"
+  },
+  {
+    "mot": "Krippe",
+    "niveau": 1,
+    "indice": "Jesus liegt darin, weil in der Herberge kein Platz ist",
+    "reference": "Lukas 2,7"
+  },
+  {
+    "mot": "Hirte",
+    "niveau": 1,
+    "indice": "„Der Herr ist mein …“",
+    "reference": "Psalm 23,1"
+  },
+  {
+    "mot": "Judas",
+    "niveau": 1,
+    "indice": "Er verrät Jesus mit einem Kuss",
+    "reference": "Lukas 22,47-48"
+  },
+  {
+    "mot": "Pharao",
+    "niveau": 1,
+    "indice": "Er träumt von sieben fetten und sieben mageren Kühen",
+    "reference": "1. Mose 41,1-4"
+  },
+  {
+    "mot": "Salomo",
+    "niveau": 1,
+    "indice": "Er baut den Tempel in Jerusalem",
+    "reference": "1. Könige 6,1"
+  },
+  {
+    "mot": "Paulus",
+    "niveau": 1,
+    "indice": "Er hieß auch Saulus",
+    "reference": "Apostelgeschichte 13,9"
+  },
+  {
+    "mot": "Lamm",
+    "niveau": 1,
+    "indice": "Johannes der Täufer nennt Jesus „Gottes …“",
+    "reference": "Johannes 1,29"
+  },
+  {
+    "mot": "Taube",
+    "niveau": 1,
+    "indice": "Der Geist kommt wie dieser Vogel auf Jesus herab",
+    "reference": "Matthäus 3,16"
+  },
+  {
+    "mot": "Garten",
+    "niveau": 1,
+    "indice": "Gott pflanzt einen in Eden",
+    "reference": "1. Mose 2,8"
+  },
+  {
+    "mot": "Harfe",
+    "niveau": 1,
+    "indice": "Das Instrument, das David vor Saul spielt",
+    "reference": "1. Samuel 16,23"
+  },
+  {
+    "mot": "Arche",
+    "niveau": 1,
+    "indice": "Tiere gehen paarweise hinein",
+    "reference": "1. Mose 7,8-9"
+  },
+  {
+    "mot": "Thomas",
+    "niveau": 1,
+    "indice": "„Mein Herr und mein Gott!“, sagt dieser Jünger",
+    "reference": "Johannes 20,28"
+  },
+  {
+    "mot": "Tempel",
+    "niveau": 1,
+    "indice": "Mit zwölf hört Jesus dort den Lehrern zu",
+    "reference": "Lukas 2,46"
+  },
+  {
+    "mot": "Engel",
+    "niveau": 1,
+    "indice": "Gabriel ist einer",
+    "reference": "Lukas 1,26"
+  },
+  {
+    "mot": "Weihrauch",
+    "niveau": 1,
+    "indice": "Ein Geschenk der Weisen neben Gold und Myrrhe",
+    "reference": "Matthäus 2,11"
+  },
+  {
+    "mot": "Brot",
+    "niveau": 1,
+    "indice": "Jesus macht mit fünf davon eine Menge satt",
+    "reference": "Matthäus 14,19"
+  },
+  {
+    "mot": "Sinai",
+    "niveau": 2,
+    "indice": "Der Berg, auf dem das Gesetz gegeben wird",
+    "reference": "2. Mose 19,20"
+  },
+  {
+    "mot": "Esau",
+    "niveau": 2,
+    "indice": "Er verkauft sein Erstgeburtsrecht für ein Linsengericht",
+    "reference": "1. Mose 25,33-34"
+  },
+  {
+    "mot": "Gideon",
+    "niveau": 2,
+    "indice": "Er siegt mit dreihundert Mann",
+    "reference": "Richter 7,7"
+  },
+  {
+    "mot": "Ruth",
+    "niveau": 2,
+    "indice": "Sie sammelt Ähren auf dem Feld von Boas",
+    "reference": "Ruth 2,3"
+  },
+  {
+    "mot": "Levi",
+    "niveau": 2,
+    "indice": "Sein Stamm bekommt kein eigenes Land",
+    "reference": "5. Mose 10,9"
+  },
+  {
+    "mot": "Silas",
+    "niveau": 2,
+    "indice": "Der Begleiter von Paulus auf der zweiten Reise",
+    "reference": "Apostelgeschichte 15,40"
+  },
+  {
+    "mot": "Martha",
+    "niveau": 2,
+    "indice": "Sie nimmt Jesus auf und bedient ihn",
+    "reference": "Lukas 10,38-40"
+  },
+  {
+    "mot": "Lazarus",
+    "niveau": 2,
+    "indice": "Jesus weint vor seinem Grab",
+    "reference": "Johannes 11,35-38"
+  },
+  {
+    "mot": "Samuel",
+    "niveau": 2,
+    "indice": "Er gießt das Öl auf Davids Kopf",
+    "reference": "1. Samuel 16,13"
+  },
+  {
+    "mot": "Aaron",
+    "niveau": 2,
+    "indice": "Der Bruder von Mose",
+    "reference": "2. Mose 4,14"
+  },
+  {
+    "mot": "Jericho",
+    "niveau": 2,
+    "indice": "Israel zieht sieben Tage lang um die Stadt",
+    "reference": "Josua 6,14-15"
+  },
+  {
+    "mot": "Elia",
+    "niveau": 2,
+    "indice": "Er fährt im Sturmwind zum Himmel",
+    "reference": "2. Könige 2,11"
+  },
+  {
+    "mot": "Rebekka",
+    "niveau": 2,
+    "indice": "Sie schöpft Wasser für die Kamele",
+    "reference": "1. Mose 24,19"
+  },
+  {
+    "mot": "Rahel",
+    "niveau": 2,
+    "indice": "Jakob arbeitet sieben Jahre, um sie zu heiraten",
+    "reference": "1. Mose 29,20"
+  },
+  {
+    "mot": "Isaak",
+    "niveau": 2,
+    "indice": "Abraham war hundert Jahre alt, als er geboren wurde",
+    "reference": "1. Mose 21,5"
+  },
+  {
+    "mot": "Hanna",
+    "niveau": 2,
+    "indice": "Sie betet still um einen Sohn",
+    "reference": "1. Samuel 1,13"
+  },
+  {
+    "mot": "Babel",
+    "niveau": 2,
+    "indice": "Die Ziegel dieses Turms sollten bis zum Himmel reichen",
+    "reference": "1. Mose 11,3-9"
+  },
+  {
+    "mot": "Passah",
+    "niveau": 2,
+    "indice": "Das Fest, das an den Auszug aus Ägypten erinnert",
+    "reference": "2. Mose 12,26-27"
+  },
+  {
+    "mot": "Herodes",
+    "niveau": 2,
+    "indice": "Er bittet die Weisen, zu ihm zurückzukommen",
+    "reference": "Matthäus 2,7-8"
+  },
+  {
+    "mot": "Pilatus",
+    "niveau": 2,
+    "indice": "Er wäscht sich vor der Menge die Hände",
+    "reference": "Matthäus 27,24"
+  },
+  {
+    "mot": "Barabbas",
+    "niveau": 2,
+    "indice": "Die Menge wählt ihn statt Jesus",
+    "reference": "Matthäus 27,21"
+  },
+  {
+    "mot": "Kana",
+    "niveau": 2,
+    "indice": "Eine Hochzeit, und Wasser wird zu Wein",
+    "reference": "Johannes 2,1-11"
+  },
+  {
+    "mot": "Stephanus",
+    "niveau": 2,
+    "indice": "Er wird gesteinigt und sieht den Himmel offen",
+    "reference": "Apostelgeschichte 7,56-59"
+  },
+  {
+    "mot": "Lydia",
+    "niveau": 2,
+    "indice": "Sie verkauft Purpur und nimmt Paulus auf",
+    "reference": "Apostelgeschichte 16,14-15"
+  },
+  {
+    "mot": "Josua",
+    "niveau": 2,
+    "indice": "Er wird der Nachfolger von Mose",
+    "reference": "5. Mose 34,9"
+  },
+  {
+    "mot": "Kaleb",
+    "niveau": 2,
+    "indice": "Er sagt zum Volk: „Laßt uns hinaufziehen“",
+    "reference": "4. Mose 13,30"
+  },
+  {
+    "mot": "Jakob",
+    "niveau": 2,
+    "indice": "Er ringt die ganze Nacht und bekommt den Namen Israel",
+    "reference": "1. Mose 32,25-29"
+  },
+  {
+    "mot": "Sara",
+    "niveau": 2,
+    "indice": "Sie lacht, als sie hört, dass sie einen Sohn bekommt",
+    "reference": "1. Mose 18,12"
+  },
+  {
+    "mot": "Schleuder",
+    "niveau": 2,
+    "indice": "Die Waffe des jungen David",
+    "reference": "1. Samuel 17,40"
+  },
+  {
+    "mot": "Saul",
+    "niveau": 2,
+    "indice": "Er will David mit dem Spieß an die Wand heften",
+    "reference": "1. Samuel 18,11"
+  },
+  {
+    "mot": "Myrrhe",
+    "niveau": 2,
+    "indice": "Ein Duftstoff, geschenkt zur Geburt von Jesus",
+    "reference": "Matthäus 2,11"
+  },
+  {
+    "mot": "Elisa",
+    "niveau": 3,
+    "indice": "Er lässt ein Eisen im Wasser schwimmen",
+    "reference": "2. Könige 6,5-6"
+  },
+  {
+    "mot": "Naeman",
+    "niveau": 3,
+    "indice": "Er taucht siebenmal im Jordan unter",
+    "reference": "2. Könige 5,14"
+  },
+  {
+    "mot": "Abigail",
+    "niveau": 3,
+    "indice": "Sie besänftigt David und bringt ihm zu essen",
+    "reference": "1. Samuel 25,18-35"
+  },
+  {
+    "mot": "Boas",
+    "niveau": 3,
+    "indice": "Er kauft den Acker von Naemi zurück",
+    "reference": "Ruth 4,9"
+  },
+  {
+    "mot": "Debora",
+    "niveau": 3,
+    "indice": "Sie richtet Israel unter einer Palme",
+    "reference": "Richter 4,4-5"
+  },
+  {
+    "mot": "Ehud",
+    "niveau": 3,
+    "indice": "Der linkshändige Richter",
+    "reference": "Richter 3,15"
+  },
+  {
+    "mot": "Nathan",
+    "niveau": 3,
+    "indice": "Er weist David mit der Geschichte von einem Lamm zurecht",
+    "reference": "2. Samuel 12,1-7"
+  },
+  {
+    "mot": "Jonathan",
+    "niveau": 3,
+    "indice": "Er liebt David wie sein eigenes Leben",
+    "reference": "1. Samuel 18,1"
+  },
+  {
+    "mot": "Zippora",
+    "niveau": 3,
+    "indice": "Die Frau von Mose",
+    "reference": "2. Mose 2,21"
+  },
+  {
+    "mot": "Rahab",
+    "niveau": 3,
+    "indice": "Ein rotes Seil an ihrem Fenster schützt sie",
+    "reference": "Josua 2,18"
+  },
+  {
+    "mot": "Nehemia",
+    "niveau": 3,
+    "indice": "Der Mundschenk des Königs baut die Mauer wieder auf",
+    "reference": "Nehemia 1,11 und 2,17"
+  },
+  {
+    "mot": "Esra",
+    "niveau": 3,
+    "indice": "Er liest dem Volk vom Morgen bis zum Mittag das Gesetz vor",
+    "reference": "Nehemia 8,3"
+  },
+  {
+    "mot": "Amos",
+    "niveau": 3,
+    "indice": "Ein Hirte, der auch Maulbeeren ablas",
+    "reference": "Amos 7,14"
+  },
+  {
+    "mot": "Hosea",
+    "niveau": 3,
+    "indice": "Ein Prophet, der Sohn von Beeri",
+    "reference": "Hosea 1,1"
+  },
+  {
+    "mot": "Micha",
+    "niveau": 3,
+    "indice": "Er sagt, dass der Herr in Israel aus Bethlehem kommen wird",
+    "reference": "Micha 5,1"
+  },
+  {
+    "mot": "Bileam",
+    "niveau": 3,
+    "indice": "Seine Eselin spricht mit ihm",
+    "reference": "4. Mose 22,28"
+  },
+  {
+    "mot": "Nimrod",
+    "niveau": 3,
+    "indice": "Ein gewaltiger Jäger vor dem Herrn",
+    "reference": "1. Mose 10,9"
+  },
+  {
+    "mot": "Nebo",
+    "niveau": 3,
+    "indice": "Von diesem Berg sieht Mose das verheißene Land",
+    "reference": "5. Mose 34,1"
+  },
+  {
+    "mot": "Patmos",
+    "niveau": 3,
+    "indice": "Die Insel der Offenbarung",
+    "reference": "Offenbarung 1,9"
+  },
+  {
+    "mot": "Damaskus",
+    "niveau": 3,
+    "indice": "Paulus verlässt die Stadt nachts in einem Korb",
+    "reference": "Apostelgeschichte 9,25"
+  },
+  {
+    "mot": "Tabea",
+    "niveau": 3,
+    "indice": "Petrus erweckt diese Frau aus Joppe, die Kleider nähte",
+    "reference": "Apostelgeschichte 9,36-41"
+  },
+  {
+    "mot": "Philippus",
+    "niveau": 3,
+    "indice": "Er steigt zu einem Äthiopier in den Wagen",
+    "reference": "Apostelgeschichte 8,29-31"
+  },
+  {
+    "mot": "Eunike",
+    "niveau": 3,
+    "indice": "Die Mutter von Timotheus",
+    "reference": "2. Timotheus 1,5"
+  },
+  {
+    "mot": "Bethanien",
+    "niveau": 3,
+    "indice": "Das Dorf von Martha, Maria und Lazarus",
+    "reference": "Johannes 11,1"
+  },
+  {
+    "mot": "Kephas",
+    "niveau": 3,
+    "indice": "Der Name, den Jesus Simon gibt",
+    "reference": "Johannes 1,42"
+  },
+  {
+    "mot": "Nikodemus",
+    "niveau": 3,
+    "indice": "Er bringt hundert Pfund Myrrhe und Aloe zum Grab",
+    "reference": "Johannes 19,39"
+  },
+  {
+    "mot": "Matthias",
+    "niveau": 3,
+    "indice": "Durch das Los gewählt, um Judas zu ersetzen",
+    "reference": "Apostelgeschichte 1,26"
+  },
+  {
+    "mot": "Ananias",
+    "niveau": 3,
+    "indice": "Er hat Angst, in Damaskus zu Saulus zu gehen",
+    "reference": "Apostelgeschichte 9,10-14"
+  },
+  {
+    "mot": "Timotheus",
+    "niveau": 3,
+    "indice": "Paulus nennt ihn seinen Sohn im Glauben",
+    "reference": "1. Timotheus 1,2"
+  },
+  {
+    "mot": "Hagar",
+    "niveau": 3,
+    "indice": "Ein Engel findet sie an einer Quelle in der Wüste",
+    "reference": "1. Mose 16,7-8"
+  },
+  {
+    "mot": "Ephod",
+    "niveau": 3,
+    "indice": "Das leinene Gewand des jungen Samuel",
+    "reference": "1. Samuel 2,18"
+  },
+  {
+    "mot": "Josia",
+    "niveau": 3,
+    "indice": "Er wird mit acht Jahren König",
+    "reference": "2. Könige 22,1"
+  }
+]

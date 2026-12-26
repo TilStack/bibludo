@@ -1,23 +1,22 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import themesJson from "@/content/mots-meles.json";
 import {
   choisirTheme, COLONNES, creerGrille, enLettres, ligneEntre, motSelectionne,
   PENALITE, POINTS_MOT, pointsMots, REGLES, type Theme,
 } from "@/lib/mots-meles";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
+import { useLangue, useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
-const THEMES = themesJson as Theme[];
 const PAGE = {
   id: "mots",
-  titre: "Mots mêlés",
+  jeu: "mots-meles",
   decor: ["M0 80Q300 0 640 60T1440 30V170H0Z", "M0 110Q360 60 760 105T1440 80V170H0Z"],
 } as const;
 const COULEURS = ["#fbc02d", "#7fd0c0", "#f5a08c", "#a9c8f5", "#c9b3ee", "#a8d98a", "#f7b3d2", "#ffcf9e", "#c4d3df", "#e3d66b"];
@@ -26,21 +25,24 @@ const FLECHES: Record<string, [number, number]> = {
 };
 const borner = (n: number, max: number) => Math.max(0, Math.min(max, n));
 
-export function MotsMeles() {
+export function MotsMeles({ themes }: { themes: Theme[] }) {
+  const t = useTextes().motsMeles;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Le tirage est aléatoire : il n'a lieu que dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="question">Préparation de la grille…</h1></PageJeu>;
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  return <Partie key={numero} themes={themes} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const { lignes, aide } = REGLES[niveau];
+function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; rejouer: () => void }) {
+  const { motsMeles: t, partie: commun, auNiveau, ponctuation } = useTextes();
+  const { lignes } = REGLES[niveau];
+  const langue = useLangue();
   const [{ theme, grille }] = useState(() => {
-    const choisi = choisirTheme(THEMES, dejaVus("mots-meles"));
-    return { theme: choisi, grille: creerGrille(choisi, niveau) };
+    const choisi = choisirTheme(themes, dejaVus("mots-meles"));
+    return { theme: choisi, grille: creerGrille(choisi, niveau, langue) };
   });
   const [trouves, setTrouves] = useState<number[]>([]);
   const [aides, setAides] = useState<number[]>([]);
@@ -49,7 +51,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
   const [debut, setDebut] = useState<number | null>(null);
   const [trace, setTrace] = useState<number[]>([]);
   const [curseur, setCurseur] = useState(0);
-  const [message, setMessage] = useState("Glisse le doigt sur un mot, ou touche sa première puis sa dernière lettre.");
+  const [message, setMessage] = useState(t.depart);
   const [record, setRecord] = useState<number | null>(null);
 
   const grilleRef = useRef<HTMLDivElement>(null);
@@ -72,19 +74,19 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
 
   function essayer(cases: number[] | null) {
     setDebut(null);
-    if (!cases) return setMessage("Les deux lettres doivent être sur une même ligne droite.");
-    // Un geste aussi court est un faux mouvement, pas un essai.
-    if (cases.length < 3) return setMessage("Les mots ont au moins quatre lettres.");
+    if (!cases) return setMessage(t.pasAlignees);
+    // Un geste aussi court est un faux mouvement, pas un essai. En chinois, un mot peut avoir deux caractères.
+    if (cases.length < Math.min(3, ...grille.mots.map((m) => m.cases.length))) return setMessage(t.tropCourt);
     const i = motSelectionne(grille, cases);
     if (i < 0) {
       setRates(rates + 1);
-      setMessage(`Pas de mot caché ici, ${PENALITE} points de moins.`);
+      setMessage(t.rien(PENALITE));
       return sonFaux();
     }
     const mot = grille.mots[i];
-    if (trouves.includes(i)) return setMessage(`Tu as déjà trouvé ${mot.mot}.`);
+    if (trouves.includes(i)) return setMessage(t.dejaTrouve(mot.mot));
     setTrouves([...trouves, i]);
-    setMessage(typo(`${mot.mot} trouvé !`));
+    setMessage(t.trouve(mot.mot));
     marquerVu("mots-meles", theme.id);
     sonJuste();
   }
@@ -94,10 +96,10 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     setCurseur(c);
     if (debut === null) {
       setDebut(c);
-      setMessage("Touche maintenant la dernière lettre du mot.");
+      setMessage(t.derniereLettre);
     } else if (debut === c) {
       setDebut(null);
-      setMessage("Sélection annulée.");
+      setMessage(t.annule);
     } else essayer(ligneEntre(debut, c, lignes));
   }
 
@@ -135,7 +137,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
   function surTouche(e: React.KeyboardEvent) {
     if (e.key === "Escape" && debut !== null) {
       setDebut(null);
-      setMessage("Sélection annulée.");
+      setMessage(t.annule);
     }
     const fleche = FLECHES[e.key];
     if (!fleche) return;
@@ -148,13 +150,13 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
 
   function demanderAide(i: number) {
     setAides([...aides, i]);
-    setMessage(`La première lettre est entourée. Ce mot vaut maintenant ${POINTS_MOT / 2} points.`);
+    setMessage(t.entouree(POINTS_MOT / 2));
   }
 
   function abandonner() {
     setAbandon(true);
     setDebut(null);
-    setMessage("Voici les mots qui restaient à trouver.");
+    setMessage(t.restants);
     marquerVu("mots-meles", theme.id);
   }
 
@@ -162,8 +164,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={grille.mots.length * POINTS_MOT} record={record} rejouer={rejouer}>
-          {trouves.length} {trouves.length > 1 ? "mots trouvés" : "mot trouvé"} sur {grille.mots.length}, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Chaque essai manqué retire {PENALITE} points, et une aide divise par deux les points du mot.
+          {commun.motsTrouves(trouves.length, grille.mots.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil(PENALITE)}
         </Resultat>
       </PageJeu>
     );
@@ -181,7 +182,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
       <div className="mots-duo">
         <div className="pierre">
           <div
-            ref={grilleRef} className="grille" role="group" aria-label={`Grille de ${lignes} lignes et ${COLONNES} colonnes`}
+            ref={grilleRef} className="grille" role="group" aria-label={t.grille(lignes, COLONNES)}
             onPointerDown={surAppui} onPointerMove={surMouvement} onPointerUp={surRelache}
             onPointerCancel={() => { appui.current = null; setTrace([]); }} onKeyDown={surTouche}
           >
@@ -192,7 +193,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                 <button
                   key={c} type="button" tabIndex={c === curseur ? 0 : -1} data-etat={etat} aria-pressed={c === debut}
                   data-aide={entourees.includes(c) || undefined} style={etat === "trouvee" ? { background: couleur } : undefined}
-                  aria-label={`${lettre}, ligne ${Math.floor(c / COLONNES) + 1}, colonne ${(c % COLONNES) + 1}${entourees.includes(c) ? ", première lettre d'un mot" : ""}`}
+                  aria-label={`${commun.caseGrille(lettre, Math.floor(c / COLONNES) + 1, (c % COLONNES) + 1)}${entourees.includes(c) ? `${ponctuation.virgule}${t.premiereLettre}` : ""}`}
                   onClick={() => { if (!aGlisse.current) toucher(c); aGlisse.current = false; }}
                 >
                   {lettre}
@@ -204,7 +205,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         <div className="mots-cote">
           <div>
             <h1>{theme.titre}</h1>
-            <p>{aide}</p>
+            <p>{t.directions[niveau]}</p>
             <p role="status" className="mots-message">{message}</p>
           </div>
           {termine && (
@@ -212,7 +213,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
               type="button" className="bouton bouton-rouge" ref={finRef}
               onClick={() => { setRecord(enregistrerScore("mots-meles", niveau, points)); sonFin(); }}
             >
-              Mon résultat
+              {commun.resultat}
             </button>
           )}
           <ul className="mots-indices">
@@ -226,9 +227,9 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                   </span>
                   {trouve || abandon ? <strong>{m.mot}</strong> : (
                     <span className="mots-aide">
-                      <strong>{enLettres(m.mot).length} lettres</strong>
-                      <button type="button" disabled={aides.includes(i)} onClick={() => demanderAide(i)} aria-label={`Aide : montrer la première lettre. Indice : ${m.indice}`}>
-                        {aides.includes(i) ? "Entourée" : "Aide"}
+                      <strong>{commun.lettres(enLettres(m.mot).length)}</strong>
+                      <button type="button" disabled={aides.includes(i)} onClick={() => demanderAide(i)} aria-label={t.demanderAide(m.indice)}>
+                        {aides.includes(i) ? t.aidePrise : t.aide}
                       </button>
                     </span>
                   )}
@@ -236,7 +237,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
               );
             })}
           </ul>
-          {!termine && <div><button type="button" className="bouton bouton-clair" onClick={abandonner}>Arrêter et voir les réponses</button></div>}
+          {!termine && <div><button type="button" className="bouton bouton-clair" onClick={abandonner}>{t.arreter}</button></div>}
         </div>
       </div>
     </PageJeu>

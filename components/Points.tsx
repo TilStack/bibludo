@@ -1,11 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useTextes } from "./Langue";
 
 const DUREE = 500;
 
 /** Score de la partie : il défile jusqu'à sa nouvelle valeur. */
 export function Points({ valeur }: { valeur: number }) {
+  const t = useTextes().partie;
   const [affiche, setAffiche] = useState(valeur);
   const depart = useRef(valeur);
   const boite = useRef<HTMLDivElement>(null);
@@ -25,5 +27,5 @@ export function Points({ valeur }: { valeur: number }) {
     return () => cancelAnimationFrame(image);
   }, [valeur]);
 
-  return <div ref={boite} className="points">{affiche} pts</div>;
+  return <div ref={boite} className="points">{t.pts(affiche)}</div>;
 }

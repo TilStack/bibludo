@@ -1,6 +1,9 @@
+import { useTextes } from "../Langue";
+
 export function Arche() {
+  const t = useTextes().decors;
   return (
-    <svg viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="L'arche de Noé sur la mer, sous un arc-en-ciel">
+    <svg viewBox="0 0 1440 810" preserveAspectRatio="xMaxYMax slice" role="img" aria-label={t.arche}>
     <defs><linearGradient id="c1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fd6ee" /><stop offset=".75" stopColor="#e2f6f1" /></linearGradient>
     <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2fa9b8" /><stop offset="1" stopColor="#14748f" /></linearGradient>
     <clipPath id="k1"><path d="M790 520 Q1060 560 1340 505 Q1322 660 1235 690 H885 Q808 650 790 520Z" /></clipPath></defs>

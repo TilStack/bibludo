@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import questionsJson from "@/content/quiz.json";
 import {
-  NIVEAUX, type Niveau, pointsQuestion, type Question,
+  type Niveau, pointsQuestion, type Question,
   reponsesRetirees, scoreMaximum, tirerPartie,
 } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
@@ -11,13 +10,14 @@ import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { EnTete } from "./EnTete";
+import { useTextes } from "./Langue";
 import { Points } from "./Points";
 import { Resultat } from "./Resultat";
 
-const QUESTIONS = questionsJson as Question[];
-
-export function Quiz() {
+export function Quiz({ questions }: { questions: Question[] }) {
+  const t = useTextes().quiz;
   const monte = useMonte();
+  const titre = useTextes().jeux.quiz.nom;
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
@@ -25,16 +25,17 @@ export function Quiz() {
   if (!monte) {
     return (
       <div className="page page-quiz">
-        <EnTete titre="Quiz biblique" retour="/jeux" />
-        <main className="contenu"><h1 className="question">Préparation des questions…</h1></main>
+        <EnTete titre={titre} retour="/jeux" />
+        <main className="contenu"><h1 className="question">{t.attente}</h1></main>
       </div>
     );
   }
-  return <Partie key={numero} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
+  return <Partie key={numero} questions={questions} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
-function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [partie] = useState(() => tirerPartie(QUESTIONS, niveau, dejaVus("quiz")));
+function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau: Niveau; rejouer: () => void }) {
+  const { quiz: t, partie: commun, jeux, niveaux, auNiveau, ponctuation } = useTextes();
+  const [partie] = useState(() => tirerPartie(questions, niveau, dejaVus("quiz")));
   const [index, setIndex] = useState(0);
   const [points, setPoints] = useState(0);
   const [choix, setChoix] = useState<string | null>(null);
@@ -96,12 +97,12 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         <path d="M0 60Q180 0 360 50T720 50T1080 50T1440 40V170H0Z" />
         <path d="M0 105Q90 80 180 105T360 105T540 105T720 105T900 105T1080 105T1260 105T1440 105V170H0Z" />
       </svg>
-      <EnTete titre="Quiz biblique" retour="/jeux"><Points valeur={points} /></EnTete>
+      <EnTete titre={jeux.quiz.nom} retour="/jeux"><Points valeur={points} /></EnTete>
       <main className="contenu">
         {fini ? (
           <Resultat titreRef={titreRef} points={points} maximum={maximum} record={record} rejouer={rejouer}>
-            {bonnes} {bonnes > 1 ? "bonnes réponses" : "bonne réponse"} sur 10, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-            {points >= 0.8 * maximum ? "Très solide, même sur les questions difficiles." : "Les questions difficiles rapportent trois fois plus que les faciles."}
+            {t.fin(bonnes, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}
+            {points >= 0.8 * maximum ? t.solide : t.conseil}
           </Resultat>
         ) : (
           <>
@@ -115,8 +116,8 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                 ))}
               </div>
               <div className="progression">
-                <span>Question {index + 1} sur {partie.length}</span>
-                <strong>{NIVEAUX[question.niveau - 1]}, {valeur} points</strong>
+                <span>{t.rang(index + 1, partie.length)}</span>
+                <strong>{niveaux[question.niveau - 1]}{ponctuation.virgule}{commun.points(valeur)}</strong>
               </div>
             </div>
             <h1 key={question.id} className="question" ref={titreRef} tabIndex={-1}>{typo(question.question)}</h1>
@@ -128,7 +129,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                 return (
                   <button key={reponse} type="button" data-etat={etat} disabled={repondu || retiree} onClick={() => repondre(reponse)}>
                     <span>{reponse}</span>
-                    <small>{etat === "juste" ? "Bonne réponse" : etat === "faux" ? "Ton choix" : etat === "retiree" ? "Éliminée" : ""}</small>
+                    <small>{etat === "juste" ? t.bonne : etat === "faux" ? t.tonChoix : etat === "retiree" ? t.eliminee : ""}</small>
                   </button>
                 );
               })}
@@ -136,11 +137,11 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
             {repondu ? (
               <div role="status" className="verdict">
                 <div>
-                  <h2>{juste ? `Exact, +\u00a0${valeur} points` : `Raté, c'était${"\u00a0"}: ${question.bonne}`}</h2>
+                  <h2>{juste ? t.exact(valeur) : t.rate(question.bonne)}</h2>
                   <p>{typo(question.explication)} <strong>{typo(question.reference)}</strong></p>
                 </div>
                 <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
-                  {derniere ? "Mon résultat" : "Suivant"}
+                  {derniere ? commun.resultat : commun.suivant}
                 </button>
               </div>
             ) : (
@@ -149,7 +150,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
                   type="button" className="bouton bouton-clair" disabled={jokerPris}
                   onClick={() => { setJokerPris(true); setRetirees(reponsesRetirees(question)); }}
                 >
-                  {jokerPris ? "Joker déjà utilisé" : "Joker\u00a0: retirer deux réponses, points divisés par deux"}
+                  {jokerPris ? t.jokerPris : t.joker}
                 </button>
               </div>
             )}

@@ -1,0 +1,512 @@
+[
+  {
+    "id": "genese-1-1",
+    "niveau": 1,
+    "texte": "En el [principio] crió Dios los [cielos] y la [tierra].",
+    "intrus": [
+      "mañana",
+      "aguas",
+      "luz"
+    ],
+    "reference": "Génesis 1:1"
+  },
+  {
+    "id": "psaume-23-1",
+    "niveau": 1,
+    "texte": "Jehová es mi [pastor]; [nada] me [faltará].",
+    "intrus": [
+      "rey",
+      "siempre",
+      "asustará"
+    ],
+    "reference": "Salmo 23:1"
+  },
+  {
+    "id": "psaume-23-2",
+    "niveau": 1,
+    "texte": "En lugares de delicados [pastos] me hará yacer:\njunto á [aguas] de [reposo] me pastoreará.",
+    "intrus": [
+      "jardines",
+      "montes",
+      "peligro"
+    ],
+    "reference": "Salmo 23:2"
+  },
+  {
+    "id": "psaume-119-105",
+    "niveau": 1,
+    "texte": "[Lámpara] es á mis [pies] tu palabra,\ny lumbrera á mi [camino].",
+    "intrus": [
+      "Estrella",
+      "manos",
+      "puerta"
+    ],
+    "reference": "Salmo 119:105"
+  },
+  {
+    "id": "jean-3-16",
+    "niveau": 1,
+    "texte": "Porque de tal manera amó Dios al [mundo], que ha dado á su [Hijo] unigénito, para que todo aquel que en él cree, no se [pierda], mas tenga vida eterna.",
+    "intrus": [
+      "pueblo",
+      "ángel",
+      "duerma"
+    ],
+    "reference": "Juan 3:16"
+  },
+  {
+    "id": "philippiens-4-13",
+    "niveau": 1,
+    "texte": "[Todo] lo puedo en [Cristo] que me [fortalece].",
+    "intrus": [
+      "Algo",
+      "silencio",
+      "consuela"
+    ],
+    "reference": "Filipenses 4:13"
+  },
+  {
+    "id": "matthieu-7-7",
+    "niveau": 1,
+    "texte": "[Pedid], y se os dará; [buscad], y hallaréis; [llamad], y se os abrirá.",
+    "intrus": [
+      "Hablad",
+      "corred",
+      "esperad"
+    ],
+    "reference": "Mateo 7:7"
+  },
+  {
+    "id": "jean-14-6",
+    "niveau": 1,
+    "texte": "Yo soy el [camino], y la [verdad], y la [vida]: nadie viene al Padre, sino por mí.",
+    "intrus": [
+      "pastor",
+      "puerta",
+      "luz"
+    ],
+    "reference": "Juan 14:6"
+  },
+  {
+    "id": "matthieu-5-14",
+    "niveau": 1,
+    "texte": "Vosotros sois la [luz] del [mundo]: una ciudad asentada sobre un [monte] no se puede esconder.",
+    "intrus": [
+      "alegría",
+      "templo",
+      "río"
+    ],
+    "reference": "Mateo 5:14"
+  },
+  {
+    "id": "matthieu-11-28",
+    "niveau": 1,
+    "texte": "Venid á mí todos los que estáis [trabajados] y [cargados], que yo os haré [descansar].",
+    "intrus": [
+      "hambrientos",
+      "perdidos",
+      "cantar"
+    ],
+    "reference": "Mateo 11:28"
+  },
+  {
+    "id": "luc-2-11",
+    "niveau": 1,
+    "texte": "Que os ha nacido hoy, en la [ciudad] de David, un [Salvador], que es CRISTO el [Señor].",
+    "intrus": [
+      "casa",
+      "profeta",
+      "rey"
+    ],
+    "reference": "Lucas 2:11"
+  },
+  {
+    "id": "luc-2-14",
+    "niveau": 1,
+    "texte": "[Gloria] en las alturas á Dios, y en la tierra [paz], buena [voluntad] para con los hombres.",
+    "intrus": [
+      "Honra",
+      "alegría",
+      "noticia"
+    ],
+    "reference": "Lucas 2:14"
+  },
+  {
+    "id": "psaume-121-2",
+    "niveau": 1,
+    "texte": "Mi [socorro] viene de Jehová, que hizo los [cielos] y la [tierra].",
+    "intrus": [
+      "gozo",
+      "montes",
+      "mar"
+    ],
+    "reference": "Salmo 121:2"
+  },
+  {
+    "id": "matthieu-19-14",
+    "niveau": 1,
+    "texte": "Dejad á los [niños], y no les [impidáis] de venir á mí; porque de los tales es el [reino] de los cielos.",
+    "intrus": [
+      "corderos",
+      "enseñéis",
+      "tesoro"
+    ],
+    "reference": "Mateo 19:14"
+  },
+  {
+    "id": "1-jean-4-8",
+    "niveau": 1,
+    "texte": "El que no [ama], no [conoce] á Dios; porque Dios es [amor].",
+    "intrus": [
+      "escucha",
+      "busca",
+      "luz"
+    ],
+    "reference": "1 Juan 4:8"
+  },
+  {
+    "id": "exode-20-12",
+    "niveau": 2,
+    "texte": "Honra á tu [padre] y á tu [madre], porque tus [días] se alarguen en la tierra que Jehová tu Dios te da.",
+    "intrus": [
+      "hermano",
+      "hermana",
+      "años"
+    ],
+    "reference": "Éxodo 20:12"
+  },
+  {
+    "id": "josue-1-9",
+    "niveau": 2,
+    "texte": "Mira que te mando que te [esfuerces] y seas [valiente]: no [temas] ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.",
+    "intrus": [
+      "levantes",
+      "paciente",
+      "hables"
+    ],
+    "reference": "Josué 1:9"
+  },
+  {
+    "id": "psaume-23-4",
+    "niveau": 2,
+    "texte": "Aunque ande en [valle] de sombra de muerte, no temeré [mal] alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán [aliento].",
+    "intrus": [
+      "noche",
+      "ruido",
+      "sueño"
+    ],
+    "reference": "Salmo 23:4"
+  },
+  {
+    "id": "psaume-46-2",
+    "niveau": 2,
+    "texte": "Dios es nuestro [amparo] y [fortaleza], nuestro pronto [auxilio] en las tribulaciones.",
+    "intrus": [
+      "juez",
+      "roca",
+      "descanso"
+    ],
+    "reference": "Salmo 46:1"
+  },
+  {
+    "id": "proverbes-3-5",
+    "niveau": 2,
+    "texte": "Fíate de Jehová de todo tu [corazón], y no [estribes] en tu [prudencia].",
+    "intrus": [
+      "espíritu",
+      "pienses",
+      "riqueza"
+    ],
+    "reference": "Proverbios 3:5"
+  },
+  {
+    "id": "proverbes-15-1",
+    "niveau": 2,
+    "texte": "La [blanda] respuesta quita la [ira]: mas la palabra [áspera] hace subir el furor.",
+    "intrus": [
+      "sabia",
+      "tormenta",
+      "falsa"
+    ],
+    "reference": "Proverbios 15:1"
+  },
+  {
+    "id": "romains-8-28",
+    "niveau": 2,
+    "texte": "Y sabemos que á los que á Dios [aman], todas las [cosas] les ayudan á [bien].",
+    "intrus": [
+      "buscan",
+      "gentes",
+      "comer"
+    ],
+    "reference": "Romanos 8:28"
+  },
+  {
+    "id": "romains-12-12",
+    "niveau": 2,
+    "texte": "Gozosos en la [esperanza]; [sufridos] en la tribulación; constantes en la [oración].",
+    "intrus": [
+      "victoria",
+      "callados",
+      "lectura"
+    ],
+    "reference": "Romanos 12:12"
+  },
+  {
+    "id": "1-corinthiens-13-13",
+    "niveau": 2,
+    "texte": "Y ahora permanecen la [fe], la [esperanza], y la caridad, estas tres: empero la [mayor] de ellas es la caridad.",
+    "intrus": [
+      "paz",
+      "alegría",
+      "primera"
+    ],
+    "reference": "1 Corintios 13:13"
+  },
+  {
+    "id": "matthieu-5-9",
+    "niveau": 2,
+    "texte": "Bienaventurados los [pacificadores]: porque ellos serán [llamados] [hijos] de Dios.",
+    "intrus": [
+      "misericordiosos",
+      "hechos",
+      "amigos"
+    ],
+    "reference": "Mateo 5:9"
+  },
+  {
+    "id": "matthieu-5-16",
+    "niveau": 2,
+    "texte": "Así alumbre vuestra [luz] delante de los hombres, para que vean vuestras [obras] buenas, y [glorifiquen] á vuestro Padre que está en los cielos.",
+    "intrus": [
+      "lámpara",
+      "casas",
+      "busquen"
+    ],
+    "reference": "Mateo 5:16"
+  },
+  {
+    "id": "jeremie-29-11",
+    "niveau": 2,
+    "texte": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de [paz], y no de [mal], para daros el [fin] que esperáis.",
+    "intrus": [
+      "ira",
+      "bien",
+      "oro"
+    ],
+    "reference": "Jeremías 29:11"
+  },
+  {
+    "id": "jean-8-12",
+    "niveau": 2,
+    "texte": "Yo soy la luz del [mundo]: el que me [sigue], no andará en [tinieblas], mas tendrá la lumbre de la vida.",
+    "intrus": [
+      "pueblo",
+      "busca",
+      "desiertos"
+    ],
+    "reference": "Juan 8:12"
+  },
+  {
+    "id": "2-corinthiens-5-17",
+    "niveau": 2,
+    "texte": "De modo que si alguno está en Cristo, [nueva] criatura es: las cosas [viejas] pasaron; he aquí todas son [hechas] nuevas.",
+    "intrus": [
+      "buena",
+      "malas",
+      "dichas"
+    ],
+    "reference": "2 Corintios 5:17"
+  },
+  {
+    "id": "psaume-133-1",
+    "niveau": 2,
+    "texte": "¡Mirad cuán [bueno] y cuán [delicioso] es habitar los [hermanos] igualmente en uno!",
+    "intrus": [
+      "raro",
+      "difícil",
+      "amigos"
+    ],
+    "reference": "Salmo 133:1"
+  },
+  {
+    "id": "psaume-1-3",
+    "niveau": 3,
+    "texte": "Y será como el [árbol] plantado junto á arroyos de aguas, que da su [fruto] en su [tiempo], y su [hoja] no cae; y todo lo que hace, prosperará.",
+    "intrus": [
+      "cedro",
+      "sombra",
+      "jardín",
+      "rama"
+    ],
+    "reference": "Salmo 1:3"
+  },
+  {
+    "id": "psaume-139-14",
+    "niveau": 3,
+    "texte": "Te [alabaré]; porque formidables, [maravillosas] son tus [obras]: estoy maravillado, y mi [alma] lo conoce mucho.",
+    "intrus": [
+      "serviré",
+      "antiguas",
+      "palabras",
+      "casa"
+    ],
+    "reference": "Salmo 139:14"
+  },
+  {
+    "id": "proverbes-17-22",
+    "niveau": 3,
+    "texte": "El corazón [alegre] produce buena [disposición]: mas el espíritu [triste] seca los [huesos].",
+    "intrus": [
+      "paciente",
+      "comida",
+      "celoso",
+      "ojos"
+    ],
+    "reference": "Proverbios 17:22"
+  },
+  {
+    "id": "proverbes-22-6",
+    "niveau": 3,
+    "texte": "[Instruye] al [niño] en su [carrera]: aun cuando fuere [viejo] no se apartará de ella.",
+    "intrus": [
+      "Castiga",
+      "rey",
+      "casa",
+      "rico"
+    ],
+    "reference": "Proverbios 22:6"
+  },
+  {
+    "id": "esaie-9-5",
+    "niveau": 3,
+    "texte": "Porque un [niño] nos es nacido, [hijo] nos es dado; y el [principado] sobre su [hombro].",
+    "intrus": [
+      "rey",
+      "salvador",
+      "manto",
+      "trono"
+    ],
+    "reference": "Isaías 9:6"
+  },
+  {
+    "id": "esaie-40-31",
+    "niveau": 3,
+    "texte": "Mas los que esperan á Jehová tendrán nuevas [fuerzas]; levantarán las [alas] como [águilas]; correrán, y no se [cansarán].",
+    "intrus": [
+      "casas",
+      "manos",
+      "palomas",
+      "perderán"
+    ],
+    "reference": "Isaías 40:31"
+  },
+  {
+    "id": "esaie-53-5",
+    "niveau": 3,
+    "texte": "Mas él [herido] fué por nuestras rebeliones, [molido] por nuestros pecados: el [castigo] de nuestra paz sobre él; y por su llaga fuimos nosotros [curados].",
+    "intrus": [
+      "vendido",
+      "llamado",
+      "camino",
+      "juzgados"
+    ],
+    "reference": "Isaías 53:5"
+  },
+  {
+    "id": "lamentations-3-22",
+    "niveau": 3,
+    "texte": "Es por la [misericordia] de Jehová que no somos [consumidos], porque nunca decayeron sus misericordias. Nuevas son cada [mañana]; grande es tu [fidelidad].",
+    "intrus": [
+      "promesa",
+      "llamados",
+      "semana",
+      "casa"
+    ],
+    "reference": "Lamentaciones 3:22-23"
+  },
+  {
+    "id": "michee-6-8",
+    "niveau": 3,
+    "texte": "Oh hombre, él te ha declarado qué sea lo [bueno], y qué pida de ti Jehová: solamente hacer [juicio], y amar [misericordia], y humillarte para [andar] con tu Dios.",
+    "intrus": [
+      "nuevo",
+      "fiesta",
+      "riqueza",
+      "hablar"
+    ],
+    "reference": "Miqueas 6:8"
+  },
+  {
+    "id": "sophonie-3-17",
+    "niveau": 3,
+    "texte": "Jehová en medio de ti, [poderoso], él [salvará]; gozaráse sobre ti con [alegría], callará de amor, se regocijará sobre ti con [cantar].",
+    "intrus": [
+      "escondido",
+      "dormirá",
+      "lágrimas",
+      "trompetas"
+    ],
+    "reference": "Sofonías 3:17"
+  },
+  {
+    "id": "philippiens-4-6",
+    "niveau": 3,
+    "texte": "Por nada estéis [afanosos]; sino sean notorias vuestras [peticiones] delante de Dios en toda [oración] y ruego, con hacimiento de [gracias].",
+    "intrus": [
+      "alegres",
+      "faltas",
+      "comida",
+      "ofrendas"
+    ],
+    "reference": "Filipenses 4:6"
+  },
+  {
+    "id": "ephesiens-2-8",
+    "niveau": 3,
+    "texte": "Porque por [gracia] sois [salvos] por la [fe]; y esto no de vosotros, pues es [don] de Dios.",
+    "intrus": [
+      "fuerza",
+      "sabios",
+      "ley",
+      "orden"
+    ],
+    "reference": "Efesios 2:8"
+  },
+  {
+    "id": "2-timothee-1-7",
+    "niveau": 3,
+    "texte": "Porque no nos ha dado Dios el espíritu de [temor], sino el de [fortaleza], y de [amor], y de [templanza].",
+    "intrus": [
+      "ira",
+      "alegría",
+      "pobreza",
+      "esperanza"
+    ],
+    "reference": "2 Timoteo 1:7"
+  },
+  {
+    "id": "hebreux-4-12",
+    "niveau": 3,
+    "texte": "Porque la palabra de Dios es [viva] y eficaz, y más penetrante que toda [espada] de dos [filos]: y que alcanza hasta partir el [alma].",
+    "intrus": [
+      "santa",
+      "lanza",
+      "puntas",
+      "roca"
+    ],
+    "reference": "Hebreos 4:12"
+  },
+  {
+    "id": "hebreux-11-1",
+    "niveau": 3,
+    "texte": "Es pues la fe la [sustancia] de las cosas que se [esperan], la [demostración] de las cosas que no se [ven].",
+    "intrus": [
+      "sombra",
+      "piden",
+      "promesa",
+      "dicen"
+    ],
+    "reference": "Hebreos 11:1"
+  }
+]

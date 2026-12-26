@@ -1,0 +1,392 @@
+[
+  {
+    "id": "noe-colombe",
+    "niveau": 1,
+    "question": "Which bird brings Noah an olive leaf?",
+    "bonne": "A dove",
+    "mauvaises": [
+      "A raven",
+      "A turtledove",
+      "A sparrow"
+    ],
+    "explication": "The raven went out first, but it is the dove that comes back with the leaf.",
+    "reference": "Genesis 8:6-11"
+  },
+  {
+    "id": "moise-panier",
+    "niveau": 1,
+    "question": "What does Moses' mother hide him in by the river?",
+    "bonne": "A basket of bulrushes",
+    "mauvaises": [
+      "A clay jar",
+      "A dry well",
+      "A cave"
+    ],
+    "explication": "She coats it with pitch, puts the child in it and lays it among the reeds.",
+    "reference": "Exodus 2:3"
+  },
+  {
+    "id": "sortie-egypte",
+    "niveau": 1,
+    "question": "Whom does God send to Pharaoh to bring Israel out of Egypt?",
+    "bonne": "Moses",
+    "mauvaises": [
+      "Joshua",
+      "Joseph",
+      "Abraham"
+    ],
+    "explication": "God calls him from the burning bush. Joshua is the one who will lead the people into Canaan.",
+    "reference": "Exodus 3:1-10"
+  },
+  {
+    "id": "david-pierres",
+    "niveau": 1,
+    "question": "How many stones does David choose from the brook before he faces Goliath?",
+    "bonne": "Five",
+    "mauvaises": [
+      "One",
+      "Three",
+      "Seven"
+    ],
+    "explication": "He chooses five, but one is enough.",
+    "reference": "1 Samuel 17:40, 49"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "question": "Who is thrown into a den of lions because he kept praying to God?",
+    "bonne": "Daniel",
+    "mauvaises": [
+      "Jeremiah",
+      "Elijah",
+      "Samson"
+    ],
+    "explication": "God shuts the lions' mouths, and Daniel comes out unharmed.",
+    "reference": "Daniel 6:10-23"
+  },
+  {
+    "id": "jonas-jours",
+    "niveau": 1,
+    "question": "How long does Jonah stay in the belly of the great fish?",
+    "bonne": "Three days and three nights",
+    "mauvaises": [
+      "One day and one night",
+      "Seven days and seven nights",
+      "Forty days and forty nights"
+    ],
+    "explication": "Jesus recalls these three days and three nights when he speaks of himself.",
+    "reference": "Jonah 1:17; Matthew 12:40"
+  },
+  {
+    "id": "bethleem",
+    "niveau": 1,
+    "question": "In which town was Jesus born?",
+    "bonne": "Bethlehem",
+    "mauvaises": [
+      "Nazareth",
+      "Jerusalem",
+      "Capernaum"
+    ],
+    "explication": "He grew up in Nazareth, but he was born in Bethlehem.",
+    "reference": "Matthew 2:1, 23"
+  },
+  {
+    "id": "bapteme",
+    "niveau": 1,
+    "question": "Who baptises Jesus in the Jordan?",
+    "bonne": "John the Baptist",
+    "mauvaises": [
+      "Peter",
+      "The apostle John",
+      "Philip"
+    ],
+    "explication": "John the Baptist hesitates at first: he feels that he should be the one baptised by Jesus.",
+    "reference": "Matthew 3:13-17"
+  },
+  {
+    "id": "douze",
+    "niveau": 1,
+    "question": "How many apostles does Jesus choose from among his disciples?",
+    "bonne": "Twelve",
+    "mauvaises": [
+      "Seven",
+      "Ten",
+      "Forty"
+    ],
+    "explication": "He chooses them after spending the whole night in prayer.",
+    "reference": "Luke 6:12-13"
+  },
+  {
+    "id": "cinq-pains",
+    "niveau": 1,
+    "question": "What does Jesus use to feed five thousand men?",
+    "bonne": "Five loaves and two fishes",
+    "mauvaises": [
+      "Seven loaves and a few little fishes",
+      "Twelve loaves and two fishes",
+      "Five loaves and seven fishes"
+    ],
+    "explication": "The seven loaves belong to another story, the one about the four thousand.",
+    "reference": "Matthew 14:17-21; 15:34-38"
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "question": "Who leads Israel after the death of Moses?",
+    "bonne": "Joshua",
+    "mauvaises": [
+      "Caleb",
+      "Aaron",
+      "Eleazar"
+    ],
+    "explication": "Caleb had trusted God too, but Joshua is the one who leads the people.",
+    "reference": "Joshua 1:1-2"
+  },
+  {
+    "id": "samuel-eli",
+    "niveau": 2,
+    "question": "Who realises that God is calling young Samuel?",
+    "bonne": "Eli",
+    "mauvaises": [
+      "Elkanah",
+      "Nathan",
+      "Saul"
+    ],
+    "explication": "Samuel runs to Eli three times before the old priest understands.",
+    "reference": "1 Samuel 3:4-9"
+  },
+  {
+    "id": "salomon-sagesse",
+    "niveau": 2,
+    "question": "What does Solomon ask God for at Gibeon?",
+    "bonne": "A wise heart to judge well",
+    "mauvaises": [
+      "A long life",
+      "Victory over his enemies",
+      "Riches"
+    ],
+    "explication": "God also gives him riches and honour, which he had not asked for.",
+    "reference": "1 Kings 3:5-13"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "question": "Which queen goes to the king without being called, at the risk of her life?",
+    "bonne": "Esther",
+    "mauvaises": [
+      "Vashti",
+      "Jezebel",
+      "The queen of Sheba"
+    ],
+    "explication": "Vashti had refused to come when the king called her.",
+    "reference": "Esther 4:11 to 5:2"
+  },
+  {
+    "id": "jonas-ninive",
+    "niveau": 2,
+    "question": "To which city does God send Jonah?",
+    "bonne": "Nineveh",
+    "mauvaises": [
+      "Tarshish",
+      "Joppa",
+      "Babylon"
+    ],
+    "explication": "Jonah boards a ship at Joppa bound for Tarshish, to run away from his mission.",
+    "reference": "Jonah 1:1-3"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "question": "What is Jesus' first miracle in the Gospel of John?",
+    "bonne": "Water turned into wine",
+    "mauvaises": [
+      "The feeding of the five thousand",
+      "The raising of Lazarus",
+      "Walking on water"
+    ],
+    "explication": "It takes place at a wedding, in Cana of Galilee.",
+    "reference": "John 2:1-11"
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "question": "What kind of tree does Zacchaeus climb to see Jesus?",
+    "bonne": "A sycomore",
+    "mauvaises": [
+      "A fig tree",
+      "An olive tree",
+      "A palm tree"
+    ],
+    "explication": "He was short, and the crowd kept him from seeing.",
+    "reference": "Luke 19:2-4"
+  },
+  {
+    "id": "judas-prix",
+    "niveau": 2,
+    "question": "How many pieces of silver does Judas get for betraying Jesus?",
+    "bonne": "Thirty",
+    "mauvaises": [
+      "Twenty",
+      "Forty",
+      "A hundred"
+    ],
+    "explication": "Twenty is the price Joseph was sold for by his brothers.",
+    "reference": "Matthew 26:14-15; Genesis 37:28"
+  },
+  {
+    "id": "thomas",
+    "niveau": 2,
+    "question": "Which disciple refuses to believe in the resurrection without seeing the print of the nails?",
+    "bonne": "Thomas",
+    "mauvaises": [
+      "Peter",
+      "Philip",
+      "Nathanael"
+    ],
+    "explication": "Eight days later he sees Jesus and answers: “My Lord and my God.”",
+    "reference": "John 20:24-28"
+  },
+  {
+    "id": "damas",
+    "niveau": 2,
+    "question": "Near which city does a light from heaven shine around Saul?",
+    "bonne": "Damascus",
+    "mauvaises": [
+      "Antioch",
+      "Jerusalem",
+      "Ephesus"
+    ],
+    "explication": "He was on his way to arrest disciples there. He will leave it preaching Jesus.",
+    "reference": "Acts 9:1-20"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "question": "Which woman judges Israel, sitting under a palm tree?",
+    "bonne": "Deborah",
+    "mauvaises": [
+      "Jael",
+      "Huldah",
+      "Miriam"
+    ],
+    "explication": "Jael appears in the same story, but Deborah is the judge.",
+    "reference": "Judges 4:4-5"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "question": "Which judge goes into battle with only three hundred men?",
+    "bonne": "Gideon",
+    "mauvaises": [
+      "Barak",
+      "Jephthah",
+      "Samson"
+    ],
+    "explication": "God cuts down his army twice. It had thirty-two thousand men at the start.",
+    "reference": "Judges 7:2-7"
+  },
+  {
+    "id": "ezechias",
+    "niveau": 3,
+    "question": "How many years does God add to the life of King Hezekiah, who is very ill?",
+    "bonne": "Fifteen",
+    "mauvaises": [
+      "Seven",
+      "Ten",
+      "Forty"
+    ],
+    "explication": "As a sign, the shadow goes back ten degrees.",
+    "reference": "2 Kings 20:1-11"
+  },
+  {
+    "id": "belschatsar",
+    "niveau": 3,
+    "question": "Which king sees a hand writing on the wall of his palace?",
+    "bonne": "Belshazzar",
+    "mauvaises": [
+      "Nebuchadnezzar",
+      "Darius",
+      "Cyrus"
+    ],
+    "explication": "Daniel reads the writing during Belshazzar's feast.",
+    "reference": "Daniel 5:1-30"
+  },
+  {
+    "id": "osee",
+    "niveau": 3,
+    "question": "Which prophet marries Gomer at God's command?",
+    "bonne": "Hosea",
+    "mauvaises": [
+      "Amos",
+      "Joel",
+      "Micah"
+    ],
+    "explication": "His marriage becomes a picture of God's love for an unfaithful people.",
+    "reference": "Hosea 1:2-3"
+  },
+  {
+    "id": "malchus",
+    "niveau": 3,
+    "question": "What is the name of the servant whose ear Peter cuts off?",
+    "bonne": "Malchus",
+    "mauvaises": [
+      "Barabbas",
+      "Cleopas",
+      "Simon of Cyrene"
+    ],
+    "explication": "Only the Gospel of John gives his name.",
+    "reference": "John 18:10"
+  },
+  {
+    "id": "matthias",
+    "niveau": 3,
+    "question": "Who is chosen to replace Judas among the twelve apostles?",
+    "bonne": "Matthias",
+    "mauvaises": [
+      "Barnabas",
+      "Silas",
+      "Joseph Barsabas"
+    ],
+    "explication": "Two men are put forward, Joseph Barsabas and Matthias. The lot falls on Matthias.",
+    "reference": "Acts 1:23-26"
+  },
+  {
+    "id": "eutychus",
+    "niveau": 3,
+    "question": "Which young man falls asleep and drops from a window while Paul is speaking?",
+    "bonne": "Eutychus",
+    "mauvaises": [
+      "Tychicus",
+      "Trophimus",
+      "Onesimus"
+    ],
+    "explication": "He falls from the third floor. Paul goes down, and the young man is brought back alive.",
+    "reference": "Acts 20:7-12"
+  },
+  {
+    "id": "malte",
+    "niveau": 3,
+    "question": "On which island does Paul find safety after his shipwreck?",
+    "bonne": "Malta",
+    "mauvaises": [
+      "Cyprus",
+      "Crete",
+      "Patmos"
+    ],
+    "explication": "A viper fastens on his hand, but he comes to no harm. The King James Bible calls the island Melita.",
+    "reference": "Acts 28:1-5"
+  },
+  {
+    "id": "lois",
+    "niveau": 3,
+    "question": "What is the name of Timothy's grandmother?",
+    "bonne": "Lois",
+    "mauvaises": [
+      "Eunice",
+      "Lydia",
+      "Phoebe"
+    ],
+    "explication": "Eunice is his mother. Paul praises the sincere faith of both women.",
+    "reference": "2 Timothy 1:5"
+  }
+]

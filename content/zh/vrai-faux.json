@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "创世记里的禁果是苹果。",
+    "vrai": false,
+    "explication": "经文只说是那棵树上的果子，苹果的说法来自传统。",
+    "reference": "创世记 3:3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "摩西带领百姓一直走进应许之地。",
+    "vrai": false,
+    "explication": "他只从远处看见那地。带百姓进去的是约书亚。",
+    "reference": "申命记 34:4-5；约书亚记 1:1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "约拿书说，吞下约拿的是一条鲸鱼。",
+    "vrai": false,
+    "explication": "书中只说是一条大鱼，没有说是哪一种。",
+    "reference": "约拿书 1:17"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "大卫是兄弟中最年长的。",
+    "vrai": false,
+    "explication": "他是耶西最小的儿子。撒母耳来的时候，他正在放羊。",
+    "reference": "撒母耳记上 16:11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "神在创造的第六日歇了工。",
+    "vrai": false,
+    "explication": "第六日神造了人，第七日才歇了工。",
+    "reference": "创世记 1:27-31；2:2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "亚伯杀了他的哥哥该隐。",
+    "vrai": false,
+    "explication": "正好相反：该隐嫉妒亚伯，把他杀了。",
+    "reference": "创世记 4:8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "耶稣在耶路撒冷的一场婚宴上把水变成酒。",
+    "vrai": false,
+    "explication": "那场婚宴在加利利的迦拿。",
+    "reference": "约翰福音 2:1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "圣经的第一卷书是出埃及记。",
+    "vrai": false,
+    "explication": "第一卷是创世记，出埃及记紧跟在后面。",
+    "reference": "创世记 1:1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "摩西看见的荆棘烧成了灰。",
+    "vrai": false,
+    "explication": "荆棘着火，却没有烧毁，摩西正因为这样才走近去看。",
+    "reference": "出埃及记 3:2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "在比喻里，牧人为了照顾别的羊，放弃了那只迷失的羊。",
+    "vrai": false,
+    "explication": "他撇下那九十九只，去找那一只，直到找着。",
+    "reference": "路加福音 15:4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "大卫没有穿盔甲就去迎战歌利亚。",
+    "vrai": true,
+    "explication": "他试过扫罗的盔甲，但是穿不惯，就脱了下来。",
+    "reference": "撒母耳记上 17:38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "耶稣在拿撒勒长大。",
+    "vrai": true,
+    "explication": "他出生在伯利恒，后来全家住在拿撒勒。",
+    "reference": "路加福音 2:39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "洪水的时候，大雨下了四十昼夜。",
+    "vrai": true,
+    "explication": "雨停以后，水过了更久才退去。",
+    "reference": "创世记 7:12、24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "约瑟是被自己的哥哥们卖掉的。",
+    "vrai": true,
+    "explication": "他在埃及向他们提起这件事，然后饶恕了他们。",
+    "reference": "创世记 45:4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "但以理在狮子坑里过了一整夜。",
+    "vrai": true,
+    "explication": "王一夜没有睡，天一亮就跑去，发现他还活着。",
+    "reference": "但以理书 6:16-23"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "彼得三次不认耶稣。",
+    "vrai": true,
+    "explication": "随后鸡就叫了，正如耶稣说过的，彼得就痛哭。",
+    "reference": "马太福音 26:69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "彼得曾经在水面上行走。",
+    "vrai": true,
+    "explication": "他走向耶稣，后来见风很大就害怕，开始往下沉。",
+    "reference": "马太福音 14:28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "加略人犹大是十二使徒之一。",
+    "vrai": true,
+    "explication": "他在十二人的名单里，排在最后。",
+    "reference": "马太福音 10:2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "耶稣在第三天复活了。",
+    "vrai": true,
+    "explication": "保罗提醒哥林多的信徒，这是福音的核心。",
+    "reference": "哥林多前书 15:3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "撒该爬上树，是因为他个子矮。",
+    "vrai": true,
+    "explication": "人群挡住了他，他就爬上了桑树。",
+    "reference": "路加福音 19:3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "马太福音说，来朝拜的博士有三位。",
+    "vrai": false,
+    "explication": "书中提到三样礼物，却没有说来了几位博士。",
+    "reference": "马太福音 2:1、11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "圣经说，扫罗在去大马士革的路上从马上摔下来。",
+    "vrai": false,
+    "explication": "他仆倒在地，但经文没有提到马。马是后来的画家加上去的。",
+    "reference": "使徒行传 9:3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "“天助自助者”是一节圣经经文。",
+    "vrai": false,
+    "explication": "这是一句有名的谚语，圣经里没有。诗篇说，我的帮助从耶和华而来。",
+    "reference": "诗篇 121:2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "保罗写道，钱财是万恶之根。",
+    "vrai": false,
+    "explication": "他写的是“贪财是万恶之根”，意思完全不同。",
+    "reference": "提摩太前书 6:10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "所罗门让人把一个婴孩劈成了两半。",
+    "vrai": false,
+    "explication": "他下这道命令是为了找出真正的母亲，然后把活着的孩子还给了她。",
+    "reference": "列王纪上 3:24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "方舟的门是挪亚关上的。",
+    "vrai": false,
+    "explication": "经文说，是耶和华把他关在方舟里头。",
+    "reference": "创世记 7:16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "路得出生在以色列民族中。",
+    "vrai": false,
+    "explication": "她是摩押人。她选择了拿俄米的百姓和拿俄米的神。",
+    "reference": "路得记 1:4、16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "在腓立比，监门一开，保罗和西拉就逃走了。",
+    "vrai": false,
+    "explication": "他们留在原地，禁卒后来信了主。",
+    "reference": "使徒行传 16:26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "路加福音说，马槽旁边有一头牛和一头驴。",
+    "vrai": false,
+    "explication": "经文没有提到耶稣身边有动物。牛和驴来自传统。",
+    "reference": "路加福音 2:7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "一颗星把牧羊人领到耶稣那里。",
+    "vrai": false,
+    "explication": "向牧羊人报信的是天使。跟着星走的是博士。",
+    "reference": "路加福音 2:8-16；马太福音 2:9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "挪亚带进方舟的洁净动物比不洁净的多。",
+    "vrai": true,
+    "explication": "洁净的各带七公七母，不洁净的只带一公一母。",
+    "reference": "创世记 7:2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "玛土撒拉活了九百六十九岁。",
+    "vrai": true,
+    "explication": "这是圣经记载的最长的寿命。",
+    "reference": "创世记 5:27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "博士找到耶稣的时候，他在一所房子里。",
+    "vrai": true,
+    "explication": "马太福音说的是房子。马槽出现在牧羊人的故事里。",
+    "reference": "马太福音 2:11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "抹大拉的马利亚把复活的耶稣当成了看园的人。",
+    "vrai": true,
+    "explication": "耶稣叫她的名字，她才认出他来。",
+    "reference": "约翰福音 20:14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "摩西对神说，自己不会说话。",
+    "vrai": true,
+    "explication": "后来由他的哥哥亚伦替他对百姓说话。",
+    "reference": "出埃及记 4:10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "施洗约翰吃蝗虫。",
+    "vrai": true,
+    "explication": "他在旷野里吃的是蝗虫和野蜜。",
+    "reference": "马太福音 3:4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "铸造金牛犊的是摩西的哥哥亚伦。",
+    "vrai": true,
+    "explication": "百姓等得不耐烦，亚伦就把他们的金耳环熔了，铸成牛犊。",
+    "reference": "出埃及记 32:1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "使徒彼得结过婚。",
+    "vrai": true,
+    "explication": "他的岳母发烧躺着，耶稣治好了她。",
+    "reference": "马太福音 8:14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "耶稣到的时候，拉撒路在坟墓里已经四天了。",
+    "vrai": true,
+    "explication": "要打开坟墓的时候，马大还担心会有臭味。",
+    "reference": "约翰福音 11:17、39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "王后以斯帖是孤儿。",
+    "vrai": true,
+    "explication": "她的父母死后，堂兄末底改收养了她。",
+    "reference": "以斯帖记 2:7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "以利亚坐着火车火马升天。",
+    "vrai": false,
+    "explication": "火车火马把他和以利沙隔开，但他是乘旋风升天的。",
+    "reference": "列王纪下 2:11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "约翰福音说，耶稣亲自给人施洗。",
+    "vrai": false,
+    "explication": "约翰说明，施洗的不是耶稣，而是他的门徒。",
+    "reference": "约翰福音 4:1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "在去大马士革的路上，耶稣给扫罗改名叫保罗。",
+    "vrai": false,
+    "explication": "耶稣叫他扫罗。过了很久，使徒行传才说“扫罗又名保罗”。",
+    "reference": "使徒行传 9:4；13:9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "雅各的十二个儿子都是同一个母亲生的。",
+    "vrai": false,
+    "explication": "他们有四个母亲：利亚、拉结、辟拉和悉帕。",
+    "reference": "创世记 35:22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "圣经记载了玛土撒拉的父亲以诺怎样死去。",
+    "vrai": false,
+    "explication": "他与神同行，神就把他取去。希伯来书说，他没有见过死亡。",
+    "reference": "创世记 5:24；希伯来书 11:5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "马可和路加都在十二使徒之中。",
+    "vrai": false,
+    "explication": "他们都不在名单里，马太和约翰才在。",
+    "reference": "路加福音 6:13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "乃缦在约旦河里洗了三次，病就好了。",
+    "vrai": false,
+    "explication": "以利沙吩咐他洗七次。",
+    "reference": "列王纪下 5:10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "摩西比他的哥哥亚伦年长。",
+    "vrai": false,
+    "explication": "他们见法老的时候，摩西八十岁，亚伦八十三岁。",
+    "reference": "出埃及记 7:7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "罗马书全部是保罗亲手写下的。",
+    "vrai": false,
+    "explication": "是他口述的。代笔的德提还在信里加上了自己的问候。",
+    "reference": "罗马书 16:22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "以撒是亚伯拉罕唯一的儿子。",
+    "vrai": false,
+    "explication": "还有夏甲生的以实玛利，和基土拉生的六个儿子。",
+    "reference": "创世记 16:15；25:1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "在希伯来文的以斯帖记里，从来没有出现“神”这个字。",
+    "vrai": true,
+    "explication": "末底改只说，犹大人会“从别处得解脱”。",
+    "reference": "以斯帖记 4:14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "尼希米和百姓不到两个月就把耶路撒冷的城墙修好了。",
+    "vrai": true,
+    "explication": "虽然有人威胁，工程还是在五十二天内完成。",
+    "reference": "尼希米记 6:15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "圣经里最长的一章是一篇诗篇。",
+    "vrai": true,
+    "explication": "就是诗篇第一百一十九篇，共有一百七十六节。",
+    "reference": "诗篇 119:1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "圣经里有一头驴对主人说话。",
+    "vrai": true,
+    "explication": "巴兰的驴问他，为什么打了它三次。",
+    "reference": "民数记 22:28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "巴拿巴是别名，他的本名叫约瑟。",
+    "vrai": true,
+    "explication": "使徒给这位生在塞浦路斯的利未人起了这个名字。",
+    "reference": "使徒行传 4:36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "敌军围困耶路撒冷的时候，耶利米买了一块地。",
+    "vrai": true,
+    "explication": "神借着这件事告诉百姓，他们将来还要在这地居住。",
+    "reference": "耶利米书 32:2、9、15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "迦勒八十五岁的时候，说自己还能打仗。",
+    "vrai": true,
+    "explication": "他向约书亚求神应许给他的那片山地。",
+    "reference": "约书亚记 14:10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "约西亚八岁就作了王。",
+    "vrai": true,
+    "explication": "他在耶路撒冷作王三十一年。",
+    "reference": "列王纪下 22:1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "使徒行传引用了耶稣的一句话，是福音书里没有的。",
+    "vrai": true,
+    "explication": "“施比受更为有福”：这句话是保罗转述的。",
+    "reference": "使徒行传 20:35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "提摩太的父亲是希腊人。",
+    "vrai": true,
+    "explication": "他的母亲是信了主的犹太妇人。",
+    "reference": "使徒行传 16:1"
+  }
+]

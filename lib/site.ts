@@ -1,9 +1,7 @@
 /** Informations du site qui peuvent changer sans toucher aux écrans. */
 export const SITE = {
   nom: "Bibludo",
-  description:
-    "Des jeux bibliques gratuits, en français, pour les jeunes et les familles.",
-  voeux: "Bonne année 2027",
+  url: "https://bibludo.tilstack.me",
   createur: {
     nom: "TilStack",
     portfolio: "https://tilstack.me",

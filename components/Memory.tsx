@@ -2,17 +2,18 @@
 
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { distribuer, type EtatMemory, PAIRES, pointsMemory, POINTS_PAIRE, retourner } from "@/lib/memory";
-import { NIVEAUX, type Niveau } from "@/lib/quiz";
+import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { enregistrerScore } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { Animal, DosCarte } from "./decors/Animal";
+import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
 const PAGE = {
   id: "memory",
-  titre: "Memory de l'arche",
+  jeu: "memory",
   decor: ["M0 90Q240 20 560 80T1100 70T1440 40V170H0Z", "M0 130Q360 70 760 125T1440 105V170H0Z"],
 } as const;
 
@@ -20,16 +21,18 @@ const PAGE = {
 const COLONNES: Record<Niveau, number> = { 0: 6, 1: 8, 2: 8 };
 
 export function Memory() {
+  const t = useTextes().memory;
   const monte = useMonte();
   const { niveau } = useReglages();
   const [numero, setNumero] = useState(0);
 
   // Les cartes sont mélangées au hasard : seulement dans le navigateur.
-  if (!monte) return <PageJeu {...PAGE}><h1 className="memory-titre">Les animaux arrivent…</h1></PageJeu>;
+  if (!monte) return <PageJeu {...PAGE}><h1 className="memory-titre">{t.attente}</h1></PageJeu>;
   return <Partie key={`${numero}-${niveau}`} niveau={niveau} rejouer={() => setNumero(numero + 1)} />;
 }
 
 function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
+  const { memory: t, partie: commun, auNiveau } = useTextes();
   const [etat, setEtat] = useState<EtatMemory>(() => ({ cartes: distribuer(niveau), trouvees: [], ouvertes: [], essais: 0 }));
   const [record, setRecord] = useState<number | null>(null);
 
@@ -68,37 +71,36 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={paires * POINTS_PAIRE} record={record} rejouer={rejouer}>
-          {paires} paires trouvées en {essais} essais, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-          Dieu demande à Noé de faire entrer deux animaux de chaque espèce, pour leur garder la vie. <strong>Genèse 6.19</strong>
+          {t.fin(paires, essais, auNiveau(niveau))} {t.recit} <strong>{t.reference}</strong>
         </Resultat>
       </PageJeu>
     );
   }
 
   const reste = paires - trouvees.length;
-  const noms = ouvertes.map((position) => cartes[position]);
+  const noms = ouvertes.map((position) => t.animaux[cartes[position]]);
   const message =
-    noms.length === 2 ? `${noms[0]} et ${noms[1]} ne vont pas ensemble. Retiens leur place.`
-    : noms.length === 1 ? `${noms[0]}. Où est l'autre\u00a0?`
-    : trouvees.length > 0 ? `${trouvees[trouvees.length - 1]}\u00a0: la paire est à bord. Encore ${reste}.`
-    : "Retourne deux cartes pour trouver une paire.";
+    noms.length === 2 ? t.differents(noms[0], noms[1])
+    : noms.length === 1 ? t.premiere(noms[0])
+    : trouvees.length > 0 ? t.paire(t.animaux[trouvees[trouvees.length - 1]], reste)
+    : t.depart;
 
   return (
     <PageJeu {...PAGE} points={points}>
       <div>
-        <h1 className="memory-titre">Fais monter les animaux deux par deux</h1>
+        <h1 className="memory-titre">{t.titre}</h1>
         <div className="progression">
-          <span>{trouvees.length} sur {paires} à bord</span>
-          <strong>{essais} {essais > 1 ? "essais" : "essai"}</strong>
+          <span>{t.aBord(trouvees.length, paires)}</span>
+          <strong>{t.essais(essais)}</strong>
         </div>
       </div>
       {complet ? (
         <div role="status" className="verdict">
           <div>
-            <h2>Tout le monde est à bord</h2>
-            <p>L&apos;arche peut partir.</p>
+            <h2>{t.complet}</h2>
+            <p>{t.partir}</p>
           </div>
-          <button type="button" className="bouton bouton-rouge" ref={resultatRef} onClick={terminer}>Mon résultat</button>
+          <button type="button" className="bouton bouton-rouge" ref={resultatRef} onClick={terminer}>{commun.resultat}</button>
         </div>
       ) : (
         <p role="status" className="memory-message">{message}</p>
@@ -115,7 +117,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
             return (
               <button
                 key={i} type="button" data-etat={trouvee ? "trouvee" : visible ? "ouverte" : undefined} aria-disabled={visible}
-                aria-label={`Carte ${i + 1}, ${trouvee ? `${animal}, à bord` : visible ? animal : "cachée"}`} onClick={() => jouer(i)}
+                aria-label={t.carte(i + 1, trouvee ? t.trouvee(t.animaux[animal]) : visible ? t.animaux[animal] : t.cachee)} onClick={() => jouer(i)}
               >
                 {visible ? <Animal nom={animal} /> : <DosCarte />}
               </button>
