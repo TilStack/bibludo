@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { estSorti, type Filet, FILETS, pointsPrise, position, preparerPeche, scoreMaximum, tailleTexte, VITESSES } from "../lib/peche.ts";
+import { estSorti, type Filet, FILETS, pointsPrise, position, preparerPeche, scoreMaximum, tailleTexte, versetsManques, VITESSES } from "../lib/peche.ts";
 import { chaqueLangue, lireContenu } from "./langues.ts";
 
 const filets = lireContenu<Filet[]>("fr", "peche");
@@ -38,7 +38,20 @@ test("les prises d'affilée rapportent de plus en plus", () => {
   assert.equal(scoreMaximum([peche]), 5 + 6 + 7 + 8 + 9 + 10);
 });
 
+test("le bilan ne garde que les versets des mots manqués", () => {
+  const filet = filets.find((f) => f.id === "apotres")!;
+  assert.deepEqual(versetsManques(filet, []), []);
+  assert.deepEqual(versetsManques(filet, ["André", "Thomas", "Philippe"]).map((v) => v.bons), [["André"], ["Thomas", "Philippe"]]);
+});
+
 chaqueLangue((langue) => {
+  test("chaque bon mot a son verset, un seul", () => {
+    for (const { id, bons, versets } of lireContenu<Filet[]>(langue, "peche")) {
+      assert.deepEqual(versets.flatMap((v) => v.bons).sort(), [...bons].sort(), id);
+      assert.ok(versets.every((v) => /\d$/.test(v.reference) && v.texte.length > 5 && v.texte.length < 180), id);
+    }
+  });
+
   test("aucun intrus parmi les bons, et des mots qui tiennent sur un poisson", () => {
     for (const { id, titre, reference, bons, intrus } of lireContenu<Filet[]>(langue, "peche")) {
       assert.ok(titre && reference, id);

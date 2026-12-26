@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
   // La langue par défaut garde ses adresses sans préfixe : /jeux affiche /fr/jeux.
   redirects: () => [
     { source: `/${LANGUE_PAR_DEFAUT}`, destination: "/", permanent: false },
+    // « David et Goliath » est devenu une scène de « Vise juste ! ».
+    { source: "/jeux/david", destination: "/jeux/visee", permanent: true },
+    { source: "/:langue/jeux/david", destination: "/:langue/jeux/visee", permanent: true },
     { source: `/${LANGUE_PAR_DEFAUT}/:chemin+`, destination: "/:chemin+", permanent: false },
   ],
   rewrites: () => ({

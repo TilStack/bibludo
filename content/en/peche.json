@@ -1,12 +1,66 @@
 [
-  {"id": "apotres", "titre": "Catch the twelve apostles", "reference": "Matthew 10:2-4", "bons": ["Peter", "Andrew", "Thomas", "Matthew", "Thaddaeus", "Philip"], "intrus": ["Luke", "Mark", "Timothy", "Barnabas", "Silas"]},
-  {"id": "esprit", "titre": "Catch the fruit of the Spirit", "reference": "Galatians 5:22-23", "bons": ["Love", "Joy", "Peace", "Goodness", "Faith", "Meekness"], "intrus": ["Wealth", "Fame", "Power", "Beauty", "Success"]},
-  {"id": "moise", "titre": "Catch the books of Moses", "reference": "The first five books of the Bible", "bons": ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"], "intrus": ["Joshua", "Judges", "Psalms", "Ruth", "Daniel", "Isaiah"]},
-  {"id": "lettres", "titre": "Catch the letters of Paul", "reference": "The thirteen letters signed by Paul", "bons": ["Romans", "Galatians", "Ephesians", "Philippians", "Titus", "Philemon"], "intrus": ["Acts", "James", "Jude", "Mark", "Judges"]},
-  {"id": "rois", "titre": "Catch the kings of Israel and Judah", "reference": "1 and 2 Samuel, 1 and 2 Kings", "bons": ["Saul", "David", "Solomon", "Josiah", "Hezekiah", "Ahab"], "intrus": ["Moses", "Aaron", "Joshua", "Gideon", "Abraham"]},
-  {"id": "tribus", "titre": "Catch the sons of Jacob", "reference": "Exodus 1:1-5", "bons": ["Reuben", "Simeon", "Levi", "Judah", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaac", "Moses", "Joshua", "Samuel"]},
-  {"id": "plaies", "titre": "Catch the plagues of Egypt", "reference": "Exodus 7 to 12", "bons": ["Blood", "Frogs", "Flies", "Hail", "Locusts", "Darkness"], "intrus": ["Lions", "Snow", "Wolves", "Flood", "Serpents"]},
-  {"id": "armure", "titre": "Catch the armour of God", "reference": "Ephesians 6:14-17", "bons": ["Belt", "Breastplate", "Shoes", "Shield", "Helmet", "Sword"], "intrus": ["Spear", "Bow", "Sling", "Chariot", "Crown"]},
-  {"id": "creation", "titre": "Catch what God creates in the beginning", "reference": "Genesis 1", "bons": ["Light", "Seas", "Grass", "Stars", "Fish", "Birds"], "intrus": ["Tower", "Boat", "Sword", "Chariot", "Crown"]},
-  {"id": "prophetes", "titre": "Catch the prophets", "reference": "From Isaiah to Malachi", "bons": ["Isaiah", "Jeremiah", "Ezekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthew", "Solomon", "Cain", "Luke", "Goliath"]}
+  {"id": "apotres", "titre": "Catch the twelve apostles", "reference": "Matthew 10:2-4", "bons": ["Peter", "Andrew", "Thomas", "Matthew", "Thaddaeus", "Philip"], "intrus": ["Luke", "Mark", "Timothy", "Barnabas", "Silas"], "versets": [
+    {"reference": "Matthew 10:2", "texte": "Now the names of the twelve apostles are these; The first, Simon, who is called Peter, and Andrew his brother…", "bons": ["Peter", "Andrew"]},
+    {"reference": "Matthew 10:3", "texte": "Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alpheus, and Lebbeus, whose surname was Thaddeus…", "bons": ["Thomas", "Matthew", "Thaddaeus", "Philip"]}
+  ]},
+  {"id": "esprit", "titre": "Catch the fruit of the Spirit", "reference": "Galatians 5:22-23", "bons": ["Love", "Joy", "Peace", "Goodness", "Faith", "Meekness"], "intrus": ["Wealth", "Fame", "Power", "Beauty", "Success"], "versets": [
+    {"reference": "Galatians 5:22-23", "texte": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance: against such there is no law.", "bons": ["Love", "Joy", "Peace", "Goodness", "Faith", "Meekness"]}
+  ]},
+  {"id": "moise", "titre": "Catch the books of Moses", "reference": "The first five books of the Bible", "bons": ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"], "intrus": ["Joshua", "Judges", "Psalms", "Ruth", "Daniel", "Isaiah"], "versets": [
+    {"reference": "Genesis 1:1", "texte": "In the beginning God created the heaven and the earth.", "bons": ["Genesis"]},
+    {"reference": "Exodus 1:1", "texte": "Now these are the names of the children of Israel, which came into Egypt; every man and his household came with Jacob.", "bons": ["Exodus"]},
+    {"reference": "Leviticus 1:1", "texte": "And the LORD called unto Moses, and spake unto him out of the tabernacle of the congregation, saying…", "bons": ["Leviticus"]},
+    {"reference": "Numbers 1:1", "texte": "And the LORD spake unto Moses in the wilderness of Sinai, in the tabernacle of the congregation…", "bons": ["Numbers"]},
+    {"reference": "Deuteronomy 1:1", "texte": "These be the words which Moses spake unto all Israel on this side Jordan…", "bons": ["Deuteronomy"]}
+  ]},
+  {"id": "lettres", "titre": "Catch the letters of Paul", "reference": "The thirteen letters signed by Paul", "bons": ["Romans", "Galatians", "Ephesians", "Philippians", "Titus", "Philemon"], "intrus": ["Acts", "James", "Jude", "Mark", "Judges"], "versets": [
+    {"reference": "Romans 1:1", "texte": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God…", "bons": ["Romans"]},
+    {"reference": "Galatians 1:1", "texte": "Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;).", "bons": ["Galatians"]},
+    {"reference": "Ephesians 1:1", "texte": "Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus…", "bons": ["Ephesians"]},
+    {"reference": "Philippians 1:1", "texte": "Paul and Timotheus, the servants of Jesus Christ, to all the saints in Christ Jesus which are at Philippi, with the bishops and deacons…", "bons": ["Philippians"]},
+    {"reference": "Titus 1:1", "texte": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God's elect, and the acknowledging of the truth which is after godliness…", "bons": ["Titus"]},
+    {"reference": "Philemon 1:1", "texte": "Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer…", "bons": ["Philemon"]}
+  ]},
+  {"id": "rois", "titre": "Catch the kings of Israel and Judah", "reference": "1 and 2 Samuel, 1 and 2 Kings", "bons": ["Saul", "David", "Solomon", "Josiah", "Hezekiah", "Ahab"], "intrus": ["Moses", "Aaron", "Joshua", "Gideon", "Abraham"], "versets": [
+    {"reference": "1 Samuel 11:15", "texte": "And all the people went to Gilgal; and there they made Saul king before the LORD in Gilgal…", "bons": ["Saul"]},
+    {"reference": "2 Samuel 5:4", "texte": "David was thirty years old when he began to reign, and he reigned forty years.", "bons": ["David"]},
+    {"reference": "1 Kings 4:1", "texte": "So king Solomon was king over all Israel.", "bons": ["Solomon"]},
+    {"reference": "2 Kings 22:1", "texte": "Josiah was eight years old when he began to reign, and he reigned thirty and one years in Jerusalem.", "bons": ["Josiah"]},
+    {"reference": "2 Kings 18:1", "texte": "Now it came to pass in the third year of Hoshea son of Elah king of Israel, that Hezekiah the son of Ahaz king of Judah began to reign.", "bons": ["Hezekiah"]},
+    {"reference": "1 Kings 16:29", "texte": "And in the thirty and eighth year of Asa king of Judah began Ahab the son of Omri to reign over Israel…", "bons": ["Ahab"]}
+  ]},
+  {"id": "tribus", "titre": "Catch the sons of Jacob", "reference": "Exodus 1:1-5", "bons": ["Reuben", "Simeon", "Levi", "Judah", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaac", "Moses", "Joshua", "Samuel"], "versets": [
+    {"reference": "Exodus 1:2", "texte": "Reuben, Simeon, Levi, and Judah…", "bons": ["Reuben", "Simeon", "Levi", "Judah"]},
+    {"reference": "Exodus 1:3", "texte": "Issachar, Zebulun, and Benjamin…", "bons": ["Benjamin"]},
+    {"reference": "Exodus 1:5", "texte": "And all the souls that came out of the loins of Jacob were seventy souls: for Joseph was in Egypt already.", "bons": ["Joseph"]}
+  ]},
+  {"id": "plaies", "titre": "Catch the plagues of Egypt", "reference": "Exodus 7 to 12", "bons": ["Blood", "Frogs", "Flies", "Hail", "Locusts", "Darkness"], "intrus": ["Lions", "Snow", "Wolves", "Flood", "Serpents"], "versets": [
+    {"reference": "Psalm 105:29", "texte": "He turned their waters into blood,\nAnd slew their fish.", "bons": ["Blood"]},
+    {"reference": "Psalm 105:30", "texte": "Their land brought forth frogs in abundance,\nIn the chambers of their kings.", "bons": ["Frogs"]},
+    {"reference": "Psalm 105:31", "texte": "He spake, and there came divers sorts of flies,\nAnd lice in all their coasts.", "bons": ["Flies"]},
+    {"reference": "Psalm 105:32", "texte": "He gave them hail for rain,\nAnd flaming fire in their land.", "bons": ["Hail"]},
+    {"reference": "Psalm 105:34", "texte": "He spake, and the locusts came,\nAnd caterpillars, and that without number…", "bons": ["Locusts"]},
+    {"reference": "Psalm 105:28", "texte": "He sent darkness, and made it dark;\nAnd they rebelled not against his word.", "bons": ["Darkness"]}
+  ]},
+  {"id": "armure", "titre": "Catch the armour of God", "reference": "Ephesians 6:14-17", "bons": ["Belt", "Breastplate", "Shoes", "Shield", "Helmet", "Sword"], "intrus": ["Spear", "Bow", "Sling", "Chariot", "Crown"], "versets": [
+    {"reference": "Ephesians 6:14", "texte": "Stand therefore, having your loins girt about with truth, and having on the breastplate of righteousness…", "bons": ["Belt", "Breastplate"]},
+    {"reference": "Ephesians 6:15", "texte": "And your feet shod with the preparation of the gospel of peace…", "bons": ["Shoes"]},
+    {"reference": "Ephesians 6:16", "texte": "Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked.", "bons": ["Shield"]},
+    {"reference": "Ephesians 6:17", "texte": "And take the helmet of salvation, and the sword of the Spirit, which is the word of God…", "bons": ["Helmet", "Sword"]}
+  ]},
+  {"id": "creation", "titre": "Catch what God creates in the beginning", "reference": "Genesis 1", "bons": ["Light", "Seas", "Grass", "Stars", "Fish", "Birds"], "intrus": ["Tower", "Boat", "Sword", "Chariot", "Crown"], "versets": [
+    {"reference": "Genesis 1:3", "texte": "And God said, Let there be light: and there was light.", "bons": ["Light"]},
+    {"reference": "Genesis 1:10", "texte": "And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good.", "bons": ["Seas"]},
+    {"reference": "Genesis 1:12", "texte": "And the earth brought forth grass, and herb yielding seed after his kind…", "bons": ["Grass"]},
+    {"reference": "Genesis 1:16", "texte": "And God made two great lights … he made the stars also.", "bons": ["Stars"]},
+    {"reference": "Genesis 1:26", "texte": "And God said, Let us make man in our image … let them have dominion over the fish of the sea, and over the fowl of the air…", "bons": ["Fish", "Birds"]}
+  ]},
+  {"id": "prophetes", "titre": "Catch the prophets", "reference": "From Isaiah to Malachi", "bons": ["Isaiah", "Jeremiah", "Ezekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthew", "Solomon", "Cain", "Luke", "Goliath"], "versets": [
+    {"reference": "Isaiah 1:1", "texte": "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem…", "bons": ["Isaiah"]},
+    {"reference": "Jeremiah 1:1", "texte": "The words of Jeremiah the son of Hilkiah, of the priests that were in Anathoth in the land of Benjamin…", "bons": ["Jeremiah"]},
+    {"reference": "Ezekiel 1:3", "texte": "The word of the LORD came expressly unto Ezekiel the priest, the son of Buzi…", "bons": ["Ezekiel"]},
+    {"reference": "Hosea 1:1", "texte": "The word of the LORD that came unto Hosea, the son of Beeri…", "bons": ["Hosea"]},
+    {"reference": "Amos 1:1", "texte": "The words of Amos, who was among the herdmen of Tekoa, which he saw concerning Israel…", "bons": ["Amos"]},
+    {"reference": "Joel 1:1", "texte": "The word of the LORD that came to Joel the son of Pethuel.", "bons": ["Joel"]}
+  ]}
 ]

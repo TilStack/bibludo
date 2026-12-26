@@ -46,7 +46,7 @@ h1:focus { outline: none; }
 [data-decor="annee"] .fetes, [data-decor="fetes"] .annee { display: none !important; }
 
 /* Éléments communs */
-.page { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; background: var(--fond); }
+.page { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: clip; background: var(--fond); }
 .entete, .contenu { position: relative; width: 100%; max-width: 1160px; margin: 0 auto; padding: 24px 20px 0; }
 .entete { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .entete > strong { flex: none; }
@@ -738,30 +738,33 @@ h1:focus { outline: none; }
   .deviner-autres button { min-height: 60px; font-size: 17px; }
 }
 
-/* David et Goliath */
-.page-david { --fond: #e6f3d8; --vague1: #cbe5b8; --vague2: #a9d3a0; }
-[data-theme="sombre"] .page-david { --fond: #14304a; --vague1: #1f4a4d; --vague2: #2a6450; }
-.david-duo { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: center; }
-.david-scene { display: block; width: 100%; border-radius: 28px; background: #cdebf3; touch-action: none; cursor: crosshair; }
-.david-goliath { transform-origin: 640px 440px; }
-.david-goliath[data-tombe] { rotate: -84deg; }
-.david-cote { display: flex; flex-direction: column; gap: 18px; }
-.david-reglages { padding: 18px 20px; border-radius: 24px; background: var(--pan); display: flex; flex-direction: column; gap: 12px; }
-.david-reglages label { display: block; }
-.david-reglages input { display: block; width: 100%; height: 36px; margin: 4px 0 0; accent-color: var(--rouge); }
-.david-ligne { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 800; }
-.david-ligne span:last-child { display: flex; align-items: center; gap: 10px; text-align: right; }
-.david-ligne svg { flex: none; fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-.david-cote [aria-disabled="true"] { opacity: .7; }
-.david-pierres { display: flex; justify-content: center; gap: 10px; }
-.david-pierres span { width: 26px; height: 22px; border-radius: 50% 46% 52% 44%; background: #8a94a6; box-shadow: inset 0 0 0 3px var(--encre); }
-.david-pierres [data-lancee] { background: transparent; opacity: .5; }
+/* Vise juste */
+.page-visee { --fond: #e6f3d8; --vague1: #cbe5b8; --vague2: #a9d3a0; }
+[data-theme="sombre"] .page-visee { --fond: #14304a; --vague1: #1f4a4d; --vague2: #2a6450; }
+.visee-duo { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: center; }
+.visee-scene { display: block; width: 100%; border-radius: 28px; background: #cdebf3; touch-action: none; cursor: crosshair; }
+.visee-goliath { transform-origin: 640px 440px; }
+.visee-goliath[data-tombe] { rotate: -84deg; }
+.visee-cote { display: flex; flex-direction: column; gap: 18px; }
+.visee-reglages { padding: 18px 20px; border-radius: 24px; background: var(--pan); display: flex; flex-direction: column; gap: 12px; }
+.visee-reglages label { display: block; }
+.visee-reglages input { display: block; width: 100%; height: 36px; margin: 4px 0 0; accent-color: var(--rouge); }
+.visee-ligne { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 800; }
+.visee-ligne span:last-child { display: flex; align-items: center; gap: 10px; text-align: right; }
+.visee-ligne svg { flex: none; fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.visee-cote [aria-disabled="true"] { opacity: .7; }
+.visee-essais { display: flex; gap: 8px; }
+.visee-essais span { width: 24px; height: 20px; border-radius: 50% 46% 52% 44%; background: var(--jaune); box-shadow: inset 0 0 0 3px var(--encre); }
+.visee-essais [data-lance] { background: transparent; opacity: .45; }
+.visee-cercle { fill: none; stroke: #d23a22; stroke-width: 4; stroke-dasharray: 6 5; }
+.visee-cercle[data-touche] { stroke: #1f7a4a; stroke-width: 8; stroke-dasharray: none; }
+.visee-cercle[data-viseur] { stroke-dasharray: none; }
 @media (max-width: 900px) {
-  .page-david .contenu { gap: 14px; padding-top: 14px; }
-  .david-duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .david-scene { border-radius: 20px; }
-  .david-cote { gap: 12px; }
-  .david-reglages { padding: 12px 18px; gap: 6px; }
+  .page-visee .contenu { gap: 14px; padding-top: 14px; }
+  .visee-duo { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .visee-scene { border-radius: 20px; }
+  .visee-cote { gap: 12px; }
+  .visee-reglages { padding: 12px 18px; gap: 6px; }
 }
 
 /* La pêche miraculeuse */
@@ -787,6 +790,24 @@ h1:focus { outline: none; }
 .peche-corps { fill: var(--corps); }
 .peche-nageoire { fill: var(--nageoire); }
 .peche-poisson span { position: relative; display: block; padding: 0 18% 0 16%; font: var(--gras) calc(24px * var(--taille))/1 var(--titre); white-space: nowrap; }
+.peche-lac[data-bilan="manque"] { height: 330px; }
+.peche-lac[data-bilan="plein"] .peche-prises { top: 180px; }
+.peche-lac[data-bilan] .peche-poisson { position: relative; text-align: center; width: 150px; height: 57px; opacity: 1; }
+.peche-lac[data-bilan] .peche-poisson span { font-size: calc(18px * var(--taille)); line-height: 57px; }
+.peche-prises {
+  position: absolute; left: 50%; top: 116px; width: 540px; max-width: 94%; min-height: 176px; margin: 0; padding: 20px 24px 28px; translate: -50% 0; list-style: none;
+  display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 8px 6px; border: 5px solid #e3bd7c; border-top-width: 9px; border-radius: 18px 18px 130px 130px;
+  background: repeating-linear-gradient(45deg, #e3bd7c80 0 2px, transparent 2px 20px), repeating-linear-gradient(-45deg, #e3bd7c80 0 2px, transparent 2px 20px), #0f2a4d59;
+}
+.peche-bilan { display: flex; flex-direction: column; gap: 10px; }
+.peche-bilan h2, .peche-bilan h3, .peche-bilan p, .peche-bilan ul { margin: 0; }
+.peche-bilan h2 { font: var(--gras) 28px/1.15 var(--titre); }
+.peche-bilan h3 { font-size: 18px; color: var(--rouge-texte, inherit); }
+.peche-bilan ul { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 10px; }
+.peche-bilan li { padding: 14px 18px; border-radius: 20px; background: var(--pan); border-left: 7px solid var(--jaune); }
+.peche-bilan li strong { font: var(--gras) 20px/1.2 var(--titre); }
+.peche-bilan li p { margin-top: 4px; white-space: pre-line; }
+.peche-bilan cite { font-style: normal; font-weight: 800; white-space: nowrap; }
 .peche-bas, .jericho-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; min-height: 66px; }
 .peche-bas .avis, .jericho-bas .avis { flex: 1 1 320px; }
 @media (max-width: 700px) {
@@ -795,6 +816,13 @@ h1:focus { outline: none; }
   .peche-barque { width: 190px; margin-left: -95px; }
   .peche-poisson { width: 148px; height: 58px; }
   .peche-poisson span { font-size: calc(18px * var(--taille)); }
+  .peche-lac[data-bilan="manque"] { height: 280px; }
+  .peche-lac[data-bilan] .peche-poisson { width: 100px; height: 39px; }
+  .peche-lac[data-bilan] .peche-poisson span { font-size: calc(13px * var(--taille)); line-height: 39px; }
+  .peche-lac[data-bilan="plein"] .peche-prises { top: 160px; }
+  .peche-prises { top: 104px; min-height: 150px; padding: 14px 8px 24px; border-radius: 14px 14px 90px 90px; }
+  .peche-bilan h2 { font-size: 23px; }
+  .peche-bilan li { padding: 11px 15px; }
   .peche-bas .bouton, .jericho-bas .bouton { flex: 1; }
 }
 
@@ -805,11 +833,16 @@ h1:focus { outline: none; }
 .jericho-mur svg { display: block; width: 100%; height: 100%; }
 .jericho-pierre { transform-box: fill-box; transform-origin: center; }
 .jericho-pierre[data-tombe] { translate: var(--dx) var(--dy); rotate: var(--angle); scale: .7; }
-.jericho-cors { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; touch-action: manipulation; }
-.jericho-cors button { --ombre: #8f2313; min-height: 128px; border-radius: 26px; background: #d23a22; box-shadow: 0 8px 0 var(--ombre); color: #fff; font: var(--gras) 25px/1 var(--titre); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.jericho-cors { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px; touch-action: manipulation; }
+.jericho-cors button { --ombre: #8f2313; min-height: 128px; border-radius: 26px; background: #d23a22; box-shadow: 0 8px 0 var(--ombre); color: #fff; font: var(--gras) 22px/1 var(--titre); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
 .jericho-cors [data-note="1"] { --ombre: #0f2148; background: #24407c; }
 .jericho-cors [data-note="2"] { --ombre: #114a2d; background: #1f7a4d; }
 .jericho-cors [data-note="3"] { --ombre: #4b2c69; background: #7a4fa3; }
+.jericho-cors [data-note="4"] { --ombre: #8a4200; background: #b85a00; }
+.jericho-cors [data-note="5"] { --ombre: #0b4a5c; background: #14708a; }
+.jericho-cors [data-note="6"] { --ombre: #7a1b48; background: #b0306c; }
+.jericho-cors [data-note="7"] { --ombre: #2b3344; background: #4d5a73; }
+.jericho-cors[data-trompettes="5"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .jericho-cors [aria-disabled="true"] { cursor: default; }
 .jericho-cors [data-allumee] { --ombre: #c08a12; background: var(--jaune); box-shadow: 0 2px 0 var(--ombre); translate: 0 6px; color: var(--nuit); }
 .jericho-corne { fill: #fbe6c4; }
@@ -818,9 +851,10 @@ h1:focus { outline: none; }
 [data-allumee] .jericho-bagues { stroke: var(--rouge); }
 @media (max-width: 700px) {
   .jericho-mur { height: 200px; border-radius: 20px; }
-  .jericho-cors { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
-  .jericho-cors button { min-height: 104px; }
-  .jericho-cors svg { width: 74px; height: 48px; }
+  .jericho-cors { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 10px; }
+  .jericho-cors[data-trompettes="5"] { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .jericho-cors button { min-height: 96px; border-radius: 20px; font-size: 18px; }
+  .jericho-cors svg { width: 54px; height: 35px; }
 }
 
 /* Charge l'arche */

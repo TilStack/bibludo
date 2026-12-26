@@ -1,22 +1,61 @@
-import type { Niveau } from "./quiz.ts";
+import { melanger, type Niveau } from "./quiz.ts";
 
 export const TOURS = 7;
 export const VIES = 3;
 export const POINTS_NOTE = 10;
 
-/** Les quatre trompettes, de la plus grave à la plus aiguë : do, mi, sol, do. */
-export const FREQUENCES = [262, 330, 392, 523];
+/** Les huit trompettes, de la plus grave à la plus aiguë : do, ré, mi, fa, sol, la, si, do. */
+export const FREQUENCES = [262, 294, 330, 349, 392, 440, 494, 523];
 
-/** `plus` : notes ajoutées au numéro du tour. `rythme` : millisecondes entre deux notes. */
-export const REGLES: Record<Niveau, { plus: number; rythme: number }> = {
-  0: { plus: 0, rythme: 680 },
-  1: { plus: 1, rythme: 560 },
-  2: { plus: 2, rythme: 420 },
+/**
+ * `trompettes` : nombre de trompettes à l'écran. `plus` : notes ajoutées au numéro du tour.
+ * `temps` : durée d'un temps, en millisecondes.
+ */
+export const REGLES: Record<Niveau, { trompettes: number; plus: number; temps: number }> = {
+  0: { trompettes: 5, plus: 2, temps: 560 },
+  1: { trompettes: 8, plus: 4, temps: 480 },
+  2: { trompettes: 8, plus: 7, temps: 380 },
 };
 
-/** La sonnerie complète. Chaque tour en joue un peu plus que le précédent. */
-export const composer = (niveau: Niveau, hasard = Math.random) =>
-  Array.from({ length: notesDuTour(TOURS, niveau) }, () => Math.floor(hasard() * FREQUENCES.length));
+export interface Note {
+  /** Numéro de la trompette. */
+  note: number;
+  /** Durée, en temps. */
+  duree: number;
+}
+
+/** Une note par trompette (de 1 à 8), suivie de sa durée si elle ne vaut pas un temps. */
+const lire = (partition: string): Note[] =>
+  partition.split(" ").map((signe) => ({ note: Number(signe[0]) - 1, duree: Number(signe.slice(2) || 1) }));
+
+/** Des airs du domaine public. Leur titre est dans `textes/`. */
+export const AIRS = {
+  /** Beethoven, 1824. */
+  joie: lire("3 3 4 5 5 4 3 2 1 1 2 3 3:1.5 2:0.5 2:2"),
+  /** Chant traditionnel américain. */
+  saints: lire("1 3 4 5:2 1 3 4 5:2 1 3 4 5:1.5 3:1.5 1:1.5 3:1.5 2:2"),
+  /** Noël traditionnel français. */
+  anges: lire("3 3 3 5 5:1.5 4:0.5 3:2 3 2 3 5 3:1.5 2:0.5 1:2"),
+  /** Lowell Mason, 1839. */
+  monde: lire("8:2 7:1.5 6:0.5 5:2 4 3:2 2:2 1:2 5 6:2 6 7:2 7 8:2"),
+  /** New Britain, 1829. */
+  grace: lire("1 4:2 6:0.5 4:0.5 6:2 5 4:2 2 1:2 1 4:2 6:0.5 4:0.5 6:2 5 8:2"),
+  /** William Bradbury, 1862. */
+  aime: lire("5 3 3 2 3 5 5:2 6 6 8 6 6 5 5:2"),
+  /** Lowell Mason, 1856. */
+  pres: lire("6:2 5 4 4:1.5 2:0.5 2:2 1:2 4 6 5:2 6:2 5 4 4:1.5 2:0.5 2:2 1 4 3 5 4:2"),
+} as const;
+export type IdAir = keyof typeof AIRS;
+
+/** Les airs jouables avec les trompettes du niveau, et assez longs pour les sept tours. */
+export const airsPossibles = (niveau: Niveau) =>
+  (Object.keys(AIRS) as IdAir[]).filter(
+    (air) => AIRS[air].length >= notesDuTour(TOURS, niveau) && AIRS[air].every(({ note }) => note < REGLES[niveau].trompettes),
+  );
+
+/** Un air au hasard, d'abord parmi ceux jamais joués. */
+export const choisirAir = (niveau: Niveau, vus: readonly string[] = [], hasard = Math.random) =>
+  melanger(airsPossibles(niveau), hasard).sort((a, b) => vus.lastIndexOf(a) - vus.lastIndexOf(b))[0];
 
 /** `tour` va de 1 à 7. */
 export const notesDuTour = (tour: number, niveau: Niveau) => tour + REGLES[niveau].plus;

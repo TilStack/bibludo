@@ -1,7 +1,7 @@
 "use client";
 
 import { type CSSProperties, useEffect, useEffectEvent, useRef, useState } from "react";
-import { estSorti, type Filet, FILETS, pointsPrise, position, preparerPeche, scoreMaximum, tailleTexte, VIES } from "@/lib/peche";
+import { estSorti, type Filet, FILETS, pointsPrise, position, preparerPeche, scoreMaximum, tailleTexte, versetsManques, VIES } from "@/lib/peche";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
@@ -10,13 +10,16 @@ import { typo } from "@/lib/texte";
 import { Barque, Eau, IconeFilet, Poisson } from "./decors/Lac";
 import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
-import { Resultat } from "./Resultat";
+import { Confettis, Resultat } from "./Resultat";
 
 const PAGE = {
   id: "peche",
   jeu: "peche",
   decor: ["M0 90Q240 20 560 80T1100 70T1440 40V170H0Z", "M0 130Q360 70 760 125T1440 105V170H0Z"],
 } as const;
+
+/** Le temps que le filet remonte. Un doigt encore en train de pêcher ne doit pas passer le bilan. */
+const REMONTEE = 700;
 
 /** Un onglet mis de côté puis repris ne doit pas faire sauter les poissons. */
 const PAUSE_MAXIMUM = 0.05;
@@ -52,31 +55,37 @@ function Partie({ filets, niveau, rejouer }: { filets: Filet[]; niveau: Niveau; 
 
   const titreRef = useRef<HTMLHeadingElement>(null);
   const suiteRef = useRef<HTMLButtonElement>(null);
+  const bilanDepuis = useRef(0);
 
   const { filet, poissons } = peches[rang];
   const dechire = vies === 0;
   const dernier = rang === peches.length - 1;
   const fini = record !== null;
+  const attrapes = poissons.filter((p, i) => p.bon && touches.includes(i));
+  const manques = poissons.filter((p, i) => p.bon && !touches.includes(i)).map((p) => p.texte);
+  const intrusPris = poissons.filter((p, i) => !p.bon && touches.includes(i)).map((p) => p.texte);
 
   // Le focus suit l'action, pour le clavier et les lecteurs d'écran.
   useEffect(() => {
     if (fini) {
       titreRef.current?.focus({ preventScroll: true });
       scrollTo({ top: 0 });
-    } else if (phase === "fin") suiteRef.current?.focus();
+    } else if (phase === "fin") {
+      suiteRef.current?.focus({ preventScroll: true });
+      scrollTo({ top: 0 });
+    }
   }, [phase, fini]);
 
-  function terminer(pris: number[]) {
-    const oublies = poissons.filter((p, i) => p.bon && !pris.includes(i)).map((p) => p.texte);
+  function terminer() {
+    bilanDepuis.current = performance.now();
     setPhase("fin");
     marquerVu("peche", filet.id);
-    setAvis(oublies.length > 0 ? { texte: t.manque(oublies.join(ponctuation.virgule)) } : { texte: t.plein, etat: "juste" });
   }
 
   const avancer = useEffectEvent((duree: number) => {
     const suite = secondes + duree;
     setSecondes(suite);
-    if (poissons.every((p, i) => touches.includes(i) || estSorti(position(p, suite, rang, niveau)))) terminer(touches);
+    if (poissons.every((p, i) => touches.includes(i) || estSorti(position(p, suite, rang, niveau)))) terminer();
   });
 
   useEffect(() => {
@@ -99,17 +108,17 @@ function Partie({ filets, niveau, rejouer }: { filets: Filet[]; niveau: Niveau; 
       sonFaux();
       setSerie(0);
       setVies(vies - 1);
-      if (vies === 1) {
-        setPhase("fin");
-        marquerVu("peche", filet.id);
-      }
+      if (vies === 1) return terminer();
       return setAvis({ texte: t.intrus(texte), etat: "faux" });
     }
-    sonJuste();
     setPoints(points + pointsPrise(serie));
     setSerie(serie + 1);
     setPrises(prises + 1);
-    if (poissons.every((p, n) => !p.bon || pris.includes(n))) return terminer(pris);
+    if (poissons.every((p, n) => !p.bon || pris.includes(n))) {
+      sonFin();
+      return terminer();
+    }
+    sonJuste();
     setAvis({ texte: t.prise(texte), etat: "juste" });
   }
 
@@ -118,7 +127,8 @@ function Partie({ filets, niveau, rejouer }: { filets: Filet[]; niveau: Niveau; 
       setPhase("nage");
       return setAvis({ texte: t.nage });
     }
-    if (phase === "nage") return terminer(touches);
+    if (phase === "nage") return terminer();
+    if (performance.now() - bilanDepuis.current < REMONTEE) return;
     if (dechire || dernier) {
       setRecord(enregistrerScore("peche", niveau, points));
       return sonFin();
@@ -153,28 +163,63 @@ function Partie({ filets, niveau, rejouer }: { filets: Filet[]; niveau: Niveau; 
           </span>
         </div>
       </div>
-      <div className="peche-lac" role="group" aria-label={t.lac}>
-        <Eau />
-        <Barque />
-        {phase !== "pret" && poissons.map((poisson, i) => {
-          const place = position(poisson, calme ? 0 : secondes, rang, niveau);
-          const touche = touches.includes(i);
-          return (
-            <button
-              key={i} type="button" className="peche-poisson" data-couleur={(i + Math.floor(i / 4)) % 4}
-              data-etat={touche ? (poisson.bon ? "juste" : "faux") : undefined}
-              disabled={touche || phase === "fin"} hidden={estSorti(place) || place > 100}
-              style={{ left: `${place}%`, top: `${25 + poisson.ligne * 18.5}%`, "--taille": tailleTexte(poisson.texte) } as CSSProperties}
-              onPointerDown={() => toucher(i)} onClick={() => toucher(i)}
-            >
-              <Poisson />
-              <span>{poisson.texte}</span>
-            </button>
-          );
-        })}
-      </div>
+      {phase === "fin" ? (
+        <>
+          <div className="peche-lac" data-bilan={manques.length > 0 ? "manque" : "plein"}>
+            <Eau />
+            <Barque />
+            {manques.length === 0 && <Confettis />}
+            <ul className="peche-prises" aria-label={t.fin(attrapes.length, attrapes.length + manques.length)}>
+              {attrapes.map(({ texte }, i) => (
+                <li key={texte} className="peche-poisson" data-etat="juste" style={{ "--taille": tailleTexte(texte), "--rang": i } as CSSProperties}>
+                  <Poisson />
+                  <span>{texte}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <section className="peche-bilan" role="status">
+            <h2>{dechire ? t.dechire : manques.length === 0 ? t.plein : attrapes.length === 0 ? t.vide : t.fin(attrapes.length, attrapes.length + manques.length)}</h2>
+            {intrusPris.length > 0 && <p>{t.intrusPris(intrusPris.join(ponctuation.virgule))}</p>}
+            {manques.length > 0 ? (
+              <>
+                <h3>{t.echappes(manques.length)}</h3>
+                <ul>
+                  {versetsManques(filet, manques).map(({ reference, texte, bons }, i) => (
+                    <li key={reference} style={{ "--rang": i } as CSSProperties}>
+                      <strong>{bons.join(ponctuation.virgule)}</strong>
+                      <p>{typo(texte)} <cite>{reference}</cite></p>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : <p>{filet.reference}</p>}
+          </section>
+        </>
+      ) : (
+        <div className="peche-lac" role="group" aria-label={t.lac}>
+          <Eau />
+          <Barque />
+          {phase !== "pret" && poissons.map((poisson, i) => {
+            const place = position(poisson, calme ? 0 : secondes, rang, niveau);
+            const touche = touches.includes(i);
+            return (
+              <button
+                key={i} type="button" className="peche-poisson" data-couleur={(i + Math.floor(i / 4)) % 4}
+                data-etat={touche ? (poisson.bon ? "juste" : "faux") : undefined}
+                disabled={touche} hidden={estSorti(place) || place > 100}
+                style={{ left: `${place}%`, top: `${25 + poisson.ligne * 18.5}%`, "--taille": tailleTexte(poisson.texte) } as CSSProperties}
+                onPointerDown={() => toucher(i)} onClick={() => toucher(i)}
+              >
+                <Poisson />
+                <span>{poisson.texte}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
       <div className="peche-bas">
-        <p role="status" className="avis" data-etat={avis.etat}>{avis.texte}{phase === "fin" && !dechire && ` ${filet.reference}`}</p>
+        {phase !== "fin" && <p role="status" className="avis" data-etat={avis.etat}>{avis.texte}</p>}
         {(phase !== "nage" || calme) && (
           <button type="button" className="bouton bouton-rouge" ref={suiteRef} onClick={continuer}>
             {phase === "pret" ? t.jeter : phase === "nage" ? t.remonter : dechire || dernier ? commun.resultat : t.suivant}

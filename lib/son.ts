@@ -31,4 +31,4 @@ export const sonFaux = () => jouer([262, 208], "sine");
 export const sonFin = () => jouer([523, 659, 784, 1047], "triangle");
 export const sonTic = () => jouer([880], "sine", 0.08);
 /** Une note de trompette. */
-export const sonCor = (frequence: number) => jouer([frequence], "sawtooth", 0.38, 0.1);
+export const sonCor = (frequence: number, secondes = 0.38) => jouer([frequence], "sawtooth", secondes, 0.1);

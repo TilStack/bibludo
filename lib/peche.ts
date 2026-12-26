@@ -8,6 +8,14 @@ export interface Filet {
   reference: string;
   bons: string[];
   intrus: string[];
+  /** Où lire chaque bon mot. Un verset peut en réunir plusieurs. */
+  versets: Verset[];
+}
+
+export interface Verset {
+  reference: string;
+  texte: string;
+  bons: string[];
 }
 
 export interface Poisson {
@@ -76,3 +84,7 @@ export const scoreMaximum = (peches: readonly Peche[]) =>
 
 /** Réduit les longs mots pour qu'ils tiennent sur leur poisson. Un caractère chinois est large comme deux lettres. */
 export const tailleTexte = (texte: string) => Math.min(1, 10 / (texte.length * (CHINOIS.test(texte) ? 2 : 1)));
+
+/** Les versets des mots manqués, avec seulement ces mots. */
+export const versetsManques = ({ versets }: Filet, manques: readonly string[]): Verset[] =>
+  versets.map((v) => ({ ...v, bons: v.bons.filter((mot) => manques.includes(mot)) })).filter((v) => v.bons.length > 0);
