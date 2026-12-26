@@ -1,53 +1,81 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
-import { chercherJeux, JEUX, TYPES, type TypeJeu } from "@/lib/jeux";
+import { type CSSProperties, useRef, useState } from "react";
+import { chercherJeux, type Jeu, JEUX, TYPES, type TypeJeu } from "@/lib/jeux";
 import { EnTete } from "./EnTete";
+
+/** Le décor d'un jeu. Les SVG n'ont rien à gagner à passer par l'optimiseur d'images. */
+function Decor({ jeu }: { jeu: Jeu }) {
+  return <Image src={`/decors/${jeu.id}.svg`} alt="" fill unoptimized loading="eager" />;
+}
 
 export function Catalogue() {
   const [texte, setTexte] = useState("");
   const [type, setType] = useState<TypeJeu | null>(null);
+  const [choisi, setChoisi] = useState(JEUX[0]);
+  const affiche = useRef<HTMLElement>(null);
+
   const jeux = chercherJeux(JEUX, texte, type);
+  const rangs = TYPES.map((t) => ({ type: t, jeux: jeux.filter((jeu) => jeu.type === t) })).filter((r) => r.jeux.length > 0);
+
+  function choisir(jeu: Jeu) {
+    setChoisi(jeu);
+    // Sans cela, un choix fait en bas de page changerait une affiche déjà sortie de l'écran.
+    const cadre = affiche.current?.getBoundingClientRect();
+    if (cadre && cadre.top < -cadre.height / 4) {
+      const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      scrollTo({ top: 0, behavior: calme ? "auto" : "smooth" });
+    }
+  }
 
   return (
     <div className="page page-catalogue">
-      <div className="bandeau">
-        <EnTete><strong>Gratuit</strong></EnTete>
-        <div className="bandeau-titre">
-          <h1 className="titre">Tous les jeux</h1>
-          <label className="champ">
-            Chercher un jeu
-            <input type="search" value={texte} onChange={(e) => setTexte(e.target.value)} />
-          </label>
+      <h1 className="invisible">Tous les jeux</h1>
+      <section ref={affiche} className="affiche" aria-label="Jeu choisi" style={{ "--teinte": choisi.teinte } as CSSProperties}>
+        <div className="affiche-decor"><Decor jeu={choisi} /></div>
+        <EnTete><Link href="/reglages" className="bouton bouton-clair">Réglages</Link></EnTete>
+        <div className="affiche-texte" aria-live="polite">
+          <div className="affiche-type">{choisi.type}</div>
+          <h2>{choisi.nom}</h2>
+          <p>{choisi.texte}</p>
+          {choisi.lien ? (
+            <Link className="affiche-jouer" href={choisi.lien} aria-label={`Jouer à ${choisi.nom}`}>Jouer</Link>
+          ) : (
+            <div className="affiche-bientot">Bientôt</div>
+          )}
         </div>
-      </div>
+      </section>
       <main className="contenu">
-        <div role="group" aria-label="Type de jeu" className="filtres">
-          {[null, ...TYPES].map((t) => (
-            <button key={t ?? "tous"} type="button" aria-pressed={t === type} onClick={() => setType(t)}>
-              {t ?? "Tous"}
-            </button>
-          ))}
+        <div className="recherche">
+          <div role="group" aria-label="Type de jeu" className="filtres">
+            {[null, ...TYPES].map((t) => (
+              <button key={t ?? "tous"} type="button" aria-pressed={t === type} onClick={() => setType(t)}>
+                {t ?? "Tous"}
+              </button>
+            ))}
+          </div>
+          <div className="champ">
+            <input type="search" aria-label="Chercher un jeu" placeholder="Chercher un jeu" value={texte} onChange={(e) => setTexte(e.target.value)} />
+          </div>
         </div>
-        <div className="cartes">
-          {jeux.map((jeu) => (
-            <article key={jeu.id} className="carte">
-              <div className="carte-image" style={{ background: jeu.couleur }}>
-                <svg width="92" height="92" viewBox="0 0 68 68" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d={jeu.icone} />
-                </svg>
+        <div className="rangs">
+          {rangs.map((rang) => (
+            <section key={rang.type}>
+              <h2>{rang.type}</h2>
+              <div className="vignettes">
+                {rang.jeux.map((jeu) => (
+                  <button key={jeu.id} type="button" className="vignette" aria-pressed={jeu.id === choisi.id} onClick={() => choisir(jeu)}>
+                    <span className="vignette-image">
+                      <Decor jeu={jeu} />
+                      {!jeu.lien && <small>Bientôt</small>}
+                    </span>
+                    <span>{jeu.nom}</span>
+                  </button>
+                ))}
               </div>
-              <div className="carte-texte">
-                <h2>{jeu.nom}</h2>
-                <div>{jeu.type}</div>
-                {jeu.lien ? (
-                  <Link className="carte-jouer" href={jeu.lien} aria-label={`Jouer à ${jeu.nom}`}>Jouer</Link>
-                ) : (
-                  <div className="carte-bientot">Bientôt</div>
-                )}
-              </div>
-            </article>
+            </section>
           ))}
         </div>
         {jeux.length === 0 && (
