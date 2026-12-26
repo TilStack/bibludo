@@ -45,7 +45,7 @@ h1:focus { outline: none; }
 .entete, .contenu { position: relative; width: 100%; max-width: 1160px; margin: 0 auto; padding: 24px 20px 0; }
 .entete { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .entete > strong { flex: none; }
-.entete-lien { display: flex; align-items: center; gap: 12px; min-height: 52px; font: 400 26px/1.05 var(--titre); }
+.entete-lien { margin-right: auto; display: flex; align-items: center; gap: 12px; min-height: 52px; font: 400 26px/1.05 var(--titre); }
 .contenu { flex: 1; display: flex; flex-direction: column; gap: 24px; padding: 28px 20px 56px; }
 .contenu-etroit { max-width: 760px; }
 .titre { font-size: clamp(38px, 5vw, 52px); line-height: 1.05; }
@@ -57,6 +57,7 @@ h1:focus { outline: none; }
 .bouton { min-height: 52px; padding: 8px 20px; border-radius: 17px; font-weight: 800; font-size: 17px; line-height: 1.2; display: inline-flex; align-items: center; justify-content: center; }
 .bouton-rouge { min-height: 60px; padding: 8px 30px; border-radius: 20px; background: var(--rouge); box-shadow: 0 6px 0 #8f2313; color: #fff; font: 400 24px/1 var(--titre); }
 .bouton-clair { background: var(--pan); }
+.retour { flex: none; gap: 8px; }
 .bouton-doux { min-height: 60px; background: var(--doux); }
 .bouton-jaune { background: var(--jaune); color: var(--nuit); }
 .bouton-bleu { background: var(--nuit); color: #fff; }
@@ -139,7 +140,12 @@ h1:focus { outline: none; }
   .detail h1 { font-size: 44px; }
   .accueil-pied { order: 3; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
 }
+@media (max-width: 760px) {
+  .retour { width: 52px; padding: 0; }
+  .retour span { display: none; }
+}
 @media (max-width: 430px) {
+  .entete-lien .logo { display: none; }
   .signature { flex-wrap: wrap; justify-content: center; padding: 8px 16px; text-align: center; }
 }
 @media (max-width: 370px) {

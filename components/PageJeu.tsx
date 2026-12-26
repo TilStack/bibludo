@@ -16,7 +16,7 @@ export function PageJeu({ id, titre, decor, points, children }: Props) {
         <path d={decor[0]} />
         <path d={decor[1]} />
       </svg>
-      <EnTete titre={titre}>{points !== undefined && <div className="points">{points} pts</div>}</EnTete>
+      <EnTete titre={titre} retour="/jeux">{points !== undefined && <div className="points">{points} pts</div>}</EnTete>
       <main className="contenu">{children}</main>
     </div>
   );

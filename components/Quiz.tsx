@@ -24,7 +24,7 @@ export function Quiz() {
   if (!monte) {
     return (
       <div className="page page-quiz">
-        <EnTete titre="Quiz biblique" />
+        <EnTete titre="Quiz biblique" retour="/jeux" />
         <main className="contenu"><h1 className="question">Préparation des questions…</h1></main>
       </div>
     );
@@ -95,7 +95,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         <path d="M0 60Q180 0 360 50T720 50T1080 50T1440 40V170H0Z" />
         <path d="M0 105Q90 80 180 105T360 105T540 105T720 105T900 105T1080 105T1260 105T1440 105V170H0Z" />
       </svg>
-      <EnTete titre="Quiz biblique"><div className="points">{points} pts</div></EnTete>
+      <EnTete titre="Quiz biblique" retour="/jeux"><div className="points">{points} pts</div></EnTete>
       <main className="contenu">
         {fini ? (
           <Resultat titreRef={titreRef} points={points} maximum={maximum} record={record} rejouer={rejouer}>

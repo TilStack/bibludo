@@ -35,7 +35,7 @@ export function Catalogue() {
       <h1 className="invisible">Tous les jeux</h1>
       <section ref={affiche} className="affiche" aria-label="Jeu choisi" style={{ "--teinte": choisi.teinte } as CSSProperties}>
         <div className="affiche-decor"><Decor jeu={choisi} /></div>
-        <EnTete><Link href="/reglages" className="bouton bouton-clair">Réglages</Link></EnTete>
+        <EnTete retour="/"><Link href="/reglages" className="bouton bouton-clair">Réglages</Link></EnTete>
         <div className="affiche-texte" aria-live="polite">
           <div className="affiche-type">{choisi.type}</div>
           <h2>{choisi.nom}</h2>
