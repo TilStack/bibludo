@@ -11,9 +11,10 @@ export interface Question {
   reference: string;
 }
 
-export interface QuestionTiree extends Question {
-  reponses: string[];
-}
+/** Ce qu'il faut à une question à quatre choix, quel que soit le jeu. */
+type AChoix = Pick<Question, "id" | "niveau" | "bonne" | "mauvaises">;
+export type Tiree<T extends AChoix> = T & { reponses: string[] };
+export type QuestionTiree = Tiree<Question>;
 
 export const NIVEAUX = ["Facile", "Moyen", "Difficile"] as const;
 export const POINTS: Record<Palier, number> = { 1: 10, 2: 20, 3: 30 };
@@ -42,12 +43,12 @@ export function melanger<T>(liste: readonly T[], hasard: Hasard = Math.random): 
  * `vues` liste les questions déjà posées, de la plus ancienne à la plus récente :
  * les questions jamais vues passent d'abord, puis les plus anciennes.
  */
-export function tirerPartie(
-  questions: readonly Question[],
+export function tirerPartie<T extends AChoix>(
+  questions: readonly T[],
   niveau: Niveau,
   vues: readonly string[] = [],
   hasard: Hasard = Math.random,
-): QuestionTiree[] {
+): Tiree<T>[] {
   const paliers: Palier[] = [1, 2, 3];
   return paliers.flatMap((palier, i) => {
     const candidates = melanger(
@@ -65,7 +66,7 @@ export function pointsQuestion(palier: Palier, jokerUtilise: boolean) {
   return jokerUtilise ? POINTS[palier] / 2 : POINTS[palier];
 }
 
-export function scoreMaximum(partie: readonly Question[]) {
+export function scoreMaximum(partie: readonly Pick<Question, "niveau">[]) {
   return partie.reduce((total, q) => total + POINTS[q.niveau], 0);
 }
 
