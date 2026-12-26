@@ -14,7 +14,7 @@ npm run dev      # http://localhost:3000
 
 | Commande | Rôle |
 | --- | --- |
-| `npm test` | Règles du quiz, contenu et liens de contact |
+| `npm test` | Règles des jeux, contenu et liens de contact |
 | `npm run types` | Vérification TypeScript |
 | `npm run lint` | ESLint |
 | `npm run build` | Version de production, entièrement statique |
@@ -22,9 +22,11 @@ npm run dev      # http://localhost:3000
 ## Où modifier quoi
 
 - **Questions du quiz :** `content/quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
+- **Grilles de mots mêlés :** `content/mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
+- **Personnages de « Qui suis-je ? » :** `content/personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
 - **Contacts, comptes de don, vœux :** `lib/site.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
-- **Dosage de la difficulté et points :** `lib/quiz.ts`.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts` et `lib/qui-suis-je.ts`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
 ## Logo de l'église
@@ -33,4 +35,4 @@ npm run dev      # http://localhost:3000
 
 ## Données des joueurs
 
-Réglages, records et questions déjà vues restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.
+Réglages, records, questions, grilles et personnages déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.

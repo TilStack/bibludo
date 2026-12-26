@@ -28,14 +28,14 @@ const JEUX_ACCUEIL = [
     nom: "Mots mêlés",
     texte: "Pas de liste de mots : seulement des indices à déchiffrer.",
     icone: "M4 4h24v24H4zM12 4v24M20 4v24M4 12h24M4 20h24",
-    lien: null,
+    lien: "/jeux/mots-meles",
   },
   {
     id: "qui",
     nom: "Qui suis-je\u00a0?",
     texte: "Cinq indices, huit suspects. Devine le plus tôt possible.",
     icone: "M16 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12M4 29c0-7 5-10 12-10s12 3 12 10",
-    lien: null,
+    lien: "/jeux/qui-suis-je",
   },
 ] as const;
 
@@ -105,22 +105,16 @@ export function Accueil() {
             <h1>{jeu.nom}</h1>
             <p>{jeu.texte}</p>
           </div>
-          {jeu.lien ? (
-            <>
-              <Choix
-                nom="Niveau" options={OPTIONS_NIVEAU} valeur={monte ? reglages.niveau : undefined}
-                onChange={(niveau) => changerReglages({ niveau })}
-              />
-              <Link className="jouer" href={jeu.lien}>
-                <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
-                  <path d="M4 3L23 14 4 25Z" fill="#fff" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
-                </svg>
-                Jouer
-              </Link>
-            </>
-          ) : (
-            <div className="bientot">Bientôt</div>
-          )}
+          <Choix
+            nom="Niveau" options={OPTIONS_NIVEAU} valeur={monte ? reglages.niveau : undefined}
+            onChange={(niveau) => changerReglages({ niveau })}
+          />
+          <Link className="jouer" href={jeu.lien}>
+            <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
+              <path d="M4 3L23 14 4 25Z" fill="#fff" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
+            </svg>
+            Jouer
+          </Link>
         </section>
       </main>
 

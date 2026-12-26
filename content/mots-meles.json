@@ -1,0 +1,562 @@
+[
+  {
+    "id": "commencement",
+    "titre": "Au commencement",
+    "mots": [
+      {
+        "mot": "Adam",
+        "indice": "Il donne un nom à tous les animaux",
+        "reference": "Genèse 2.19-20"
+      },
+      {
+        "mot": "Arche",
+        "indice": "Noé la construit en bois de gopher",
+        "reference": "Genèse 6.14"
+      },
+      {
+        "mot": "Serpent",
+        "indice": "Il trompe Ève dans le jardin",
+        "reference": "Genèse 3.1-5"
+      },
+      {
+        "mot": "Colombe",
+        "indice": "Elle revient avec une feuille d'olivier",
+        "reference": "Genèse 8.11"
+      },
+      {
+        "mot": "Lumière",
+        "indice": "La première chose que Dieu appelle à l'existence",
+        "reference": "Genèse 1.3"
+      },
+      {
+        "mot": "Déluge",
+        "indice": "Quarante jours et quarante nuits de pluie",
+        "reference": "Genèse 7.12"
+      },
+      {
+        "mot": "Éden",
+        "indice": "Le jardin que l'homme devait cultiver et garder",
+        "reference": "Genèse 2.15"
+      },
+      {
+        "mot": "Babel",
+        "indice": "La tour inachevée où les langues se mélangent",
+        "reference": "Genèse 11.9"
+      },
+      {
+        "mot": "Caïn",
+        "indice": "Le premier meurtrier de la Bible",
+        "reference": "Genèse 4.8"
+      },
+      {
+        "mot": "Hénoc",
+        "indice": "Il marche avec Dieu, puis Dieu le prend",
+        "reference": "Genèse 5.24"
+      }
+    ]
+  },
+  {
+    "id": "sortie-egypte",
+    "titre": "La sortie d'Égypte",
+    "mots": [
+      {
+        "mot": "Moïse",
+        "indice": "Il conduit le peuple hors d'Égypte",
+        "reference": "Exode 3.10"
+      },
+      {
+        "mot": "Pharaon",
+        "indice": "Le roi qui refuse de laisser partir Israël",
+        "reference": "Exode 5.2"
+      },
+      {
+        "mot": "Manne",
+        "indice": "Le pain venu du ciel",
+        "reference": "Exode 16.31"
+      },
+      {
+        "mot": "Désert",
+        "indice": "Israël y marche pendant quarante ans",
+        "reference": "Nombres 14.33"
+      },
+      {
+        "mot": "Sinaï",
+        "indice": "La montagne où Dieu donne les dix commandements",
+        "reference": "Exode 19.20"
+      },
+      {
+        "mot": "Veau",
+        "indice": "Le peuple en fabrique un en or",
+        "reference": "Exode 32.4"
+      },
+      {
+        "mot": "Buisson",
+        "indice": "Il brûle sans se consumer",
+        "reference": "Exode 3.2"
+      },
+      {
+        "mot": "Aaron",
+        "indice": "Il parle au peuple à la place de son frère",
+        "reference": "Exode 4.14-16"
+      },
+      {
+        "mot": "Cailles",
+        "indice": "Les oiseaux qui couvrent le camp un soir",
+        "reference": "Exode 16.13"
+      },
+      {
+        "mot": "Jéthro",
+        "indice": "Le beau-père de Moïse",
+        "reference": "Exode 3.1"
+      }
+    ]
+  },
+  {
+    "id": "rois-reines",
+    "titre": "Rois et reines",
+    "mots": [
+      {
+        "mot": "David",
+        "indice": "Le berger qui devient roi",
+        "reference": "1 Samuel 16.11-13"
+      },
+      {
+        "mot": "Esther",
+        "indice": "La reine qui sauve son peuple",
+        "reference": "Esther 7.3"
+      },
+      {
+        "mot": "Salomon",
+        "indice": "Il demande à Dieu la sagesse plutôt que la richesse",
+        "reference": "1 Rois 3.9-11"
+      },
+      {
+        "mot": "Saül",
+        "indice": "Le premier roi d'Israël",
+        "reference": "1 Samuel 10.24"
+      },
+      {
+        "mot": "Hérode",
+        "indice": "Le roi troublé par la naissance de Jésus",
+        "reference": "Matthieu 2.3"
+      },
+      {
+        "mot": "Achab",
+        "indice": "Le mari de Jézabel",
+        "reference": "1 Rois 16.30-31"
+      },
+      {
+        "mot": "Josias",
+        "indice": "Roi à huit ans, il fait lire le livre retrouvé dans le temple",
+        "reference": "2 Rois 22.1, 23.2"
+      },
+      {
+        "mot": "Cyrus",
+        "indice": "Le roi de Perse qui laisse les Juifs rebâtir le temple",
+        "reference": "Esdras 1.1-3"
+      },
+      {
+        "mot": "Vasthi",
+        "indice": "La reine qui refuse de se présenter au festin du roi",
+        "reference": "Esther 1.12"
+      },
+      {
+        "mot": "Ézéchias",
+        "indice": "Malade, il reçoit quinze années de vie en plus",
+        "reference": "2 Rois 20.6"
+      }
+    ]
+  },
+  {
+    "id": "prophetes",
+    "titre": "Les prophètes",
+    "mots": [
+      {
+        "mot": "Jonas",
+        "indice": "Il passe trois jours dans le ventre d'un grand poisson",
+        "reference": "Jonas 2.1"
+      },
+      {
+        "mot": "Daniel",
+        "indice": "Il sort vivant de la fosse aux lions",
+        "reference": "Daniel 6.22-23"
+      },
+      {
+        "mot": "Samuel",
+        "indice": "Enfant, il entend Dieu l'appeler dans la nuit",
+        "reference": "1 Samuel 3.4-10"
+      },
+      {
+        "mot": "Élie",
+        "indice": "Des corbeaux lui apportent à manger",
+        "reference": "1 Rois 17.6"
+      },
+      {
+        "mot": "Élisée",
+        "indice": "Il ramasse le manteau de son maître enlevé au ciel",
+        "reference": "2 Rois 2.11-13"
+      },
+      {
+        "mot": "Ésaïe",
+        "indice": "« Me voici, envoie-moi », répond-il à Dieu",
+        "reference": "Ésaïe 6.8"
+      },
+      {
+        "mot": "Jérémie",
+        "indice": "Il se trouve trop jeune, mais Dieu l'envoie parler",
+        "reference": "Jérémie 1.6-7"
+      },
+      {
+        "mot": "Ézéchiel",
+        "indice": "Il voit des ossements reprendre vie",
+        "reference": "Ézéchiel 37.1-10"
+      },
+      {
+        "mot": "Amos",
+        "indice": "Un berger de Tekoa devenu prophète",
+        "reference": "Amos 1.1"
+      },
+      {
+        "mot": "Osée",
+        "indice": "Dieu lui demande de se marier, et il épouse Gomer",
+        "reference": "Osée 1.2-3"
+      }
+    ]
+  },
+  {
+    "id": "autour-de-jesus",
+    "titre": "Autour de Jésus",
+    "mots": [
+      {
+        "mot": "Pierre",
+        "indice": "Il marche sur l'eau, puis prend peur",
+        "reference": "Matthieu 14.29-30"
+      },
+      {
+        "mot": "Judas",
+        "indice": "Il trahit Jésus pour trente pièces d'argent",
+        "reference": "Matthieu 26.14-16"
+      },
+      {
+        "mot": "Thomas",
+        "indice": "Il veut voir la marque des clous avant de croire",
+        "reference": "Jean 20.25"
+      },
+      {
+        "mot": "Zachée",
+        "indice": "Trop petit pour voir, il grimpe dans un arbre",
+        "reference": "Luc 19.3-4"
+      },
+      {
+        "mot": "Lazare",
+        "indice": "Il sort du tombeau après quatre jours",
+        "reference": "Jean 11.39-44"
+      },
+      {
+        "mot": "Matthieu",
+        "indice": "Il quitte son bureau d'impôts pour suivre Jésus",
+        "reference": "Matthieu 9.9"
+      },
+      {
+        "mot": "Marthe",
+        "indice": "Elle s'agite pour servir pendant que sa sœur écoute",
+        "reference": "Luc 10.39-40"
+      },
+      {
+        "mot": "André",
+        "indice": "Il amène son frère Simon à Jésus",
+        "reference": "Jean 1.40-42"
+      },
+      {
+        "mot": "Nicodème",
+        "indice": "Il vient trouver Jésus de nuit",
+        "reference": "Jean 3.1-2"
+      },
+      {
+        "mot": "Philippe",
+        "indice": "Il dit à Nathanaël : « Viens, et vois »",
+        "reference": "Jean 1.46"
+      }
+    ]
+  },
+  {
+    "id": "noel",
+    "titre": "La naissance de Jésus",
+    "mots": [
+      {
+        "mot": "Marie",
+        "indice": "Elle met au monde Jésus",
+        "reference": "Luc 2.5-7"
+      },
+      {
+        "mot": "Crèche",
+        "indice": "Le premier lit de Jésus",
+        "reference": "Luc 2.7"
+      },
+      {
+        "mot": "Étoile",
+        "indice": "Elle conduit les visiteurs jusqu'à l'enfant",
+        "reference": "Matthieu 2.9"
+      },
+      {
+        "mot": "Bergers",
+        "indice": "Un ange leur parle pendant qu'ils gardent leurs troupeaux",
+        "reference": "Luc 2.8-10"
+      },
+      {
+        "mot": "Mages",
+        "indice": "Ils viennent d'Orient avec des cadeaux",
+        "reference": "Matthieu 2.1-11"
+      },
+      {
+        "mot": "Bethléhem",
+        "indice": "La ville de Judée où Jésus naît",
+        "reference": "Matthieu 2.1"
+      },
+      {
+        "mot": "Gabriel",
+        "indice": "L'ange envoyé à Nazareth",
+        "reference": "Luc 1.26"
+      },
+      {
+        "mot": "Égypte",
+        "indice": "Le pays où la famille se réfugie",
+        "reference": "Matthieu 2.14"
+      },
+      {
+        "mot": "Myrrhe",
+        "indice": "Elle est offerte avec l'or et l'encens",
+        "reference": "Matthieu 2.11"
+      },
+      {
+        "mot": "Siméon",
+        "indice": "Il prend l'enfant dans ses bras au temple",
+        "reference": "Luc 2.25-28"
+      }
+    ]
+  },
+  {
+    "id": "paraboles",
+    "titre": "Les paraboles",
+    "mots": [
+      {
+        "mot": "Brebis",
+        "indice": "Le berger en laisse quatre-vingt-dix-neuf pour la retrouver",
+        "reference": "Luc 15.4"
+      },
+      {
+        "mot": "Semeur",
+        "indice": "Son grain tombe au bord du chemin, sur la pierre et dans la bonne terre",
+        "reference": "Matthieu 13.3-8"
+      },
+      {
+        "mot": "Perle",
+        "indice": "Un marchand vend tout ce qu'il a pour l'acheter",
+        "reference": "Matthieu 13.45-46"
+      },
+      {
+        "mot": "Talents",
+        "indice": "Un serviteur cache le sien dans la terre",
+        "reference": "Matthieu 25.18-25"
+      },
+      {
+        "mot": "Lampe",
+        "indice": "Sans huile, elle s'éteint avant l'arrivée de l'époux",
+        "reference": "Matthieu 25.3-10"
+      },
+      {
+        "mot": "Moutarde",
+        "indice": "Sa graine minuscule devient un arbre pour les oiseaux",
+        "reference": "Matthieu 13.31-32"
+      },
+      {
+        "mot": "Levain",
+        "indice": "Une femme en met dans trois mesures de farine",
+        "reference": "Matthieu 13.33"
+      },
+      {
+        "mot": "Figuier",
+        "indice": "Sans fruit depuis trois ans, il reçoit encore une année",
+        "reference": "Luc 13.6-9"
+      },
+      {
+        "mot": "Ivraie",
+        "indice": "La mauvaise herbe semée par l'ennemi dans le blé",
+        "reference": "Matthieu 13.25"
+      },
+      {
+        "mot": "Drachme",
+        "indice": "Une femme balaie sa maison pour la retrouver",
+        "reference": "Luc 15.8"
+      }
+    ]
+  },
+  {
+    "id": "lieux",
+    "titre": "Les lieux de la Bible",
+    "mots": [
+      {
+        "mot": "Jourdain",
+        "indice": "Le fleuve où Jésus est baptisé",
+        "reference": "Matthieu 3.13"
+      },
+      {
+        "mot": "Nazareth",
+        "indice": "La ville où Jésus a été élevé",
+        "reference": "Luc 4.16"
+      },
+      {
+        "mot": "Jéricho",
+        "indice": "Ses murailles tombent au son des trompettes",
+        "reference": "Josué 6.20"
+      },
+      {
+        "mot": "Ninive",
+        "indice": "Jonas finit par aller y prêcher",
+        "reference": "Jonas 3.3"
+      },
+      {
+        "mot": "Golgotha",
+        "indice": "Son nom signifie « lieu du crâne »",
+        "reference": "Matthieu 27.33"
+      },
+      {
+        "mot": "Damas",
+        "indice": "Saul en approche quand une lumière l'entoure",
+        "reference": "Actes 9.3"
+      },
+      {
+        "mot": "Babylone",
+        "indice": "Nebucadnetsar y emmène les habitants de Jérusalem",
+        "reference": "2 Rois 24.11-15"
+      },
+      {
+        "mot": "Carmel",
+        "indice": "Le mont où le feu tombe sur le sacrifice d'Élie",
+        "reference": "1 Rois 18.20-38"
+      },
+      {
+        "mot": "Béthel",
+        "indice": "Jacob y rêve d'une échelle",
+        "reference": "Genèse 28.12-19"
+      },
+      {
+        "mot": "Patmos",
+        "indice": "L'île où se trouve Jean au début de l'Apocalypse",
+        "reference": "Apocalypse 1.9"
+      }
+    ]
+  },
+  {
+    "id": "premiers-chretiens",
+    "titre": "Les premiers chrétiens",
+    "mots": [
+      {
+        "mot": "Étienne",
+        "indice": "Il prie pour ceux qui le lapident",
+        "reference": "Actes 7.59-60"
+      },
+      {
+        "mot": "Silas",
+        "indice": "Il chante avec Paul dans la prison de Philippes",
+        "reference": "Actes 16.25"
+      },
+      {
+        "mot": "Timothée",
+        "indice": "Le jeune disciple à qui Paul écrit deux lettres",
+        "reference": "1 Timothée 1.2, 2 Timothée 1.2"
+      },
+      {
+        "mot": "Malte",
+        "indice": "L'île où Paul arrive après un naufrage",
+        "reference": "Actes 28.1"
+      },
+      {
+        "mot": "Lydie",
+        "indice": "La marchande de pourpre baptisée avec sa famille",
+        "reference": "Actes 16.14-15"
+      },
+      {
+        "mot": "Tarse",
+        "indice": "La ville natale de Paul",
+        "reference": "Actes 22.3"
+      },
+      {
+        "mot": "Ananias",
+        "indice": "Il impose les mains à Saul, qui retrouve la vue",
+        "reference": "Actes 9.17-18"
+      },
+      {
+        "mot": "Corneille",
+        "indice": "Le centenier qui reçoit Pierre chez lui",
+        "reference": "Actes 10.24-25"
+      },
+      {
+        "mot": "Éphèse",
+        "indice": "La foule y crie pour la déesse Diane",
+        "reference": "Actes 19.28"
+      },
+      {
+        "mot": "Barnabas",
+        "indice": "Son nom veut dire « fils d'exhortation »",
+        "reference": "Actes 4.36"
+      }
+    ]
+  },
+  {
+    "id": "vie-avec-dieu",
+    "titre": "La vie avec Dieu",
+    "mots": [
+      {
+        "mot": "Prière",
+        "indice": "Jésus en donne un modèle : « Notre Père »",
+        "reference": "Matthieu 6.9"
+      },
+      {
+        "mot": "Croix",
+        "indice": "Jésus demande à chacun de se charger de la sienne",
+        "reference": "Luc 9.23"
+      },
+      {
+        "mot": "Psaumes",
+        "indice": "Le grand livre de chants de la Bible",
+        "reference": "Luc 20.42"
+      },
+      {
+        "mot": "Amour",
+        "indice": "Il est plus grand que la foi et l'espérance",
+        "reference": "1 Corinthiens 13.13"
+      },
+      {
+        "mot": "Baptême",
+        "indice": "Jean le prêche au bord du Jourdain",
+        "reference": "Marc 1.4-5"
+      },
+      {
+        "mot": "Joie",
+        "indice": "Dans le fruit de l'Esprit, elle vient entre l'amour et la paix",
+        "reference": "Galates 5.22"
+      },
+      {
+        "mot": "Grâce",
+        "indice": "C'est par elle que nous sommes sauvés, par le moyen de la foi",
+        "reference": "Éphésiens 2.8"
+      },
+      {
+        "mot": "Sagesse",
+        "indice": "Elle commence par la crainte de l'Éternel",
+        "reference": "Proverbes 9.10"
+      },
+      {
+        "mot": "Bouclier",
+        "indice": "Dans l'armure de Dieu, il représente la foi",
+        "reference": "Éphésiens 6.16"
+      },
+      {
+        "mot": "Casque",
+        "indice": "Dans l'armure de Dieu, il représente le salut",
+        "reference": "Éphésiens 6.17"
+      }
+    ]
+  }
+]

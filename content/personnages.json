@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "noe",
+    "niveau": 1,
+    "nom": "Noé",
+    "suspects": [
+      "Abraham",
+      "Moïse",
+      "Adam",
+      "Jacob",
+      "Job",
+      "Hénoc",
+      "Josué"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai marché avec Dieu.",
+        "reference": "Genèse 6.9"
+      },
+      {
+        "texte": "J'ai bâti un autel pour remercier l'Éternel.",
+        "reference": "Genèse 8.20"
+      },
+      {
+        "texte": "J'avais trois fils.",
+        "reference": "Genèse 6.10"
+      },
+      {
+        "texte": "J'ai attendu longtemps que l'eau baisse.",
+        "reference": "Genèse 8.6-12"
+      },
+      {
+        "texte": "J'ai construit une arche.",
+        "reference": "Genèse 6.14"
+      }
+    ],
+    "explication": "Hénoc aussi marchait avec Dieu, et Abraham aussi a bâti des autels."
+  },
+  {
+    "id": "moise",
+    "niveau": 1,
+    "nom": "Moïse",
+    "suspects": [
+      "Joseph",
+      "Aaron",
+      "Josué",
+      "David",
+      "Jacob",
+      "Élie",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai gardé les brebis de mon beau-père.",
+        "reference": "Exode 3.1"
+      },
+      {
+        "texte": "J'ai grandi dans la maison d'un roi qui n'était pas de mon peuple.",
+        "reference": "Exode 2.10"
+      },
+      {
+        "texte": "Je me trouvais mauvais orateur.",
+        "reference": "Exode 4.10"
+      },
+      {
+        "texte": "Dieu m'a parlé depuis un buisson en feu.",
+        "reference": "Exode 3.4"
+      },
+      {
+        "texte": "J'ai reçu les dix commandements.",
+        "reference": "Exode 34.28"
+      }
+    ],
+    "explication": "David et Jacob aussi ont gardé des troupeaux, et Joseph aussi a vécu chez Pharaon."
+  },
+  {
+    "id": "david",
+    "niveau": 1,
+    "nom": "David",
+    "suspects": [
+      "Joseph",
+      "Saül",
+      "Salomon",
+      "Moïse",
+      "Gédéon",
+      "Samuel",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai gardé les brebis de mon père.",
+        "reference": "1 Samuel 16.11"
+      },
+      {
+        "texte": "Samuel a versé de l'huile sur ma tête.",
+        "reference": "1 Samuel 16.13"
+      },
+      {
+        "texte": "Je jouais de la harpe pour calmer un roi.",
+        "reference": "1 Samuel 16.23"
+      },
+      {
+        "texte": "Jonathan était mon grand ami.",
+        "reference": "1 Samuel 18.1"
+      },
+      {
+        "texte": "J'ai vaincu Goliath.",
+        "reference": "1 Samuel 17.49-50"
+      }
+    ],
+    "explication": "Joseph, Moïse et Amos aussi ont gardé des troupeaux, et Saül aussi a été oint par Samuel."
+  },
+  {
+    "id": "jonas",
+    "niveau": 1,
+    "nom": "Jonas",
+    "suspects": [
+      "Paul",
+      "Jérémie",
+      "Élie",
+      "Pierre",
+      "Amos",
+      "Ésaïe",
+      "Osée"
+    ],
+    "indices": [
+      {
+        "texte": "Dieu m'a envoyé parler à des étrangers.",
+        "reference": "Jonas 1.1-2"
+      },
+      {
+        "texte": "J'ai connu une terrible tempête en mer.",
+        "reference": "Jonas 1.4"
+      },
+      {
+        "texte": "Découragé, j'ai demandé la mort.",
+        "reference": "Jonas 4.3"
+      },
+      {
+        "texte": "J'ai pris un bateau pour fuir loin de Dieu.",
+        "reference": "Jonas 1.3"
+      },
+      {
+        "texte": "Un grand poisson m'a avalé.",
+        "reference": "Jonas 2.1"
+      }
+    ],
+    "explication": "Paul aussi a connu la tempête en bateau, et Élie aussi a demandé la mort."
+  },
+  {
+    "id": "marie",
+    "niveau": 1,
+    "nom": "Marie",
+    "suspects": [
+      "Élisabeth",
+      "Anne",
+      "Sara",
+      "Marthe",
+      "Ruth",
+      "Rebecca",
+      "Rachel"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai loué Dieu avec de très belles paroles.",
+        "reference": "Luc 1.46-55"
+      },
+      {
+        "texte": "Un ange m'a annoncé une naissance.",
+        "reference": "Luc 1.30-31"
+      },
+      {
+        "texte": "J'ai rendu visite à Élisabeth, ma parente.",
+        "reference": "Luc 1.39-40"
+      },
+      {
+        "texte": "J'ai dû fuir en Égypte avec mon mari et mon enfant.",
+        "reference": "Matthieu 2.14"
+      },
+      {
+        "texte": "J'ai couché mon premier-né dans une crèche.",
+        "reference": "Luc 2.7"
+      }
+    ],
+    "explication": "Anne et Élisabeth aussi ont béni Dieu pour la naissance d'un enfant."
+  },
+  {
+    "id": "pierre",
+    "niveau": 1,
+    "nom": "Pierre",
+    "suspects": [
+      "Jean",
+      "André",
+      "Jacques",
+      "Philippe",
+      "Thomas",
+      "Matthieu",
+      "Paul"
+    ],
+    "indices": [
+      {
+        "texte": "J'étais pêcheur quand Jésus m'a appelé.",
+        "reference": "Matthieu 4.18-19"
+      },
+      {
+        "texte": "J'étais sur la montagne quand le visage de Jésus a resplendi.",
+        "reference": "Matthieu 17.1-2"
+      },
+      {
+        "texte": "Jésus a guéri ma belle-mère.",
+        "reference": "Matthieu 8.14-15"
+      },
+      {
+        "texte": "J'ai marché sur l'eau, puis j'ai eu peur.",
+        "reference": "Matthieu 14.29-30"
+      },
+      {
+        "texte": "J'ai renié Jésus trois fois avant le chant du coq.",
+        "reference": "Matthieu 26.74-75"
+      }
+    ],
+    "explication": "Jean, Jacques et André aussi étaient pêcheurs, et les deux premiers étaient aussi sur la montagne."
+  },
+  {
+    "id": "joseph",
+    "niveau": 1,
+    "nom": "Joseph",
+    "suspects": [
+      "Daniel",
+      "Jérémie",
+      "Moïse",
+      "Paul",
+      "Néhémie",
+      "Jacob",
+      "David"
+    ],
+    "indices": [
+      {
+        "texte": "On m'a emmené loin de mon pays contre mon gré.",
+        "reference": "Genèse 37.28"
+      },
+      {
+        "texte": "Je me suis retrouvé en prison sans avoir rien fait de mal.",
+        "reference": "Genèse 39.20"
+      },
+      {
+        "texte": "J'ai expliqué les songes d'un roi.",
+        "reference": "Genèse 41.25"
+      },
+      {
+        "texte": "J'ai fait garder du blé pendant sept ans d'abondance.",
+        "reference": "Genèse 41.47-49"
+      },
+      {
+        "texte": "Mes propres frères m'avaient vendu.",
+        "reference": "Genèse 45.4"
+      }
+    ],
+    "explication": "Daniel aussi a été emmené loin de chez lui et a expliqué des songes à un roi."
+  },
+  {
+    "id": "daniel",
+    "niveau": 1,
+    "nom": "Daniel",
+    "suspects": [
+      "Joseph",
+      "Néhémie",
+      "Ézéchiel",
+      "Jérémie",
+      "Ésaïe",
+      "Élie",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai vécu loin de mon pays, au service d'un roi étranger.",
+        "reference": "Daniel 1.3-6"
+      },
+      {
+        "texte": "J'ai expliqué le songe d'un roi.",
+        "reference": "Daniel 2.28"
+      },
+      {
+        "texte": "J'ai refusé les mets de la table du roi.",
+        "reference": "Daniel 1.8"
+      },
+      {
+        "texte": "Je priais trois fois par jour, malgré l'interdiction.",
+        "reference": "Daniel 6.10"
+      },
+      {
+        "texte": "J'ai passé une nuit avec des lions.",
+        "reference": "Daniel 6.16-22"
+      }
+    ],
+    "explication": "Joseph et Néhémie aussi ont servi un roi étranger, et Joseph aussi expliquait les songes."
+  },
+  {
+    "id": "esther",
+    "niveau": 1,
+    "nom": "Esther",
+    "suspects": [
+      "Ruth",
+      "Débora",
+      "Vasthi",
+      "Rahab",
+      "Abigaïl",
+      "Anne",
+      "Rebecca"
+    ],
+    "indices": [
+      {
+        "texte": "J'étais belle, et la Bible le dit.",
+        "reference": "Esther 2.7"
+      },
+      {
+        "texte": "J'ai vécu dans le palais du roi de Perse.",
+        "reference": "Esther 2.16-17"
+      },
+      {
+        "texte": "J'ai invité le roi à un festin.",
+        "reference": "Esther 5.4"
+      },
+      {
+        "texte": "Mon cousin Mardochée m'a élevée.",
+        "reference": "Esther 2.7"
+      },
+      {
+        "texte": "J'ai risqué ma vie en allant voir le roi pour sauver mon peuple.",
+        "reference": "Esther 4.16"
+      }
+    ],
+    "explication": "Vasthi était reine avant elle, dans le même palais."
+  },
+  {
+    "id": "samson",
+    "niveau": 1,
+    "nom": "Samson",
+    "suspects": [
+      "Samuel",
+      "Gédéon",
+      "David",
+      "Saül",
+      "Jephthé",
+      "Josué",
+      "Isaac"
+    ],
+    "indices": [
+      {
+        "texte": "Ma mère ne pouvait pas avoir d'enfant avant ma naissance.",
+        "reference": "Juges 13.2-3"
+      },
+      {
+        "texte": "J'ai tué un lion.",
+        "reference": "Juges 14.5-6"
+      },
+      {
+        "texte": "J'aimais poser des énigmes.",
+        "reference": "Juges 14.12"
+      },
+      {
+        "texte": "Le rasoir ne devait pas passer sur ma tête.",
+        "reference": "Juges 13.5"
+      },
+      {
+        "texte": "Delila a découvert le secret de ma force.",
+        "reference": "Juges 16.18-19"
+      }
+    ],
+    "explication": "Samuel non plus ne se coupait pas les cheveux, et David aussi a tué un lion."
+  },
+  {
+    "id": "ruth",
+    "niveau": 2,
+    "nom": "Ruth",
+    "suspects": [
+      "Rahab",
+      "Sara",
+      "Esther",
+      "Anne",
+      "Rebecca",
+      "Débora",
+      "Rachel"
+    ],
+    "indices": [
+      {
+        "texte": "Je suis une étrangère, et Matthieu me cite parmi les ancêtres de Jésus.",
+        "reference": "Matthieu 1.5"
+      },
+      {
+        "texte": "J'ai perdu mon premier mari.",
+        "reference": "Ruth 1.4-5"
+      },
+      {
+        "texte": "J'ai quitté mon pays pour suivre quelqu'un que j'aimais.",
+        "reference": "Ruth 1.16"
+      },
+      {
+        "texte": "J'ai ramassé des épis derrière les moissonneurs.",
+        "reference": "Ruth 2.3"
+      },
+      {
+        "texte": "Naomi est ma belle-mère.",
+        "reference": "Ruth 1.22"
+      }
+    ],
+    "explication": "Rahab aussi était une étrangère citée parmi les ancêtres de Jésus."
+  },
+  {
+    "id": "abraham",
+    "niveau": 2,
+    "nom": "Abraham",
+    "suspects": [
+      "Jacob",
+      "Isaac",
+      "Noé",
+      "Moïse",
+      "Lot",
+      "Joseph",
+      "Job"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai vécu sous des tentes, avec de grands troupeaux.",
+        "reference": "Genèse 13.2-5"
+      },
+      {
+        "texte": "Dieu a changé mon nom.",
+        "reference": "Genèse 17.5"
+      },
+      {
+        "texte": "J'ai accueilli trois visiteurs sous un arbre.",
+        "reference": "Genèse 18.1-4"
+      },
+      {
+        "texte": "J'ai eu un fils à cent ans.",
+        "reference": "Genèse 21.5"
+      },
+      {
+        "texte": "Dieu m'a promis une descendance aussi nombreuse que les étoiles.",
+        "reference": "Genèse 15.5"
+      }
+    ],
+    "explication": "Jacob aussi a changé de nom et a quitté son pays, et Isaac aussi a eu des enfants tard."
+  },
+  {
+    "id": "jacob",
+    "niveau": 2,
+    "nom": "Jacob",
+    "suspects": [
+      "Abraham",
+      "Isaac",
+      "Ésaü",
+      "Joseph",
+      "Moïse",
+      "Laban",
+      "David"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai gardé les troupeaux de mon beau-père.",
+        "reference": "Genèse 30.29-31"
+      },
+      {
+        "texte": "Dieu m'a donné un nouveau nom.",
+        "reference": "Genèse 32.28"
+      },
+      {
+        "texte": "J'ai travaillé des années pour épouser celle que j'aimais.",
+        "reference": "Genèse 29.20"
+      },
+      {
+        "texte": "J'ai eu douze fils.",
+        "reference": "Genèse 35.23-26"
+      },
+      {
+        "texte": "Je me suis fait passer pour mon frère auprès de mon père aveugle.",
+        "reference": "Genèse 27.18-23"
+      }
+    ],
+    "explication": "Moïse aussi a gardé les troupeaux de son beau-père, et Abraham aussi a reçu un nouveau nom."
+  },
+  {
+    "id": "samuel",
+    "niveau": 2,
+    "nom": "Samuel",
+    "suspects": [
+      "Samson",
+      "David",
+      "Élie",
+      "Nathan",
+      "Aaron",
+      "Josué",
+      "Jérémie"
+    ],
+    "indices": [
+      {
+        "texte": "Ma mère ne pouvait pas avoir d'enfant avant ma naissance.",
+        "reference": "1 Samuel 1.5-20"
+      },
+      {
+        "texte": "J'ai été prophète et j'ai jugé Israël.",
+        "reference": "1 Samuel 3.20, 7.15"
+      },
+      {
+        "texte": "J'ai grandi dans le sanctuaire, auprès d'un vieux prêtre.",
+        "reference": "1 Samuel 2.11"
+      },
+      {
+        "texte": "J'ai versé de l'huile sur la tête de deux rois.",
+        "reference": "1 Samuel 10.1, 16.13"
+      },
+      {
+        "texte": "Enfant, j'ai répondu : « Parle, car ton serviteur écoute. »",
+        "reference": "1 Samuel 3.10"
+      }
+    ],
+    "explication": "Samson aussi est né d'une femme stérile, et Nathan aussi a été prophète au temps de David."
+  },
+  {
+    "id": "salomon",
+    "niveau": 2,
+    "nom": "Salomon",
+    "suspects": [
+      "David",
+      "Saül",
+      "Ézéchias",
+      "Josias",
+      "Roboam",
+      "Achab",
+      "Hérode"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai été roi à Jérusalem.",
+        "reference": "1 Rois 2.12"
+      },
+      {
+        "texte": "J'étais très riche.",
+        "reference": "1 Rois 10.23"
+      },
+      {
+        "texte": "On me doit beaucoup de proverbes.",
+        "reference": "1 Rois 4.32"
+      },
+      {
+        "texte": "Une reine est venue de loin pour me poser des questions.",
+        "reference": "1 Rois 10.1"
+      },
+      {
+        "texte": "J'ai bâti le premier temple de Jérusalem.",
+        "reference": "1 Rois 6.1"
+      }
+    ],
+    "explication": "Ézéchias et Josias ont fait réparer le temple, mais ne l'ont pas bâti."
+  },
+  {
+    "id": "elie",
+    "niveau": 2,
+    "nom": "Élie",
+    "suspects": [
+      "Élisée",
+      "Moïse",
+      "Jérémie",
+      "Jonas",
+      "Samuel",
+      "Ésaïe",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai rendu à une mère son fils mort.",
+        "reference": "1 Rois 17.22-23"
+      },
+      {
+        "texte": "J'ai voulu mourir, tant j'étais découragé.",
+        "reference": "1 Rois 19.4"
+      },
+      {
+        "texte": "Je suis apparu à côté de Jésus sur la montagne.",
+        "reference": "Matthieu 17.3"
+      },
+      {
+        "texte": "Des corbeaux m'ont apporté du pain et de la viande.",
+        "reference": "1 Rois 17.6"
+      },
+      {
+        "texte": "Je suis monté au ciel dans un tourbillon.",
+        "reference": "2 Rois 2.11"
+      }
+    ],
+    "explication": "Élisée aussi a rendu un enfant à sa mère, et Moïse aussi est apparu près de Jésus."
+  },
+  {
+    "id": "paul",
+    "niveau": 2,
+    "nom": "Paul",
+    "suspects": [
+      "Pierre",
+      "Étienne",
+      "Barnabas",
+      "Silas",
+      "Philippe",
+      "Luc",
+      "Timothée"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai annoncé Jésus dans plusieurs pays.",
+        "reference": "Actes 13.4-5"
+      },
+      {
+        "texte": "J'ai été mis en prison à cause de ma foi.",
+        "reference": "Actes 16.23"
+      },
+      {
+        "texte": "Je savais fabriquer des tentes.",
+        "reference": "Actes 18.3"
+      },
+      {
+        "texte": "J'ai survécu à un naufrage.",
+        "reference": "Actes 27.41-44"
+      },
+      {
+        "texte": "Avant de croire, je persécutais les chrétiens.",
+        "reference": "Actes 9.1-5"
+      }
+    ],
+    "explication": "Pierre aussi a connu la prison, et Silas chantait avec Paul dans celle de Philippes."
+  },
+  {
+    "id": "jean-baptiste",
+    "niveau": 2,
+    "nom": "Jean-Baptiste",
+    "suspects": [
+      "Pierre",
+      "Jean",
+      "André",
+      "Élie",
+      "Jésus",
+      "Étienne",
+      "Philippe"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai dit la vérité, et on m'a tué.",
+        "reference": "Marc 6.18-27"
+      },
+      {
+        "texte": "J'ai baptisé beaucoup de gens.",
+        "reference": "Marc 1.5"
+      },
+      {
+        "texte": "Un ange a annoncé ma naissance à mon père.",
+        "reference": "Luc 1.13"
+      },
+      {
+        "texte": "Je mangeais des sauterelles et du miel sauvage.",
+        "reference": "Matthieu 3.4"
+      },
+      {
+        "texte": "Jésus est venu à moi pour être baptisé dans le Jourdain.",
+        "reference": "Matthieu 3.13"
+      }
+    ],
+    "explication": "Étienne aussi est mort pour avoir dit la vérité, et Philippe aussi a baptisé."
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "nom": "Zachée",
+    "suspects": [
+      "Matthieu",
+      "Nicodème",
+      "Lazare",
+      "Bartimée",
+      "Simon le lépreux",
+      "Jaïrus",
+      "Joseph d'Arimathée"
+    ],
+    "indices": [
+      {
+        "texte": "Jésus est venu manger ou loger chez moi.",
+        "reference": "Luc 19.5-6"
+      },
+      {
+        "texte": "J'étais riche.",
+        "reference": "Luc 19.2"
+      },
+      {
+        "texte": "On me traitait de pécheur.",
+        "reference": "Luc 19.7"
+      },
+      {
+        "texte": "Je travaillais pour les impôts, à Jéricho.",
+        "reference": "Luc 19.1-2"
+      },
+      {
+        "texte": "Je suis monté sur un sycomore pour voir Jésus.",
+        "reference": "Luc 19.4"
+      }
+    ],
+    "explication": "Matthieu aussi travaillait aux impôts, et Bartimée aussi a rencontré Jésus à Jéricho."
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "nom": "Josué",
+    "suspects": [
+      "Caleb",
+      "Moïse",
+      "Gédéon",
+      "Aaron",
+      "Saül",
+      "Samson",
+      "Samuel"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai conduit mon peuple au combat.",
+        "reference": "Exode 17.9-10"
+      },
+      {
+        "texte": "Je suis sorti d'Égypte avec Israël.",
+        "reference": "Nombres 14.30"
+      },
+      {
+        "texte": "J'ai exploré le pays promis avec onze autres hommes.",
+        "reference": "Nombres 13.8-16"
+      },
+      {
+        "texte": "J'ai pris la suite de Moïse.",
+        "reference": "Josué 1.1-2"
+      },
+      {
+        "texte": "Devant moi, les murailles de Jéricho sont tombées.",
+        "reference": "Josué 6.20"
+      }
+    ],
+    "explication": "Caleb aussi a exploré le pays promis et y est entré."
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "nom": "Gédéon",
+    "suspects": [
+      "Moïse",
+      "Samson",
+      "Jephthé",
+      "Barak",
+      "Saül",
+      "David",
+      "Josué"
+    ],
+    "indices": [
+      {
+        "texte": "Je me trouvais trop petit pour la mission que Dieu me donnait.",
+        "reference": "Juges 6.15"
+      },
+      {
+        "texte": "J'ai délivré Israël de ses ennemis.",
+        "reference": "Juges 8.28"
+      },
+      {
+        "texte": "Un ange m'a parlé pendant que je battais du blé en cachette.",
+        "reference": "Juges 6.11-12"
+      },
+      {
+        "texte": "J'ai demandé un signe avec une toison de laine.",
+        "reference": "Juges 6.36-40"
+      },
+      {
+        "texte": "J'ai vaincu Madian avec trois cents hommes.",
+        "reference": "Juges 7.7"
+      }
+    ],
+    "explication": "Moïse aussi s'est trouvé trop petit pour sa mission, et Saül aussi venait d'une famille modeste."
+  },
+  {
+    "id": "rahab",
+    "niveau": 3,
+    "nom": "Rahab",
+    "suspects": [
+      "Ruth",
+      "Débora",
+      "Jaël",
+      "Esther",
+      "Abigaïl",
+      "Tamar",
+      "Delila"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai aidé Israël, alors que je n'en faisais pas partie.",
+        "reference": "Josué 2.1-4"
+      },
+      {
+        "texte": "Matthieu me cite parmi les ancêtres de Jésus.",
+        "reference": "Matthieu 1.5"
+      },
+      {
+        "texte": "L'épître aux Hébreux donne ma foi en exemple.",
+        "reference": "Hébreux 11.31"
+      },
+      {
+        "texte": "J'ai caché des hommes sur mon toit.",
+        "reference": "Josué 2.4-6"
+      },
+      {
+        "texte": "Un cordon rouge à ma fenêtre a sauvé ma famille.",
+        "reference": "Josué 2.18"
+      }
+    ],
+    "explication": "Ruth et Tamar aussi sont citées parmi les ancêtres de Jésus, et Jaël aussi a aidé Israël sans en faire partie."
+  },
+  {
+    "id": "anne",
+    "niveau": 3,
+    "nom": "Anne",
+    "suspects": [
+      "Sara",
+      "Rachel",
+      "Rebecca",
+      "Élisabeth",
+      "Marie",
+      "Naomi",
+      "Ruth"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai longtemps attendu un enfant.",
+        "reference": "1 Samuel 1.5"
+      },
+      {
+        "texte": "Mon mari avait une autre femme, qui avait des enfants.",
+        "reference": "1 Samuel 1.2"
+      },
+      {
+        "texte": "J'ai chanté ma joie à Dieu après une naissance.",
+        "reference": "1 Samuel 2.1"
+      },
+      {
+        "texte": "On m'a crue ivre, alors que je priais.",
+        "reference": "1 Samuel 1.13-15"
+      },
+      {
+        "texte": "J'ai consacré mon fils Samuel à l'Éternel.",
+        "reference": "1 Samuel 1.20-28"
+      }
+    ],
+    "explication": "Sara, Rachel, Rebecca et Élisabeth aussi ont longtemps attendu un enfant."
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "nom": "Néhémie",
+    "suspects": [
+      "Esdras",
+      "Daniel",
+      "Joseph",
+      "Zorobabel",
+      "Mardochée",
+      "Jérémie",
+      "Ézéchiel"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai vécu loin de Jérusalem, dans un empire étranger.",
+        "reference": "Néhémie 1.1-3"
+      },
+      {
+        "texte": "J'ai travaillé pour un roi de Perse.",
+        "reference": "Néhémie 2.1"
+      },
+      {
+        "texte": "Je suis allé à Jérusalem avec l'accord du roi.",
+        "reference": "Néhémie 2.5-6"
+      },
+      {
+        "texte": "J'étais échanson : je servais le vin du roi.",
+        "reference": "Néhémie 1.11, 2.1"
+      },
+      {
+        "texte": "J'ai fait rebâtir les murailles de Jérusalem en cinquante-deux jours.",
+        "reference": "Néhémie 6.15"
+      }
+    ],
+    "explication": "Esdras aussi est allé à Jérusalem avec l'accord d'un roi de Perse, et Daniel et Mardochée aussi vivaient près d'un roi étranger."
+  },
+  {
+    "id": "elisee",
+    "niveau": 3,
+    "nom": "Élisée",
+    "suspects": [
+      "Élie",
+      "Samuel",
+      "Moïse",
+      "Nathan",
+      "Ésaïe",
+      "Jonas",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "Grâce à moi, l'huile d'une veuve n'a pas manqué.",
+        "reference": "2 Rois 4.1-7"
+      },
+      {
+        "texte": "J'ai traversé le Jourdain à sec.",
+        "reference": "2 Rois 2.14"
+      },
+      {
+        "texte": "J'ai rendu à une mère son fils mort.",
+        "reference": "2 Rois 4.32-37"
+      },
+      {
+        "texte": "Je labourais avec des bœufs quand un prophète m'a appelé.",
+        "reference": "1 Rois 19.19"
+      },
+      {
+        "texte": "J'ai envoyé Naaman se laver sept fois dans le Jourdain.",
+        "reference": "2 Rois 5.10"
+      }
+    ],
+    "explication": "Élie aussi a multiplié l'huile d'une veuve, rendu un enfant à sa mère et traversé le Jourdain à sec."
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "Débora",
+    "suspects": [
+      "Jaël",
+      "Esther",
+      "Anne",
+      "Marie, sœur de Moïse",
+      "Hulda",
+      "Rahab",
+      "Abigaïl"
+    ],
+    "indices": [
+      {
+        "texte": "Mon histoire est liée à une grande victoire d'Israël.",
+        "reference": "Juges 4.14-15"
+      },
+      {
+        "texte": "La Bible m'appelle prophétesse.",
+        "reference": "Juges 4.4"
+      },
+      {
+        "texte": "J'ai chanté un cantique après la victoire.",
+        "reference": "Juges 5.1"
+      },
+      {
+        "texte": "Barak ne voulait pas partir au combat sans moi.",
+        "reference": "Juges 4.8"
+      },
+      {
+        "texte": "J'ai jugé Israël, assise sous un palmier.",
+        "reference": "Juges 4.4-5"
+      }
+    ],
+    "explication": "Marie, sœur de Moïse, et Hulda aussi étaient prophétesses, et Jaël a joué un rôle dans la même bataille."
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "Étienne",
+    "suspects": [
+      "Philippe",
+      "Jacques",
+      "Pierre",
+      "Paul",
+      "Barnabas",
+      "Silas",
+      "Jean-Baptiste"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai été arrêté à cause de ma foi.",
+        "reference": "Actes 6.12"
+      },
+      {
+        "texte": "J'ai fait des miracles parmi le peuple.",
+        "reference": "Actes 6.8"
+      },
+      {
+        "texte": "J'ai fait partie des sept hommes choisis pour servir aux tables.",
+        "reference": "Actes 6.2-5"
+      },
+      {
+        "texte": "Mon visage a paru comme celui d'un ange.",
+        "reference": "Actes 6.15"
+      },
+      {
+        "texte": "Je suis mort lapidé, en priant pour mes bourreaux.",
+        "reference": "Actes 7.59-60"
+      }
+    ],
+    "explication": "Philippe aussi faisait partie des sept, et Jacques et Jean-Baptiste aussi ont été mis à mort."
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "nom": "Barnabas",
+    "suspects": [
+      "Silas",
+      "Timothée",
+      "Luc",
+      "Étienne",
+      "Philippe",
+      "Marc",
+      "Apollos"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai voyagé avec Paul.",
+        "reference": "Actes 13.2-4"
+      },
+      {
+        "texte": "J'étais lévite, né à Chypre.",
+        "reference": "Actes 4.36"
+      },
+      {
+        "texte": "J'ai vendu un champ pour aider les pauvres de l'Église.",
+        "reference": "Actes 4.37"
+      },
+      {
+        "texte": "À Lystre, la foule m'a pris pour Jupiter.",
+        "reference": "Actes 14.12"
+      },
+      {
+        "texte": "Les apôtres m'ont surnommé « fils d'exhortation ».",
+        "reference": "Actes 4.36"
+      }
+    ],
+    "explication": "Silas, Timothée et Luc aussi ont voyagé avec Paul."
+  },
+  {
+    "id": "lydie",
+    "niveau": 3,
+    "nom": "Lydie",
+    "suspects": [
+      "Priscille",
+      "Dorcas",
+      "Phœbé",
+      "Marthe",
+      "Marie de Magdala",
+      "Eunice",
+      "Damaris"
+    ],
+    "indices": [
+      {
+        "texte": "J'ai accueilli Paul dans ma maison.",
+        "reference": "Actes 16.15"
+      },
+      {
+        "texte": "J'avais un métier.",
+        "reference": "Actes 16.14"
+      },
+      {
+        "texte": "Je priais avec d'autres femmes au bord d'une rivière.",
+        "reference": "Actes 16.13"
+      },
+      {
+        "texte": "J'ai été baptisée avec ma famille, à Philippes.",
+        "reference": "Actes 16.12-15"
+      },
+      {
+        "texte": "Je vendais de la pourpre.",
+        "reference": "Actes 16.14"
+      }
+    ],
+    "explication": "Priscille aussi avait un métier et a accueilli Paul chez elle."
+  },
+  {
+    "id": "jeremie",
+    "niveau": 3,
+    "nom": "Jérémie",
+    "suspects": [
+      "Ésaïe",
+      "Ézéchiel",
+      "Daniel",
+      "Amos",
+      "Osée",
+      "Jonas",
+      "Michée"
+    ],
+    "indices": [
+      {
+        "texte": "Dieu m'a envoyé avertir son peuple.",
+        "reference": "Jérémie 1.7"
+      },
+      {
+        "texte": "Je venais d'une famille de prêtres.",
+        "reference": "Jérémie 1.1"
+      },
+      {
+        "texte": "Je me trouvais trop jeune pour parler.",
+        "reference": "Jérémie 1.6"
+      },
+      {
+        "texte": "On m'a jeté dans une citerne pleine de boue.",
+        "reference": "Jérémie 38.6"
+      },
+      {
+        "texte": "Baruc écrivait les paroles que je lui dictais.",
+        "reference": "Jérémie 36.4"
+      }
+    ],
+    "explication": "Ézéchiel aussi était prêtre, et Dieu a aussi envoyé Ésaïe et Amos avertir son peuple."
+  }
+]

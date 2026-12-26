@@ -1,21 +1,19 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import questionsJson from "@/content/quiz.json";
 import {
-  etoiles, NIVEAUX, type Niveau, pointsQuestion, type Question,
+  NIVEAUX, type Niveau, pointsQuestion, type Question,
   reponsesRetirees, scoreMaximum, tirerPartie,
 } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
-import { enregistrerScore, marquerVue, questionsVues } from "@/lib/scores";
+import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
+import { typo } from "@/lib/texte";
 import { EnTete } from "./EnTete";
+import { Resultat } from "./Resultat";
 
 const QUESTIONS = questionsJson as Question[];
-
-/** Garde le point d'interrogation sur la même ligne que le dernier mot. */
-const typo = (texte: string) => texte.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
 
 export function Quiz() {
   const monte = useMonte();
@@ -35,7 +33,7 @@ export function Quiz() {
 }
 
 function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
-  const [partie] = useState(() => tirerPartie(QUESTIONS, niveau, questionsVues()));
+  const [partie] = useState(() => tirerPartie(QUESTIONS, niveau, dejaVus("quiz")));
   const [index, setIndex] = useState(0);
   const [points, setPoints] = useState(0);
   const [choix, setChoix] = useState<string | null>(null);
@@ -54,6 +52,8 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
   const juste = choix === question.bonne;
   const derniere = index === partie.length - 1;
   const fini = record !== null;
+  const maximum = scoreMaximum(partie);
+  const bonnes = resultats.filter(Boolean).length;
 
   // Le focus suit l'action, pour le clavier et les lecteurs d'écran.
   useEffect(() => {
@@ -73,14 +73,14 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
     setChoix(reponse);
     setResultats([...resultats, exact]);
     if (exact) setPoints(points + valeur);
-    marquerVue(question.id);
+    marquerVu("quiz", question.id);
     if (exact) sonJuste();
     else sonFaux();
   }
 
   function continuer() {
     if (derniere) {
-      setRecord(enregistrerScore(niveau, points));
+      setRecord(enregistrerScore("quiz", niveau, points));
       sonFin();
       return;
     }
@@ -98,10 +98,10 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
       <EnTete titre="Quiz biblique"><div className="points">{points} pts</div></EnTete>
       <main className="contenu">
         {fini ? (
-          <Resultat
-            titreRef={titreRef} points={points} maximum={scoreMaximum(partie)} record={record}
-            bonnes={resultats.filter(Boolean).length} niveau={niveau} rejouer={rejouer}
-          />
+          <Resultat titreRef={titreRef} points={points} maximum={maximum} record={record} rejouer={rejouer}>
+            {bonnes} {bonnes > 1 ? "bonnes réponses" : "bonne réponse"} sur 10, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
+            {points >= 0.8 * maximum ? "Très solide, même sur les questions difficiles." : "Les questions difficiles rapportent trois fois plus que les faciles."}
+          </Resultat>
         ) : (
           <>
             <div>
@@ -135,7 +135,7 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
             {repondu ? (
               <div role="status" className="verdict">
                 <div>
-                  <h2>{juste ? `Exact, + ${valeur} points` : `Raté, c'était${"\u00a0"}: ${question.bonne}`}</h2>
+                  <h2>{juste ? `Exact, +\u00a0${valeur} points` : `Raté, c'était${"\u00a0"}: ${question.bonne}`}</h2>
                   <p>{typo(question.explication)} <strong>{typo(question.reference)}</strong></p>
                 </div>
                 <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>
@@ -156,43 +156,5 @@ function Partie({ niveau, rejouer }: { niveau: Niveau; rejouer: () => void }) {
         )}
       </main>
     </div>
-  );
-}
-
-interface ResultatProps {
-  titreRef: React.RefObject<HTMLHeadingElement | null>;
-  points: number;
-  maximum: number;
-  record: number;
-  bonnes: number;
-  niveau: Niveau;
-  rejouer: () => void;
-}
-
-function Resultat({ titreRef, points, maximum, record, bonnes, niveau, rejouer }: ResultatProps) {
-  const n = etoiles(points, maximum);
-  const battu = points > record;
-  return (
-    <section className="resultat">
-      <svg width="264" height="88" viewBox="0 0 264 88" role="img" aria-label={`${n} ${n > 1 ? "étoiles" : "étoile"} sur 3`}>
-        {[
-          "M44 8l11 23 25 3-18 17 5 25-23-12-23 12 5-25L8 34l25-3z",
-          "M132 4l12 25 27 3-20 19 5 27-24-13-24 13 5-27-20-19 27-3z",
-          "M220 8l11 23 25 3-18 17 5 25-23-12-23 12 5-25-18-17 25-3z",
-        ].map((d, i) => <path key={d} d={d} className={i < n ? "etoile pleine" : "etoile"} />)}
-      </svg>
-      <h1 ref={titreRef} tabIndex={-1}>{points} points sur {maximum}</h1>
-      <p>
-        {bonnes} {bonnes > 1 ? "bonnes réponses" : "bonne réponse"} sur 10, niveau {NIVEAUX[niveau].toLowerCase()}.{" "}
-        {n === 3 ? "Très solide, même sur les questions difficiles." : "Les questions difficiles rapportent trois fois plus que les faciles."}
-      </p>
-      {(battu || record > 0) && (
-        <p><strong>{battu ? (record > 0 ? `Nouveau record ! L'ancien était de ${record} points.` : "C'est ton premier record à ce niveau.") : `Ton record à ce niveau : ${record} points.`}</strong></p>
-      )}
-      <div className="actions">
-        <button type="button" className="bouton bouton-rouge" onClick={rejouer}>Rejouer</button>
-        <Link href="/jeux" className="bouton bouton-doux">Tous les jeux</Link>
-      </div>
-    </section>
   );
 }
