@@ -112,7 +112,9 @@ h1:focus { outline: none; }
 .communaute { padding: 10px 20px; border-radius: 20px; font-size: 16px; line-height: 1.25; }
 .communaute img { object-fit: contain; }
 .signature { padding: 6px 6px 6px 16px; border-radius: 18px; font-size: 15px; white-space: nowrap; }
-.signature a { min-height: 44px; padding: 0 14px; border-radius: 14px; background: var(--jaune); font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+.signature a:not(.createur) { min-height: 44px; padding: 0 14px; border-radius: 14px; background: var(--jaune); font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+.createur { min-height: 44px; display: flex; flex-direction: column; justify-content: center; font-size: 14px; line-height: 1.3; }
+.createur strong { font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 1000px) {
   .accueil { padding: 56px 32px 28px; }
@@ -138,11 +140,13 @@ h1:focus { outline: none; }
   .detail h1 { font-size: 44px; }
   .accueil-pied { order: 3; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
 }
+@media (max-width: 430px) {
+  .signature { flex-wrap: wrap; justify-content: center; padding: 8px 16px; text-align: center; }
+}
 @media (max-width: 370px) {
   .accueil-tete, .outils { gap: 6px; }
   .marque { font-size: 26px; gap: 8px; }
   .marque svg { width: 40px; height: 40px; }
-  .signature { flex-wrap: wrap; justify-content: center; padding: 8px; }
   .entete { flex-wrap: wrap; }
 }
 /* Écran large mais bas, comme un téléphone couché */

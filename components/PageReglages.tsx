@@ -7,6 +7,7 @@ import { sonJuste } from "@/lib/son";
 import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
 import { Icone } from "./Icones";
+import { Signature } from "./Signature";
 
 const AIDE_NIVEAU = [
   "Surtout de grands récits, pour découvrir la Bible en famille.",
@@ -78,7 +79,7 @@ export function PageReglages() {
           </section>
         </div>
         <div className="pied-reglages">
-          <span>Created by TilStack</span>
+          <Signature />
           <Link href="/don" className="bouton bouton-jaune">Offrir un café</Link>
         </div>
       </main>

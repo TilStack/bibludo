@@ -13,6 +13,7 @@ import { Creche } from "./decors/Creche";
 import { Tablette } from "./decors/Tablette";
 import { Guirlande } from "./Guirlande";
 import { Icone, Logo } from "./Icones";
+import { Signature } from "./Signature";
 
 const JEUX_ACCUEIL = [
   {
@@ -131,7 +132,7 @@ export function Accueil() {
           <div>Pour la communauté<br /><strong>{SITE.communaute.nom}</strong></div>
         </div>
         <div className="signature">
-          <span>Created by TilStack</span>
+          <Signature />
           <Link href="/don"><Icone nom="tasse" taille={22} />Offrir un café</Link>
         </div>
       </footer>

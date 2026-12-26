@@ -4,6 +4,11 @@ export const SITE = {
   description:
     "Des jeux bibliques gratuits, en français, pour les jeunes et les familles.",
   voeux: "Bonne année 2027",
+  createur: {
+    nom: "TilStack",
+    portfolio: "https://tilstack.me",
+    mention: "Fait avec amour au Cameroun",
+  },
   contact: {
     email: "contact@tilstack.me",
     whatsapp: "237678548542",

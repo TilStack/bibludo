@@ -4,6 +4,7 @@ import { useState } from "react";
 import { COMPTES_DON } from "@/lib/site";
 import { EnTete } from "./EnTete";
 import { Tasse } from "./decors/Tasse";
+import { Signature } from "./Signature";
 
 const MONTANTS = [
   { valeur: 500, texte: "Un café" },
@@ -34,7 +35,7 @@ export function Don() {
 
   return (
     <div className="page page-don">
-      <EnTete><strong>Created by TilStack</strong></EnTete>
+      <EnTete><Signature /></EnTete>
       <main className="contenu duo">
         <Tasse />
         <div className="colonne">
