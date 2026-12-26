@@ -34,7 +34,7 @@
   { "id": "jerusalem-detruite", "niveau": 2, "nom": "Jérusalem détruite par Babylone", "reference": "2 Rois 25", "icone": "murs" },
   { "id": "daniel-lions", "niveau": 1, "nom": "Daniel dans la fosse aux lions", "reference": "Daniel 6", "icone": "lion" },
   { "id": "second-temple", "niveau": 3, "nom": "Le second temple est terminé", "reference": "Esdras 6", "icone": "temple" },
-  { "id": "esther", "niveau": 2, "nom": "Esther sauve son peuple", "reference": "Esther 7", "icone": "couronne" },
+  { "id": "esther", "niveau": 2, "nom": "Esther sauve son peuple", "reference": "Esther 8", "icone": "couronne" },
   { "id": "nehemie", "niveau": 2, "nom": "Néhémie relève les murs", "reference": "Néhémie 6", "icone": "murs" },
   { "id": "annonce-marie", "niveau": 2, "nom": "L'annonce à Marie", "reference": "Luc 1", "icone": "colombe" },
   { "id": "naissance-jesus", "niveau": 1, "nom": "La naissance de Jésus", "reference": "Luc 2", "icone": "etoile" },
