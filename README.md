@@ -24,9 +24,11 @@ npm run dev      # http://localhost:3000
 - **Questions du quiz :** `content/quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
 - **Grilles de mots mêlés :** `content/mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
 - **Personnages de « Qui suis-je ? » :** `content/personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
+- **Affirmations de « Vrai ou faux » :** `content/vrai-faux.json`. `vrai` vaut `true` ou `false`, avec une explication et une référence. Garder autant de vraies que de fausses à chaque niveau.
+- **Animaux du Memory :** noms dans `lib/memory.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts, comptes de don, vœux :** `lib/site.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
-- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts` et `lib/qui-suis-je.ts`.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts` et `lib/memory.ts`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
 ## Logo de l'église
@@ -35,4 +37,4 @@ npm run dev      # http://localhost:3000
 
 ## Données des joueurs
 
-Réglages, records, questions, grilles et personnages déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.
+Réglages, records, questions, grilles, personnages et affirmations déjà vus restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.
