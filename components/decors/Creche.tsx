@@ -17,7 +17,7 @@ export function Creche() {
     <g transform="translate(822 628) scale(0.72)"><path d="M10 60v30M34 62v28M82 62v28M104 60v30" stroke="#4b3b52" strokeWidth="10" strokeLinecap="round" /><path d="M0 60q-26-14-10-40q0-30 34-28q16-24 44-8q32-12 42 16q30 10 14 38q-4 28-34 26q-46 12-90-4z" fill="#fff" /><ellipse cx="132" cy="16" rx="24" ry="19" fill="#4b3b52" /><circle cx="138" cy="12" r="3.500" fill="#fff" /></g>
     <path d="M0 744 Q360 700 760 738 T1440 716 V810 H0Z" fill="#6f9455" /><path d="M0 744 Q360 700 760 738 T1440 716 V810 H0Z" fill="#0b1b4d" className="voile" />
     <rect y="-400" width="1440" height="1210" fill="#0b1b4d" className="lueur" />
-    <path d="M1105 210 L1084 330 L1126 330Z" fill="#fff3b8" opacity=".75" /><path d="M1105 112l12 58 38-20-20 38 58 12-58 12 20 38-38-20-12 58-12-58-38 20 20-38-58-12 58-12-20-38 38 20z" fill="#ffc629" stroke="#ffffff" strokeWidth="5" strokeLinejoin="round" />
+    <path d="M1105 210 L1084 330 L1126 330Z" fill="#fff3b8" opacity=".75" /><path className="astre" d="M1105 112l12 58 38-20-20 38 58 12-58 12 20 38-38-20-12 58-12-58-38 20 20-38-58-12 58-12-20-38 38 20z" fill="#ffc629" stroke="#ffffff" strokeWidth="5" strokeLinejoin="round" />
     </svg>
   );
 }

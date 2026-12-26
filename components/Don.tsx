@@ -35,7 +35,7 @@ export function Don() {
 
   return (
     <div className="page page-don">
-      <EnTete><Signature /></EnTete>
+      <EnTete cafe={false}><Signature /></EnTete>
       <main className="contenu duo">
         <Tasse />
         <div className="colonne">

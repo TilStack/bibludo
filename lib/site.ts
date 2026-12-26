@@ -7,7 +7,6 @@ export const SITE = {
   createur: {
     nom: "TilStack",
     portfolio: "https://tilstack.me",
-    mention: "Fait avec amour au Cameroun",
   },
   contact: {
     email: "contact@tilstack.me",

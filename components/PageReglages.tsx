@@ -80,7 +80,6 @@ export function PageReglages() {
         </div>
         <div className="pied-reglages">
           <Signature />
-          <Link href="/don" className="bouton bouton-jaune">Offrir un café</Link>
         </div>
       </main>
     </div>

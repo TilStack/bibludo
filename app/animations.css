@@ -1,0 +1,125 @@
+/*
+ * Toutes les animations du site. Rien ne bouge chez les visiteurs qui ont demandé
+ * moins d'animations dans les réglages de leur appareil.
+ * Elles passent par `translate`, `scale` et `rotate` pour laisser `transform` au reste.
+ */
+.confettis { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes monte { from { opacity: 0; translate: 0 18px; } }
+  @keyframes fondu { from { opacity: 0; } }
+  @keyframes surgit { from { opacity: 0; scale: .6; } 60% { scale: 1.08; } }
+  @keyframes bravo { 40% { scale: 1.05; } }
+  @keyframes secoue { 20%, 60% { translate: -7px 0; } 40%, 80% { translate: 7px 0; } }
+  @keyframes retourne { from { scale: 0 1; } }
+  @keyframes appel { 88%, 100% { scale: 1; } 94% { scale: 1.035; } }
+
+  /* Partout */
+  .contenu > * { animation: monte .45s ease-out backwards; }
+  .contenu > :nth-child(2) { animation-delay: .06s; }
+  .contenu > :nth-child(3) { animation-delay: .12s; }
+  .bouton, .jouer, .jeu, .rond, .cafe, .retour, .vignette, .affiche-jouer, .filtres button, .choix button,
+  .reponses button, .qui-noms button, .vrai-choix button, .montants button { transition: scale .15s, translate .15s, background-color .2s, opacity .2s; }
+  .bouton:not(:disabled):active, .jouer:active, .jeu:active, .rond:active, .cafe:active, .retour:active, .vignette:active,
+  .affiche-jouer:active, .filtres button:active, .reponses button:not(:disabled):active, .qui-noms button:not(:disabled):active { scale: .95; }
+  .retour:active { translate: -4px 0; }
+  .vagues { left: -4%; width: 108%; animation: houle-page 7s ease-in-out infinite alternate; }
+  @keyframes houle-page { from { translate: -2.5% 0; } to { translate: 2.5% 6px; } }
+  @keyframes tasse { 90%, 100% { rotate: 0deg; } 92%, 96% { rotate: -12deg; } 94%, 98% { rotate: 12deg; } }
+  .cafe .icone { animation: tasse 9s 3s infinite; }
+
+  .coeur { animation: coeur 1.6s ease-in-out infinite; }
+  @keyframes coeur { 0%, 40%, 100% { scale: 1; } 15%, 30% { scale: 1.22; } 22% { scale: 1.05; } }
+
+  /* Accueil */
+  .scene svg { animation: fondu .6s ease-out; }
+  .liste > * { animation: monte .45s ease-out backwards; }
+  .liste > :nth-child(2) { animation-delay: .07s; }
+  .liste > :nth-child(3) { animation-delay: .14s; }
+  .liste > :nth-child(4) { animation-delay: .21s; }
+  .jeu[aria-pressed="true"] svg { animation: surgit .4s ease-out; }
+  .detail h1 { animation: monte .4s ease-out; }
+  .detail p { animation: monte .4s .08s ease-out backwards; }
+  .jouer, .affiche-jouer { animation: appel 5s 1.5s ease-in-out infinite; }
+  .scene :is(.flotte, .vole, .astre, .soleil, .mouton, .palme) { transform-box: fill-box; transform-origin: 50% 100%; }
+  .flotte { animation: flotte 5s ease-in-out infinite alternate; }
+  @keyframes flotte { from { rotate: -1.4deg; translate: 0 5px; } to { rotate: 1.4deg; translate: 0 -7px; } }
+  .houle { transform-box: fill-box; transform-origin: center; scale: 1.07 1; animation: houle 6s ease-in-out infinite alternate; }
+  @keyframes houle { from { translate: -40px 0; } to { translate: 40px 5px; } }
+  .reflets { animation: houle 6s ease-in-out infinite alternate; }
+  .nuages { animation: nuages 24s ease-in-out infinite alternate; }
+  @keyframes nuages { to { translate: -90px 0; } }
+  .vole { animation: vole 7s ease-in-out infinite alternate; }
+  @keyframes vole { from { translate: -30px 14px; } to { translate: 40px -22px; rotate: -6deg; } }
+  .scene .astre { transform-origin: center; animation: astre 3s ease-in-out infinite alternate; }
+  @keyframes astre { from { scale: .9; rotate: -6deg; } to { scale: 1.14; rotate: 6deg; } }
+  .scene .soleil { transform-origin: center; animation: soleil 5s ease-in-out infinite alternate; }
+  @keyframes soleil { to { scale: 1.06; } }
+  .mouton { animation: mouton 3.4s ease-in-out infinite; }
+  .mouton + .mouton { animation-delay: 1.1s; }
+  @keyframes mouton { 70%, 100% { translate: 0 0; } 78%, 92% { translate: 0 -12px; } 85% { translate: 0 0; } }
+  .palme { animation: palme 5s ease-in-out infinite alternate; }
+  @keyframes palme { from { rotate: -2deg; } to { rotate: 3deg; } }
+  /* Par paliers : la guirlande clignote sans être redessinée en continu */
+  .guirlande ellipse { animation: clignote 1.8s step-end infinite; }
+  .guirlande ellipse:nth-of-type(2) { animation-delay: -.9s; }
+  @keyframes clignote { 50% { opacity: .4; } }
+
+  /* Tous les jeux */
+  .affiche-decor { animation: fondu .45s ease-out; }
+  .affiche-decor img { animation: glisse .6s ease-out, respire 12s ease-in-out infinite alternate; }
+  @keyframes glisse { from { translate: 60px 0; } }
+  @keyframes respire { to { scale: 1.05; } }
+  .affiche h2 { animation: monte .4s ease-out; }
+  .affiche p { animation: monte .4s .08s ease-out backwards; }
+  .vignette { animation: monte .4s ease-out backwards; }
+  .vignette:nth-child(2) { animation-delay: .06s; }
+  .vignette:nth-child(3) { animation-delay: .12s; }
+  .vignette:nth-child(n + 4) { animation-delay: .18s; }
+  .vignette-image img { transition: scale .3s; }
+  .vignette[aria-pressed="true"] .vignette-image { animation: bravo .4s ease-out; }
+
+  /* Jeux */
+  .barres div { transition: background-color .3s; }
+  .question { animation: monte .4s ease-out; }
+  .reponses button, .qui-noms button { animation: monte .35s ease-out backwards; }
+  .reponses button:nth-child(2), .qui-noms button:nth-child(even) { animation-delay: .06s; }
+  .reponses button:nth-child(3) { animation-delay: .12s; }
+  .reponses button:nth-child(4) { animation-delay: .18s; }
+  .reponses [data-etat="juste"], .frise-message[data-etat="juste"], .frise-evenement[data-etat="juste"], .rayon [data-rangee] { animation: bravo .45s ease-out; }
+  .reponses [data-etat="faux"], .frise-message[data-etat="faux"], .qui-noms button:disabled { animation: secoue .4s; }
+  .frise-evenement[data-etat="faux"] { animation: fondu .5s; }
+  .vrai-carte { animation: carte .45s ease-out; }
+  @keyframes carte { from { opacity: 0; translate: 70px 0; rotate: 4deg; } }
+  .grille [data-etat="trouvee"], .mots-indices [data-trouve] { animation: bravo .45s ease-out; }
+  .grille [data-etat="manquee"] { animation: secoue .4s; }
+  .qui-indices li:not([data-cache]) { animation: surgit-doux .4s ease-out; }
+  @keyframes surgit-doux { from { opacity: 0; scale: .94; } }
+  .portrait { animation: portrait 4s ease-in-out infinite alternate; }
+  @keyframes portrait { from { rotate: -2deg; } to { rotate: 2deg; } }
+  .arche-pont svg { animation: retourne .25s ease-out; }
+  .arche-pont [data-etat="trouvee"] { animation: bravo .5s ease-out; }
+  .frise-carte h1, .frise-carte svg { animation: surgit-doux .4s ease-out; }
+
+  /* Résultat */
+  .resultat { position: relative; overflow: hidden; }
+  .resultat > :not(.confettis) { position: relative; }
+  .etoile { transform-box: fill-box; transform-origin: center; }
+  .etoile.pleine { animation: surgit .5s .25s ease-out backwards; }
+  .etoile.pleine:nth-of-type(2) { animation-delay: .5s; }
+  .etoile.pleine:nth-of-type(3) { animation-delay: .75s; }
+  .confettis { display: block; position: absolute; inset: 0; pointer-events: none; }
+  .confettis span { position: absolute; top: -20px; width: 10px; height: 16px; border-radius: 3px; animation: confetti 2.4s ease-in backwards; opacity: 0; }
+  @keyframes confetti { from { opacity: 1; } 80% { opacity: 1; } to { opacity: 0; translate: 24px 460px; rotate: 620deg; } }
+
+  /* Don */
+  .vapeur path { animation: vapeur 3s ease-in-out infinite alternate; }
+  .vapeur path:nth-child(2) { animation-delay: -1s; }
+  .vapeur path:nth-child(3) { animation-delay: -2s; }
+  @keyframes vapeur { from { translate: 0 6px; opacity: .45; } to { translate: 0 -8px; } }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .vignette:hover .vignette-image img { scale: 1.09; }
+  .jeu:hover, .jouer:hover, .affiche-jouer:hover, .bouton-rouge:not(:disabled):hover, .cafe:hover { translate: 0 -3px; }
+}
