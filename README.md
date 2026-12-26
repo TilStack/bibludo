@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bibludo
 
-## Getting Started
+Jeux bibliques gratuits, en français, pour les jeunes et les familles.
+Next.js (App Router), TypeScript, sans base de données ni compte joueur.
 
-First, run the development server:
+## Démarrer
+
+Node.js 22.18 ou plus récent.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Commande | Rôle |
+| --- | --- |
+| `npm test` | Règles du quiz, contenu et liens de contact |
+| `npm run types` | Vérification TypeScript |
+| `npm run lint` | ESLint |
+| `npm run build` | Version de production, entièrement statique |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Où modifier quoi
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Questions du quiz :** `content/quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
+- **Contacts, comptes de don, vœux :** `lib/site.ts`.
+- **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`.
+- **Couleurs et mise en page :** `app/globals.css`.
 
-## Learn More
+## Logo de l'église
 
-To learn more about Next.js, take a look at the following resources:
+`SITE.communaute.logo` vaut `null` : le logo de la Full Gospel Mission Cameroun ne s'affiche pas. Une fois l'accord écrit obtenu, ajouter le fichier officiel dans `public/` et indiquer son chemin.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Données des joueurs
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Réglages, records et questions déjà vues restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact ouvre WhatsApp ou la messagerie du visiteur.

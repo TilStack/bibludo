@@ -1,0 +1,392 @@
+[
+  {
+    "id": "noe-colombe",
+    "niveau": 1,
+    "question": "Quel oiseau rapporte à Noé une feuille d'olivier ?",
+    "bonne": "Une colombe",
+    "mauvaises": [
+      "Un corbeau",
+      "Une tourterelle",
+      "Un moineau"
+    ],
+    "explication": "Le corbeau est sorti le premier, mais c'est la colombe qui revient avec la feuille.",
+    "reference": "Genèse 8.6-11"
+  },
+  {
+    "id": "moise-panier",
+    "niveau": 1,
+    "question": "Dans quoi la mère de Moïse le cache-t-elle au bord du fleuve ?",
+    "bonne": "Une caisse de jonc",
+    "mauvaises": [
+      "Une jarre d'argile",
+      "Un puits à sec",
+      "Une grotte"
+    ],
+    "explication": "Elle l'enduit de bitume et de poix, y met l'enfant et la pose parmi les roseaux.",
+    "reference": "Exode 2.3"
+  },
+  {
+    "id": "sortie-egypte",
+    "niveau": 1,
+    "question": "Qui Dieu envoie-t-il vers Pharaon pour faire sortir Israël d'Égypte ?",
+    "bonne": "Moïse",
+    "mauvaises": [
+      "Josué",
+      "Joseph",
+      "Abraham"
+    ],
+    "explication": "Dieu l'appelle depuis le buisson ardent. Josué, lui, fera entrer le peuple en Canaan.",
+    "reference": "Exode 3.1-10"
+  },
+  {
+    "id": "david-pierres",
+    "niveau": 1,
+    "question": "Combien de pierres David choisit-il dans le torrent avant d'affronter Goliath ?",
+    "bonne": "Cinq",
+    "mauvaises": [
+      "Une",
+      "Trois",
+      "Sept"
+    ],
+    "explication": "Il en choisit cinq, mais une seule suffit.",
+    "reference": "1 Samuel 17.40, 49"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "question": "Qui est jeté dans une fosse aux lions pour avoir continué à prier Dieu ?",
+    "bonne": "Daniel",
+    "mauvaises": [
+      "Jérémie",
+      "Élie",
+      "Samson"
+    ],
+    "explication": "Dieu ferme la gueule des lions, et Daniel ressort sans blessure.",
+    "reference": "Daniel 6.10-23"
+  },
+  {
+    "id": "jonas-jours",
+    "niveau": 1,
+    "question": "Combien de temps Jonas reste-t-il dans le ventre du grand poisson ?",
+    "bonne": "Trois jours et trois nuits",
+    "mauvaises": [
+      "Un jour et une nuit",
+      "Sept jours et sept nuits",
+      "Quarante jours et quarante nuits"
+    ],
+    "explication": "Jésus rappelle ces trois jours et trois nuits en parlant de lui-même.",
+    "reference": "Jonas 2.1 ; Matthieu 12.40"
+  },
+  {
+    "id": "bethleem",
+    "niveau": 1,
+    "question": "Dans quelle ville Jésus est-il né ?",
+    "bonne": "Bethléhem",
+    "mauvaises": [
+      "Nazareth",
+      "Jérusalem",
+      "Capernaüm"
+    ],
+    "explication": "Il a grandi à Nazareth, mais il est né à Bethléhem.",
+    "reference": "Matthieu 2.1, 23"
+  },
+  {
+    "id": "bapteme",
+    "niveau": 1,
+    "question": "Qui baptise Jésus dans le Jourdain ?",
+    "bonne": "Jean-Baptiste",
+    "mauvaises": [
+      "Pierre",
+      "L'apôtre Jean",
+      "Philippe"
+    ],
+    "explication": "Jean-Baptiste hésite d'abord : il estime que c'est à lui d'être baptisé par Jésus.",
+    "reference": "Matthieu 3.13-17"
+  },
+  {
+    "id": "douze",
+    "niveau": 1,
+    "question": "Combien d'apôtres Jésus choisit-il parmi ses disciples ?",
+    "bonne": "Douze",
+    "mauvaises": [
+      "Sept",
+      "Dix",
+      "Quarante"
+    ],
+    "explication": "Il les choisit après avoir passé toute la nuit à prier.",
+    "reference": "Luc 6.12-13"
+  },
+  {
+    "id": "cinq-pains",
+    "niveau": 1,
+    "question": "Avec quoi Jésus nourrit-il cinq mille hommes ?",
+    "bonne": "Cinq pains et deux poissons",
+    "mauvaises": [
+      "Sept pains et quelques petits poissons",
+      "Douze pains et deux poissons",
+      "Cinq pains et sept poissons"
+    ],
+    "explication": "Les sept pains appartiennent à un autre récit, celui des quatre mille hommes.",
+    "reference": "Matthieu 14.17-21 ; 15.34-38"
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "question": "Qui prend la tête d'Israël après la mort de Moïse ?",
+    "bonne": "Josué",
+    "mauvaises": [
+      "Caleb",
+      "Aaron",
+      "Éléazar"
+    ],
+    "explication": "Caleb avait lui aussi fait confiance à Dieu, mais c'est Josué qui conduit le peuple.",
+    "reference": "Josué 1.1-2"
+  },
+  {
+    "id": "samuel-eli",
+    "niveau": 2,
+    "question": "Qui comprend que c'est Dieu qui appelle le jeune Samuel ?",
+    "bonne": "Éli",
+    "mauvaises": [
+      "Elkana",
+      "Nathan",
+      "Saül"
+    ],
+    "explication": "Samuel court trois fois vers Éli avant que celui-ci comprenne.",
+    "reference": "1 Samuel 3.4-9"
+  },
+  {
+    "id": "salomon-sagesse",
+    "niveau": 2,
+    "question": "Que demande Salomon à Dieu, à Gabaon ?",
+    "bonne": "Un cœur sage pour bien juger",
+    "mauvaises": [
+      "Une longue vie",
+      "La victoire sur ses ennemis",
+      "La richesse"
+    ],
+    "explication": "Dieu lui donne aussi la richesse et la gloire, qu'il n'avait pas demandées.",
+    "reference": "1 Rois 3.5-13"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "question": "Quelle reine se présente devant le roi sans avoir été appelée, au risque de sa vie ?",
+    "bonne": "Esther",
+    "mauvaises": [
+      "Vasthi",
+      "Jézabel",
+      "La reine de Séba"
+    ],
+    "explication": "Vasthi, elle, avait refusé de venir quand le roi l'appelait.",
+    "reference": "Esther 4.11 à 5.2"
+  },
+  {
+    "id": "jonas-ninive",
+    "niveau": 2,
+    "question": "Vers quelle ville Dieu envoie-t-il Jonas ?",
+    "bonne": "Ninive",
+    "mauvaises": [
+      "Tarsis",
+      "Joppé",
+      "Babylone"
+    ],
+    "explication": "Jonas embarque à Joppé pour Tarsis, afin de fuir sa mission.",
+    "reference": "Jonas 1.1-3"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "question": "Quel est le premier miracle de Jésus dans l'Évangile de Jean ?",
+    "bonne": "L'eau changée en vin",
+    "mauvaises": [
+      "La multiplication des pains",
+      "La résurrection de Lazare",
+      "La marche sur l'eau"
+    ],
+    "explication": "Il a lieu pendant des noces, à Cana en Galilée.",
+    "reference": "Jean 2.1-11"
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "question": "Sur quel arbre Zachée monte-t-il pour voir Jésus ?",
+    "bonne": "Un sycomore",
+    "mauvaises": [
+      "Un figuier",
+      "Un olivier",
+      "Un palmier"
+    ],
+    "explication": "Il était petit, et la foule l'empêchait de voir.",
+    "reference": "Luc 19.2-4"
+  },
+  {
+    "id": "judas-prix",
+    "niveau": 2,
+    "question": "Combien de pièces d'argent Judas reçoit-il pour livrer Jésus ?",
+    "bonne": "Trente",
+    "mauvaises": [
+      "Vingt",
+      "Quarante",
+      "Cent"
+    ],
+    "explication": "Vingt, c'est le prix auquel Joseph avait été vendu par ses frères.",
+    "reference": "Matthieu 26.14-15 ; Genèse 37.28"
+  },
+  {
+    "id": "thomas",
+    "niveau": 2,
+    "question": "Quel disciple refuse de croire à la résurrection sans voir la marque des clous ?",
+    "bonne": "Thomas",
+    "mauvaises": [
+      "Pierre",
+      "Philippe",
+      "Nathanaël"
+    ],
+    "explication": "Huit jours plus tard, il voit Jésus et répond : « Mon Seigneur et mon Dieu ! »",
+    "reference": "Jean 20.24-28"
+  },
+  {
+    "id": "damas",
+    "niveau": 2,
+    "question": "Près de quelle ville une lumière venue du ciel enveloppe-t-elle Saul ?",
+    "bonne": "Damas",
+    "mauvaises": [
+      "Antioche",
+      "Jérusalem",
+      "Éphèse"
+    ],
+    "explication": "Il allait y arrêter des disciples. Il en repartira en annonçant Jésus.",
+    "reference": "Actes 9.1-20"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "question": "Quelle femme juge Israël, assise sous un palmier ?",
+    "bonne": "Débora",
+    "mauvaises": [
+      "Jaël",
+      "Hulda",
+      "Myriam"
+    ],
+    "explication": "Jaël apparaît dans le même récit, mais c'est Débora qui est juge.",
+    "reference": "Juges 4.4-5"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "question": "Quel juge part au combat avec seulement trois cents hommes ?",
+    "bonne": "Gédéon",
+    "mauvaises": [
+      "Barak",
+      "Jephthé",
+      "Samson"
+    ],
+    "explication": "Dieu réduit deux fois son armée, qui comptait trente-deux mille hommes au départ.",
+    "reference": "Juges 7.2-7"
+  },
+  {
+    "id": "ezechias",
+    "niveau": 3,
+    "question": "Combien d'années Dieu ajoute-t-il à la vie du roi Ézéchias, gravement malade ?",
+    "bonne": "Quinze",
+    "mauvaises": [
+      "Sept",
+      "Dix",
+      "Quarante"
+    ],
+    "explication": "Pour signe, l'ombre recule de dix degrés.",
+    "reference": "2 Rois 20.1-11"
+  },
+  {
+    "id": "belschatsar",
+    "niveau": 3,
+    "question": "Quel roi voit une main écrire sur le mur de son palais ?",
+    "bonne": "Belschatsar",
+    "mauvaises": [
+      "Nebucadnetsar",
+      "Darius",
+      "Cyrus"
+    ],
+    "explication": "Daniel lit l'inscription pendant le festin de Belschatsar.",
+    "reference": "Daniel 5.1-30"
+  },
+  {
+    "id": "osee",
+    "niveau": 3,
+    "question": "Quel prophète épouse Gomer sur l'ordre de Dieu ?",
+    "bonne": "Osée",
+    "mauvaises": [
+      "Amos",
+      "Joël",
+      "Michée"
+    ],
+    "explication": "Son mariage devient une image de l'amour de Dieu pour un peuple infidèle.",
+    "reference": "Osée 1.2-3"
+  },
+  {
+    "id": "malchus",
+    "niveau": 3,
+    "question": "Comment s'appelle le serviteur que Pierre blesse à l'oreille ?",
+    "bonne": "Malchus",
+    "mauvaises": [
+      "Barabbas",
+      "Cléopas",
+      "Simon de Cyrène"
+    ],
+    "explication": "Seul l'Évangile de Jean donne son nom.",
+    "reference": "Jean 18.10"
+  },
+  {
+    "id": "matthias",
+    "niveau": 3,
+    "question": "Qui est choisi pour remplacer Judas parmi les douze apôtres ?",
+    "bonne": "Matthias",
+    "mauvaises": [
+      "Barnabas",
+      "Silas",
+      "Joseph Barsabbas"
+    ],
+    "explication": "Deux hommes sont présentés, Joseph Barsabbas et Matthias. Le sort tombe sur Matthias.",
+    "reference": "Actes 1.23-26"
+  },
+  {
+    "id": "eutychus",
+    "niveau": 3,
+    "question": "Quel jeune homme s'endort et tombe d'une fenêtre pendant que Paul parle ?",
+    "bonne": "Eutychus",
+    "mauvaises": [
+      "Tychique",
+      "Trophime",
+      "Onésime"
+    ],
+    "explication": "Il tombe du troisième étage. Paul descend, et le jeune homme est ramené vivant.",
+    "reference": "Actes 20.7-12"
+  },
+  {
+    "id": "malte",
+    "niveau": 3,
+    "question": "Sur quelle île Paul trouve-t-il refuge après son naufrage ?",
+    "bonne": "Malte",
+    "mauvaises": [
+      "Chypre",
+      "La Crète",
+      "Patmos"
+    ],
+    "explication": "Une vipère le mord à la main, mais il ne ressent aucun mal.",
+    "reference": "Actes 28.1-5"
+  },
+  {
+    "id": "lois",
+    "niveau": 3,
+    "question": "Comment s'appelle la grand-mère de Timothée ?",
+    "bonne": "Loïs",
+    "mauvaises": [
+      "Eunice",
+      "Lydie",
+      "Phœbé"
+    ],
+    "explication": "Eunice est sa mère. Paul salue la foi sincère des deux femmes.",
+    "reference": "2 Timothée 1.5"
+  }
+]
