@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "Dans la Genèse, le fruit défendu est une pomme.",
+    "vrai": false,
+    "explication": "Le texte parle seulement du fruit de l'arbre. La pomme vient de la tradition.",
+    "reference": "Genèse 3.3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "Moïse a conduit le peuple jusque dans la terre promise.",
+    "vrai": false,
+    "explication": "Il l'a seulement vue de loin. C'est Josué qui y fait entrer le peuple.",
+    "reference": "Deutéronome 34.4-5 ; Josué 1.1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "La Bible dit que Jonas est avalé par une baleine.",
+    "vrai": false,
+    "explication": "Elle parle d'un grand poisson, sans préciser lequel.",
+    "reference": "Jonas 2.1"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "David était l'aîné de ses frères.",
+    "vrai": false,
+    "explication": "C'était le plus jeune des fils d'Isaï. Il gardait les brebis quand Samuel est venu.",
+    "reference": "1 Samuel 16.11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "Dieu se repose le sixième jour de la création.",
+    "vrai": false,
+    "explication": "Le sixième jour, il crée l'être humain. Il se repose le septième.",
+    "reference": "Genèse 1.27-31 ; 2.2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "Abel a tué son frère Caïn.",
+    "vrai": false,
+    "explication": "C'est l'inverse : Caïn, jaloux, se jette sur Abel.",
+    "reference": "Genèse 4.8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "Jésus change l'eau en vin pendant des noces à Jérusalem.",
+    "vrai": false,
+    "explication": "Les noces ont lieu à Cana, en Galilée.",
+    "reference": "Jean 2.1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "Le premier livre de la Bible est l'Exode.",
+    "vrai": false,
+    "explication": "C'est la Genèse. L'Exode vient juste après.",
+    "reference": "Genèse 1.1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "Le buisson que voit Moïse finit en cendres.",
+    "vrai": false,
+    "explication": "Il est en feu mais ne se consume pas, et c'est ce qui attire Moïse.",
+    "reference": "Exode 3.2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "Dans la parabole, le berger renonce à la brebis perdue pour garder les autres.",
+    "vrai": false,
+    "explication": "Il laisse les quatre-vingt-dix-neuf autres et cherche la centième jusqu'à la retrouver.",
+    "reference": "Luc 15.4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "David affronte Goliath sans armure.",
+    "vrai": true,
+    "explication": "Il a essayé celle de Saül, puis l'a retirée, car il n'y était pas habitué.",
+    "reference": "1 Samuel 17.38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "Jésus a grandi à Nazareth.",
+    "vrai": true,
+    "explication": "Il est né à Bethléhem, puis sa famille s'est installée à Nazareth.",
+    "reference": "Luc 2.39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "La pluie du déluge tombe pendant quarante jours et quarante nuits.",
+    "vrai": true,
+    "explication": "L'eau met ensuite bien plus longtemps à se retirer.",
+    "reference": "Genèse 7.12, 24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "Joseph a été vendu par ses propres frères.",
+    "vrai": true,
+    "explication": "Il le leur rappelle en Égypte, puis il leur pardonne.",
+    "reference": "Genèse 45.4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "Daniel passe une nuit entière dans la fosse aux lions.",
+    "vrai": true,
+    "explication": "Le roi, qui n'a pas dormi, accourt au lever du jour et le trouve vivant.",
+    "reference": "Daniel 6.16-23"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "Pierre a renié Jésus trois fois.",
+    "vrai": true,
+    "explication": "Le coq chante ensuite, comme Jésus l'avait annoncé, et Pierre pleure amèrement.",
+    "reference": "Matthieu 26.69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "Pierre a marché sur l'eau.",
+    "vrai": true,
+    "explication": "Il avance vers Jésus, puis il a peur du vent et commence à enfoncer.",
+    "reference": "Matthieu 14.28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "Judas Iscariot était l'un des douze apôtres.",
+    "vrai": true,
+    "explication": "Il figure dans la liste des douze, à la dernière place.",
+    "reference": "Matthieu 10.2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "Jésus est ressuscité le troisième jour.",
+    "vrai": true,
+    "explication": "Paul le rappelle aux chrétiens de Corinthe comme le cœur de l'Évangile.",
+    "reference": "1 Corinthiens 15.3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "Zachée grimpe sur un arbre parce qu'il est petit.",
+    "vrai": true,
+    "explication": "La foule lui cachait la vue, alors il est monté sur un sycomore.",
+    "reference": "Luc 19.3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "Selon Matthieu, les mages étaient trois.",
+    "vrai": false,
+    "explication": "Il cite trois cadeaux, mais il ne dit pas combien de mages sont venus.",
+    "reference": "Matthieu 2.1, 11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "La Bible raconte que Saul tombe de cheval sur le chemin de Damas.",
+    "vrai": false,
+    "explication": "Il tombe par terre, mais aucun cheval n'est mentionné. Ce sont les peintres qui l'ont ajouté.",
+    "reference": "Actes 9.3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "« Aide-toi, le ciel t'aidera » est un verset de la Bible.",
+    "vrai": false,
+    "explication": "La formule est célèbre grâce à La Fontaine. Le psaume, lui, dit que le secours vient de l'Éternel.",
+    "reference": "Psaume 121.2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "Paul écrit que l'argent est la racine de tous les maux.",
+    "vrai": false,
+    "explication": "Il écrit que c'est l'amour de l'argent. La nuance change tout.",
+    "reference": "1 Timothée 6.10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "Salomon a fait couper un enfant en deux.",
+    "vrai": false,
+    "explication": "Il en donne l'ordre pour découvrir la vraie mère, puis il lui rend l'enfant vivant.",
+    "reference": "1 Rois 3.24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "C'est Noé qui ferme la porte de l'arche.",
+    "vrai": false,
+    "explication": "Le texte dit que c'est l'Éternel qui ferme la porte sur lui.",
+    "reference": "Genèse 7.16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "Ruth est née dans le peuple d'Israël.",
+    "vrai": false,
+    "explication": "Elle est moabite. Elle choisit le peuple et le Dieu de Naomi.",
+    "reference": "Ruth 1.4, 16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "À Philippes, Paul et Silas s'enfuient dès que les portes de la prison s'ouvrent.",
+    "vrai": false,
+    "explication": "Ils restent sur place, et le geôlier finit par croire.",
+    "reference": "Actes 16.26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "L'Évangile de Luc place un bœuf et un âne à côté de la crèche.",
+    "vrai": false,
+    "explication": "Il ne cite aucun animal près de Jésus. Le bœuf et l'âne viennent de la tradition.",
+    "reference": "Luc 2.7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "Une étoile guide les bergers jusqu'à Jésus.",
+    "vrai": false,
+    "explication": "Un ange leur annonce la nouvelle. L'étoile guide les mages.",
+    "reference": "Luc 2.8-16 ; Matthieu 2.9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "Noé doit prendre sept couples de chaque animal pur.",
+    "vrai": true,
+    "explication": "Un seul couple suffit pour les animaux qui ne sont pas purs.",
+    "reference": "Genèse 7.2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "Mathusalem a vécu 969 ans.",
+    "vrai": true,
+    "explication": "C'est la plus longue vie citée dans la Bible.",
+    "reference": "Genèse 5.27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "Quand les mages trouvent Jésus, il est dans une maison.",
+    "vrai": true,
+    "explication": "Matthieu parle d'une maison. La crèche se trouve dans le récit des bergers.",
+    "reference": "Matthieu 2.11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "Marie de Magdala prend Jésus ressuscité pour le jardinier.",
+    "vrai": true,
+    "explication": "Elle le reconnaît quand il l'appelle par son nom.",
+    "reference": "Jean 20.14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "Moïse dit à Dieu qu'il a du mal à parler.",
+    "vrai": true,
+    "explication": "Son frère Aaron parlera au peuple à sa place.",
+    "reference": "Exode 4.10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "Jean-Baptiste mangeait des sauterelles.",
+    "vrai": true,
+    "explication": "Des sauterelles et du miel sauvage : c'était sa nourriture au désert.",
+    "reference": "Matthieu 3.4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "C'est Aaron, le frère de Moïse, qui fabrique le veau d'or.",
+    "vrai": true,
+    "explication": "Le peuple s'impatiente, et Aaron fait fondre ses anneaux d'or.",
+    "reference": "Exode 32.1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "L'apôtre Pierre était marié.",
+    "vrai": true,
+    "explication": "Jésus guérit sa belle-mère, couchée avec de la fièvre.",
+    "reference": "Matthieu 8.14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "Lazare est au tombeau depuis quatre jours quand Jésus arrive.",
+    "vrai": true,
+    "explication": "Marthe craint même l'odeur au moment d'ouvrir le tombeau.",
+    "reference": "Jean 11.17, 39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "La reine Esther était orpheline.",
+    "vrai": true,
+    "explication": "Son cousin Mardochée l'avait adoptée à la mort de ses parents.",
+    "reference": "Esther 2.7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "Élie monte au ciel assis dans un char de feu.",
+    "vrai": false,
+    "explication": "Le char le sépare d'Élisée, mais c'est dans un tourbillon qu'il monte.",
+    "reference": "2 Rois 2.11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "D'après l'Évangile de Jean, Jésus baptisait lui-même les gens.",
+    "vrai": false,
+    "explication": "Jean précise que ce sont ses disciples qui baptisaient.",
+    "reference": "Jean 4.1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "Jésus change le nom de Saul en Paul sur le chemin de Damas.",
+    "vrai": false,
+    "explication": "Jésus l'appelle Saul. Bien plus tard, le livre des Actes dit qu'il est « appelé aussi Paul ».",
+    "reference": "Actes 9.4 ; 13.9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "Les douze fils de Jacob ont tous la même mère.",
+    "vrai": false,
+    "explication": "Ils ont quatre mères : Léa, Rachel, Bilha et Zilpa.",
+    "reference": "Genèse 35.22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "La Bible raconte la mort d'Hénoc, le père de Mathusalem.",
+    "vrai": false,
+    "explication": "Il marche avec Dieu, puis Dieu le prend. L'épître aux Hébreux dit qu'il n'a pas vu la mort.",
+    "reference": "Genèse 5.24 ; Hébreux 11.5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "Marc et Luc font partie des douze apôtres.",
+    "vrai": false,
+    "explication": "Aucun des deux n'est dans la liste. Matthieu et Jean, eux, y sont.",
+    "reference": "Luc 6.13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "Naaman est guéri après s'être plongé trois fois dans le Jourdain.",
+    "vrai": false,
+    "explication": "Élisée lui avait demandé de s'y plonger sept fois.",
+    "reference": "2 Rois 5.10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "Moïse est plus âgé que son frère Aaron.",
+    "vrai": false,
+    "explication": "Devant Pharaon, Moïse a quatre-vingts ans et Aaron quatre-vingt-trois.",
+    "reference": "Exode 7.7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "Paul a écrit de sa main toute la lettre aux Romains.",
+    "vrai": false,
+    "explication": "Il l'a dictée. Tertius, qui tenait la plume, glisse même son propre salut.",
+    "reference": "Romains 16.22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "Isaac est le seul fils d'Abraham.",
+    "vrai": false,
+    "explication": "Il y a aussi Ismaël, fils d'Agar, et six fils nés de Ketura.",
+    "reference": "Genèse 16.15 ; 25.1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "En hébreu, le livre d'Esther ne nomme jamais Dieu.",
+    "vrai": true,
+    "explication": "Mardochée parle seulement d'un secours qui viendra « d'autre part ».",
+    "reference": "Esther 4.14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "Néhémie et le peuple relèvent la muraille de Jérusalem en moins de deux mois.",
+    "vrai": true,
+    "explication": "Le travail est achevé en cinquante-deux jours, malgré les menaces.",
+    "reference": "Néhémie 6.15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "Le plus long chapitre de la Bible est un psaume.",
+    "vrai": true,
+    "explication": "C'est le psaume 119, avec ses 176 versets.",
+    "reference": "Psaume 119.1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "Dans la Bible, une ânesse parle à son maître.",
+    "vrai": true,
+    "explication": "L'ânesse de Balaam lui demande pourquoi il l'a frappée trois fois.",
+    "reference": "Nombres 22.28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "Barnabas est un surnom : son vrai nom était Joseph.",
+    "vrai": true,
+    "explication": "Les apôtres ont donné ce surnom à ce lévite originaire de Chypre.",
+    "reference": "Actes 4.36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "Jérémie achète un champ alors que l'ennemi assiège Jérusalem.",
+    "vrai": true,
+    "explication": "Par ce geste, Dieu annonce que le peuple reviendra vivre dans le pays.",
+    "reference": "Jérémie 32.2, 9, 15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "À quatre-vingt-cinq ans, Caleb se dit encore prêt à combattre.",
+    "vrai": true,
+    "explication": "Il demande à Josué la montagne que Dieu lui avait promise.",
+    "reference": "Josué 14.10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "Josias devient roi à l'âge de huit ans.",
+    "vrai": true,
+    "explication": "Il règne trente et un ans à Jérusalem.",
+    "reference": "2 Rois 22.1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "Une parole de Jésus est citée dans les Actes sans figurer dans les Évangiles.",
+    "vrai": true,
+    "explication": "« Il y a plus de bonheur à donner qu'à recevoir » : c'est Paul qui la rapporte.",
+    "reference": "Actes 20.35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "Le père de Timothée était grec.",
+    "vrai": true,
+    "explication": "Sa mère était une femme juive devenue chrétienne.",
+    "reference": "Actes 16.1"
+  }
+]
