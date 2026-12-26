@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { TEXTES, type Textes } from "@/textes";
 import { adresse, CODES, estLangue, LANGUE_PAR_DEFAUT, LANGUES } from "./langues";
 import { SITE } from "./site";
+import { sansCesures } from "./texte";
 
 /** Langue de la page, d'après son adresse. Pour le serveur ; dans les composants : `useLangue`. */
 export async function langueDeLaPage() {
@@ -40,4 +41,4 @@ function metadonnees(chemin: string, lire: (textes: Textes) => { titre: string; 
 
 export const metadonneesPage = (chemin: string, page: keyof Textes["pages"]) => metadonnees(chemin, (t) => t.pages[page]);
 export const metadonneesJeu = (id: keyof Textes["jeux"]) =>
-  metadonnees(`/jeux/${id}`, (t) => ({ titre: t.jeux[id].nom, description: t.jeux[id].description }));
+  metadonnees(`/jeux/${id}`, (t) => ({ titre: sansCesures(t.jeux[id].nom), description: t.jeux[id].description }));

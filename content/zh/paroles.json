@@ -1,0 +1,842 @@
+[
+  {
+    "id": "cain-gardien",
+    "niveau": 1,
+    "parole": "我岂是看守我兄弟的吗？",
+    "contexte": "回答神的问话",
+    "bonne": "该隐",
+    "mauvaises": [
+      "以扫",
+      "约瑟",
+      "亚当"
+    ],
+    "explication": "该隐刚杀了亚伯，神问他兄弟在哪里。",
+    "reference": "创世记 4:9"
+  },
+  {
+    "id": "ruth-iras",
+    "niveau": 1,
+    "parole": "你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿。",
+    "contexte": "对一个想独自离开的人说",
+    "bonne": "路得",
+    "mauvaises": [
+      "以斯帖",
+      "拿俄米",
+      "喇合"
+    ],
+    "explication": "路得不肯让婆婆拿俄米一个人回伯利恒。",
+    "reference": "路得记 1:16"
+  },
+  {
+    "id": "goliath-chien",
+    "niveau": 1,
+    "parole": "你拿杖到我这里来，我岂是狗呢？",
+    "contexte": "决斗快要开始的时候",
+    "bonne": "歌利亚",
+    "mauvaises": [
+      "参孙",
+      "法老",
+      "扫罗"
+    ],
+    "explication": "大卫拿着杖和机弦走来，巨人就讥笑他。",
+    "reference": "撒母耳记上 17:43"
+  },
+  {
+    "id": "david-javelot",
+    "niveau": 1,
+    "parole": "你来攻击我，是靠着刀枪和铜戟；我来攻击你，是靠着万军之耶和华的名。",
+    "contexte": "面对装备强得多的敌人",
+    "bonne": "大卫",
+    "mauvaises": [
+      "参孙",
+      "基甸",
+      "约书亚"
+    ],
+    "explication": "大卫这样回答歌利亚，然后用机弦和一块石子打败了他。",
+    "reference": "撒母耳记上 17:45"
+  },
+  {
+    "id": "marie-servante",
+    "niveau": 1,
+    "parole": "我是主的使女，情愿照你的话成就在我身上。",
+    "contexte": "对一位使者说",
+    "bonne": "马利亚",
+    "mauvaises": [
+      "伊利莎白",
+      "哈拿",
+      "马大"
+    ],
+    "explication": "天使加百列报告耶稣要降生，马利亚这样回答。",
+    "reference": "路加福音 1:38"
+  },
+  {
+    "id": "thomas-seigneur",
+    "niveau": 1,
+    "parole": "我的主！我的神！",
+    "contexte": "先前没有看见，就不肯信",
+    "bonne": "多马",
+    "mauvaises": [
+      "彼得",
+      "保罗",
+      "拿但业"
+    ],
+    "explication": "八天以前，多马还不信耶稣已经复活。",
+    "reference": "约翰福音 20:28"
+  },
+  {
+    "id": "samuel-ecoute",
+    "niveau": 1,
+    "parole": "请说，仆人敬听！",
+    "contexte": "在夜里",
+    "bonne": "撒母耳",
+    "mauvaises": [
+      "大卫",
+      "以赛亚",
+      "约瑟"
+    ],
+    "explication": "年幼的撒母耳以为是祭司以利叫他，其实是神。",
+    "reference": "撒母耳记上 3:10"
+  },
+  {
+    "id": "pierre-christ",
+    "niveau": 1,
+    "parole": "你是基督，是永生神的儿子。",
+    "contexte": "回答耶稣的问题",
+    "bonne": "彼得",
+    "mauvaises": [
+      "多马",
+      "撒该",
+      "保罗"
+    ],
+    "explication": "耶稣刚问门徒，他们说他是谁。",
+    "reference": "马太福音 16:16"
+  },
+  {
+    "id": "pierre-connais",
+    "niveau": 1,
+    "parole": "我不认得那个人。",
+    "contexte": "夜里，在一个院子里",
+    "bonne": "彼得",
+    "mauvaises": [
+      "彼拉多",
+      "多马",
+      "尼哥德慕"
+    ],
+    "explication": "这是彼得第三次不认耶稣，鸡立刻就叫了。",
+    "reference": "马太福音 26:74"
+  },
+  {
+    "id": "adam-femme",
+    "niveau": 1,
+    "parole": "你所赐给我、与我同居的女人，她把那树上的果子给我，我就吃了。",
+    "contexte": "为自己找借口",
+    "bonne": "亚当",
+    "mauvaises": [
+      "参孙",
+      "亚伯拉罕",
+      "该隐"
+    ],
+    "explication": "神问亚当，他就把责任推给夏娃。",
+    "reference": "创世记 3:12"
+  },
+  {
+    "id": "eve-serpent",
+    "niveau": 1,
+    "parole": "那蛇引诱我，我就吃了。",
+    "contexte": "想要解释自己做的事",
+    "bonne": "夏娃",
+    "mauvaises": [
+      "撒拉",
+      "大利拉",
+      "夏甲"
+    ],
+    "explication": "亚当推卸责任以后，夏娃也把责任推给别人。",
+    "reference": "创世记 3:13"
+  },
+  {
+    "id": "joseph-bien",
+    "niveau": 1,
+    "parole": "从前你们的意思是要害我，但神的意思原是好的。",
+    "contexte": "对请求饶恕的人说",
+    "bonne": "约瑟",
+    "mauvaises": [
+      "大卫",
+      "摩西",
+      "雅各"
+    ],
+    "explication": "约瑟饶恕了把他卖作奴隶的哥哥们。",
+    "reference": "创世记 50:20"
+  },
+  {
+    "id": "moise-qui",
+    "niveau": 1,
+    "parole": "我是什么人，竟能去见法老，将以色列人从埃及领出来呢？",
+    "contexte": "在一座山下",
+    "bonne": "摩西",
+    "mauvaises": [
+      "约瑟",
+      "约书亚",
+      "亚伯拉罕"
+    ],
+    "explication": "神从燃烧的荆棘中对摩西说话，差他去拯救百姓。",
+    "reference": "出埃及记 3:11"
+  },
+  {
+    "id": "pharaon-eternel",
+    "niveau": 1,
+    "parole": "耶和华是谁，使我听他的话，容以色列人去呢？",
+    "contexte": "对前来求见的两兄弟说",
+    "bonne": "法老",
+    "mauvaises": [
+      "歌利亚",
+      "尼布甲尼撒",
+      "彼拉多"
+    ],
+    "explication": "法老拒绝了摩西和亚伦的请求，灾祸就要开始了。",
+    "reference": "出埃及记 5:2"
+  },
+  {
+    "id": "isaac-agneau",
+    "niveau": 1,
+    "parole": "请看，火与柴都有了，但燔祭的羊羔在哪里呢？",
+    "contexte": "和父亲一起走路的时候",
+    "bonne": "以撒",
+    "mauvaises": [
+      "雅各",
+      "撒母耳",
+      "约瑟"
+    ],
+    "explication": "在去摩利亚地的路上，以撒这样问亚伯拉罕。",
+    "reference": "创世记 22:7"
+  },
+  {
+    "id": "jean-agneau",
+    "niveau": 1,
+    "parole": "看哪，神的羔羊，除去世人罪孽的！",
+    "contexte": "看见有人走过来",
+    "bonne": "施洗约翰",
+    "mauvaises": [
+      "彼得",
+      "西面",
+      "保罗"
+    ],
+    "explication": "施洗约翰向身边的人指出耶稣。",
+    "reference": "约翰福音 1:29"
+  },
+  {
+    "id": "pilate-verite",
+    "niveau": 1,
+    "parole": "真理是什么呢？",
+    "contexte": "审问的时候",
+    "bonne": "彼拉多",
+    "mauvaises": [
+      "多马",
+      "亚基帕",
+      "尼哥德慕"
+    ],
+    "explication": "彼拉多审问耶稣，却没有等他回答就出去了。",
+    "reference": "约翰福音 18:38"
+  },
+  {
+    "id": "zachee-pauvres",
+    "niveau": 1,
+    "parole": "主啊，我把所有的一半给穷人。",
+    "contexte": "在家里接待耶稣以后",
+    "bonne": "撒该",
+    "mauvaises": [
+      "尼哥德慕",
+      "彼得",
+      "所罗门"
+    ],
+    "explication": "这位税吏长曾经爬上桑树看耶稣。",
+    "reference": "路加福音 19:8"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "parole": "我的神差遣使者，封住狮子的口。",
+    "contexte": "清早，对一位王说",
+    "bonne": "但以理",
+    "mauvaises": [
+      "参孙",
+      "大卫",
+      "约拿"
+    ],
+    "explication": "但以理在狮子坑里过了一夜，一点伤也没有。",
+    "reference": "但以理书 6:22"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 1,
+    "parole": "将活孩子劈成两半，一半给那妇人，一半给这妇人。",
+    "contexte": "为了判断一场争执",
+    "bonne": "所罗门",
+    "mauvaises": [
+      "法老",
+      "扫罗",
+      "彼拉多"
+    ],
+    "explication": "所罗门这样找出了真正的母亲：她宁愿把孩子让给对方。",
+    "reference": "列王纪上 3:25"
+  },
+  {
+    "id": "esaie-envoie",
+    "niveau": 2,
+    "parole": "我在这里，请差遣我！",
+    "contexte": "在异象中",
+    "bonne": "以赛亚",
+    "mauvaises": [
+      "耶利米",
+      "约拿",
+      "撒母耳"
+    ],
+    "explication": "主问：“我可以差遣谁呢？”以赛亚就自告奋勇。",
+    "reference": "以赛亚书 6:8"
+  },
+  {
+    "id": "esther-perirai",
+    "niveau": 2,
+    "parole": "我违例进去见王，我若死就死吧！",
+    "contexte": "请人禁食三天以后",
+    "bonne": "以斯帖",
+    "mauvaises": [
+      "路得",
+      "底波拉",
+      "喇合"
+    ],
+    "explication": "没有蒙召的人，谁也不可以去见王。",
+    "reference": "以斯帖记 4:16"
+  },
+  {
+    "id": "job-donne",
+    "niveau": 2,
+    "parole": "赏赐的是耶和华，收取的也是耶和华。耶和华的名是应当称颂的。",
+    "contexte": "在失去一切的那一天",
+    "bonne": "约伯",
+    "mauvaises": [
+      "亚伯拉罕",
+      "大卫",
+      "雅各"
+    ],
+    "explication": "约伯刚失去了牲畜、仆人和儿女。",
+    "reference": "约伯记 1:21"
+  },
+  {
+    "id": "josue-maison",
+    "niveau": 2,
+    "parole": "至于我和我家，我们必定事奉耶和华。",
+    "contexte": "当着聚集的众百姓",
+    "bonne": "约书亚",
+    "mauvaises": [
+      "摩西",
+      "迦勒",
+      "基甸"
+    ],
+    "explication": "约书亚晚年叫以色列人选择要事奉谁。",
+    "reference": "约书亚记 24:15"
+  },
+  {
+    "id": "jacob-beni",
+    "niveau": 2,
+    "parole": "你不给我祝福，我就不容你去。",
+    "contexte": "搏斗一夜以后，黎明的时候",
+    "bonne": "雅各",
+    "mauvaises": [
+      "以扫",
+      "参孙",
+      "以撒"
+    ],
+    "explication": "雅各整夜摔跤，那一天他得到了以色列这个名字。",
+    "reference": "创世记 32:26"
+  },
+  {
+    "id": "jacob-lieu",
+    "niveau": 2,
+    "parole": "耶和华真在这里，我竟不知道！",
+    "contexte": "刚睡醒的时候",
+    "bonne": "雅各",
+    "mauvaises": [
+      "约瑟",
+      "撒母耳",
+      "以利亚"
+    ],
+    "explication": "雅各在梦中看见一个通到天上的梯子。",
+    "reference": "创世记 28:16"
+  },
+  {
+    "id": "jean-croisse",
+    "niveau": 2,
+    "parole": "他必兴旺，我必衰微。",
+    "contexte": "对担心的门徒说",
+    "bonne": "施洗约翰",
+    "mauvaises": [
+      "彼得",
+      "保罗",
+      "以利亚"
+    ],
+    "explication": "众人现在都去找耶稣，施洗约翰为此高兴。",
+    "reference": "约翰福音 3:30"
+  },
+  {
+    "id": "elisabeth-benie",
+    "niveau": 2,
+    "parole": "你在妇女中是有福的！你所怀的胎也是有福的！",
+    "contexte": "有客人来访的时候",
+    "bonne": "伊利莎白",
+    "mauvaises": [
+      "哈拿",
+      "马大",
+      "拿俄米"
+    ],
+    "explication": "怀着施洗约翰的伊利莎白迎接亲戚马利亚。",
+    "reference": "路加福音 1:42"
+  },
+  {
+    "id": "simeon-salut",
+    "niveau": 2,
+    "parole": "主啊！如今可以照你的话，释放仆人安然去世；因为我的眼睛已经看见你的救恩。",
+    "contexte": "怀里抱着一个婴孩",
+    "bonne": "西面",
+    "mauvaises": [
+      "亚伯拉罕",
+      "尼哥德慕",
+      "施洗约翰"
+    ],
+    "explication": "西面盼望在离世以前见到基督，他在圣殿里遇见了他。",
+    "reference": "路加福音 2:29-30"
+  },
+  {
+    "id": "marthe-seule",
+    "niveau": 2,
+    "parole": "主啊，我的妹子留下我一个人伺候，你不在意吗？",
+    "contexte": "在忙乱的家务当中",
+    "bonne": "马大",
+    "mauvaises": [
+      "马利亚",
+      "伊利莎白",
+      "路得"
+    ],
+    "explication": "马大忙来忙去的时候，妹妹马利亚在听耶稣讲道。",
+    "reference": "路加福音 10:40"
+  },
+  {
+    "id": "etienne-peche",
+    "niveau": 2,
+    "parole": "主啊，不要将这罪归于他们！",
+    "contexte": "跪在乱石之下",
+    "bonne": "司提反",
+    "mauvaises": [
+      "保罗",
+      "彼得",
+      "耶利米"
+    ],
+    "explication": "司提反为打他的人祷告。扫罗，就是后来的保罗，也赞成杀他。",
+    "reference": "使徒行传 7:60"
+  },
+  {
+    "id": "pierre-argent",
+    "niveau": 2,
+    "parole": "金银我都没有，只把我所有的给你。",
+    "contexte": "在圣殿的门口",
+    "bonne": "彼得",
+    "mauvaises": [
+      "保罗",
+      "司提反",
+      "撒该"
+    ],
+    "explication": "彼得对一个求周济的瘸腿的人说话，那人就站起来行走。",
+    "reference": "使徒行传 3:6"
+  },
+  {
+    "id": "elie-clocherez",
+    "niveau": 2,
+    "parole": "你们心持两意要到几时呢？",
+    "contexte": "在一座山上，面对百姓",
+    "bonne": "以利亚",
+    "mauvaises": [
+      "摩西",
+      "约书亚",
+      "以利沙"
+    ],
+    "explication": "在迦密山上，以利亚要百姓在耶和华和巴力之间作出选择。",
+    "reference": "列王纪上 18:21"
+  },
+  {
+    "id": "paul-combat",
+    "niveau": 2,
+    "parole": "那美好的仗我已经打过了，当跑的路我已经跑尽了，所信的道我已经守住了。",
+    "contexte": "在晚年的一封信里",
+    "bonne": "保罗",
+    "mauvaises": [
+      "彼得",
+      "大卫",
+      "司提反"
+    ],
+    "explication": "保罗写信给提摩太，称他为亲爱的儿子。",
+    "reference": "提摩太后书 4:7"
+  },
+  {
+    "id": "jeremie-enfant",
+    "niveau": 2,
+    "parole": "我不知怎样说，因为我是年幼的。",
+    "contexte": "蒙神呼召的时候",
+    "bonne": "耶利米",
+    "mauvaises": [
+      "摩西",
+      "撒母耳",
+      "但以理"
+    ],
+    "explication": "摩西也说自己不会说话，但觉得自己太年轻的是耶利米。",
+    "reference": "耶利米书 1:6"
+  },
+  {
+    "id": "gedeon-pauvre",
+    "niveau": 2,
+    "parole": "我家在玛拿西支派中是至贫穷的。我在我父家是至微小的。",
+    "contexte": "有人叫他去拯救以色列的时候",
+    "bonne": "基甸",
+    "mauvaises": [
+      "大卫",
+      "扫罗",
+      "参孙"
+    ],
+    "explication": "后来基甸却带三百人打败了米甸人。",
+    "reference": "士师记 6:15"
+  },
+  {
+    "id": "nathan-homme",
+    "niveau": 2,
+    "parole": "你就是那人！",
+    "contexte": "讲完羊羔被夺的故事，对一位王说",
+    "bonne": "拿单",
+    "mauvaises": [
+      "撒母耳",
+      "以利亚",
+      "但以理"
+    ],
+    "explication": "先知拿单让大卫明白自己所犯的罪。",
+    "reference": "撒母耳记下 12:7"
+  },
+  {
+    "id": "esau-ainesse",
+    "niveau": 2,
+    "parole": "我将要死，这长子的名分于我有什么益处呢？",
+    "contexte": "从田野回来，累昏了",
+    "bonne": "以扫",
+    "mauvaises": [
+      "雅各",
+      "约瑟",
+      "该隐"
+    ],
+    "explication": "以扫为了一碗红豆汤，把长子的名分让给了雅各。",
+    "reference": "创世记 25:32"
+  },
+  {
+    "id": "jonas-mer",
+    "niveau": 2,
+    "parole": "你们将我抬起来，抛在海中，海就平静了。",
+    "contexte": "在大风暴当中",
+    "bonne": "约拿",
+    "mauvaises": [
+      "保罗",
+      "彼得",
+      "约伯"
+    ],
+    "explication": "神差约拿去尼尼微，他却想逃避这个使命。",
+    "reference": "约拿书 1:12"
+  },
+  {
+    "id": "abraham-agneau",
+    "niveau": 2,
+    "parole": "我儿，神必自己预备作燔祭的羊羔。",
+    "contexte": "回答一个疑惑的孩子",
+    "bonne": "亚伯拉罕",
+    "mauvaises": [
+      "以撒",
+      "雅各",
+      "亚当"
+    ],
+    "explication": "以撒问羊羔在哪里。后来献上的是一只公羊。",
+    "reference": "创世记 22:8"
+  },
+  {
+    "id": "naomi-vides",
+    "niveau": 3,
+    "parole": "我满满地出去，耶和华使我空空地回来。",
+    "contexte": "回到自己的家乡",
+    "bonne": "拿俄米",
+    "mauvaises": [
+      "路得",
+      "夏甲",
+      "撒拉"
+    ],
+    "explication": "拿俄米在摩押地失去了丈夫和两个儿子。",
+    "reference": "路得记 1:21"
+  },
+  {
+    "id": "naaman-fleuves",
+    "niveau": 3,
+    "parole": "大马士革的河亚罢拿和法珥法岂不比以色列的一切水更好吗？",
+    "contexte": "听到太简单的办法，就生气",
+    "bonne": "乃缦",
+    "mauvaises": [
+      "尼布甲尼撒",
+      "歌利亚",
+      "法老"
+    ],
+    "explication": "以利沙叫乃缦在约旦河里洗七次，好治好他的大麻风。",
+    "reference": "列王纪下 5:12"
+  },
+  {
+    "id": "rahab-bonte",
+    "niveau": 3,
+    "parole": "现在我既是恩待你们，求你们指着耶和华向我起誓，也要恩待我父家。",
+    "contexte": "对藏在家里的两个人说",
+    "bonne": "喇合",
+    "mauvaises": [
+      "底波拉",
+      "路得",
+      "以斯帖"
+    ],
+    "explication": "喇合保护了派到耶利哥的探子，她全家后来得以保全。",
+    "reference": "约书亚记 2:12"
+  },
+  {
+    "id": "anne-enfant",
+    "niveau": 3,
+    "parole": "我祈求为要得这孩子；耶和华已将我所求的赐给我了。",
+    "contexte": "带儿子去见祭司的时候",
+    "bonne": "哈拿",
+    "mauvaises": [
+      "撒拉",
+      "伊利莎白",
+      "马利亚"
+    ],
+    "explication": "哈拿照着所许的愿，把幼小的撒母耳交给以利。",
+    "reference": "撒母耳记上 1:27"
+  },
+  {
+    "id": "nehemie-ouvrage",
+    "niveau": 3,
+    "parole": "我现在办理大工，不能下去。",
+    "contexte": "对想引他离开的敌人说",
+    "bonne": "尼希米",
+    "mauvaises": [
+      "所罗门",
+      "摩西",
+      "但以理"
+    ],
+    "explication": "尼希米正在重修耶路撒冷的城墙，他看出这是圈套。",
+    "reference": "尼希米记 6:3"
+  },
+  {
+    "id": "nebucadnetsar-quatre",
+    "niveau": 3,
+    "parole": "看哪，我见有四个人，并没有捆绑，在火中游行，也没有受伤。",
+    "contexte": "在火窑前，大为惊奇",
+    "bonne": "尼布甲尼撒",
+    "mauvaises": [
+      "但以理",
+      "法老",
+      "亚基帕"
+    ],
+    "explication": "尼布甲尼撒明明只叫人把三个人扔进火窑。",
+    "reference": "但以理书 3:25"
+  },
+  {
+    "id": "sara-rire",
+    "niveau": 3,
+    "parole": "神使我喜笑，凡听见的必与我一同喜笑。",
+    "contexte": "孩子出生以后",
+    "bonne": "撒拉",
+    "mauvaises": [
+      "伊利莎白",
+      "哈拿",
+      "夏甲"
+    ],
+    "explication": "撒拉年老的时候生了以撒，这个名字和“喜笑”有关。",
+    "reference": "创世记 21:6"
+  },
+  {
+    "id": "elisee-nombre",
+    "niveau": 3,
+    "parole": "不要惧怕！与我们同在的比与他们同在的更多。",
+    "contexte": "对一个吓坏的仆人说",
+    "bonne": "以利沙",
+    "mauvaises": [
+      "以利亚",
+      "基甸",
+      "约书亚"
+    ],
+    "explication": "敌军围住了城，以利沙却看见满山的火车火马。",
+    "reference": "列王纪下 6:16"
+  },
+  {
+    "id": "samson-force",
+    "niveau": 3,
+    "parole": "神啊，求你赐我这一次的力量。",
+    "contexte": "最后一次祷告",
+    "bonne": "参孙",
+    "mauvaises": [
+      "基甸",
+      "大卫",
+      "歌利亚"
+    ],
+    "explication": "参孙双目失明，被锁链捆着，就要把房子推倒在非利士人身上。",
+    "reference": "士师记 16:28"
+  },
+  {
+    "id": "dalila-aime",
+    "niveau": 3,
+    "parole": "你既不与我同心，怎么说你爱我呢？",
+    "contexte": "想从别人口里套出秘密",
+    "bonne": "大利拉",
+    "mauvaises": [
+      "撒拉",
+      "夏娃",
+      "以斯帖"
+    ],
+    "explication": "大利拉想知道参孙的力气从哪里来。",
+    "reference": "士师记 16:15"
+  },
+  {
+    "id": "saul-juste",
+    "niveau": 3,
+    "parole": "你比我公义；因为你以善待我，我却以恶待你。",
+    "contexte": "对刚饶过自己性命的人说",
+    "bonne": "扫罗",
+    "mauvaises": [
+      "以扫",
+      "该隐",
+      "约拿单"
+    ],
+    "explication": "大卫在洞里本来可以杀扫罗，却只割下了他外袍的衣襟。",
+    "reference": "撒母耳记上 24:17"
+  },
+  {
+    "id": "jonathan-nombre",
+    "niveau": 3,
+    "parole": "耶和华使人得胜，不在乎人多人少。",
+    "contexte": "两个人去攻打敌营以前",
+    "bonne": "约拿单",
+    "mauvaises": [
+      "基甸",
+      "大卫",
+      "迦勒"
+    ],
+    "explication": "这话让人想起带三百人的基甸，其实是约拿单说的，他只带着拿兵器的人。",
+    "reference": "撒母耳记上 14:6"
+  },
+  {
+    "id": "caleb-montons",
+    "niveau": 3,
+    "parole": "我们立刻上去得那地吧！我们足能得胜。",
+    "contexte": "别人都害怕的时候",
+    "bonne": "迦勒",
+    "mauvaises": [
+      "约书亚",
+      "摩西",
+      "基甸"
+    ],
+    "explication": "迦勒刚窥探迦南回来。约书亚也有信心，但这句话是迦勒说的。",
+    "reference": "民数记 13:30"
+  },
+  {
+    "id": "agar-enfant",
+    "niveau": 3,
+    "parole": "我不忍见孩子死。",
+    "contexte": "在旷野里迷了路",
+    "bonne": "夏甲",
+    "mauvaises": [
+      "拿俄米",
+      "哈拿",
+      "喇合"
+    ],
+    "explication": "夏甲和以实玛利没有水喝了，这时神让她看见一口井。",
+    "reference": "创世记 21:16"
+  },
+  {
+    "id": "mardochee-temps",
+    "niveau": 3,
+    "parole": "焉知你得了王后的位分不是为现今的机会吗？",
+    "contexte": "对一位犹豫的王后说",
+    "bonne": "末底改",
+    "mauvaises": [
+      "尼希米",
+      "拿单",
+      "但以理"
+    ],
+    "explication": "末底改鼓励以斯帖去见王，拯救犹大人。",
+    "reference": "以斯帖记 4:14"
+  },
+  {
+    "id": "debora-leve",
+    "niveau": 3,
+    "parole": "你起来，今日就是耶和华将西西拉交在你手的日子。",
+    "contexte": "对一位军队统帅说",
+    "bonne": "底波拉",
+    "mauvaises": [
+      "撒母耳",
+      "约书亚",
+      "以斯帖"
+    ],
+    "explication": "女先知底波拉向巴拉发出进攻的信号。",
+    "reference": "士师记 4:14"
+  },
+  {
+    "id": "nathanael-nazareth",
+    "niveau": 3,
+    "parole": "拿撒勒还能出什么好的吗？",
+    "contexte": "有人对他讲起耶稣的时候",
+    "bonne": "拿但业",
+    "mauvaises": [
+      "多马",
+      "彼拉多",
+      "迦玛列"
+    ],
+    "explication": "腓力回答拿但业说：“你来看！”",
+    "reference": "约翰福音 1:46"
+  },
+  {
+    "id": "gamaliel-oeuvre",
+    "niveau": 3,
+    "parole": "他们所谋的、所行的，若是出于人，必要败坏。",
+    "contexte": "劝一群发怒的议员冷静下来",
+    "bonne": "迦玛列",
+    "mauvaises": [
+      "彼拉多",
+      "尼哥德慕",
+      "司提反"
+    ],
+    "explication": "法利赛人迦玛列劝大家不要为难使徒。",
+    "reference": "使徒行传 5:38"
+  },
+  {
+    "id": "agrippa-chretien",
+    "niveau": 3,
+    "parole": "你想少微一劝，便叫我作基督徒啊！",
+    "contexte": "对一个为自己申辩的囚犯说",
+    "bonne": "亚基帕",
+    "mauvaises": [
+      "彼拉多",
+      "迦玛列",
+      "乃缦"
+    ],
+    "explication": "亚基帕王刚听保罗讲述他怎样遇见耶稣。",
+    "reference": "使徒行传 26:28"
+  },
+  {
+    "id": "nicodeme-naitre",
+    "niveau": 3,
+    "parole": "人已经老了，如何能重生呢？",
+    "contexte": "夜里谈话的时候",
+    "bonne": "尼哥德慕",
+    "mauvaises": [
+      "亚伯拉罕",
+      "撒该",
+      "西面"
+    ],
+    "explication": "耶稣刚对尼哥德慕说，人必须重生。",
+    "reference": "约翰福音 3:4"
+  }
+]

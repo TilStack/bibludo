@@ -1,0 +1,702 @@
+{
+  "villes": [
+    {
+      "id": "antioche",
+      "nom": "Antioquía de Siria",
+      "position": [
+        36.16,
+        36.2
+      ]
+    },
+    {
+      "id": "salamine",
+      "nom": "Salamina",
+      "position": [
+        33.9,
+        35.18
+      ]
+    },
+    {
+      "id": "paphos",
+      "nom": "Pafos",
+      "position": [
+        32.41,
+        34.76
+      ]
+    },
+    {
+      "id": "perge",
+      "nom": "Perge",
+      "position": [
+        30.85,
+        36.96
+      ]
+    },
+    {
+      "id": "pisidie",
+      "nom": "Antioquía de Pisidia",
+      "position": [
+        31.19,
+        38.31
+      ]
+    },
+    {
+      "id": "icone",
+      "nom": "Iconio",
+      "position": [
+        32.48,
+        37.87
+      ]
+    },
+    {
+      "id": "lystre",
+      "nom": "Listra",
+      "position": [
+        32.34,
+        37.6
+      ]
+    },
+    {
+      "id": "derbe",
+      "nom": "Derbe",
+      "position": [
+        33.36,
+        37.35
+      ]
+    },
+    {
+      "id": "attalie",
+      "nom": "Atalia",
+      "position": [
+        30.7,
+        36.88
+      ]
+    },
+    {
+      "id": "troas",
+      "nom": "Troas",
+      "position": [
+        26.16,
+        39.75
+      ]
+    },
+    {
+      "id": "philippes",
+      "nom": "Filipos",
+      "position": [
+        24.28,
+        41.01
+      ]
+    },
+    {
+      "id": "thessalonique",
+      "nom": "Tesalónica",
+      "position": [
+        22.94,
+        40.64
+      ]
+    },
+    {
+      "id": "beree",
+      "nom": "Berea",
+      "position": [
+        22.2,
+        40.52
+      ]
+    },
+    {
+      "id": "athenes",
+      "nom": "Atenas",
+      "position": [
+        23.73,
+        37.97
+      ]
+    },
+    {
+      "id": "corinthe",
+      "nom": "Corinto",
+      "position": [
+        22.88,
+        37.91
+      ]
+    },
+    {
+      "id": "ephese",
+      "nom": "Éfeso",
+      "position": [
+        27.34,
+        37.94
+      ]
+    },
+    {
+      "id": "assos",
+      "nom": "Asón",
+      "position": [
+        26.34,
+        39.49
+      ]
+    },
+    {
+      "id": "milet",
+      "nom": "Mileto",
+      "position": [
+        27.28,
+        37.53
+      ]
+    },
+    {
+      "id": "tyr",
+      "nom": "Tiro",
+      "position": [
+        35.2,
+        33.27
+      ]
+    },
+    {
+      "id": "cesaree",
+      "nom": "Cesarea",
+      "position": [
+        34.89,
+        32.5
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "nom": "Jerusalén",
+      "position": [
+        35.23,
+        31.78
+      ]
+    },
+    {
+      "id": "sidon",
+      "nom": "Sidón",
+      "position": [
+        35.37,
+        33.56
+      ]
+    },
+    {
+      "id": "myra",
+      "nom": "Mira",
+      "position": [
+        29.98,
+        36.26
+      ]
+    },
+    {
+      "id": "beaux-ports",
+      "nom": "Buenos Puertos",
+      "position": [
+        24.8,
+        34.93
+      ]
+    },
+    {
+      "id": "malte",
+      "nom": "Malta",
+      "position": [
+        14.4,
+        35.93
+      ]
+    },
+    {
+      "id": "syracuse",
+      "nom": "Siracusa",
+      "position": [
+        15.29,
+        37.06
+      ]
+    },
+    {
+      "id": "reggio",
+      "nom": "Regio",
+      "position": [
+        15.65,
+        38.11
+      ]
+    },
+    {
+      "id": "pouzzoles",
+      "nom": "Puteoli",
+      "position": [
+        14.12,
+        40.82
+      ]
+    },
+    {
+      "id": "rome",
+      "nom": "Roma",
+      "position": [
+        12.48,
+        41.89
+      ]
+    }
+  ],
+  "voyages": [
+    {
+      "id": "premier",
+      "titre": "El primer viaje",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "salamine",
+          "facile": "Primera parada en la isla de Chipre.",
+          "difficile": "Pablo y Bernabé anuncian la palabra en las sinagogas, con Juan como ayudante.",
+          "reference": "Hechos 13:5",
+          "par": [
+            [
+              35.92,
+              36.12
+            ]
+          ]
+        },
+        {
+          "ville": "paphos",
+          "facile": "El mago Elimas se queda ciego.",
+          "difficile": "El procónsul Sergio Paulo quiere oír la palabra de Dios.",
+          "reference": "Hechos 13:6-12"
+        },
+        {
+          "ville": "perge",
+          "facile": "Juan deja el grupo y vuelve a Jerusalén.",
+          "difficile": "Llegan a Panfilia, y uno de ellos abandona el viaje.",
+          "reference": "Hechos 13:13"
+        },
+        {
+          "ville": "pisidie",
+          "facile": "Los expulsan de la ciudad y se sacuden el polvo de los pies.",
+          "difficile": "El sábado siguiente, casi toda la ciudad viene a oír la palabra de Dios.",
+          "reference": "Hechos 13:14-51"
+        },
+        {
+          "ville": "icone",
+          "facile": "La ciudad se divide: unos están con los judíos, otros con los apóstoles.",
+          "difficile": "Avisados de que quieren apedrearlos, huyen a Licaonia.",
+          "reference": "Hechos 14:1-6"
+        },
+        {
+          "ville": "lystre",
+          "facile": "La multitud toma a Bernabé por Júpiter y a Pablo por Mercurio.",
+          "difficile": "Un hombre cojo de nacimiento se levanta de un salto y camina.",
+          "reference": "Hechos 14:8-19"
+        },
+        {
+          "ville": "derbe",
+          "facile": "Al día siguiente de ser apedreado, Pablo sale para esta ciudad con Bernabé.",
+          "difficile": "Hacen discípulos allí y luego regresan por el mismo camino.",
+          "reference": "Hechos 14:20-21"
+        },
+        {
+          "ville": "attalie",
+          "facile": "Se embarcan en este puerto para volver a Antioquía.",
+          "difficile": "Bajan hasta allí después de anunciar la palabra en Perge.",
+          "reference": "Hechos 14:25-26",
+          "par": [
+            [
+              32.34,
+              37.6
+            ],
+            [
+              32.48,
+              37.87
+            ],
+            [
+              31.19,
+              38.31
+            ],
+            [
+              30.85,
+              36.96
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuxieme",
+      "titre": "El segundo viaje",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "lystre",
+          "facile": "Timoteo se va con Pablo y Silas.",
+          "difficile": "Los hermanos hablan bien de un discípulo de madre judía y padre griego.",
+          "reference": "Hechos 16:1-3",
+          "par": [
+            [
+              34.9,
+              36.92
+            ],
+            [
+              33.36,
+              37.35
+            ]
+          ],
+          "ambigues": [
+            "derbe",
+            "icone"
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "De noche, un hombre de Macedonia se aparece a Pablo: «¡Ayúdanos!»",
+          "difficile": "Tras una visión, Pablo busca enseguida cómo ir a Macedonia.",
+          "reference": "Hechos 16:8-10",
+          "par": [
+            [
+              31.19,
+              38.31
+            ],
+            [
+              28.6,
+              39.5
+            ]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Pablo y Silas cantan en la cárcel, y la tierra tiembla.",
+          "difficile": "Junto a un río, una vendedora de púrpura escucha a Pablo.",
+          "reference": "Hechos 16:12-40",
+          "par": [
+            [
+              25.6,
+              40.35
+            ],
+            [
+              24.41,
+              40.93
+            ]
+          ]
+        },
+        {
+          "ville": "thessalonique",
+          "facile": "La multitud busca a Pablo y a Silas en casa de Jasón.",
+          "difficile": "Durante tres sábados, Pablo discute en la sinagoga sobre las Escrituras.",
+          "reference": "Hechos 17:1-9"
+        },
+        {
+          "ville": "beree",
+          "facile": "Allí examinan cada día las Escrituras para comprobar lo que dice Pablo.",
+          "difficile": "Pablo sale hacia el mar, pero Silas y Timoteo se quedan aquí.",
+          "reference": "Hechos 17:10-14"
+        },
+        {
+          "ville": "athenes",
+          "facile": "Pablo habla de un altar «al Dios no conocido».",
+          "difficile": "Pablo se encuentra con filósofos epicúreos y estoicos.",
+          "reference": "Hechos 17:16-34",
+          "par": [
+            [
+              22.65,
+              40.35
+            ],
+            [
+              23.6,
+              39.3
+            ],
+            [
+              24.8,
+              38.2
+            ],
+            [
+              24.1,
+              37.6
+            ]
+          ]
+        },
+        {
+          "ville": "corinthe",
+          "facile": "Pablo hace tiendas con Aquila y Priscila.",
+          "difficile": "Pablo se queda allí un año y seis meses, y Galión se niega a juzgarlo.",
+          "reference": "Hechos 18:1-17"
+        },
+        {
+          "ville": "ephese",
+          "facile": "«Otra vez volveré á vosotros, queriendo Dios», dice Pablo al marcharse.",
+          "difficile": "Pablo deja allí a Aquila y Priscila: quiere estar en Jerusalén para la fiesta.",
+          "reference": "Hechos 18:19-21",
+          "par": [
+            [
+              23.02,
+              37.86
+            ],
+            [
+              23.6,
+              37.55
+            ],
+            [
+              24.4,
+              37.65
+            ],
+            [
+              26.3,
+              38.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troisieme",
+      "titre": "El tercer viaje",
+      "depart": "antioche",
+      "etapes": [
+        {
+          "ville": "ephese",
+          "facile": "La multitud grita por la diosa Diana durante unas dos horas.",
+          "difficile": "Pablo enseña cada día en la escuela de Tirano.",
+          "reference": "Hechos 19:1-40",
+          "par": [
+            [
+              34.9,
+              36.92
+            ],
+            [
+              33.36,
+              37.35
+            ],
+            [
+              31.19,
+              38.31
+            ]
+          ]
+        },
+        {
+          "ville": "philippes",
+          "facile": "Pablo sale de Macedonia en barco, después de los días de los panes sin levadura.",
+          "difficile": "Pablo zarpa de allí y se reúne con sus compañeros cinco días más tarde.",
+          "reference": "Hechos 20:6",
+          "par": [
+            [
+              25.9,
+              39.2
+            ],
+            [
+              24.41,
+              40.93
+            ],
+            [
+              22.94,
+              40.64
+            ],
+            [
+              22.88,
+              37.91
+            ],
+            [
+              22.2,
+              40.52
+            ],
+            [
+              22.94,
+              40.64
+            ]
+          ]
+        },
+        {
+          "ville": "troas",
+          "facile": "Eutico se duerme y cae desde el tercer piso.",
+          "difficile": "Pablo habla hasta la medianoche en un aposento alto lleno de lámparas.",
+          "reference": "Hechos 20:6-12",
+          "par": [
+            [
+              24.41,
+              40.93
+            ],
+            [
+              25.6,
+              40.35
+            ]
+          ]
+        },
+        {
+          "ville": "assos",
+          "facile": "Pablo llega a pie, y sus compañeros en barco.",
+          "difficile": "Pablo vuelve a embarcar aquí, justo antes de Mitilene.",
+          "reference": "Hechos 20:13-14"
+        },
+        {
+          "ville": "milet",
+          "facile": "Pablo manda llamar a los ancianos de Éfeso para despedirse.",
+          "difficile": "«Más bienaventurada cosa es dar que recibir», les recuerda Pablo antes de zarpar.",
+          "reference": "Hechos 20:17-38",
+          "par": [
+            [
+              26.65,
+              39.1
+            ],
+            [
+              26.25,
+              38.35
+            ],
+            [
+              26.55,
+              37.6
+            ]
+          ]
+        },
+        {
+          "ville": "tyr",
+          "facile": "El barco descarga allí, y Pablo se queda siete días.",
+          "difficile": "Hombres, mujeres y niños se arrodillan en la playa y oran con Pablo.",
+          "reference": "Hechos 21:3-6",
+          "par": [
+            [
+              27.35,
+              36.9
+            ],
+            [
+              28.3,
+              36.5
+            ],
+            [
+              29.3,
+              36.2
+            ],
+            [
+              32.2,
+              34.4
+            ]
+          ]
+        },
+        {
+          "ville": "cesaree",
+          "facile": "Agabo se ata los pies y las manos con el cinto de Pablo.",
+          "difficile": "Pablo se aloja en casa de Felipe el evangelista, que tiene cuatro hijas.",
+          "reference": "Hechos 21:8-14",
+          "par": [
+            [
+              35.05,
+              32.93
+            ]
+          ]
+        },
+        {
+          "ville": "jerusalem",
+          "facile": "El final del viaje: Pablo le cuenta a Santiago lo que Dios ha hecho.",
+          "difficile": "Los hermanos reciben a Pablo con gusto, y luego se reúnen todos los ancianos.",
+          "reference": "Hechos 21:17-19"
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "titre": "El viaje a Roma",
+      "depart": "cesaree",
+      "etapes": [
+        {
+          "ville": "sidon",
+          "facile": "El centurión Julio deja que Pablo vaya a ver a sus amigos.",
+          "difficile": "Primera parada, ya al día siguiente de la salida.",
+          "reference": "Hechos 27:3",
+          "par": [
+            [
+              34.8,
+              32.85
+            ]
+          ]
+        },
+        {
+          "ville": "myra",
+          "facile": "El centurión encuentra un barco de Alejandría que va a Italia.",
+          "difficile": "En Licia, los presos cambian de barco.",
+          "reference": "Hechos 27:5-6",
+          "par": [
+            [
+              35.0,
+              35.75
+            ],
+            [
+              33.6,
+              35.75
+            ],
+            [
+              31.0,
+              36.15
+            ]
+          ]
+        },
+        {
+          "ville": "beaux-ports",
+          "facile": "Pablo advierte del peligro, pero el centurión hace caso al piloto.",
+          "difficile": "Un lugar de Creta que no es bueno para pasar el invierno.",
+          "reference": "Hechos 27:8-12",
+          "par": [
+            [
+              27.4,
+              36.6
+            ],
+            [
+              26.45,
+              35.3
+            ],
+            [
+              25.6,
+              34.85
+            ]
+          ]
+        },
+        {
+          "ville": "malte",
+          "facile": "Una víbora se prende de la mano de Pablo, sin hacerle daño.",
+          "difficile": "Pablo sana al padre de Publio, enfermo de fiebre.",
+          "reference": "Hechos 28:1-10",
+          "par": [
+            [
+              23.0,
+              34.7
+            ]
+          ]
+        },
+        {
+          "ville": "syracuse",
+          "facile": "Una escala de tres días en Sicilia.",
+          "difficile": "Primera escala después de tres meses en una isla.",
+          "reference": "Hechos 28:11-12",
+          "par": [
+            [
+              15.35,
+              36.55
+            ]
+          ]
+        },
+        {
+          "ville": "reggio",
+          "facile": "En la punta de Italia, el viento del sur se levanta al día siguiente.",
+          "difficile": "Se levanta el viento, y Puteoli queda a solo dos días de mar.",
+          "reference": "Hechos 28:13"
+        },
+        {
+          "ville": "pouzzoles",
+          "facile": "En Italia, unos hermanos piden a Pablo que se quede siete días con ellos.",
+          "difficile": "El trayecto por mar acaba aquí: lo demás se hace por el camino.",
+          "reference": "Hechos 28:13-15",
+          "par": [
+            [
+              15.63,
+              38.35
+            ],
+            [
+              14.3,
+              40.4
+            ]
+          ]
+        },
+        {
+          "ville": "rome",
+          "facile": "Pablo vive en una casa alquilada, vigilado por un soldado.",
+          "difficile": "Durante dos años, Pablo recibe allí a todos los que vienen a verlo.",
+          "reference": "Hechos 28:16-31",
+          "par": [
+            [
+              13.6,
+              41.3
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

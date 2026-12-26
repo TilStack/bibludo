@@ -9,9 +9,10 @@ export const en: Textes = {
   auNiveau: (n) => `${["easy", "medium", "hard"][n]} level`,
   types: { "Quiz": "Quiz", "Mots": "Words", "Réflexion": "Puzzle", "Mémoire": "Memory" },
   citer: quote,
+  ponctuation: { virgule: ", ", point: ". " },
 
   pages: {
-    accueil: { titre: "Bibludo, free Bible games", description: "Free Bible games in English and French, for young people and families." },
+    accueil: { titre: "Bibludo, free Bible games", description: "Free Bible games in English and five other languages, for young people and families." },
     jeux: { titre: "All games", description: "All the Bible games on Bibludo: quizzes, words, puzzles and memory." },
     reglages: { titre: "Settings", description: "Language, level, appearance and sound on Bibludo." },
     contact: { titre: "Contact the developer", description: "Suggest a game or write to the creator of Bibludo." },

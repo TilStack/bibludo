@@ -1,0 +1,401 @@
+[
+  {
+    "id": "creation",
+    "niveau": 1,
+    "nom": "La creazione del mondo",
+    "reference": "Genesi 1",
+    "icone": "monde"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "nom": "Caino e Abele",
+    "reference": "Genesi 4",
+    "icone": "feu"
+  },
+  {
+    "id": "deluge",
+    "niveau": 1,
+    "nom": "Il diluvio",
+    "reference": "Genesi 7",
+    "icone": "bateau"
+  },
+  {
+    "id": "babel",
+    "niveau": 1,
+    "nom": "La torre di Babele",
+    "reference": "Genesi 11",
+    "icone": "tour"
+  },
+  {
+    "id": "appel-abraham",
+    "niveau": 2,
+    "nom": "La chiamata di Abramo",
+    "reference": "Genesi 12",
+    "icone": "chemin"
+  },
+  {
+    "id": "naissance-isaac",
+    "niveau": 2,
+    "nom": "La nascita di Isacco",
+    "reference": "Genesi 21",
+    "icone": "berceau"
+  },
+  {
+    "id": "mont-morija",
+    "niveau": 3,
+    "nom": "Abramo e Isacco sul monte Moria",
+    "reference": "Genesi 22",
+    "icone": "montagne"
+  },
+  {
+    "id": "echelle-jacob",
+    "niveau": 2,
+    "nom": "La scala di Giacobbe",
+    "reference": "Genesi 28",
+    "icone": "echelle"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "nom": "Giuseppe venduto dai fratelli",
+    "reference": "Genesi 37",
+    "icone": "tunique"
+  },
+  {
+    "id": "jacob-egypte",
+    "niveau": 3,
+    "nom": "Giacobbe si stabilisce in Egitto",
+    "reference": "Genesi 46",
+    "icone": "pyramide"
+  },
+  {
+    "id": "moise-eaux",
+    "niveau": 1,
+    "nom": "Mosè salvato dalle acque",
+    "reference": "Esodo 2",
+    "icone": "berceau"
+  },
+  {
+    "id": "buisson-ardent",
+    "niveau": 2,
+    "nom": "Il pruno ardente",
+    "reference": "Esodo 3",
+    "icone": "feu"
+  },
+  {
+    "id": "mer-rouge",
+    "niveau": 1,
+    "nom": "Il passaggio del Mar Rosso",
+    "reference": "Esodo 14",
+    "icone": "vagues"
+  },
+  {
+    "id": "dix-commandements",
+    "niveau": 1,
+    "nom": "I Dieci Comandamenti",
+    "reference": "Esodo 20",
+    "icone": "tables"
+  },
+  {
+    "id": "veau-or",
+    "niveau": 2,
+    "nom": "Il vitello d'oro",
+    "reference": "Esodo 32",
+    "icone": "veau"
+  },
+  {
+    "id": "douze-espions",
+    "niveau": 3,
+    "nom": "I dodici esploratori in Canaan",
+    "reference": "Numeri 13",
+    "icone": "chemin"
+  },
+  {
+    "id": "serpent-bronze",
+    "niveau": 3,
+    "nom": "Il serpente di bronzo",
+    "reference": "Numeri 21",
+    "icone": "serpent"
+  },
+  {
+    "id": "mort-moise",
+    "niveau": 2,
+    "nom": "La morte di Mosè",
+    "reference": "Deuteronomio 34",
+    "icone": "montagne"
+  },
+  {
+    "id": "jericho",
+    "niveau": 1,
+    "nom": "La caduta di Gerico",
+    "reference": "Giosuè 6",
+    "icone": "murs"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "La vittoria di Debora",
+    "reference": "Giudici 4",
+    "icone": "epee"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 2,
+    "nom": "Gedeone e i suoi 300 uomini",
+    "reference": "Giudici 7",
+    "icone": "epee"
+  },
+  {
+    "id": "samson",
+    "niveau": 2,
+    "nom": "Sansone e Dalila",
+    "reference": "Giudici 16",
+    "icone": "ciseaux"
+  },
+  {
+    "id": "saul-roi",
+    "niveau": 3,
+    "nom": "Saul diventa re",
+    "reference": "1 Samuele 10",
+    "icone": "couronne"
+  },
+  {
+    "id": "goliath",
+    "niveau": 1,
+    "nom": "Davide e Golia",
+    "reference": "1 Samuele 17",
+    "icone": "fronde"
+  },
+  {
+    "id": "david-roi",
+    "niveau": 3,
+    "nom": "Davide, re di tutto Israele",
+    "reference": "2 Samuele 5",
+    "icone": "couronne"
+  },
+  {
+    "id": "temple-salomon",
+    "niveau": 1,
+    "nom": "Il tempio di Salomone",
+    "reference": "1 Re 6",
+    "icone": "temple"
+  },
+  {
+    "id": "royaume-divise",
+    "niveau": 3,
+    "nom": "Il regno si divide",
+    "reference": "1 Re 12",
+    "icone": "couronne"
+  },
+  {
+    "id": "elie-carmel",
+    "niveau": 2,
+    "nom": "Elia sul monte Carmelo",
+    "reference": "1 Re 18",
+    "icone": "feu"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "nom": "La guarigione di Naaman",
+    "reference": "2 Re 5",
+    "icone": "vagues"
+  },
+  {
+    "id": "jonas",
+    "niveau": 2,
+    "nom": "Giona a Ninive",
+    "reference": "Giona 3",
+    "icone": "poisson"
+  },
+  {
+    "id": "samarie",
+    "niveau": 3,
+    "nom": "La caduta di Samaria",
+    "reference": "2 Re 17",
+    "icone": "murs"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "nom": "Il libro della Legge ritrovato sotto Giosia",
+    "reference": "2 Re 22",
+    "icone": "livre"
+  },
+  {
+    "id": "jerusalem-detruite",
+    "niveau": 2,
+    "nom": "Gerusalemme distrutta da Babilonia",
+    "reference": "2 Re 25",
+    "icone": "murs"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "nom": "Daniele nella fossa dei leoni",
+    "reference": "Daniele 6",
+    "icone": "lion"
+  },
+  {
+    "id": "second-temple",
+    "niveau": 3,
+    "nom": "Il secondo tempio è finito",
+    "reference": "Esdra 6",
+    "icone": "temple"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "nom": "Ester salva il suo popolo",
+    "reference": "Ester 8",
+    "icone": "couronne"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 2,
+    "nom": "Neemia ricostruisce le mura",
+    "reference": "Neemia 6",
+    "icone": "murs"
+  },
+  {
+    "id": "annonce-marie",
+    "niveau": 2,
+    "nom": "L'annuncio dell'angelo a Maria",
+    "reference": "Luca 1",
+    "icone": "colombe"
+  },
+  {
+    "id": "naissance-jesus",
+    "niveau": 1,
+    "nom": "La nascita di Gesù",
+    "reference": "Luca 2",
+    "icone": "etoile"
+  },
+  {
+    "id": "fuite-egypte",
+    "niveau": 3,
+    "nom": "La fuga in Egitto",
+    "reference": "Matteo 2",
+    "icone": "pyramide"
+  },
+  {
+    "id": "jesus-douze-ans",
+    "niveau": 2,
+    "nom": "Gesù nel tempio a dodici anni",
+    "reference": "Luca 2",
+    "icone": "temple"
+  },
+  {
+    "id": "bapteme-jesus",
+    "niveau": 1,
+    "nom": "Il battesimo di Gesù",
+    "reference": "Matteo 3",
+    "icone": "colombe"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "nom": "Le nozze di Cana",
+    "reference": "Giovanni 2",
+    "icone": "cruche"
+  },
+  {
+    "id": "pains",
+    "niveau": 2,
+    "nom": "La moltiplicazione dei pani",
+    "reference": "Matteo 14",
+    "icone": "pain"
+  },
+  {
+    "id": "lazare",
+    "niveau": 3,
+    "nom": "La risurrezione di Lazzaro",
+    "reference": "Giovanni 11",
+    "icone": "tombeau"
+  },
+  {
+    "id": "rameaux",
+    "niveau": 2,
+    "nom": "L'ingresso a Gerusalemme",
+    "reference": "Matteo 21",
+    "icone": "chemin"
+  },
+  {
+    "id": "dernier-repas",
+    "niveau": 1,
+    "nom": "L'ultima cena",
+    "reference": "Matteo 26",
+    "icone": "pain"
+  },
+  {
+    "id": "croix",
+    "niveau": 1,
+    "nom": "La morte di Gesù sulla croce",
+    "reference": "Luca 23",
+    "icone": "croix"
+  },
+  {
+    "id": "resurrection",
+    "niveau": 1,
+    "nom": "La risurrezione di Gesù",
+    "reference": "Luca 24",
+    "icone": "tombeau"
+  },
+  {
+    "id": "ascension",
+    "niveau": 2,
+    "nom": "L'ascensione di Gesù",
+    "reference": "Atti 1",
+    "icone": "montagne"
+  },
+  {
+    "id": "pentecote",
+    "niveau": 1,
+    "nom": "La Pentecoste",
+    "reference": "Atti 2",
+    "icone": "feu"
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "La morte di Stefano",
+    "reference": "Atti 7",
+    "icone": "pierres"
+  },
+  {
+    "id": "conversion-paul",
+    "niveau": 2,
+    "nom": "La conversione di Paolo",
+    "reference": "Atti 9",
+    "icone": "chemin"
+  },
+  {
+    "id": "corneille",
+    "niveau": 3,
+    "nom": "Pietro va da Cornelio",
+    "reference": "Atti 10",
+    "icone": "maison"
+  },
+  {
+    "id": "premier-voyage",
+    "niveau": 3,
+    "nom": "Il primo viaggio di Paolo",
+    "reference": "Atti 13",
+    "icone": "bateau"
+  },
+  {
+    "id": "paul-rome",
+    "niveau": 2,
+    "nom": "Paolo arriva a Roma",
+    "reference": "Atti 28",
+    "icone": "temple"
+  },
+  {
+    "id": "patmos",
+    "niveau": 2,
+    "nom": "La visione di Giovanni a Patmo",
+    "reference": "Apocalisse 1",
+    "icone": "livre"
+  }
+]

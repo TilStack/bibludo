@@ -40,7 +40,8 @@ test("les textes d'interface ont autant d'éléments dans chaque liste", () => {
 });
 
 test("le clavier des mots croisés a les vingt-six lettres", () => {
-  for (const langue of CODES) assert.equal([...TEXTES[langue].motsCroises.clavier].sort().join(""), "ABCDEFGHIJKLMNOPQRSTUVWXYZ", langue);
+  // Le chinois n'en a pas : son clavier se compose avec les caractères de chaque grille.
+  for (const langue of CODES.filter((code) => code !== "zh")) assert.equal([...TEXTES[langue].motsCroises.clavier].sort().join(""), "ABCDEFGHIJKLMNOPQRSTUVWXYZ", langue);
 });
 
 test("chaque jeu a son décor dans chaque langue", () => {

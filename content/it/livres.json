@@ -1,0 +1,116 @@
+[
+  {
+    "section": "I libri della Legge",
+    "testament": "ancien",
+    "livres": [
+      "Genesi",
+      "Esodo",
+      "Levitico",
+      "Numeri",
+      "Deuteronomio"
+    ]
+  },
+  {
+    "section": "I libri storici",
+    "testament": "ancien",
+    "livres": [
+      "Giosuè",
+      "Giudici",
+      "Rut",
+      "1 Samuele",
+      "2 Samuele",
+      "1 Re",
+      "2 Re",
+      "1 Cronache",
+      "2 Cronache",
+      "Esdra",
+      "Neemia",
+      "Ester"
+    ]
+  },
+  {
+    "section": "Poesia e sapienza",
+    "testament": "ancien",
+    "livres": [
+      "Giobbe",
+      "Salmi",
+      "Proverbi",
+      "Ecclesiaste",
+      "Cantico dei cantici"
+    ]
+  },
+  {
+    "section": "I profeti maggiori",
+    "testament": "ancien",
+    "livres": [
+      "Isaia",
+      "Geremia",
+      "Lamentazioni",
+      "Ezechiele",
+      "Daniele"
+    ]
+  },
+  {
+    "section": "I profeti minori",
+    "testament": "ancien",
+    "livres": [
+      "Osea",
+      "Gioele",
+      "Amos",
+      "Abdia",
+      "Giona",
+      "Michea",
+      "Nahum",
+      "Abacuc",
+      "Sofonia",
+      "Aggeo",
+      "Zaccaria",
+      "Malachia"
+    ]
+  },
+  {
+    "section": "I Vangeli e gli Atti",
+    "testament": "nouveau",
+    "livres": [
+      "Matteo",
+      "Marco",
+      "Luca",
+      "Giovanni",
+      "Atti"
+    ]
+  },
+  {
+    "section": "Le lettere di Paolo",
+    "testament": "nouveau",
+    "livres": [
+      "Romani",
+      "1 Corinzi",
+      "2 Corinzi",
+      "Galati",
+      "Efesini",
+      "Filippesi",
+      "Colossesi",
+      "1 Tessalonicesi",
+      "2 Tessalonicesi",
+      "1 Timoteo",
+      "2 Timoteo",
+      "Tito",
+      "Filemone"
+    ]
+  },
+  {
+    "section": "La fine del Nuovo Testamento",
+    "testament": "nouveau",
+    "livres": [
+      "Ebrei",
+      "Giacomo",
+      "1 Pietro",
+      "2 Pietro",
+      "1 Giovanni",
+      "2 Giovanni",
+      "3 Giovanni",
+      "Giuda",
+      "Apocalisse"
+    ]
+  }
+]

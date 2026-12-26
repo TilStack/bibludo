@@ -29,7 +29,7 @@ export function VraiFaux({ affirmations }: { affirmations: Affirmation[] }) {
 }
 
 function Partie({ affirmations, niveau, rejouer }: { affirmations: Affirmation[]; niveau: Niveau; rejouer: () => void }) {
-  const { vraiFaux: t, partie: commun, niveaux, auNiveau } = useTextes();
+  const { vraiFaux: t, partie: commun, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerAffirmations(affirmations, niveau, dejaVus("vrai-faux")));
   const [index, setIndex] = useState(0);
   const [resultats, setResultats] = useState<boolean[]>([]);
@@ -85,7 +85,7 @@ function Partie({ affirmations, niveau, rejouer }: { affirmations: Affirmation[]
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {t.fin(bonnes, partie.length)}, {auNiveau(niveau)}. {t.conseil}
+          {t.fin(bonnes, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil}
         </Resultat>
       </PageJeu>
     );

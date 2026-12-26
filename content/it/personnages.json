@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "noe",
+    "niveau": 1,
+    "nom": "Noè",
+    "suspects": [
+      "Abramo",
+      "Mosè",
+      "Adamo",
+      "Giacobbe",
+      "Giobbe",
+      "Enoc",
+      "Giosuè"
+    ],
+    "indices": [
+      {
+        "texte": "Ho camminato con Dio.",
+        "reference": "Genesi 6:9"
+      },
+      {
+        "texte": "Ho costruito un altare per ringraziare il Signore.",
+        "reference": "Genesi 8:20"
+      },
+      {
+        "texte": "Ho avuto tre figli.",
+        "reference": "Genesi 6:10"
+      },
+      {
+        "texte": "Ho aspettato a lungo che le acque calassero.",
+        "reference": "Genesi 8:6-12"
+      },
+      {
+        "texte": "Ho costruito un'arca.",
+        "reference": "Genesi 6:14"
+      }
+    ],
+    "explication": "Enoch also walked with God, and Abraham also built altars."
+  },
+  {
+    "id": "moise",
+    "niveau": 1,
+    "nom": "Mosè",
+    "suspects": [
+      "Giuseppe",
+      "Aronne",
+      "Giosuè",
+      "Davide",
+      "Giacobbe",
+      "Elia",
+      "Samuele"
+    ],
+    "indices": [
+      {
+        "texte": "Badavo alle pecore di mio suocero.",
+        "reference": "Esodo 3:1"
+      },
+      {
+        "texte": "Sono cresciuto nella casa di un re che non era del mio popolo.",
+        "reference": "Esodo 2:10"
+      },
+      {
+        "texte": "Pensavo di non saper parlare bene.",
+        "reference": "Esodo 4:10"
+      },
+      {
+        "texte": "Dio mi ha parlato da un pruno ardente.",
+        "reference": "Esodo 3:4"
+      },
+      {
+        "texte": "Ho ricevuto i Dieci Comandamenti.",
+        "reference": "Esodo 34:28"
+      }
+    ],
+    "explication": "David and Jacob also looked after flocks, and Joseph also lived at Pharaoh's court."
+  },
+  {
+    "id": "david",
+    "niveau": 1,
+    "nom": "Davide",
+    "suspects": [
+      "Giuseppe",
+      "Saul",
+      "Salomone",
+      "Mosè",
+      "Gedeone",
+      "Samuele",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "Badavo alle pecore di mio padre.",
+        "reference": "1 Samuele 16:11"
+      },
+      {
+        "texte": "Samuele ha versato dell'olio sulla mia testa.",
+        "reference": "1 Samuele 16:13"
+      },
+      {
+        "texte": "Suonavo l'arpa per calmare un re.",
+        "reference": "1 Samuele 16:23"
+      },
+      {
+        "texte": "Gionatan è stato il mio grande amico.",
+        "reference": "1 Samuele 18:1"
+      },
+      {
+        "texte": "Ho sconfitto Golia.",
+        "reference": "1 Samuele 17:49-50"
+      }
+    ],
+    "explication": "Joseph, Moses and Amos also looked after flocks, and Saul was also anointed by Samuel."
+  },
+  {
+    "id": "jonas",
+    "niveau": 1,
+    "nom": "Giona",
+    "suspects": [
+      "Paolo",
+      "Geremia",
+      "Elia",
+      "Pietro",
+      "Amos",
+      "Isaia",
+      "Osea"
+    ],
+    "indices": [
+      {
+        "texte": "Dio mi ha mandato a parlare a degli stranieri.",
+        "reference": "Giona 1:1-2"
+      },
+      {
+        "texte": "Ho vissuto una tempesta terribile in mare.",
+        "reference": "Giona 1:4"
+      },
+      {
+        "texte": "Ero così scoraggiato che ho chiesto di morire.",
+        "reference": "Giona 4:3"
+      },
+      {
+        "texte": "Ho preso una nave per fuggire da Dio.",
+        "reference": "Giona 1:3"
+      },
+      {
+        "texte": "Un grande pesce mi ha inghiottito.",
+        "reference": "Giona 2:1"
+      }
+    ],
+    "explication": "Paul also went through a storm on a ship, and Elijah also asked to die."
+  },
+  {
+    "id": "marie",
+    "niveau": 1,
+    "nom": "Maria",
+    "suspects": [
+      "Elisabetta",
+      "Anna",
+      "Sara",
+      "Marta",
+      "Rut",
+      "Rebecca",
+      "Rachele"
+    ],
+    "indices": [
+      {
+        "texte": "Ho lodato Dio con parole bellissime.",
+        "reference": "Luca 1:46-55"
+      },
+      {
+        "texte": "Un angelo mi ha annunciato una nascita.",
+        "reference": "Luca 1:30-31"
+      },
+      {
+        "texte": "Ho fatto visita a Elisabetta, mia parente.",
+        "reference": "Luca 1:39-40"
+      },
+      {
+        "texte": "Sono dovuta fuggire in Egitto con mio marito e mio figlio.",
+        "reference": "Matteo 2:14"
+      },
+      {
+        "texte": "Ho messo il mio primo figlio in una mangiatoia.",
+        "reference": "Luca 2:7"
+      }
+    ],
+    "explication": "Hannah and Elisabeth also blessed God for the birth of a child."
+  },
+  {
+    "id": "pierre",
+    "niveau": 1,
+    "nom": "Pietro",
+    "suspects": [
+      "Giovanni",
+      "Andrea",
+      "Giacomo",
+      "Filippo",
+      "Tommaso",
+      "Matteo",
+      "Paolo"
+    ],
+    "indices": [
+      {
+        "texte": "Ero pescatore quando Gesù mi ha chiamato.",
+        "reference": "Matteo 4:18-19"
+      },
+      {
+        "texte": "Ero sul monte quando il volto di Gesù ha brillato.",
+        "reference": "Matteo 17:1-2"
+      },
+      {
+        "texte": "Gesù ha guarito mia suocera.",
+        "reference": "Matteo 8:14-15"
+      },
+      {
+        "texte": "Ho camminato sull'acqua, poi ho avuto paura.",
+        "reference": "Matteo 14:29-30"
+      },
+      {
+        "texte": "Ho rinnegato Gesù tre volte prima che il gallo cantasse.",
+        "reference": "Matteo 26:74-75"
+      }
+    ],
+    "explication": "John, James and Andrew were also fishermen, and the first two were also on the mountain."
+  },
+  {
+    "id": "joseph",
+    "niveau": 1,
+    "nom": "Giuseppe",
+    "suspects": [
+      "Daniele",
+      "Geremia",
+      "Mosè",
+      "Paolo",
+      "Neemia",
+      "Giacobbe",
+      "Davide"
+    ],
+    "indices": [
+      {
+        "texte": "Mi hanno portato lontano dal mio paese contro la mia volontà.",
+        "reference": "Genesi 37:28"
+      },
+      {
+        "texte": "Sono finito in prigione senza aver fatto nulla di male.",
+        "reference": "Genesi 39:20"
+      },
+      {
+        "texte": "Ho spiegato i sogni di un re.",
+        "reference": "Genesi 41:25"
+      },
+      {
+        "texte": "Ho fatto mettere da parte il grano per sette anni di abbondanza.",
+        "reference": "Genesi 41:47-49"
+      },
+      {
+        "texte": "I miei stessi fratelli mi avevano venduto.",
+        "reference": "Genesi 45:4"
+      }
+    ],
+    "explication": "Daniel was also taken far from home and explained dreams to a king."
+  },
+  {
+    "id": "daniel",
+    "niveau": 1,
+    "nom": "Daniele",
+    "suspects": [
+      "Giuseppe",
+      "Neemia",
+      "Ezechiele",
+      "Geremia",
+      "Isaia",
+      "Elia",
+      "Samuele"
+    ],
+    "indices": [
+      {
+        "texte": "Ho vissuto lontano dal mio paese, al servizio di un re straniero.",
+        "reference": "Daniele 1:3-6"
+      },
+      {
+        "texte": "Ho spiegato il sogno di un re.",
+        "reference": "Daniele 2:28"
+      },
+      {
+        "texte": "Ho rifiutato il cibo della tavola del re.",
+        "reference": "Daniele 1:8"
+      },
+      {
+        "texte": "Pregavo tre volte al giorno, anche se era vietato.",
+        "reference": "Daniele 6:10"
+      },
+      {
+        "texte": "Ho passato una notte con dei leoni.",
+        "reference": "Daniele 6:16-22"
+      }
+    ],
+    "explication": "Joseph and Nehemiah also served a foreign king, and Joseph also explained dreams."
+  },
+  {
+    "id": "esther",
+    "niveau": 1,
+    "nom": "Ester",
+    "suspects": [
+      "Rut",
+      "Debora",
+      "Vasti",
+      "Raab",
+      "Abigail",
+      "Anna",
+      "Rebecca"
+    ],
+    "indices": [
+      {
+        "texte": "Ero bella, e lo dice la Bibbia.",
+        "reference": "Ester 2:7"
+      },
+      {
+        "texte": "Ho vissuto nel palazzo del re di Persia.",
+        "reference": "Ester 2:16-17"
+      },
+      {
+        "texte": "Ho invitato il re a un banchetto.",
+        "reference": "Ester 5:4"
+      },
+      {
+        "texte": "Mi ha cresciuta mio cugino Mardocheo.",
+        "reference": "Ester 2:7"
+      },
+      {
+        "texte": "Ho rischiato la vita andando dal re per salvare il mio popolo.",
+        "reference": "Ester 4:16"
+      }
+    ],
+    "explication": "Vashti was queen before her, in the same palace."
+  },
+  {
+    "id": "samson",
+    "niveau": 1,
+    "nom": "Sansone",
+    "suspects": [
+      "Samuele",
+      "Gedeone",
+      "Davide",
+      "Saul",
+      "Iefte",
+      "Giosuè",
+      "Isacco"
+    ],
+    "indices": [
+      {
+        "texte": "Prima della mia nascita, mia madre non poteva avere figli.",
+        "reference": "Giudici 13:2-3"
+      },
+      {
+        "texte": "Ho ucciso un leone.",
+        "reference": "Giudici 14:5-6"
+      },
+      {
+        "texte": "Mi piaceva proporre indovinelli.",
+        "reference": "Giudici 14:12"
+      },
+      {
+        "texte": "Nessun rasoio doveva toccare la mia testa.",
+        "reference": "Giudici 13:5"
+      },
+      {
+        "texte": "Dalila ha scoperto il segreto della mia forza.",
+        "reference": "Giudici 16:18-19"
+      }
+    ],
+    "explication": "Samuel didn't cut his hair either, and David also killed a lion."
+  },
+  {
+    "id": "ruth",
+    "niveau": 2,
+    "nom": "Rut",
+    "suspects": [
+      "Raab",
+      "Sara",
+      "Ester",
+      "Anna",
+      "Rebecca",
+      "Debora",
+      "Rachele"
+    ],
+    "indices": [
+      {
+        "texte": "Sono straniera, e Matteo mi nomina tra gli antenati di Gesù.",
+        "reference": "Matteo 1:5"
+      },
+      {
+        "texte": "Ho perso il mio primo marito.",
+        "reference": "Rut 1:4-5"
+      },
+      {
+        "texte": "Ho lasciato il mio paese per seguire una persona a cui volevo bene.",
+        "reference": "Rut 1:16"
+      },
+      {
+        "texte": "Ho raccolto spighe dietro ai mietitori.",
+        "reference": "Rut 2:3"
+      },
+      {
+        "texte": "Naomi è mia suocera.",
+        "reference": "Rut 1:22"
+      }
+    ],
+    "explication": "Rahab was also a foreigner named among the ancestors of Jesus."
+  },
+  {
+    "id": "abraham",
+    "niveau": 2,
+    "nom": "Abramo",
+    "suspects": [
+      "Giacobbe",
+      "Isacco",
+      "Noè",
+      "Mosè",
+      "Lot",
+      "Giuseppe",
+      "Giobbe"
+    ],
+    "indices": [
+      {
+        "texte": "Ho vissuto in tenda, con grandi greggi.",
+        "reference": "Genesi 13:2-5"
+      },
+      {
+        "texte": "Dio ha cambiato il mio nome.",
+        "reference": "Genesi 17:5"
+      },
+      {
+        "texte": "Ho accolto tre visitatori sotto un albero.",
+        "reference": "Genesi 18:1-4"
+      },
+      {
+        "texte": "Ho avuto un figlio a cento anni.",
+        "reference": "Genesi 21:5"
+      },
+      {
+        "texte": "Dio mi ha promesso tanti discendenti quante sono le stelle.",
+        "reference": "Genesi 15:5"
+      }
+    ],
+    "explication": "Jacob also had his name changed and left his country, and Isaac also had children late."
+  },
+  {
+    "id": "jacob",
+    "niveau": 2,
+    "nom": "Giacobbe",
+    "suspects": [
+      "Abramo",
+      "Isacco",
+      "Esaù",
+      "Giuseppe",
+      "Mosè",
+      "Labano",
+      "Davide"
+    ],
+    "indices": [
+      {
+        "texte": "Badavo alle greggi di mio suocero.",
+        "reference": "Genesi 30:29-31"
+      },
+      {
+        "texte": "Dio mi ha dato un nome nuovo.",
+        "reference": "Genesi 32:28"
+      },
+      {
+        "texte": "Ho lavorato per anni per sposare la donna che amavo.",
+        "reference": "Genesi 29:20"
+      },
+      {
+        "texte": "Ho avuto dodici figli.",
+        "reference": "Genesi 35:23-26"
+      },
+      {
+        "texte": "Mi sono fatto passare per mio fratello davanti a mio padre cieco.",
+        "reference": "Genesi 27:18-23"
+      }
+    ],
+    "explication": "Moses also looked after his father-in-law's flocks, and Abraham was also given a new name."
+  },
+  {
+    "id": "samuel",
+    "niveau": 2,
+    "nom": "Samuele",
+    "suspects": [
+      "Sansone",
+      "Davide",
+      "Elia",
+      "Natan",
+      "Aronne",
+      "Giosuè",
+      "Geremia"
+    ],
+    "indices": [
+      {
+        "texte": "Prima della mia nascita, mia madre non poteva avere figli.",
+        "reference": "1 Samuele 1:5-20"
+      },
+      {
+        "texte": "Sono stato profeta e ho giudicato Israele.",
+        "reference": "1 Samuele 3:20, 7:15"
+      },
+      {
+        "texte": "Sono cresciuto nella casa di Dio, con un vecchio sacerdote.",
+        "reference": "1 Samuele 2:11"
+      },
+      {
+        "texte": "Ho versato l'olio sulla testa di due re.",
+        "reference": "1 Samuele 10:1, 16:13"
+      },
+      {
+        "texte": "Da bambino ho risposto: «Parla, poiché il tuo servo ascolta».",
+        "reference": "1 Samuele 3:10"
+      }
+    ],
+    "explication": "Samson's mother also could not have children at first, and Nathan was also a prophet in the days of David."
+  },
+  {
+    "id": "salomon",
+    "niveau": 2,
+    "nom": "Salomone",
+    "suspects": [
+      "Davide",
+      "Saul",
+      "Ezechia",
+      "Giosia",
+      "Roboamo",
+      "Acab",
+      "Erode"
+    ],
+    "indices": [
+      {
+        "texte": "Sono stato re a Gerusalemme.",
+        "reference": "1 Re 2:12"
+      },
+      {
+        "texte": "Ero molto ricco.",
+        "reference": "1 Re 10:23"
+      },
+      {
+        "texte": "Molti proverbi sono miei.",
+        "reference": "1 Re 4:32"
+      },
+      {
+        "texte": "Una regina è venuta da lontano per farmi delle domande.",
+        "reference": "1 Re 10:1"
+      },
+      {
+        "texte": "Ho costruito il primo tempio di Gerusalemme.",
+        "reference": "1 Re 6:1"
+      }
+    ],
+    "explication": "Hezekiah and Josiah had the temple repaired, but they did not build it."
+  },
+  {
+    "id": "elie",
+    "niveau": 2,
+    "nom": "Elia",
+    "suspects": [
+      "Eliseo",
+      "Mosè",
+      "Geremia",
+      "Giona",
+      "Samuele",
+      "Isaia",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "Ho ridato a una madre il figlio morto.",
+        "reference": "1 Re 17:22-23"
+      },
+      {
+        "texte": "Ero così scoraggiato che volevo morire.",
+        "reference": "1 Re 19:4"
+      },
+      {
+        "texte": "Sono apparso accanto a Gesù sul monte.",
+        "reference": "Matteo 17:3"
+      },
+      {
+        "texte": "Dei corvi mi portavano pane e carne.",
+        "reference": "1 Re 17:6"
+      },
+      {
+        "texte": "Sono salito al cielo in un turbine.",
+        "reference": "2 Re 2:11"
+      }
+    ],
+    "explication": "Elisha also gave a child back to his mother, and Moses also appeared beside Jesus."
+  },
+  {
+    "id": "paul",
+    "niveau": 2,
+    "nom": "Paolo",
+    "suspects": [
+      "Pietro",
+      "Stefano",
+      "Barnaba",
+      "Sila",
+      "Filippo",
+      "Luca",
+      "Timoteo"
+    ],
+    "indices": [
+      {
+        "texte": "Ho predicato Gesù in diversi paesi.",
+        "reference": "Atti 13:4-5"
+      },
+      {
+        "texte": "Sono finito in prigione per la mia fede.",
+        "reference": "Atti 16:23"
+      },
+      {
+        "texte": "Sapevo fabbricare tende.",
+        "reference": "Atti 18:3"
+      },
+      {
+        "texte": "Sono sopravvissuto a un naufragio.",
+        "reference": "Atti 27:41-44"
+      },
+      {
+        "texte": "Prima di credere, perseguitavo i cristiani.",
+        "reference": "Atti 9:1-5"
+      }
+    ],
+    "explication": "Peter was also put in prison, and Silas sang with Paul in the one at Philippi."
+  },
+  {
+    "id": "jean-baptiste",
+    "niveau": 2,
+    "nom": "Giovanni Battista",
+    "suspects": [
+      "Pietro",
+      "Giovanni (apostolo)",
+      "Andrea",
+      "Elia",
+      "Gesù",
+      "Stefano",
+      "Filippo"
+    ],
+    "indices": [
+      {
+        "texte": "Ho detto la verità, e per questo mi hanno ucciso.",
+        "reference": "Marco 6:18-27"
+      },
+      {
+        "texte": "Ho battezzato molte persone.",
+        "reference": "Marco 1:5"
+      },
+      {
+        "texte": "Un angelo ha annunciato a mio padre la mia nascita.",
+        "reference": "Luca 1:13"
+      },
+      {
+        "texte": "Mangiavo locuste e miele selvatico.",
+        "reference": "Matteo 3:4"
+      },
+      {
+        "texte": "Gesù è venuto da me per farsi battezzare nel Giordano.",
+        "reference": "Matteo 3:13"
+      }
+    ],
+    "explication": "Stephen also died for telling the truth, and Philip also baptised."
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "nom": "Zaccheo",
+    "suspects": [
+      "Matteo",
+      "Nicodemo",
+      "Lazzaro",
+      "Bartimeo",
+      "Simone il lebbroso",
+      "Iairo",
+      "Giuseppe d'Arimatea"
+    ],
+    "indices": [
+      {
+        "texte": "Gesù è venuto a casa mia per fermarsi.",
+        "reference": "Luca 19:5-6"
+      },
+      {
+        "texte": "Ero ricco.",
+        "reference": "Luca 19:2"
+      },
+      {
+        "texte": "La gente mi chiamava peccatore.",
+        "reference": "Luca 19:7"
+      },
+      {
+        "texte": "Riscuotevo le tasse a Gerico.",
+        "reference": "Luca 19:1-2"
+      },
+      {
+        "texte": "Sono salito su un sicomoro per vedere Gesù.",
+        "reference": "Luca 19:4"
+      }
+    ],
+    "explication": "Matthew also collected taxes, and Bartimaeus also met Jesus in Jericho."
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "nom": "Giosuè",
+    "suspects": [
+      "Caleb",
+      "Mosè",
+      "Gedeone",
+      "Aronne",
+      "Saul",
+      "Sansone",
+      "Samuele"
+    ],
+    "indices": [
+      {
+        "texte": "Ho guidato il mio popolo in battaglia.",
+        "reference": "Esodo 17:9-10"
+      },
+      {
+        "texte": "Sono uscito dall'Egitto con Israele.",
+        "reference": "Numeri 14:30"
+      },
+      {
+        "texte": "Ho esplorato la terra promessa con altri undici uomini.",
+        "reference": "Numeri 13:8-16"
+      },
+      {
+        "texte": "Ho preso il posto di Mosè.",
+        "reference": "Giosuè 1:1-2"
+      },
+      {
+        "texte": "Le mura di Gerico sono crollate davanti a me.",
+        "reference": "Giosuè 6:20"
+      }
+    ],
+    "explication": "Caleb also explored the promised land and went into it."
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "nom": "Gedeone",
+    "suspects": [
+      "Mosè",
+      "Sansone",
+      "Iefte",
+      "Barac",
+      "Saul",
+      "Davide",
+      "Giosuè"
+    ],
+    "indices": [
+      {
+        "texte": "Mi sentivo troppo piccolo per la missione che Dio mi dava.",
+        "reference": "Giudici 6:15"
+      },
+      {
+        "texte": "Ho liberato Israele dai suoi nemici.",
+        "reference": "Giudici 8:28"
+      },
+      {
+        "texte": "Un angelo mi ha parlato mentre battevo il grano di nascosto.",
+        "reference": "Giudici 6:11-12"
+      },
+      {
+        "texte": "Ho chiesto un segno con un vello di lana.",
+        "reference": "Giudici 6:36-40"
+      },
+      {
+        "texte": "Ho sconfitto Madian con trecento uomini.",
+        "reference": "Giudici 7:7"
+      }
+    ],
+    "explication": "Moses also felt too small for his mission, and Saul also came from a humble family."
+  },
+  {
+    "id": "rahab",
+    "niveau": 3,
+    "nom": "Raab",
+    "suspects": [
+      "Rut",
+      "Debora",
+      "Giaele",
+      "Ester",
+      "Abigail",
+      "Tamar",
+      "Dalila"
+    ],
+    "indices": [
+      {
+        "texte": "Ho aiutato Israele senza essere israelita.",
+        "reference": "Giosuè 2:1-4"
+      },
+      {
+        "texte": "Matteo mi nomina tra gli antenati di Gesù.",
+        "reference": "Matteo 1:5"
+      },
+      {
+        "texte": "La lettera agli Ebrei porta la mia fede come esempio.",
+        "reference": "Ebrei 11:31"
+      },
+      {
+        "texte": "Ho nascosto degli uomini sul mio tetto.",
+        "reference": "Giosuè 2:4-6"
+      },
+      {
+        "texte": "Una cordicella rossa alla finestra ha salvato la mia famiglia.",
+        "reference": "Giosuè 2:18"
+      }
+    ],
+    "explication": "Ruth and Tamar are also named among the ancestors of Jesus, and Jael also helped Israel without being an Israelite."
+  },
+  {
+    "id": "anne",
+    "niveau": 3,
+    "nom": "Anna",
+    "suspects": [
+      "Sara",
+      "Rachele",
+      "Rebecca",
+      "Elisabetta",
+      "Maria",
+      "Naomi",
+      "Rut"
+    ],
+    "indices": [
+      {
+        "texte": "Ho aspettato a lungo un figlio.",
+        "reference": "1 Samuele 1:5"
+      },
+      {
+        "texte": "Mio marito aveva un'altra moglie, che aveva dei figli.",
+        "reference": "1 Samuele 1:2"
+      },
+      {
+        "texte": "Ho cantato a Dio la mia gioia dopo una nascita.",
+        "reference": "1 Samuele 2:1"
+      },
+      {
+        "texte": "Qualcuno mi ha creduta ubriaca mentre pregavo.",
+        "reference": "1 Samuele 1:13-15"
+      },
+      {
+        "texte": "Ho dato mio figlio Samuele al Signore.",
+        "reference": "1 Samuele 1:20-28"
+      }
+    ],
+    "explication": "Sarah, Rachel, Rebekah and Elisabeth also waited a long time for a child."
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "nom": "Neemia",
+    "suspects": [
+      "Esdra",
+      "Daniele",
+      "Giuseppe",
+      "Zorobabele",
+      "Mardocheo",
+      "Geremia",
+      "Ezechiele"
+    ],
+    "indices": [
+      {
+        "texte": "Ho vissuto lontano da Gerusalemme, in un impero straniero.",
+        "reference": "Neemia 1:1-3"
+      },
+      {
+        "texte": "Ho lavorato per un re di Persia.",
+        "reference": "Neemia 2:1"
+      },
+      {
+        "texte": "Sono andato a Gerusalemme con il permesso del re.",
+        "reference": "Neemia 2:5-6"
+      },
+      {
+        "texte": "Ero coppiere: servivo il vino al re.",
+        "reference": "Neemia 1:11, 2:1"
+      },
+      {
+        "texte": "Ho fatto ricostruire le mura di Gerusalemme in cinquantadue giorni.",
+        "reference": "Neemia 6:15"
+      }
+    ],
+    "explication": "Ezra also went to Jerusalem with the permission of a king of Persia, and Daniel and Mordecai also lived close to a foreign king."
+  },
+  {
+    "id": "elisee",
+    "niveau": 3,
+    "nom": "Eliseo",
+    "suspects": [
+      "Elia",
+      "Samuele",
+      "Mosè",
+      "Natan",
+      "Isaia",
+      "Giona",
+      "Amos"
+    ],
+    "indices": [
+      {
+        "texte": "Grazie a me, a una vedova non è mancato l'olio.",
+        "reference": "2 Re 4:1-7"
+      },
+      {
+        "texte": "Ho attraversato il Giordano all'asciutto.",
+        "reference": "2 Re 2:14"
+      },
+      {
+        "texte": "Ho ridato a una madre il figlio morto.",
+        "reference": "2 Re 4:32-37"
+      },
+      {
+        "texte": "Aravo con i buoi quando un profeta mi ha chiamato.",
+        "reference": "1 Re 19:19"
+      },
+      {
+        "texte": "Ho mandato Naaman a lavarsi sette volte nel Giordano.",
+        "reference": "2 Re 5:10"
+      }
+    ],
+    "explication": "Elijah also made a widow's oil last, gave a child back to his mother and crossed the Jordan on dry ground."
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "Debora",
+    "suspects": [
+      "Giaele",
+      "Ester",
+      "Anna",
+      "Miriam",
+      "Hulda",
+      "Raab",
+      "Abigail"
+    ],
+    "indices": [
+      {
+        "texte": "La mia storia è legata a una grande vittoria d'Israele.",
+        "reference": "Giudici 4:14-15"
+      },
+      {
+        "texte": "La Bibbia mi chiama profetessa.",
+        "reference": "Giudici 4:4"
+      },
+      {
+        "texte": "Ho cantato un cantico dopo la vittoria.",
+        "reference": "Giudici 5:1"
+      },
+      {
+        "texte": "Barac non voleva andare in battaglia senza di me.",
+        "reference": "Giudici 4:8"
+      },
+      {
+        "texte": "Giudicavo Israele, seduta sotto una palma.",
+        "reference": "Giudici 4:4-5"
+      }
+    ],
+    "explication": "Miriam and Huldah were also prophetesses, and Jael played a part in the same battle."
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "Stefano",
+    "suspects": [
+      "Filippo",
+      "Giacomo",
+      "Pietro",
+      "Paolo",
+      "Barnaba",
+      "Sila",
+      "Giovanni Battista"
+    ],
+    "indices": [
+      {
+        "texte": "Mi hanno arrestato per la mia fede.",
+        "reference": "Atti 6:12"
+      },
+      {
+        "texte": "Ho fatto miracoli tra il popolo.",
+        "reference": "Atti 6:8"
+      },
+      {
+        "texte": "Sono stato uno dei sette uomini scelti per servire alle mense.",
+        "reference": "Atti 6:2-5"
+      },
+      {
+        "texte": "Il mio viso sembrava quello di un angelo.",
+        "reference": "Atti 6:15"
+      },
+      {
+        "texte": "Mi hanno lapidato mentre pregavo per chi mi uccideva.",
+        "reference": "Atti 7:59-60"
+      }
+    ],
+    "explication": "Philip was also one of the seven, and James and John the Baptist were also put to death."
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "nom": "Barnaba",
+    "suspects": [
+      "Sila",
+      "Timoteo",
+      "Luca",
+      "Stefano",
+      "Filippo",
+      "Marco",
+      "Apollo"
+    ],
+    "indices": [
+      {
+        "texte": "Ho viaggiato con Paolo.",
+        "reference": "Atti 13:2-4"
+      },
+      {
+        "texte": "Ero un levita, nato a Cipro.",
+        "reference": "Atti 4:36"
+      },
+      {
+        "texte": "Ho venduto un campo per aiutare i poveri della chiesa.",
+        "reference": "Atti 4:37"
+      },
+      {
+        "texte": "A Listra, la folla mi ha preso per Giove.",
+        "reference": "Atti 14:12"
+      },
+      {
+        "texte": "Gli apostoli mi hanno dato un nome che significa «figlio di consolazione».",
+        "reference": "Atti 4:36"
+      }
+    ],
+    "explication": "Silas, Timothy and Luke also travelled with Paul."
+  },
+  {
+    "id": "lydie",
+    "niveau": 3,
+    "nom": "Lidia",
+    "suspects": [
+      "Priscilla",
+      "Tabita",
+      "Febe",
+      "Marta",
+      "Maria Maddalena",
+      "Eunice",
+      "Damaris"
+    ],
+    "indices": [
+      {
+        "texte": "Ho accolto Paolo a casa mia.",
+        "reference": "Atti 16:15"
+      },
+      {
+        "texte": "Avevo un mestiere.",
+        "reference": "Atti 16:14"
+      },
+      {
+        "texte": "Pregavo con altre donne vicino a un fiume.",
+        "reference": "Atti 16:13"
+      },
+      {
+        "texte": "Sono stata battezzata con la mia famiglia, a Filippi.",
+        "reference": "Atti 16:12-15"
+      },
+      {
+        "texte": "Vendevo porpora.",
+        "reference": "Atti 16:14"
+      }
+    ],
+    "explication": "Priscilla also had a trade and welcomed Paul into her home."
+  },
+  {
+    "id": "jeremie",
+    "niveau": 3,
+    "nom": "Geremia",
+    "suspects": [
+      "Isaia",
+      "Ezechiele",
+      "Daniele",
+      "Amos",
+      "Osea",
+      "Giona",
+      "Michea"
+    ],
+    "indices": [
+      {
+        "texte": "Dio mi ha mandato ad avvertire il suo popolo.",
+        "reference": "Geremia 1:7"
+      },
+      {
+        "texte": "Venivo da una famiglia di sacerdoti.",
+        "reference": "Geremia 1:1"
+      },
+      {
+        "texte": "Mi credevo troppo giovane per parlare.",
+        "reference": "Geremia 1:6"
+      },
+      {
+        "texte": "Mi hanno gettato in una cisterna piena di fango.",
+        "reference": "Geremia 38:6"
+      },
+      {
+        "texte": "Baruc ha scritto le parole che gli dettavo.",
+        "reference": "Geremia 36:4"
+      }
+    ],
+    "explication": "Ezekiel was also a priest, and God also sent Isaiah and Amos to warn his people."
+  }
+]

@@ -34,7 +34,7 @@ export function Quiz({ questions }: { questions: Question[] }) {
 }
 
 function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau: Niveau; rejouer: () => void }) {
-  const { quiz: t, partie: commun, jeux, niveaux, auNiveau } = useTextes();
+  const { quiz: t, partie: commun, jeux, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerPartie(questions, niveau, dejaVus("quiz")));
   const [index, setIndex] = useState(0);
   const [points, setPoints] = useState(0);
@@ -101,7 +101,7 @@ function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau:
       <main className="contenu">
         {fini ? (
           <Resultat titreRef={titreRef} points={points} maximum={maximum} record={record} rejouer={rejouer}>
-            {t.fin(bonnes, partie.length)}, {auNiveau(niveau)}.{" "}
+            {t.fin(bonnes, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}
             {points >= 0.8 * maximum ? t.solide : t.conseil}
           </Resultat>
         ) : (
@@ -117,7 +117,7 @@ function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau:
               </div>
               <div className="progression">
                 <span>{t.rang(index + 1, partie.length)}</span>
-                <strong>{niveaux[question.niveau - 1]}, {commun.points(valeur)}</strong>
+                <strong>{niveaux[question.niveau - 1]}{ponctuation.virgule}{commun.points(valeur)}</strong>
               </div>
             </div>
             <h1 key={question.id} className="question" ref={titreRef} tabIndex={-1}>{typo(question.question)}</h1>

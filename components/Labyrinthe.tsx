@@ -54,7 +54,7 @@ function tirerEaux(versets: Eau[]) {
 }
 
 function Partie({ versets, niveau, rejouer }: { versets: Eau[]; niveau: Niveau; rejouer: () => void }) {
-  const { labyrinthe: t, partie: commun, auNiveau } = useTextes();
+  const { labyrinthe: t, partie: commun, auNiveau, ponctuation } = useTextes();
   const [{ plan, optimal, eaux }] = useState(() => {
     const cree = creerLabyrinthe(niveau);
     return { plan: cree, optimal: plusCourt(cree), eaux: tirerEaux(versets) };
@@ -164,7 +164,7 @@ function Partie({ versets, niveau, rejouer }: { versets: Eau[]; niveau: Niveau; 
           </div>
           <div role="status" className="laby-message">
             <p key={bloque ? etat.pas : "libre"} data-etat={bloque ? "faux" : undefined}>{message}</p>
-            {!arrive && <span className="invisible">{t.passages(passages.join(", "))}</span>}
+            {!arrive && <span className="invisible">{t.passages(passages.join(ponctuation.virgule))}</span>}
           </div>
           {arrive ? (
             <button

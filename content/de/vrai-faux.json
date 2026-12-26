@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "Im 1. Buch Mose ist die verbotene Frucht ein Apfel.",
+    "vrai": false,
+    "explication": "Der Text spricht nur von der Frucht des Baumes. Der Apfel kommt aus der Überlieferung.",
+    "reference": "1. Mose 3,3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "Mose hat das Volk bis ins verheißene Land geführt.",
+    "vrai": false,
+    "explication": "Er hat es nur von weitem gesehen. Josua führt das Volk hinein.",
+    "reference": "5. Mose 34,4-5; Josua 1,1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "Im Buch Jona steht, dass Jona von einem Wal verschluckt wird.",
+    "vrai": false,
+    "explication": "Es spricht von einem großen Fisch und sagt nicht, von welcher Art.",
+    "reference": "Jona 2,1"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "David war der älteste unter seinen Brüdern.",
+    "vrai": false,
+    "explication": "Er war der jüngste Sohn Isais. Er hütete die Schafe, als Samuel kam.",
+    "reference": "1. Samuel 16,11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "Gott ruht am sechsten Tag der Schöpfung.",
+    "vrai": false,
+    "explication": "Am sechsten Tag erschafft er den Menschen. Er ruht am siebten.",
+    "reference": "1. Mose 1,27-31; 2,2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "Abel hat seinen Bruder Kain getötet.",
+    "vrai": false,
+    "explication": "Es ist umgekehrt: Der neidische Kain greift Abel an.",
+    "reference": "1. Mose 4,8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "Jesus verwandelt Wasser in Wein, bei einer Hochzeit in Jerusalem.",
+    "vrai": false,
+    "explication": "Die Hochzeit findet in Kana statt, in Galiläa.",
+    "reference": "Johannes 2,1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "Das erste Buch der Bibel erzählt vom Auszug aus Ägypten.",
+    "vrai": false,
+    "explication": "Es erzählt von der Schöpfung und den ersten Vätern. Der Auszug steht im 2. Buch Mose.",
+    "reference": "1. Mose 1,1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "Der Dornbusch, den Mose sieht, verbrennt zu Asche.",
+    "vrai": false,
+    "explication": "Er steht in Flammen, verbrennt aber nicht. Genau das lockt Mose näher heran.",
+    "reference": "2. Mose 3,2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "Im Gleichnis gibt der Hirte das verlorene Schaf auf, um die anderen zu hüten.",
+    "vrai": false,
+    "explication": "Er lässt die neunundneunzig anderen zurück und sucht das hundertste, bis er es findet.",
+    "reference": "Lukas 15,4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "David tritt Goliath ohne Rüstung entgegen.",
+    "vrai": true,
+    "explication": "Er hat die Rüstung von Saul anprobiert und wieder abgelegt, weil er sie nicht gewohnt war.",
+    "reference": "1. Samuel 17,38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "Jesus ist in Nazareth aufgewachsen.",
+    "vrai": true,
+    "explication": "Er wurde in Bethlehem geboren, dann ließ sich seine Familie in Nazareth nieder.",
+    "reference": "Lukas 2,39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "Der Regen der Sintflut fällt vierzig Tage und vierzig Nächte lang.",
+    "vrai": true,
+    "explication": "Danach braucht das Wasser noch viel länger, um zu sinken.",
+    "reference": "1. Mose 7,12.24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "Joseph wurde von seinen eigenen Brüdern verkauft.",
+    "vrai": true,
+    "explication": "Er erinnert sie in Ägypten daran, dann vergibt er ihnen.",
+    "reference": "1. Mose 45,4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "Daniel verbringt eine ganze Nacht in der Löwengrube.",
+    "vrai": true,
+    "explication": "Der König hat nicht geschlafen. Er eilt im Morgengrauen hin und findet ihn lebend.",
+    "reference": "Daniel 6,17-24"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "Petrus hat Jesus dreimal verleugnet.",
+    "vrai": true,
+    "explication": "Dann kräht der Hahn, wie Jesus es gesagt hatte, und Petrus weint bitterlich.",
+    "reference": "Matthäus 26,69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "Petrus ist auf dem Wasser gegangen.",
+    "vrai": true,
+    "explication": "Er geht auf Jesus zu, dann bekommt er Angst vor dem Wind und beginnt zu sinken.",
+    "reference": "Matthäus 14,28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "Judas Ischariot war einer der zwölf Apostel.",
+    "vrai": true,
+    "explication": "Er steht auf der Liste der Zwölf, an letzter Stelle.",
+    "reference": "Matthäus 10,2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "Jesus ist am dritten Tag auferstanden.",
+    "vrai": true,
+    "explication": "Paulus erinnert die Christen in Korinth daran: Das ist der Kern des Evangeliums.",
+    "reference": "1. Korinther 15,3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "Zachäus klettert auf einen Baum, weil er klein ist.",
+    "vrai": true,
+    "explication": "Die Menge versperrte ihm die Sicht, also stieg er auf einen Maulbeerbaum.",
+    "reference": "Lukas 19,3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "Laut Matthäus waren es drei Weise.",
+    "vrai": false,
+    "explication": "Er nennt drei Geschenke, sagt aber nicht, wie viele Weise kamen.",
+    "reference": "Matthäus 2,1.11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "Die Bibel sagt, dass Saulus auf dem Weg nach Damaskus vom Pferd fällt.",
+    "vrai": false,
+    "explication": "Er fällt zu Boden, aber von einem Pferd ist keine Rede. Maler haben es später hinzugefügt.",
+    "reference": "Apostelgeschichte 9,3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "„Hilf dir selbst, so hilft dir Gott“ ist ein Vers aus der Bibel.",
+    "vrai": false,
+    "explication": "Das ist ein bekanntes Sprichwort, aber es steht nicht in der Bibel. Der Psalm sagt, dass die Hilfe vom Herrn kommt.",
+    "reference": "Psalm 121,2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "Paulus schreibt, dass Geld die Wurzel allen Übels ist.",
+    "vrai": false,
+    "explication": "Er schreibt, dass es die Habgier ist, die Liebe zum Geld. Das ist ein großer Unterschied.",
+    "reference": "1. Timotheus 6,10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "Salomo hat ein Kind entzweischneiden lassen.",
+    "vrai": false,
+    "explication": "Er gibt den Befehl, um die wahre Mutter zu erkennen. Dann gibt er ihr das Kind lebend zurück.",
+    "reference": "1. Könige 3,24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "Noah selbst schließt die Tür der Arche.",
+    "vrai": false,
+    "explication": "Der Text sagt, dass der Herr hinter ihm zuschloss.",
+    "reference": "1. Mose 7,16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "Ruth wurde im Volk Israel geboren.",
+    "vrai": false,
+    "explication": "Sie ist Moabiterin. Sie entscheidet sich für das Volk und den Gott von Naemi.",
+    "reference": "Ruth 1,4.16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "In Philippi fliehen Paulus und Silas, sobald die Türen des Gefängnisses aufgehen.",
+    "vrai": false,
+    "explication": "Sie bleiben da, und der Kerkermeister kommt zum Glauben.",
+    "reference": "Apostelgeschichte 16,26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "Das Lukasevangelium stellt einen Ochsen und einen Esel an die Krippe.",
+    "vrai": false,
+    "explication": "Es erwähnt kein Tier bei Jesus. Ochse und Esel kommen aus der Überlieferung.",
+    "reference": "Lukas 2,7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "Ein Stern führt die Hirten zu Jesus.",
+    "vrai": false,
+    "explication": "Ein Engel bringt ihnen die Nachricht. Der Stern führt die Weisen.",
+    "reference": "Lukas 2,8-16; Matthäus 2,9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "Noah nimmt mehr reine als unreine Tiere mit in die Arche.",
+    "vrai": true,
+    "explication": "Von den reinen Tieren gehen je sieben hinein, von den anderen nur je ein Paar.",
+    "reference": "1. Mose 7,2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "Methusalah wurde 969 Jahre alt.",
+    "vrai": true,
+    "explication": "Das ist das längste Leben, das in der Bibel steht.",
+    "reference": "1. Mose 5,27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "Als die Weisen Jesus finden, ist er in einem Haus.",
+    "vrai": true,
+    "explication": "Matthäus spricht von einem Haus. Die Krippe gehört zur Geschichte der Hirten.",
+    "reference": "Matthäus 2,11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "Maria Magdalena hält den auferstandenen Jesus für den Gärtner.",
+    "vrai": true,
+    "explication": "Sie erkennt ihn, als er sie beim Namen ruft.",
+    "reference": "Johannes 20,14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "Mose sagt zu Gott, dass er nicht gut reden kann.",
+    "vrai": true,
+    "explication": "Sein Bruder Aaron wird für ihn zum Volk sprechen.",
+    "reference": "2. Mose 4,10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "Johannes der Täufer aß Heuschrecken.",
+    "vrai": true,
+    "explication": "Heuschrecken und wilder Honig: Davon lebte er in der Wüste.",
+    "reference": "Matthäus 3,4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "Aaron, der Bruder von Mose, macht das goldene Kalb.",
+    "vrai": true,
+    "explication": "Das Volk wird ungeduldig, und Aaron schmilzt die goldenen Ohrringe ein.",
+    "reference": "2. Mose 32,1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "Der Apostel Petrus war verheiratet.",
+    "vrai": true,
+    "explication": "Jesus heilt seine Schwiegermutter, die mit Fieber im Bett liegt.",
+    "reference": "Matthäus 8,14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "Lazarus liegt seit vier Tagen im Grab, als Jesus ankommt.",
+    "vrai": true,
+    "explication": "Martha fürchtet sogar den Geruch, als das Grab geöffnet werden soll.",
+    "reference": "Johannes 11,17.39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "Königin Esther war ein Waisenkind.",
+    "vrai": true,
+    "explication": "Ihr Verwandter Mardochai hatte sie nach dem Tod ihrer Eltern aufgenommen.",
+    "reference": "Esther 2,7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "Elia fährt in einem feurigen Wagen sitzend zum Himmel.",
+    "vrai": false,
+    "explication": "Der Wagen trennt ihn von Elisa, aber zum Himmel fährt er im Sturmwind.",
+    "reference": "2. Könige 2,11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "Laut dem Johannesevangelium hat Jesus selbst Menschen getauft.",
+    "vrai": false,
+    "explication": "Johannes stellt klar, dass seine Jünger getauft haben.",
+    "reference": "Johannes 4,1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "Jesus gibt Saulus auf dem Weg nach Damaskus den neuen Namen Paulus.",
+    "vrai": false,
+    "explication": "Jesus nennt ihn Saul. Erst viel später sagt die Apostelgeschichte, dass Saulus „auch Paulus heißt“.",
+    "reference": "Apostelgeschichte 9,4; 13,9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "Die zwölf Söhne von Jakob haben alle dieselbe Mutter.",
+    "vrai": false,
+    "explication": "Sie haben vier Mütter: Lea, Rahel, Bilha und Silpa.",
+    "reference": "1. Mose 35,22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "Die Bibel erzählt vom Tod Henochs, des Vaters von Methusalah.",
+    "vrai": false,
+    "explication": "Er wandelt mit Gott, dann nimmt Gott ihn weg. Der Hebräerbrief sagt, dass er den Tod nicht sah.",
+    "reference": "1. Mose 5,24; Hebräer 11,5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "Markus und Lukas gehörten zu den zwölf Aposteln.",
+    "vrai": false,
+    "explication": "Keiner von beiden steht auf der Liste. Matthäus und Johannes schon.",
+    "reference": "Lukas 6,13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "Naeman wird geheilt, nachdem er dreimal im Jordan untergetaucht ist.",
+    "vrai": false,
+    "explication": "Elisa hatte ihm gesagt, dass er sich dort siebenmal waschen soll.",
+    "reference": "2. Könige 5,10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "Mose ist älter als sein Bruder Aaron.",
+    "vrai": false,
+    "explication": "Als sie vor dem Pharao stehen, ist Mose achtzig und Aaron dreiundachtzig.",
+    "reference": "2. Mose 7,7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "Paulus hat den ganzen Römerbrief mit eigener Hand geschrieben.",
+    "vrai": false,
+    "explication": "Er hat ihn diktiert. Tertius, der Schreiber, fügt sogar seinen eigenen Gruß ein.",
+    "reference": "Römer 16,22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "Isaak ist der einzige Sohn von Abraham.",
+    "vrai": false,
+    "explication": "Da ist auch Ismael, der Sohn von Hagar, und sechs Söhne von Ketura.",
+    "reference": "1. Mose 16,15; 25,1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "Im Hebräischen nennt das Buch Esther Gott nie.",
+    "vrai": true,
+    "explication": "Mardochai spricht nur von einer Rettung, die „von einem andern Ort her“ kommen wird.",
+    "reference": "Esther 4,14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "Nehemia und das Volk bauen die Mauer von Jerusalem in weniger als zwei Monaten wieder auf.",
+    "vrai": true,
+    "explication": "Trotz der Drohungen ist die Arbeit nach zweiundfünfzig Tagen fertig.",
+    "reference": "Nehemia 6,15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "Das längste Kapitel der Bibel ist ein Psalm.",
+    "vrai": true,
+    "explication": "Es ist Psalm 119 mit seinen 176 Versen.",
+    "reference": "Psalm 119,1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "In der Bibel spricht eine Eselin mit ihrem Herrn.",
+    "vrai": true,
+    "explication": "Die Eselin von Bileam fragt ihn, warum er sie dreimal geschlagen hat.",
+    "reference": "4. Mose 22,28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "Barnabas ist ein Beiname: Eigentlich hieß er Joseph.",
+    "vrai": true,
+    "explication": "Die Apostel gaben diesen Beinamen einem Leviten aus Zypern. Die Lutherbibel nennt ihn Joses.",
+    "reference": "Apostelgeschichte 4,36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "Jeremia kauft einen Acker, während der Feind Jerusalem belagert.",
+    "vrai": true,
+    "explication": "Damit kündigt Gott an, dass das Volk wieder in diesem Land wohnen wird.",
+    "reference": "Jeremia 32,2.9.15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "Mit fünfundachtzig sagt Kaleb, dass er noch bereit zum Kampf ist.",
+    "vrai": true,
+    "explication": "Er bittet Josua um das Bergland, das Gott ihm versprochen hatte.",
+    "reference": "Josua 14,10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "Josia wird mit acht Jahren König.",
+    "vrai": true,
+    "explication": "Er regiert einunddreißig Jahre in Jerusalem.",
+    "reference": "2. Könige 22,1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "Ein Wort von Jesus steht in der Apostelgeschichte, aber nicht in den Evangelien.",
+    "vrai": true,
+    "explication": "„Geben ist seliger denn Nehmen“: Paulus gibt es weiter.",
+    "reference": "Apostelgeschichte 20,35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "Der Vater von Timotheus war Grieche.",
+    "vrai": true,
+    "explication": "Seine Mutter war eine Jüdin, die Christin geworden war.",
+    "reference": "Apostelgeschichte 16,1"
+  }
+]

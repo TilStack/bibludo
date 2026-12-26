@@ -37,7 +37,7 @@ export function MotsMeles({ themes }: { themes: Theme[] }) {
 }
 
 function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; rejouer: () => void }) {
-  const { motsMeles: t, partie: commun, auNiveau } = useTextes();
+  const { motsMeles: t, partie: commun, auNiveau, ponctuation } = useTextes();
   const { lignes } = REGLES[niveau];
   const langue = useLangue();
   const [{ theme, grille }] = useState(() => {
@@ -75,8 +75,8 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
   function essayer(cases: number[] | null) {
     setDebut(null);
     if (!cases) return setMessage(t.pasAlignees);
-    // Un geste aussi court est un faux mouvement, pas un essai.
-    if (cases.length < 3) return setMessage(t.tropCourt);
+    // Un geste aussi court est un faux mouvement, pas un essai. En chinois, un mot peut avoir deux caractères.
+    if (cases.length < Math.min(3, ...grille.mots.map((m) => m.cases.length))) return setMessage(t.tropCourt);
     const i = motSelectionne(grille, cases);
     if (i < 0) {
       setRates(rates + 1);
@@ -164,7 +164,7 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={grille.mots.length * POINTS_MOT} record={record} rejouer={rejouer}>
-          {commun.motsTrouves(trouves.length, grille.mots.length)}, {auNiveau(niveau)}. {t.conseil(PENALITE)}
+          {commun.motsTrouves(trouves.length, grille.mots.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil(PENALITE)}
         </Resultat>
       </PageJeu>
     );
@@ -193,7 +193,7 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
                 <button
                   key={c} type="button" tabIndex={c === curseur ? 0 : -1} data-etat={etat} aria-pressed={c === debut}
                   data-aide={entourees.includes(c) || undefined} style={etat === "trouvee" ? { background: couleur } : undefined}
-                  aria-label={`${commun.caseGrille(lettre, Math.floor(c / COLONNES) + 1, (c % COLONNES) + 1)}${entourees.includes(c) ? `, ${t.premiereLettre}` : ""}`}
+                  aria-label={`${commun.caseGrille(lettre, Math.floor(c / COLONNES) + 1, (c % COLONNES) + 1)}${entourees.includes(c) ? `${ponctuation.virgule}${t.premiereLettre}` : ""}`}
                   onClick={() => { if (!aGlisse.current) toucher(c); aGlisse.current = false; }}
                 >
                   {lettre}

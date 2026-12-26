@@ -1,0 +1,392 @@
+[
+  {
+    "id": "noe-colombe",
+    "niveau": 1,
+    "question": "哪种鸟给挪亚带回了一片橄榄叶？",
+    "bonne": "鸽子",
+    "mauvaises": [
+      "乌鸦",
+      "斑鸠",
+      "麻雀"
+    ],
+    "explication": "先飞出去的是乌鸦，但带着叶子回来的是鸽子。",
+    "reference": "创世记 8:6-11"
+  },
+  {
+    "id": "moise-panier",
+    "niveau": 1,
+    "question": "摩西的母亲把儿子藏在什么里面，放在河边？",
+    "bonne": "蒲草箱",
+    "mauvaises": [
+      "瓦罐",
+      "枯井",
+      "山洞"
+    ],
+    "explication": "她在箱子上抹了石漆和石油，把孩子放进去，搁在芦荻中。",
+    "reference": "出埃及记 2:3"
+  },
+  {
+    "id": "sortie-egypte",
+    "niveau": 1,
+    "question": "神差遣谁去见法老，领以色列人出埃及？",
+    "bonne": "摩西",
+    "mauvaises": [
+      "约书亚",
+      "约瑟",
+      "亚伯拉罕"
+    ],
+    "explication": "神从燃烧的荆棘中呼召他。后来是约书亚带领百姓进入迦南。",
+    "reference": "出埃及记 3:1-10"
+  },
+  {
+    "id": "david-pierres",
+    "niveau": 1,
+    "question": "大卫迎战歌利亚之前，在溪中挑了几块石子？",
+    "bonne": "五块",
+    "mauvaises": [
+      "一块",
+      "三块",
+      "七块"
+    ],
+    "explication": "他挑了五块，但一块就够了。",
+    "reference": "撒母耳记上 17:40、49"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "question": "谁因为坚持向神祷告而被扔进狮子坑？",
+    "bonne": "但以理",
+    "mauvaises": [
+      "耶利米",
+      "以利亚",
+      "参孙"
+    ],
+    "explication": "神封住了狮子的口，但以理毫发无伤地出来了。",
+    "reference": "但以理书 6:10-23"
+  },
+  {
+    "id": "jonas-jours",
+    "niveau": 1,
+    "question": "约拿在大鱼腹中待了多久？",
+    "bonne": "三日三夜",
+    "mauvaises": [
+      "一日一夜",
+      "七日七夜",
+      "四十昼夜"
+    ],
+    "explication": "耶稣讲到自己的时候，也提起这三日三夜。",
+    "reference": "约拿书 1:17；马太福音 12:40"
+  },
+  {
+    "id": "bethleem",
+    "niveau": 1,
+    "question": "耶稣出生在哪座城？",
+    "bonne": "伯利恒",
+    "mauvaises": [
+      "拿撒勒",
+      "耶路撒冷",
+      "迦百农"
+    ],
+    "explication": "他在拿撒勒长大，但出生在伯利恒。",
+    "reference": "马太福音 2:1、23"
+  },
+  {
+    "id": "bapteme",
+    "niveau": 1,
+    "question": "谁在约旦河里给耶稣施洗？",
+    "bonne": "施洗约翰",
+    "mauvaises": [
+      "彼得",
+      "使徒约翰",
+      "腓力"
+    ],
+    "explication": "施洗约翰起初不肯，他觉得自己才应该受耶稣的洗。",
+    "reference": "马太福音 3:13-17"
+  },
+  {
+    "id": "douze",
+    "niveau": 1,
+    "question": "耶稣从门徒中选了几位使徒？",
+    "bonne": "十二位",
+    "mauvaises": [
+      "七位",
+      "十位",
+      "四十位"
+    ],
+    "explication": "他整夜祷告之后，才选出他们。",
+    "reference": "路加福音 6:12-13"
+  },
+  {
+    "id": "cinq-pains",
+    "niveau": 1,
+    "question": "耶稣用什么让五千人吃饱？",
+    "bonne": "五个饼和两条鱼",
+    "mauvaises": [
+      "七个饼和几条小鱼",
+      "十二个饼和两条鱼",
+      "五个饼和七条鱼"
+    ],
+    "explication": "七个饼出现在另一个故事里，那次吃饱的是四千人。",
+    "reference": "马太福音 14:17-21；15:34-38"
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "question": "摩西死后，谁带领以色列人？",
+    "bonne": "约书亚",
+    "mauvaises": [
+      "迦勒",
+      "亚伦",
+      "以利亚撒"
+    ],
+    "explication": "迦勒也信靠神，但带领百姓的是约书亚。",
+    "reference": "约书亚记 1:1-2"
+  },
+  {
+    "id": "samuel-eli",
+    "niveau": 2,
+    "question": "谁明白过来，是神在呼唤年幼的撒母耳？",
+    "bonne": "以利",
+    "mauvaises": [
+      "以利加拿",
+      "拿单",
+      "扫罗"
+    ],
+    "explication": "撒母耳三次跑到以利那里，老祭司才明白过来。",
+    "reference": "撒母耳记上 3:4-9"
+  },
+  {
+    "id": "salomon-sagesse",
+    "niveau": 2,
+    "question": "所罗门在基遍向神求什么？",
+    "bonne": "能明辨是非的智慧",
+    "mauvaises": [
+      "长寿",
+      "战胜仇敌",
+      "财富"
+    ],
+    "explication": "他没有求财富和尊荣，神也一并赐给了他。",
+    "reference": "列王纪上 3:5-13"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "question": "哪位王后没有蒙召就冒着生命危险去见王？",
+    "bonne": "以斯帖",
+    "mauvaises": [
+      "瓦实提",
+      "耶洗别",
+      "示巴女王"
+    ],
+    "explication": "瓦实提则相反：王召她，她却不肯来。",
+    "reference": "以斯帖记 4:11至5:2"
+  },
+  {
+    "id": "jonas-ninive",
+    "niveau": 2,
+    "question": "神差遣约拿去哪座城？",
+    "bonne": "尼尼微",
+    "mauvaises": [
+      "他施",
+      "约帕",
+      "巴比伦"
+    ],
+    "explication": "约拿在约帕上了一艘开往他施的船，想逃避自己的使命。",
+    "reference": "约拿书 1:1-3"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "question": "在约翰福音里，耶稣行的第一个神迹是什么？",
+    "bonne": "把水变成酒",
+    "mauvaises": [
+      "用几个饼让众人吃饱",
+      "使拉撒路复活",
+      "在水面上行走"
+    ],
+    "explication": "这件事发生在加利利的迦拿，在一场婚宴上。",
+    "reference": "约翰福音 2:1-11"
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "question": "撒该爬上什么树看耶稣？",
+    "bonne": "桑树",
+    "mauvaises": [
+      "无花果树",
+      "橄榄树",
+      "棕树"
+    ],
+    "explication": "他个子矮，被人群挡住了视线。",
+    "reference": "路加福音 19:2-4"
+  },
+  {
+    "id": "judas-prix",
+    "niveau": 2,
+    "question": "犹大出卖耶稣，得了多少块银钱？",
+    "bonne": "三十块",
+    "mauvaises": [
+      "二十块",
+      "四十块",
+      "一百块"
+    ],
+    "explication": "二十块是约瑟被哥哥们卖掉时的价钱。",
+    "reference": "马太福音 26:14-15；创世记 37:28"
+  },
+  {
+    "id": "thomas",
+    "niveau": 2,
+    "question": "哪个门徒说，不看见钉痕就不信耶稣复活？",
+    "bonne": "多马",
+    "mauvaises": [
+      "彼得",
+      "腓力",
+      "拿但业"
+    ],
+    "explication": "八天后他见到耶稣，回答说：“我的主！我的神！”",
+    "reference": "约翰福音 20:24-28"
+  },
+  {
+    "id": "damas",
+    "niveau": 2,
+    "question": "扫罗快到哪座城的时候，有光从天上四面照着他？",
+    "bonne": "大马士革",
+    "mauvaises": [
+      "安提阿",
+      "耶路撒冷",
+      "以弗所"
+    ],
+    "explication": "他去那里本来要捉拿门徒，离开时却在传讲耶稣。",
+    "reference": "使徒行传 9:1-20"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "question": "哪位女子坐在棕树下，作以色列的士师？",
+    "bonne": "底波拉",
+    "mauvaises": [
+      "雅亿",
+      "户勒大",
+      "米利暗"
+    ],
+    "explication": "雅亿也出现在同一个故事里，但作士师的是底波拉。",
+    "reference": "士师记 4:4-5"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "question": "哪位士师只带三百人上阵？",
+    "bonne": "基甸",
+    "mauvaises": [
+      "巴拉",
+      "耶弗他",
+      "参孙"
+    ],
+    "explication": "神两次减少他的军队。起初他有三万二千人。",
+    "reference": "士师记 7:2-7"
+  },
+  {
+    "id": "ezechias",
+    "niveau": 3,
+    "question": "希西家王病得要死，神给他加添了多少年寿命？",
+    "bonne": "十五年",
+    "mauvaises": [
+      "七年",
+      "十年",
+      "四十年"
+    ],
+    "explication": "神给他一个兆头：日影往后退了十度。",
+    "reference": "列王纪下 20:1-11"
+  },
+  {
+    "id": "belschatsar",
+    "niveau": 3,
+    "question": "哪位王看见有手指在王宫的墙上写字？",
+    "bonne": "伯沙撒",
+    "mauvaises": [
+      "尼布甲尼撒",
+      "大流士",
+      "塞鲁士"
+    ],
+    "explication": "在伯沙撒的宴席上，但以理读出了墙上的文字。",
+    "reference": "但以理书 5:1-30"
+  },
+  {
+    "id": "osee",
+    "niveau": 3,
+    "question": "哪位先知照神的吩咐娶了歌篾？",
+    "bonne": "何西阿",
+    "mauvaises": [
+      "阿摩司",
+      "约珥",
+      "弥迦"
+    ],
+    "explication": "他的婚姻成了一幅图画，表明神怎样爱不忠的百姓。",
+    "reference": "何西阿书 1:2-3"
+  },
+  {
+    "id": "malchus",
+    "niveau": 3,
+    "question": "被彼得削掉耳朵的仆人叫什么名字？",
+    "bonne": "马勒古",
+    "mauvaises": [
+      "巴拉巴",
+      "革流巴",
+      "古利奈人西门"
+    ],
+    "explication": "只有约翰福音记下了他的名字。",
+    "reference": "约翰福音 18:10"
+  },
+  {
+    "id": "matthias",
+    "niveau": 3,
+    "question": "谁被选出来，在十二使徒中代替犹大？",
+    "bonne": "马提亚",
+    "mauvaises": [
+      "巴拿巴",
+      "西拉",
+      "巴撒巴"
+    ],
+    "explication": "他们推举了两个人：称为巴撒巴的约瑟和马提亚。摇签摇出马提亚。",
+    "reference": "使徒行传 1:23-26"
+  },
+  {
+    "id": "eutychus",
+    "niveau": 3,
+    "question": "保罗讲道的时候，哪个少年人睡着了，从窗台上掉下去？",
+    "bonne": "犹推古",
+    "mauvaises": [
+      "推基古",
+      "特罗非摩",
+      "阿尼西谋"
+    ],
+    "explication": "他从三层楼上掉下去。保罗下去抱住他，后来人们把他活活地领回来。",
+    "reference": "使徒行传 20:7-12"
+  },
+  {
+    "id": "malte",
+    "niveau": 3,
+    "question": "保罗遇到船难，在哪个岛上得救？",
+    "bonne": "马耳他",
+    "mauvaises": [
+      "塞浦路斯",
+      "克里特",
+      "拔摩"
+    ],
+    "explication": "有条毒蛇咬住他的手，他却没有受伤。",
+    "reference": "使徒行传 28:1-5"
+  },
+  {
+    "id": "lois",
+    "niveau": 3,
+    "question": "提摩太的外祖母叫什么名字？",
+    "bonne": "罗以",
+    "mauvaises": [
+      "友妮基",
+      "吕底亚",
+      "非比"
+    ],
+    "explication": "友妮基是他的母亲。保罗称赞这两位妇女真诚的信心。",
+    "reference": "提摩太后书 1:5"
+  }
+]

@@ -42,7 +42,7 @@ export function QuiADit({ paroles }: { paroles: Parole[] }) {
 }
 
 function Partie({ paroles, niveau, rejouer }: { paroles: Parole[]; niveau: Niveau; rejouer: () => void }) {
-  const { quiADit: t, partie: commun, citer, niveaux, auNiveau } = useTextes();
+  const { quiADit: t, partie: commun, citer, niveaux, auNiveau, ponctuation } = useTextes();
   const langue = useLangue();
   const [partie] = useState(() => tirerPartie(paroles, niveau, dejaVus("qui-a-dit")));
   const [index, setIndex] = useState(0);
@@ -105,7 +105,7 @@ function Partie({ paroles, niveau, rejouer }: { paroles: Parole[]; niveau: Nivea
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={scoreMaximum(partie)} record={record} rejouer={rejouer}>
-          {t.fin(bonnes, partie.length)}, {auNiveau(niveau)}.
+          {t.fin(bonnes, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}
         </Resultat>
       </PageJeu>
     );
@@ -121,7 +121,7 @@ function Partie({ paroles, niveau, rejouer }: { paroles: Parole[]; niveau: Nivea
         </div>
         <div className="progression">
           <span>{t.rang(index + 1, partie.length)}</span>
-          <strong>{niveaux[parole.niveau - 1]}, {commun.points(POINTS[parole.niveau])}</strong>
+          <strong>{niveaux[parole.niveau - 1]}{ponctuation.virgule}{commun.points(POINTS[parole.niveau])}</strong>
         </div>
       </div>
       <div key={parole.id} className="bulle">

@@ -44,6 +44,10 @@ export const enLettres = (mot: string) => sansAccents(mot).toUpperCase();
 const REMPLISSAGE: Record<Langue, string> = {
   fr: "EEEEEEAAAAIIIISSSNNNRRRTTTOOOLLLUUUDDCCMMPPGBVHFQJXYZ",
   en: "EEEEEEAAAAOOOOIIITTTTNNNSSSRRRHHHLLLDDUUCCMMWWFFGGYYPPBBVKJXQZ",
+  de: "EEEEEEEENNNNNIIIISSSRRRAAATTTDDHHUULLCCGGMOOBWFKZPV",
+  es: "EEEEEEAAAAAAOOOOSSSNNNRRRIIILLLDDDUUTTTCCMMPPBGVYQHFZJ",
+  it: "EEEEEEAAAAAAIIIIIOOOOONNNLLLRRRTTTSSSCCDDUUPPMMVGHFBQZ",
+  zh: "山水光天地月星云风雨花草树木石火田路门城海河江泉果麦羊牛马鱼鸟船灯书言心手目耳",
 };
 
 /** Mots que le remplissage ne doit pas former par accident sur un site familial, toutes langues réunies. */
@@ -52,6 +56,9 @@ const MOTS_EXCLUS = [
   "PENIS", "PUTE", "SALOPE", "SATAN", "SEIN", "SEX", "VIOL",
   "ANUS", "ARSE", "ASS", "BITCH", "COCK", "CRAP", "CUNT", "DICK", "DYKE", "FAG", "FUCK", "HELL", "NIGG", "PISS",
   "PORN", "PUSSY", "RAPE", "SHIT", "SLUT", "TITS", "WANK", "WHORE",
+  "ARSCH", "FICK", "FOTZE", "HURE", "KACK", "NUTTE", "SCHEIS", "TITTE",
+  "CABRON", "CACA", "COJON", "CONO", "MIERDA", "PEDO", "POLLA", "PUTA", "PUTO", "TETA", "VERGA",
+  "CAZZO", "FIGA", "MERDA", "STRONZ", "TETTE", "TROIA",
 ];
 
 const DIRECTIONS = [...DROITES, ...DIAGONALES, ...A_LENVERS];

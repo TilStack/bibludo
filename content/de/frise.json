@@ -1,0 +1,401 @@
+[
+  {
+    "id": "creation",
+    "niveau": 1,
+    "nom": "Die Erschaffung der Welt",
+    "reference": "1. Mose 1",
+    "icone": "monde"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "nom": "Kain und Abel",
+    "reference": "1. Mose 4",
+    "icone": "feu"
+  },
+  {
+    "id": "deluge",
+    "niveau": 1,
+    "nom": "Die Sintflut",
+    "reference": "1. Mose 7",
+    "icone": "bateau"
+  },
+  {
+    "id": "babel",
+    "niveau": 1,
+    "nom": "Der Turmbau zu Babel",
+    "reference": "1. Mose 11",
+    "icone": "tour"
+  },
+  {
+    "id": "appel-abraham",
+    "niveau": 2,
+    "nom": "Gott ruft Abraham",
+    "reference": "1. Mose 12",
+    "icone": "chemin"
+  },
+  {
+    "id": "naissance-isaac",
+    "niveau": 2,
+    "nom": "Die Geburt Isaaks",
+    "reference": "1. Mose 21",
+    "icone": "berceau"
+  },
+  {
+    "id": "mont-morija",
+    "niveau": 3,
+    "nom": "Abraham und Isaak auf dem Berg Morija",
+    "reference": "1. Mose 22",
+    "icone": "montagne"
+  },
+  {
+    "id": "echelle-jacob",
+    "niveau": 2,
+    "nom": "Die Himmelsleiter Jakobs",
+    "reference": "1. Mose 28",
+    "icone": "echelle"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "nom": "Joseph wird von seinen Brüdern verkauft",
+    "reference": "1. Mose 37",
+    "icone": "tunique"
+  },
+  {
+    "id": "jacob-egypte",
+    "niveau": 3,
+    "nom": "Jakob zieht nach Ägypten",
+    "reference": "1. Mose 46",
+    "icone": "pyramide"
+  },
+  {
+    "id": "moise-eaux",
+    "niveau": 1,
+    "nom": "Mose wird aus dem Fluss gerettet",
+    "reference": "2. Mose 2",
+    "icone": "berceau"
+  },
+  {
+    "id": "buisson-ardent",
+    "niveau": 2,
+    "nom": "Der brennende Dornbusch",
+    "reference": "2. Mose 3",
+    "icone": "feu"
+  },
+  {
+    "id": "mer-rouge",
+    "niveau": 1,
+    "nom": "Der Zug durchs Rote Meer",
+    "reference": "2. Mose 14",
+    "icone": "vagues"
+  },
+  {
+    "id": "dix-commandements",
+    "niveau": 1,
+    "nom": "Die Zehn Gebote",
+    "reference": "2. Mose 20",
+    "icone": "tables"
+  },
+  {
+    "id": "veau-or",
+    "niveau": 2,
+    "nom": "Das goldene Kalb",
+    "reference": "2. Mose 32",
+    "icone": "veau"
+  },
+  {
+    "id": "douze-espions",
+    "niveau": 3,
+    "nom": "Die zwölf Kundschafter in Kanaan",
+    "reference": "4. Mose 13",
+    "icone": "chemin"
+  },
+  {
+    "id": "serpent-bronze",
+    "niveau": 3,
+    "nom": "Die eherne Schlange",
+    "reference": "4. Mose 21",
+    "icone": "serpent"
+  },
+  {
+    "id": "mort-moise",
+    "niveau": 2,
+    "nom": "Der Tod des Mose",
+    "reference": "5. Mose 34",
+    "icone": "montagne"
+  },
+  {
+    "id": "jericho",
+    "niveau": 1,
+    "nom": "Der Fall von Jericho",
+    "reference": "Josua 6",
+    "icone": "murs"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "Der Sieg der Debora",
+    "reference": "Richter 4",
+    "icone": "epee"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 2,
+    "nom": "Gideon und seine 300 Mann",
+    "reference": "Richter 7",
+    "icone": "epee"
+  },
+  {
+    "id": "samson",
+    "niveau": 2,
+    "nom": "Simson und Delila",
+    "reference": "Richter 16",
+    "icone": "ciseaux"
+  },
+  {
+    "id": "saul-roi",
+    "niveau": 3,
+    "nom": "Saul wird König",
+    "reference": "1. Samuel 10",
+    "icone": "couronne"
+  },
+  {
+    "id": "goliath",
+    "niveau": 1,
+    "nom": "David und Goliath",
+    "reference": "1. Samuel 17",
+    "icone": "fronde"
+  },
+  {
+    "id": "david-roi",
+    "niveau": 3,
+    "nom": "David, König über ganz Israel",
+    "reference": "2. Samuel 5",
+    "icone": "couronne"
+  },
+  {
+    "id": "temple-salomon",
+    "niveau": 1,
+    "nom": "Der Tempel Salomos",
+    "reference": "1. Könige 6",
+    "icone": "temple"
+  },
+  {
+    "id": "royaume-divise",
+    "niveau": 3,
+    "nom": "Das Königreich zerbricht",
+    "reference": "1. Könige 12",
+    "icone": "couronne"
+  },
+  {
+    "id": "elie-carmel",
+    "niveau": 2,
+    "nom": "Elia auf dem Karmel",
+    "reference": "1. Könige 18",
+    "icone": "feu"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "nom": "Die Heilung Naemans",
+    "reference": "2. Könige 5",
+    "icone": "vagues"
+  },
+  {
+    "id": "jonas",
+    "niveau": 2,
+    "nom": "Jona in Ninive",
+    "reference": "Jona 3",
+    "icone": "poisson"
+  },
+  {
+    "id": "samarie",
+    "niveau": 3,
+    "nom": "Der Fall von Samaria",
+    "reference": "2. Könige 17",
+    "icone": "murs"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "nom": "Das Gesetzbuch wird unter Josia gefunden",
+    "reference": "2. Könige 22",
+    "icone": "livre"
+  },
+  {
+    "id": "jerusalem-detruite",
+    "niveau": 2,
+    "nom": "Babylon zerstört Jerusalem",
+    "reference": "2. Könige 25",
+    "icone": "murs"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "nom": "Daniel in der Löwengrube",
+    "reference": "Daniel 6",
+    "icone": "lion"
+  },
+  {
+    "id": "second-temple",
+    "niveau": 3,
+    "nom": "Der zweite Tempel ist fertig",
+    "reference": "Esra 6",
+    "icone": "temple"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "nom": "Esther rettet ihr Volk",
+    "reference": "Esther 8",
+    "icone": "couronne"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 2,
+    "nom": "Nehemia baut die Mauern wieder auf",
+    "reference": "Nehemia 6",
+    "icone": "murs"
+  },
+  {
+    "id": "annonce-marie",
+    "niveau": 2,
+    "nom": "Der Engel spricht zu Maria",
+    "reference": "Lukas 1",
+    "icone": "colombe"
+  },
+  {
+    "id": "naissance-jesus",
+    "niveau": 1,
+    "nom": "Die Geburt Jesu",
+    "reference": "Lukas 2",
+    "icone": "etoile"
+  },
+  {
+    "id": "fuite-egypte",
+    "niveau": 3,
+    "nom": "Die Flucht nach Ägypten",
+    "reference": "Matthäus 2",
+    "icone": "pyramide"
+  },
+  {
+    "id": "jesus-douze-ans",
+    "niveau": 2,
+    "nom": "Der zwölfjährige Jesus im Tempel",
+    "reference": "Lukas 2",
+    "icone": "temple"
+  },
+  {
+    "id": "bapteme-jesus",
+    "niveau": 1,
+    "nom": "Die Taufe Jesu",
+    "reference": "Matthäus 3",
+    "icone": "colombe"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "nom": "Die Hochzeit zu Kana",
+    "reference": "Johannes 2",
+    "icone": "cruche"
+  },
+  {
+    "id": "pains",
+    "niveau": 2,
+    "nom": "Die Speisung der Fünftausend",
+    "reference": "Matthäus 14",
+    "icone": "pain"
+  },
+  {
+    "id": "lazare",
+    "niveau": 3,
+    "nom": "Die Auferweckung des Lazarus",
+    "reference": "Johannes 11",
+    "icone": "tombeau"
+  },
+  {
+    "id": "rameaux",
+    "niveau": 2,
+    "nom": "Der Einzug in Jerusalem",
+    "reference": "Matthäus 21",
+    "icone": "chemin"
+  },
+  {
+    "id": "dernier-repas",
+    "niveau": 1,
+    "nom": "Das letzte Abendmahl",
+    "reference": "Matthäus 26",
+    "icone": "pain"
+  },
+  {
+    "id": "croix",
+    "niveau": 1,
+    "nom": "Der Tod Jesu am Kreuz",
+    "reference": "Lukas 23",
+    "icone": "croix"
+  },
+  {
+    "id": "resurrection",
+    "niveau": 1,
+    "nom": "Die Auferstehung Jesu",
+    "reference": "Lukas 24",
+    "icone": "tombeau"
+  },
+  {
+    "id": "ascension",
+    "niveau": 2,
+    "nom": "Die Himmelfahrt Jesu",
+    "reference": "Apostelgeschichte 1",
+    "icone": "montagne"
+  },
+  {
+    "id": "pentecote",
+    "niveau": 1,
+    "nom": "Pfingsten",
+    "reference": "Apostelgeschichte 2",
+    "icone": "feu"
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "Der Tod des Stephanus",
+    "reference": "Apostelgeschichte 7",
+    "icone": "pierres"
+  },
+  {
+    "id": "conversion-paul",
+    "niveau": 2,
+    "nom": "Die Bekehrung des Paulus",
+    "reference": "Apostelgeschichte 9",
+    "icone": "chemin"
+  },
+  {
+    "id": "corneille",
+    "niveau": 3,
+    "nom": "Petrus besucht Kornelius",
+    "reference": "Apostelgeschichte 10",
+    "icone": "maison"
+  },
+  {
+    "id": "premier-voyage",
+    "niveau": 3,
+    "nom": "Die erste Reise des Paulus",
+    "reference": "Apostelgeschichte 13",
+    "icone": "bateau"
+  },
+  {
+    "id": "paul-rome",
+    "niveau": 2,
+    "nom": "Paulus kommt nach Rom",
+    "reference": "Apostelgeschichte 28",
+    "icone": "temple"
+  },
+  {
+    "id": "patmos",
+    "niveau": 2,
+    "nom": "Johannes schaut die Offenbarung auf Patmos",
+    "reference": "Offenbarung 1",
+    "icone": "livre"
+  }
+]

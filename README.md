@@ -1,6 +1,6 @@
 # Bibludo
 
-Jeux bibliques gratuits, en français et en anglais, pour les jeunes et les familles.
+Jeux bibliques gratuits, en six langues, pour les jeunes et les familles.
 Next.js (App Router), TypeScript, sans base de données ni compte joueur.
 
 ## Démarrer
@@ -21,11 +21,15 @@ npm run dev      # http://localhost:3000
 
 ## Langues
 
-Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
+Le site existe en français, anglais, allemand, espagnol, italien et chinois simplifié. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
 
 - **Langues du site :** `lib/langues.ts`.
 - **Textes de l'interface :** `textes/<langue>.ts`. `textes/fr.ts` sert de modèle : TypeScript signale tout texte oublié dans une autre langue.
 - **Contenu des jeux :** `content/<langue>/`. Mêmes fichiers, mêmes `id` et même ordre dans chaque langue, ce que `npm test` vérifie. Seuls les versets à trous peuvent choisir d'autres versets.
+
+Bibles citées, toutes du domaine public : Louis Segond 1910 (`fr`), King James (`en`), Luther 1912 (`de`), Reina-Valera 1909 (`es`), Riveduta 1927 (`it`) et Chinese Union Version en caractères simplifiés, 和合本 (`zh`).
+
+Le chinois n'a ni alphabet ni espaces : ses mots de grille ont de 2 à 9 caractères, le clavier des mots croisés se compose avec les caractères de la grille (`clavier` est vide dans `textes/zh.ts`), et les versets se découpent autour des trous.
 
 Pour ajouter une langue :
 
@@ -50,7 +54,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Mots croisés :** `mots-croises.json`. De 4 à 9 lettres, avec un indice et une référence. Les grilles se composent toutes seules, et deux mots dont l'un figure dans l'indice de l'autre ne sortent jamais ensemble.
 - **Versets du labyrinthe :** `eaux.json`, un par cruche ramassée.
 - **Voyages de Paul :** `voyages.json`. Huit étapes par voyage, chacune avec un indice facile et un difficile. `position` et `par` sont des longitudes et latitudes ; `par` fait passer la route par la mer. Les côtes sont dans `lib/carte.ts`.
-- **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Louis Segond 1910 (domaine public) en français, et de la King James (domaine public) en anglais. Toute correction doit suivre ce texte.
+- **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Bible de chaque langue, indiquée dans la partie « Langues ». Toute correction doit suivre ce texte.
 - **Animaux du Memory :** liste dans `lib/memory.ts`, noms dans `textes/<langue>.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.

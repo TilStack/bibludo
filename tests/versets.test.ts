@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { Niveau } from "../lib/quiz.ts";
 import {
-  decouper, DOSAGE_VERSETS, malPlaces, pointsVerset, solution, tirerVersets, type Verset, VERSETS_PAR_PARTIE,
+  decouper, DOSAGE_VERSETS, malPlaces, pointsVerset, separateur, solution, tirerVersets, type Verset, VERSETS_PAR_PARTIE,
 } from "../lib/versets.ts";
-import { chaqueLangue, lireContenu, VERSET } from "./langues.ts";
+import { chaqueLangue, cite, lireContenu, VERSET } from "./langues.ts";
 
 const niveaux: Niveau[] = [0, 1, 2];
 
@@ -24,8 +24,8 @@ chaqueLangue((langue) => {
 
   test("un mot à trouver n'apparaît pas ailleurs dans le verset", () => {
     for (const v of versets) {
-      const reste = v.texte.replace(/\[[^\]]+\]/g, " ").toLowerCase().split(/[^\p{L}-]+/u);
-      for (const mot of solution(v.texte)) assert.ok(!reste.includes(mot.toLowerCase()), `${v.id} : ${mot}`);
+      const reste = v.texte.replace(/\[[^\]]+\]/g, " ");
+      for (const mot of solution(v.texte)) assert.ok(!cite(reste, mot, langue), `${v.id} : ${mot}`);
     }
   });
 
@@ -33,7 +33,7 @@ chaqueLangue((langue) => {
     for (const v of versets) {
       const mots = solution(v.texte);
       const lignes = decouper(v.texte);
-      const recolle = lignes.map((l) => l.map((m) => m.avant + (m.trou === undefined ? "" : mots[m.trou]) + m.apres).join(" ")).join("\n");
+      const recolle = lignes.map((l) => l.map((m) => m.avant + (m.trou === undefined ? "" : mots[m.trou]) + m.apres).join(separateur(v.texte))).join("\n");
       assert.equal(recolle.replaceAll("\u00a0", " "), v.texte.replace(/[[\]]/g, ""), v.id);
       assert.deepEqual(lignes.flat().flatMap((m) => m.trou ?? []), mots.map((_, i) => i), v.id);
     }

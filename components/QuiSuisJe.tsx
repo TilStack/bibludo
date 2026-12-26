@@ -29,7 +29,7 @@ export function QuiSuisJe({ personnages }: { personnages: Personnage[] }) {
 }
 
 function Partie({ personnages, niveau, rejouer }: { personnages: Personnage[]; niveau: Niveau; rejouer: () => void }) {
-  const { quiSuisJe: t, partie: commun, niveaux, auNiveau } = useTextes();
+  const { quiSuisJe: t, partie: commun, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerPersonnages(personnages, niveau, dejaVus("qui-suis-je")));
   const [index, setIndex] = useState(0);
   const [visibles, setVisibles] = useState(1);
@@ -93,7 +93,7 @@ function Partie({ personnages, niveau, rejouer }: { personnages: Personnage[]; n
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {t.fin(bons, partie.length)}, {auNiveau(niveau)}. {t.conseil}
+          {t.fin(bons, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil}
         </Resultat>
       </PageJeu>
     );

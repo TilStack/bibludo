@@ -6,7 +6,7 @@ import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import {
-  decouper, ESSAIS_AVANT_REPONSE, malPlaces, pointsVerset, SCORE_MAXIMUM, solution, tirerVersets, type Verset,
+  decouper, ESSAIS_AVANT_REPONSE, malPlaces, pointsVerset, SCORE_MAXIMUM, separateur, solution, tirerVersets, type Verset,
 } from "@/lib/versets";
 import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
@@ -32,7 +32,7 @@ export function VersetATrous({ versets }: { versets: Verset[] }) {
 const vides = (texte: string): (string | null)[] => solution(texte).map(() => null);
 
 function Partie({ versets, niveau, rejouer }: { versets: Verset[]; niveau: Niveau; rejouer: () => void }) {
-  const { verset: t, partie: commun, niveaux, auNiveau } = useTextes();
+  const { verset: t, partie: commun, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerVersets(versets, niveau, dejaVus("verset-a-trous")));
   const [index, setIndex] = useState(0);
   const [reponses, setReponses] = useState(() => vides(partie[0].texte));
@@ -118,7 +118,7 @@ function Partie({ versets, niveau, rejouer }: { versets: Verset[]; niveau: Nivea
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {t.fin(reussis, partie.length)}, {auNiveau(niveau)}. {t.conseil}
+          {t.fin(reussis, partie.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil}
         </Resultat>
       </PageJeu>
     );
@@ -146,7 +146,7 @@ function Partie({ versets, niveau, rejouer }: { versets: Verset[]; niveau: Nivea
               <span key={i} className="verset-ligne">
                 {ligne.map(({ avant, trou, apres }, j) => (
                   <Fragment key={j}>
-                    {j > 0 && " "}
+                    {j > 0 && separateur(verset.texte)}
                     {trou === undefined ? avant : (
                       <span className="verset-mot">
                         {avant}

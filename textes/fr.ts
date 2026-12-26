@@ -7,10 +7,12 @@ export const fr = {
   auNiveau: (n: number) => `niveau ${["facile", "moyen", "difficile"][n]}`,
   types: { "Quiz": "Quiz", "Mots": "Mots", "Réflexion": "Réflexion", "Mémoire": "Mémoire" },
   citer,
+  /** Entre deux éléments, puis entre deux phrases assemblées par les pages. */
+  ponctuation: { virgule: ", ", point: ". " },
 
   /** Titre d'onglet et description de chaque page, pour les moteurs de recherche. */
   pages: {
-    accueil: { titre: "Bibludo, jeux bibliques gratuits", description: "Des jeux bibliques gratuits, en français, pour les jeunes et les familles." },
+    accueil: { titre: "Bibludo, jeux bibliques gratuits", description: "Des jeux bibliques gratuits, en français et en cinq autres langues, pour les jeunes et les familles." },
     jeux: { titre: "Tous les jeux", description: "Le catalogue des jeux bibliques de Bibludo\u00a0: quiz, mots, réflexion et mémoire." },
     reglages: { titre: "Réglages", description: "Langue, niveau, apparence et son de Bibludo." },
     contact: { titre: "Contacter le développeur", description: "Propose un jeu ou écris au créateur de Bibludo." },

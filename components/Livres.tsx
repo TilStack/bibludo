@@ -34,7 +34,7 @@ export function Livres({ sections }: { sections: Section[] }) {
 }
 
 function Partie({ sections, niveau, rejouer }: { sections: Section[]; niveau: Niveau; rejouer: () => void }) {
-  const { livres: t, partie: commun, auNiveau } = useTextes();
+  const { livres: t, partie: commun, auNiveau, ponctuation } = useTextes();
   const [etageres] = useState(() => preparerEtageres(sections, t.etageres, niveau));
   const [index, setIndex] = useState(0);
   const [livres, setLivres] = useState(etageres[0].depart);
@@ -150,7 +150,7 @@ function Partie({ sections, niveau, rejouer }: { sections: Section[]; niveau: Ni
           <div>
             <h2>{t.gagnee(pointsEtagere(ratees[index]))}</h2>
             {etagere.section && etagere.section.length > livres.length && (
-              <p>{t.section(etagere.section.map((livre) => livre.replaceAll(" ", "\u00a0")).join(", "))}</p>
+              <p>{t.section(etagere.section.map((livre) => livre.replaceAll(" ", "\u00a0")).join(ponctuation.virgule))}</p>
             )}
           </div>
           <button type="button" className="bouton bouton-rouge" ref={suivantRef} onClick={continuer}>

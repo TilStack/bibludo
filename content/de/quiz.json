@@ -1,0 +1,392 @@
+[
+  {
+    "id": "noe-colombe",
+    "niveau": 1,
+    "question": "Welcher Vogel bringt Noah ein Ölblatt?",
+    "bonne": "Eine Taube",
+    "mauvaises": [
+      "Ein Rabe",
+      "Eine Turteltaube",
+      "Ein Sperling"
+    ],
+    "explication": "Zuerst flog der Rabe aus, aber die Taube kommt mit dem Blatt zurück.",
+    "reference": "1. Mose 8,6-11"
+  },
+  {
+    "id": "moise-panier",
+    "niveau": 1,
+    "question": "Worin versteckt die Mutter von Mose ihn am Fluss?",
+    "bonne": "In einem Kästchen aus Rohr",
+    "mauvaises": [
+      "In einem Tonkrug",
+      "In einem trockenen Brunnen",
+      "In einer Höhle"
+    ],
+    "explication": "Sie dichtet es mit Pech ab, legt das Kind hinein und stellt es ins Schilf.",
+    "reference": "2. Mose 2,3"
+  },
+  {
+    "id": "sortie-egypte",
+    "niveau": 1,
+    "question": "Wen schickt Gott zum Pharao, um Israel aus Ägypten zu führen?",
+    "bonne": "Mose",
+    "mauvaises": [
+      "Josua",
+      "Joseph",
+      "Abraham"
+    ],
+    "explication": "Gott ruft ihn aus dem brennenden Dornbusch. Josua führt das Volk später nach Kanaan.",
+    "reference": "2. Mose 3,1-10"
+  },
+  {
+    "id": "david-pierres",
+    "niveau": 1,
+    "question": "Wie viele Steine sucht David am Bach aus, bevor er Goliath gegenübertritt?",
+    "bonne": "Fünf",
+    "mauvaises": [
+      "Einen",
+      "Drei",
+      "Sieben"
+    ],
+    "explication": "Er nimmt fünf, aber einer genügt.",
+    "reference": "1. Samuel 17,40.49"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "question": "Wer wird in eine Löwengrube geworfen, weil er weiter zu Gott betet?",
+    "bonne": "Daniel",
+    "mauvaises": [
+      "Jeremia",
+      "Elia",
+      "Simson"
+    ],
+    "explication": "Gott verschließt den Löwen das Maul, und Daniel kommt unverletzt heraus.",
+    "reference": "Daniel 6,11-24"
+  },
+  {
+    "id": "jonas-jours",
+    "niveau": 1,
+    "question": "Wie lange bleibt Jona im Bauch des großen Fisches?",
+    "bonne": "Drei Tage und drei Nächte",
+    "mauvaises": [
+      "Einen Tag und eine Nacht",
+      "Sieben Tage und sieben Nächte",
+      "Vierzig Tage und vierzig Nächte"
+    ],
+    "explication": "Jesus erinnert an diese drei Tage und drei Nächte, als er von sich selbst spricht.",
+    "reference": "Jona 2,1; Matthäus 12,40"
+  },
+  {
+    "id": "bethleem",
+    "niveau": 1,
+    "question": "In welcher Stadt wurde Jesus geboren?",
+    "bonne": "Bethlehem",
+    "mauvaises": [
+      "Nazareth",
+      "Jerusalem",
+      "Kapernaum"
+    ],
+    "explication": "Er wuchs in Nazareth auf, aber geboren wurde er in Bethlehem.",
+    "reference": "Matthäus 2,1.23"
+  },
+  {
+    "id": "bapteme",
+    "niveau": 1,
+    "question": "Wer tauft Jesus im Jordan?",
+    "bonne": "Johannes der Täufer",
+    "mauvaises": [
+      "Petrus",
+      "Der Apostel Johannes",
+      "Philippus"
+    ],
+    "explication": "Johannes der Täufer zögert zuerst: Er meint, dass eigentlich Jesus ihn taufen müsste.",
+    "reference": "Matthäus 3,13-17"
+  },
+  {
+    "id": "douze",
+    "niveau": 1,
+    "question": "Wie viele Apostel wählt Jesus unter seinen Jüngern aus?",
+    "bonne": "Zwölf",
+    "mauvaises": [
+      "Sieben",
+      "Zehn",
+      "Vierzig"
+    ],
+    "explication": "Er wählt sie, nachdem er die ganze Nacht gebetet hat.",
+    "reference": "Lukas 6,12-13"
+  },
+  {
+    "id": "cinq-pains",
+    "niveau": 1,
+    "question": "Womit macht Jesus fünftausend Männer satt?",
+    "bonne": "Mit fünf Broten und zwei Fischen",
+    "mauvaises": [
+      "Mit sieben Broten und ein paar kleinen Fischen",
+      "Mit zwölf Broten und zwei Fischen",
+      "Mit fünf Broten und sieben Fischen"
+    ],
+    "explication": "Die sieben Brote gehören zu einer anderen Geschichte, der von den viertausend.",
+    "reference": "Matthäus 14,17-21; 15,34-38"
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "question": "Wer führt Israel nach dem Tod von Mose?",
+    "bonne": "Josua",
+    "mauvaises": [
+      "Kaleb",
+      "Aaron",
+      "Eleasar"
+    ],
+    "explication": "Auch Kaleb hatte Gott vertraut, aber Josua führt das Volk.",
+    "reference": "Josua 1,1-2"
+  },
+  {
+    "id": "samuel-eli",
+    "niveau": 2,
+    "question": "Wer versteht, dass Gott den jungen Samuel ruft?",
+    "bonne": "Eli",
+    "mauvaises": [
+      "Elkana",
+      "Nathan",
+      "Saul"
+    ],
+    "explication": "Samuel läuft dreimal zu Eli, bevor der alte Priester versteht.",
+    "reference": "1. Samuel 3,4-9"
+  },
+  {
+    "id": "salomon-sagesse",
+    "niveau": 2,
+    "question": "Worum bittet Salomo Gott in Gibeon?",
+    "bonne": "Um ein weises Herz, damit er gut richten kann",
+    "mauvaises": [
+      "Um ein langes Leben",
+      "Um den Sieg über seine Feinde",
+      "Um Reichtum"
+    ],
+    "explication": "Gott schenkt ihm auch Reichtum und Ehre, obwohl er nicht darum gebeten hat.",
+    "reference": "1. Könige 3,5-13"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "question": "Welche Königin geht ungerufen zum König und riskiert dabei ihr Leben?",
+    "bonne": "Esther",
+    "mauvaises": [
+      "Vasthi",
+      "Isebel",
+      "Die Königin von Saba"
+    ],
+    "explication": "Vasthi hatte sich geweigert zu kommen, als der König sie rief.",
+    "reference": "Esther 4,11 bis 5,2"
+  },
+  {
+    "id": "jonas-ninive",
+    "niveau": 2,
+    "question": "In welche Stadt schickt Gott Jona?",
+    "bonne": "Ninive",
+    "mauvaises": [
+      "Tharsis",
+      "Joppe",
+      "Babylon"
+    ],
+    "explication": "Jona steigt in Joppe auf ein Schiff nach Tharsis, um vor seinem Auftrag zu fliehen.",
+    "reference": "Jona 1,1-3"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "question": "Was ist das erste Wunder von Jesus im Johannesevangelium?",
+    "bonne": "Wasser wird zu Wein",
+    "mauvaises": [
+      "Die Speisung der Fünftausend",
+      "Die Auferweckung von Lazarus",
+      "Der Gang auf dem Wasser"
+    ],
+    "explication": "Es geschieht bei einer Hochzeit in Kana in Galiläa.",
+    "reference": "Johannes 2,1-11"
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "question": "Auf was für einen Baum klettert Zachäus, um Jesus zu sehen?",
+    "bonne": "Auf einen Maulbeerbaum",
+    "mauvaises": [
+      "Auf einen Feigenbaum",
+      "Auf einen Ölbaum",
+      "Auf eine Palme"
+    ],
+    "explication": "Er war klein, und die Menge nahm ihm die Sicht.",
+    "reference": "Lukas 19,2-4"
+  },
+  {
+    "id": "judas-prix",
+    "niveau": 2,
+    "question": "Wie viele Silberlinge bekommt Judas dafür, dass er Jesus verrät?",
+    "bonne": "Dreißig",
+    "mauvaises": [
+      "Zwanzig",
+      "Vierzig",
+      "Hundert"
+    ],
+    "explication": "Für zwanzig Silberlinge verkauften die Brüder Joseph.",
+    "reference": "Matthäus 26,14-15; 1. Mose 37,28"
+  },
+  {
+    "id": "thomas",
+    "niveau": 2,
+    "question": "Welcher Jünger will nicht an die Auferstehung glauben, ohne die Nägelmale zu sehen?",
+    "bonne": "Thomas",
+    "mauvaises": [
+      "Petrus",
+      "Philippus",
+      "Nathanael"
+    ],
+    "explication": "Acht Tage später sieht er Jesus und antwortet: „Mein Herr und mein Gott!“",
+    "reference": "Johannes 20,24-28"
+  },
+  {
+    "id": "damas",
+    "niveau": 2,
+    "question": "Vor welcher Stadt umstrahlt Saulus ein Licht vom Himmel?",
+    "bonne": "Damaskus",
+    "mauvaises": [
+      "Antiochien",
+      "Jerusalem",
+      "Ephesus"
+    ],
+    "explication": "Er wollte dort Jünger verhaften. Als er die Stadt verlässt, predigt er Jesus.",
+    "reference": "Apostelgeschichte 9,1-20"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "question": "Welche Frau richtet Israel und sitzt dabei unter einer Palme?",
+    "bonne": "Debora",
+    "mauvaises": [
+      "Jael",
+      "Hulda",
+      "Mirjam"
+    ],
+    "explication": "Jael kommt in derselben Geschichte vor, aber Richterin ist Debora.",
+    "reference": "Richter 4,4-5"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "question": "Welcher Richter zieht mit nur dreihundert Mann in den Kampf?",
+    "bonne": "Gideon",
+    "mauvaises": [
+      "Barak",
+      "Jephthah",
+      "Simson"
+    ],
+    "explication": "Gott verkleinert sein Heer zweimal. Am Anfang waren es zweiunddreißigtausend Mann.",
+    "reference": "Richter 7,2-7"
+  },
+  {
+    "id": "ezechias",
+    "niveau": 3,
+    "question": "Wie viele Jahre schenkt Gott dem schwer kranken König Hiskia noch?",
+    "bonne": "Fünfzehn",
+    "mauvaises": [
+      "Sieben",
+      "Zehn",
+      "Vierzig"
+    ],
+    "explication": "Als Zeichen geht der Schatten zehn Stufen zurück.",
+    "reference": "2. Könige 20,1-11"
+  },
+  {
+    "id": "belschatsar",
+    "niveau": 3,
+    "question": "Welcher König sieht eine Hand, die an die Wand seines Palastes schreibt?",
+    "bonne": "Belsazer",
+    "mauvaises": [
+      "Nebukadnezar",
+      "Darius",
+      "Kores"
+    ],
+    "explication": "Daniel liest die Schrift während des Festmahls von Belsazer.",
+    "reference": "Daniel 5,1-30"
+  },
+  {
+    "id": "osee",
+    "niveau": 3,
+    "question": "Welcher Prophet heiratet auf Gottes Befehl Gomer?",
+    "bonne": "Hosea",
+    "mauvaises": [
+      "Amos",
+      "Joel",
+      "Micha"
+    ],
+    "explication": "Seine Ehe wird zum Bild für Gottes Liebe zu einem untreuen Volk.",
+    "reference": "Hosea 1,2-3"
+  },
+  {
+    "id": "malchus",
+    "niveau": 3,
+    "question": "Wie heißt der Knecht, dem Petrus ein Ohr abhaut?",
+    "bonne": "Malchus",
+    "mauvaises": [
+      "Barabbas",
+      "Kleophas",
+      "Simon von Kyrene"
+    ],
+    "explication": "Nur das Johannesevangelium nennt seinen Namen.",
+    "reference": "Johannes 18,10"
+  },
+  {
+    "id": "matthias",
+    "niveau": 3,
+    "question": "Wer wird gewählt, um Judas unter den zwölf Aposteln zu ersetzen?",
+    "bonne": "Matthias",
+    "mauvaises": [
+      "Barnabas",
+      "Silas",
+      "Joseph Barsabas"
+    ],
+    "explication": "Zwei Männer stehen zur Wahl, Joseph Barsabas und Matthias. Das Los fällt auf Matthias.",
+    "reference": "Apostelgeschichte 1,23-26"
+  },
+  {
+    "id": "eutychus",
+    "niveau": 3,
+    "question": "Welcher junge Mann schläft ein und fällt aus dem Fenster, während Paulus spricht?",
+    "bonne": "Eutychus",
+    "mauvaises": [
+      "Tychikus",
+      "Trophimus",
+      "Onesimus"
+    ],
+    "explication": "Er fällt aus dem dritten Stock. Paulus geht hinunter, und der junge Mann wird lebend zurückgebracht.",
+    "reference": "Apostelgeschichte 20,7-12"
+  },
+  {
+    "id": "malte",
+    "niveau": 3,
+    "question": "Auf welche Insel rettet sich Paulus nach dem Schiffbruch?",
+    "bonne": "Malta",
+    "mauvaises": [
+      "Zypern",
+      "Kreta",
+      "Patmos"
+    ],
+    "explication": "Eine Schlange beißt sich an seiner Hand fest, aber ihm geschieht nichts. Die Lutherbibel nennt die Insel Melite.",
+    "reference": "Apostelgeschichte 28,1-5"
+  },
+  {
+    "id": "lois",
+    "niveau": 3,
+    "question": "Wie heißt die Großmutter von Timotheus?",
+    "bonne": "Lois",
+    "mauvaises": [
+      "Eunike",
+      "Lydia",
+      "Phöbe"
+    ],
+    "explication": "Eunike ist seine Mutter. Paulus lobt den aufrichtigen Glauben der beiden Frauen.",
+    "reference": "2. Timotheus 1,5"
+  }
+]

@@ -36,7 +36,7 @@ export function PageReglages() {
         <div className="panneau">
           <section id="langue">
             <h2><Icone nom="globe" taille={26} />{site.langue}</h2>
-            <nav aria-label={site.langue} className="choix">
+            <nav aria-label={site.langue} className="choix choix-langues">
               {CODES.map((code) => (
                 <NextLink
                   key={code} href={adresse(code, "/reglages")} lang={code} hrefLang={code} replace

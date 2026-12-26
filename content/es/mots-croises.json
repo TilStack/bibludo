@@ -1,0 +1,572 @@
+[
+  {
+    "mot": "Moisés",
+    "niveau": 1,
+    "indice": "Dios le habla desde una zarza ardiente",
+    "reference": "Éxodo 3:4"
+  },
+  {
+    "mot": "David",
+    "niveau": 1,
+    "indice": "Toca el arpa para calmar al rey Saúl",
+    "reference": "1 Samuel 16:23"
+  },
+  {
+    "mot": "Arca",
+    "niveau": 1,
+    "indice": "Los animales entran en ella por parejas",
+    "reference": "Génesis 7:8-9"
+  },
+  {
+    "mot": "Jonás",
+    "niveau": 1,
+    "indice": "Huye en barco y se desata una tempestad",
+    "reference": "Jonás 1:3-4"
+  },
+  {
+    "mot": "María",
+    "niveau": 1,
+    "indice": "Viaja a Belén cuando espera un hijo",
+    "reference": "Lucas 2:4-5"
+  },
+  {
+    "mot": "Pedro",
+    "niveau": 1,
+    "indice": "Niega a Jesús antes de que cante el gallo",
+    "reference": "Mateo 26:74-75"
+  },
+  {
+    "mot": "Adán",
+    "niveau": 1,
+    "indice": "El primer hombre",
+    "reference": "1 Corintios 15:45"
+  },
+  {
+    "mot": "Ester",
+    "niveau": 1,
+    "indice": "Una huérfana criada por Mardoqueo que llega a ser reina",
+    "reference": "Ester 2:7-17"
+  },
+  {
+    "mot": "Sansón",
+    "niveau": 1,
+    "indice": "Pierde la fuerza con el cabello",
+    "reference": "Jueces 16:19"
+  },
+  {
+    "mot": "Goliat",
+    "niveau": 1,
+    "indice": "Un gigante derribado por una sola piedra",
+    "reference": "1 Samuel 17:49"
+  },
+  {
+    "mot": "Abel",
+    "niveau": 1,
+    "indice": "El hermano al que mata Caín",
+    "reference": "Génesis 4:8"
+  },
+  {
+    "mot": "Cruz",
+    "niveau": 1,
+    "indice": "Simón de Cirene la lleva detrás de Jesús",
+    "reference": "Lucas 23:26"
+  },
+  {
+    "mot": "Estrella",
+    "niveau": 1,
+    "indice": "Los magos la siguen hasta Belén",
+    "reference": "Mateo 2:9"
+  },
+  {
+    "mot": "Maná",
+    "niveau": 1,
+    "indice": "Pan que sabía a hojuelas con miel",
+    "reference": "Éxodo 16:31"
+  },
+  {
+    "mot": "Daniel",
+    "niveau": 1,
+    "indice": "Un ángel cierra por él la boca de los leones",
+    "reference": "Daniel 6:22"
+  },
+  {
+    "mot": "José",
+    "niveau": 1,
+    "indice": "Sus hermanos lo venden por veinte piezas de plata",
+    "reference": "Génesis 37:28"
+  },
+  {
+    "mot": "Pesebre",
+    "niveau": 1,
+    "indice": "Allí acuestan a Jesús, porque no hay lugar en el mesón",
+    "reference": "Lucas 2:7"
+  },
+  {
+    "mot": "Pastor",
+    "niveau": 1,
+    "indice": "«Jehová es mi …»",
+    "reference": "Salmo 23:1"
+  },
+  {
+    "mot": "Judas",
+    "niveau": 1,
+    "indice": "Entrega a Jesús con un beso",
+    "reference": "Lucas 22:47-48"
+  },
+  {
+    "mot": "Egipto",
+    "niveau": 1,
+    "indice": "José llega a gobernar este país",
+    "reference": "Génesis 41:41"
+  },
+  {
+    "mot": "Salomón",
+    "niveau": 1,
+    "indice": "Construye el templo de Jerusalén",
+    "reference": "1 Reyes 6:1"
+  },
+  {
+    "mot": "Pablo",
+    "niveau": 1,
+    "indice": "También se llamaba Saulo",
+    "reference": "Hechos 13:9"
+  },
+  {
+    "mot": "Cordero",
+    "niveau": 1,
+    "indice": "Juan el Bautista llama a Jesús «el … de Dios»",
+    "reference": "Juan 1:29"
+  },
+  {
+    "mot": "Paloma",
+    "niveau": 1,
+    "indice": "El Espíritu desciende sobre Jesús como esta ave",
+    "reference": "Mateo 3:16"
+  },
+  {
+    "mot": "Huerto",
+    "niveau": 1,
+    "indice": "Dios planta uno en Edén",
+    "reference": "Génesis 2:8"
+  },
+  {
+    "mot": "León",
+    "niveau": 1,
+    "indice": "David mató uno para salvar a una oveja",
+    "reference": "1 Samuel 17:34-36"
+  },
+  {
+    "mot": "Zaqueo",
+    "niveau": 1,
+    "indice": "Un jefe de los publicanos, bajo de estatura",
+    "reference": "Lucas 19:2-3"
+  },
+  {
+    "mot": "Tomás",
+    "niveau": 1,
+    "indice": "«¡Señor mío, y Dios mío!», dice este discípulo",
+    "reference": "Juan 20:28"
+  },
+  {
+    "mot": "Templo",
+    "niveau": 1,
+    "indice": "A los doce años, Jesús escucha allí a los maestros",
+    "reference": "Lucas 2:46"
+  },
+  {
+    "mot": "Ángel",
+    "niveau": 1,
+    "indice": "Gabriel es uno de ellos",
+    "reference": "Lucas 1:26"
+  },
+  {
+    "mot": "Magos",
+    "niveau": 1,
+    "indice": "Le llevan regalos a Jesús",
+    "reference": "Mateo 2:11"
+  },
+  {
+    "mot": "Panes",
+    "niveau": 1,
+    "indice": "Jesús da de comer a una multitud con cinco",
+    "reference": "Mateo 14:19"
+  },
+  {
+    "mot": "Sinaí",
+    "niveau": 2,
+    "indice": "El monte donde se da la ley",
+    "reference": "Éxodo 19:20"
+  },
+  {
+    "mot": "Esaú",
+    "niveau": 2,
+    "indice": "Vende su primogenitura por un guiso",
+    "reference": "Génesis 25:33-34"
+  },
+  {
+    "mot": "Gedeón",
+    "niveau": 2,
+    "indice": "Vence con trescientos hombres",
+    "reference": "Jueces 7:7"
+  },
+  {
+    "mot": "Espigas",
+    "niveau": 2,
+    "indice": "Rut las recoge en el campo de Booz",
+    "reference": "Rut 2:3"
+  },
+  {
+    "mot": "Leví",
+    "niveau": 2,
+    "indice": "Su tribu no recibe tierra propia",
+    "reference": "Deuteronomio 10:9"
+  },
+  {
+    "mot": "Silas",
+    "niveau": 2,
+    "indice": "El compañero de Pablo en el segundo viaje",
+    "reference": "Hechos 15:40"
+  },
+  {
+    "mot": "Marta",
+    "niveau": 2,
+    "indice": "Recibe a Jesús y se encarga de servir",
+    "reference": "Lucas 10:38-40"
+  },
+  {
+    "mot": "Lázaro",
+    "niveau": 2,
+    "indice": "Jesús llora ante su tumba",
+    "reference": "Juan 11:35-38"
+  },
+  {
+    "mot": "Samuel",
+    "niveau": 2,
+    "indice": "Derrama el aceite sobre la cabeza de David",
+    "reference": "1 Samuel 16:13"
+  },
+  {
+    "mot": "Aarón",
+    "niveau": 2,
+    "indice": "El hermano de Moisés",
+    "reference": "Éxodo 4:14"
+  },
+  {
+    "mot": "Jericó",
+    "niveau": 2,
+    "indice": "Israel da vueltas a su alrededor siete días",
+    "reference": "Josué 6:14-15"
+  },
+  {
+    "mot": "Elías",
+    "niveau": 2,
+    "indice": "Sube al cielo en un torbellino",
+    "reference": "2 Reyes 2:11"
+  },
+  {
+    "mot": "Rebeca",
+    "niveau": 2,
+    "indice": "Saca agua para los camellos",
+    "reference": "Génesis 24:19"
+  },
+  {
+    "mot": "Raquel",
+    "niveau": 2,
+    "indice": "Jacob trabaja siete años para casarse con ella",
+    "reference": "Génesis 29:20"
+  },
+  {
+    "mot": "Isaac",
+    "niveau": 2,
+    "indice": "Abraham tenía cien años cuando nació",
+    "reference": "Génesis 21:5"
+  },
+  {
+    "mot": "Elcana",
+    "niveau": 2,
+    "indice": "El marido de Ana, la madre de Samuel",
+    "reference": "1 Samuel 1:1-2"
+  },
+  {
+    "mot": "Babel",
+    "niveau": 2,
+    "indice": "Sus ladrillos debían llegar hasta el cielo",
+    "reference": "Génesis 11:3-9"
+  },
+  {
+    "mot": "Pascua",
+    "niveau": 2,
+    "indice": "La fiesta que recuerda la salida de Egipto",
+    "reference": "Éxodo 12:26-27"
+  },
+  {
+    "mot": "Herodes",
+    "niveau": 2,
+    "indice": "Pide a los magos que vuelvan a verlo",
+    "reference": "Mateo 2:7-8"
+  },
+  {
+    "mot": "Pilato",
+    "niveau": 2,
+    "indice": "Se lava las manos delante de la multitud",
+    "reference": "Mateo 27:24"
+  },
+  {
+    "mot": "Barrabás",
+    "niveau": 2,
+    "indice": "La multitud lo elige en lugar de Jesús",
+    "reference": "Mateo 27:21"
+  },
+  {
+    "mot": "Caná",
+    "niveau": 2,
+    "indice": "Una boda, y el agua se convierte en vino",
+    "reference": "Juan 2:1-11"
+  },
+  {
+    "mot": "Esteban",
+    "niveau": 2,
+    "indice": "Mientras lo apedrean, ve los cielos abiertos",
+    "reference": "Hechos 7:56-59"
+  },
+  {
+    "mot": "Lidia",
+    "niveau": 2,
+    "indice": "Vende púrpura y recibe a Pablo en su casa",
+    "reference": "Hechos 16:14-15"
+  },
+  {
+    "mot": "Josué",
+    "niveau": 2,
+    "indice": "Toma el relevo de Moisés",
+    "reference": "Deuteronomio 34:9"
+  },
+  {
+    "mot": "Caleb",
+    "niveau": 2,
+    "indice": "Le dice al pueblo: «Subamos luego»",
+    "reference": "Números 13:31"
+  },
+  {
+    "mot": "Jacob",
+    "niveau": 2,
+    "indice": "Lucha toda la noche y recibe el nombre de Israel",
+    "reference": "Génesis 32:24-28"
+  },
+  {
+    "mot": "Sara",
+    "niveau": 2,
+    "indice": "Se ríe al oír que tendrá un hijo",
+    "reference": "Génesis 18:12"
+  },
+  {
+    "mot": "Honda",
+    "niveau": 2,
+    "indice": "El arma del joven David",
+    "reference": "1 Samuel 17:40"
+  },
+  {
+    "mot": "Saúl",
+    "niveau": 2,
+    "indice": "Intenta clavar a David en la pared con su lanza",
+    "reference": "1 Samuel 18:11"
+  },
+  {
+    "mot": "Mirra",
+    "niveau": 2,
+    "indice": "Un perfume ofrecido al nacer Jesús",
+    "reference": "Mateo 2:11"
+  },
+  {
+    "mot": "Eliseo",
+    "niveau": 3,
+    "indice": "Hace flotar el hierro de un hacha",
+    "reference": "2 Reyes 6:5-6"
+  },
+  {
+    "mot": "Naamán",
+    "niveau": 3,
+    "indice": "Se sumerge siete veces en el Jordán",
+    "reference": "2 Reyes 5:14"
+  },
+  {
+    "mot": "Abigail",
+    "niveau": 3,
+    "indice": "Calma a David llevándole comida",
+    "reference": "1 Samuel 25:18-35"
+  },
+  {
+    "mot": "Booz",
+    "niveau": 3,
+    "indice": "Rescata el campo de Noemí",
+    "reference": "Rut 4:9"
+  },
+  {
+    "mot": "Débora",
+    "niveau": 3,
+    "indice": "Juzga a Israel bajo una palmera",
+    "reference": "Jueces 4:4-5"
+  },
+  {
+    "mot": "Barac",
+    "niveau": 3,
+    "indice": "Solo va a la batalla si Débora lo acompaña",
+    "reference": "Jueces 4:8"
+  },
+  {
+    "mot": "Natán",
+    "niveau": 3,
+    "indice": "Reprende a David con la historia de un cordero",
+    "reference": "2 Samuel 12:1-7"
+  },
+  {
+    "mot": "Jonatán",
+    "niveau": 3,
+    "indice": "Ama a David como a sí mismo",
+    "reference": "1 Samuel 18:1"
+  },
+  {
+    "mot": "Séfora",
+    "niveau": 3,
+    "indice": "La esposa de Moisés",
+    "reference": "Éxodo 2:21"
+  },
+  {
+    "mot": "Rahab",
+    "niveau": 3,
+    "indice": "Un cordón rojo en su ventana la protege",
+    "reference": "Josué 2:18"
+  },
+  {
+    "mot": "Nehemías",
+    "niveau": 3,
+    "indice": "Copero del rey, reconstruye el muro",
+    "reference": "Nehemías 1:11 y 2:17"
+  },
+  {
+    "mot": "Esdras",
+    "niveau": 3,
+    "indice": "Lee la ley al pueblo desde el alba hasta el mediodía",
+    "reference": "Nehemías 8:3"
+  },
+  {
+    "mot": "Amós",
+    "niveau": 3,
+    "indice": "Un pastor que también recogía higos silvestres",
+    "reference": "Amós 7:14"
+  },
+  {
+    "mot": "Oseas",
+    "niveau": 3,
+    "indice": "Un profeta, hijo de Beeri",
+    "reference": "Oseas 1:1"
+  },
+  {
+    "mot": "Miqueas",
+    "niveau": 3,
+    "indice": "Dice que el Señor en Israel saldrá de Belén",
+    "reference": "Miqueas 5:2"
+  },
+  {
+    "mot": "Balaam",
+    "niveau": 3,
+    "indice": "Su burra le habla",
+    "reference": "Números 22:28"
+  },
+  {
+    "mot": "Nimrod",
+    "niveau": 3,
+    "indice": "Un poderoso cazador delante del Señor",
+    "reference": "Génesis 10:9"
+  },
+  {
+    "mot": "Nebo",
+    "niveau": 3,
+    "indice": "Desde este monte, Moisés ve la tierra prometida",
+    "reference": "Deuteronomio 34:1"
+  },
+  {
+    "mot": "Patmos",
+    "niveau": 3,
+    "indice": "La isla del Apocalipsis",
+    "reference": "Apocalipsis 1:9"
+  },
+  {
+    "mot": "Damasco",
+    "niveau": 3,
+    "indice": "Pablo sale de allí de noche, en un canasto",
+    "reference": "Hechos 9:25"
+  },
+  {
+    "mot": "Dorcas",
+    "niveau": 3,
+    "indice": "Una mujer de Jope que cosía, Pedro la devuelve a la vida",
+    "reference": "Hechos 9:36-41"
+  },
+  {
+    "mot": "Felipe",
+    "niveau": 3,
+    "indice": "Sube al carro de un etíope",
+    "reference": "Hechos 8:29-31"
+  },
+  {
+    "mot": "Eunice",
+    "niveau": 3,
+    "indice": "La madre de Timoteo",
+    "reference": "2 Timoteo 1:5"
+  },
+  {
+    "mot": "Betania",
+    "niveau": 3,
+    "indice": "La aldea de Marta, María y Lázaro",
+    "reference": "Juan 11:1"
+  },
+  {
+    "mot": "Cefas",
+    "niveau": 3,
+    "indice": "El nombre que Jesús le da a Simón",
+    "reference": "Juan 1:42"
+  },
+  {
+    "mot": "Nicodemo",
+    "niveau": 3,
+    "indice": "Lleva a la tumba cien libras de perfumes",
+    "reference": "Juan 19:39"
+  },
+  {
+    "mot": "Matías",
+    "niveau": 3,
+    "indice": "Elegido a suertes para reemplazar a Judas",
+    "reference": "Hechos 1:26"
+  },
+  {
+    "mot": "Ananías",
+    "niveau": 3,
+    "indice": "Tiene miedo de ir a ver a Saulo, en Damasco",
+    "reference": "Hechos 9:10-14"
+  },
+  {
+    "mot": "Timoteo",
+    "niveau": 3,
+    "indice": "Pablo lo llama su hijo en la fe",
+    "reference": "1 Timoteo 1:2"
+  },
+  {
+    "mot": "Agar",
+    "niveau": 3,
+    "indice": "Un ángel la encuentra junto a una fuente, en el desierto",
+    "reference": "Génesis 16:7-8"
+  },
+  {
+    "mot": "Efod",
+    "niveau": 3,
+    "indice": "La vestidura de lino del joven Samuel",
+    "reference": "1 Samuel 2:18"
+  },
+  {
+    "mot": "Josías",
+    "niveau": 3,
+    "indice": "Llega a ser rey a los ocho años",
+    "reference": "2 Reyes 22:1"
+  }
+]

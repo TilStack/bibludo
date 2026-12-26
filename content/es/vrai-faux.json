@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "En el Génesis, el fruto prohibido es una manzana.",
+    "vrai": false,
+    "explication": "El texto solo habla del fruto del árbol. La manzana viene de la tradición.",
+    "reference": "Génesis 3:3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "Moisés llevó al pueblo hasta dentro de la tierra prometida.",
+    "vrai": false,
+    "explication": "Solo la vio de lejos. Es Josué quien hace entrar al pueblo.",
+    "reference": "Deuteronomio 34:4-5; Josué 1:1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "El libro de Jonás dice que a Jonás se lo traga una ballena.",
+    "vrai": false,
+    "explication": "Habla de un gran pez, sin decir de qué especie.",
+    "reference": "Jonás 2:1"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "David era el mayor de sus hermanos.",
+    "vrai": false,
+    "explication": "Era el menor de los hijos de Isaí. Cuidaba las ovejas cuando llegó Samuel.",
+    "reference": "1 Samuel 16:11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "Dios descansa el sexto día de la creación.",
+    "vrai": false,
+    "explication": "El sexto día crea al ser humano. Descansa el séptimo.",
+    "reference": "Génesis 1:27-31; 2:2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "Abel mató a su hermano Caín.",
+    "vrai": false,
+    "explication": "Es al revés: Caín, celoso, ataca a Abel.",
+    "reference": "Génesis 4:8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "Jesús convierte el agua en vino en una boda en Jerusalén.",
+    "vrai": false,
+    "explication": "La boda se celebra en Caná, en Galilea.",
+    "reference": "Juan 2:1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "El primer libro de la Biblia es el Éxodo.",
+    "vrai": false,
+    "explication": "Es el Génesis. El Éxodo viene justo después.",
+    "reference": "Génesis 1:1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "La zarza que ve Moisés queda reducida a cenizas.",
+    "vrai": false,
+    "explication": "Arde sin consumirse, y eso es lo que hace que Moisés se acerque.",
+    "reference": "Éxodo 3:2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "En la parábola, el pastor renuncia a la oveja perdida para cuidar a las demás.",
+    "vrai": false,
+    "explication": "Deja a las otras noventa y nueve y busca a la que falta hasta encontrarla.",
+    "reference": "Lucas 15:4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "David se enfrenta a Goliat sin armadura.",
+    "vrai": true,
+    "explication": "Se probó la de Saúl y se la quitó, porque no estaba acostumbrado.",
+    "reference": "1 Samuel 17:38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "Jesús creció en Nazaret.",
+    "vrai": true,
+    "explication": "Nació en Belén, y después su familia se estableció en Nazaret.",
+    "reference": "Lucas 2:39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "La lluvia del diluvio cae durante cuarenta días y cuarenta noches.",
+    "vrai": true,
+    "explication": "Después, el agua tarda mucho más en bajar.",
+    "reference": "Génesis 7:12, 24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "A José lo vendieron sus propios hermanos.",
+    "vrai": true,
+    "explication": "Se lo recuerda en Egipto, y luego los perdona.",
+    "reference": "Génesis 45:4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "Daniel pasa una noche entera en el foso de los leones.",
+    "vrai": true,
+    "explication": "El rey, que no ha dormido, corre allí al amanecer y lo encuentra vivo.",
+    "reference": "Daniel 6:16-23"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "Pedro negó a Jesús tres veces.",
+    "vrai": true,
+    "explication": "Entonces canta el gallo, como Jesús había dicho, y Pedro llora amargamente.",
+    "reference": "Mateo 26:69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "Pedro caminó sobre el agua.",
+    "vrai": true,
+    "explication": "Va hacia Jesús, luego le da miedo el viento y empieza a hundirse.",
+    "reference": "Mateo 14:28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "Judas Iscariote era uno de los doce apóstoles.",
+    "vrai": true,
+    "explication": "Está en la lista de los doce, en último lugar.",
+    "reference": "Mateo 10:2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "Jesús resucitó al tercer día.",
+    "vrai": true,
+    "explication": "Pablo se lo recuerda a los cristianos de Corinto como el corazón del Evangelio.",
+    "reference": "1 Corintios 15:3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "Zaqueo se sube a un árbol porque es bajo de estatura.",
+    "vrai": true,
+    "explication": "La multitud le tapaba la vista, así que se subió a un sicómoro.",
+    "reference": "Lucas 19:3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "Según Mateo, los magos eran tres.",
+    "vrai": false,
+    "explication": "Nombra tres regalos, pero no dice cuántos magos vinieron.",
+    "reference": "Mateo 2:1, 11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "La Biblia dice que Saulo se cae de un caballo camino de Damasco.",
+    "vrai": false,
+    "explication": "Cae a tierra, pero no se menciona ningún caballo. Lo añadieron después los pintores.",
+    "reference": "Hechos 9:3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "«Ayúdate, que Dios te ayudará» es un versículo de la Biblia.",
+    "vrai": false,
+    "explication": "Es un refrán famoso, pero no está en la Biblia. El salmo dice que la ayuda viene del Señor.",
+    "reference": "Salmo 121:2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "Pablo escribe que el dinero es la raíz de todos los males.",
+    "vrai": false,
+    "explication": "Escribe que lo es el amor al dinero. Eso lo cambia todo.",
+    "reference": "1 Timoteo 6:10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "Salomón hizo cortar a un niño en dos.",
+    "vrai": false,
+    "explication": "Da la orden para descubrir a la verdadera madre, y luego le entrega al niño vivo.",
+    "reference": "1 Reyes 3:24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "Es Noé quien cierra la puerta del arca.",
+    "vrai": false,
+    "explication": "El texto dice que el Señor le cerró la puerta.",
+    "reference": "Génesis 7:16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "Rut nació en el pueblo de Israel.",
+    "vrai": false,
+    "explication": "Es moabita. Elige el pueblo y el Dios de Noemí.",
+    "reference": "Rut 1:4, 16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "En Filipos, Pablo y Silas huyen en cuanto se abren las puertas de la cárcel.",
+    "vrai": false,
+    "explication": "Se quedan allí, y el carcelero llega a creer.",
+    "reference": "Hechos 16:26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "El Evangelio de Lucas pone un buey y un asno junto al pesebre.",
+    "vrai": false,
+    "explication": "No menciona ningún animal junto a Jesús. El buey y el asno vienen de la tradición.",
+    "reference": "Lucas 2:7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "Una estrella guía a los pastores hasta Jesús.",
+    "vrai": false,
+    "explication": "Un ángel les da la noticia. La estrella guía a los magos.",
+    "reference": "Lucas 2:8-16; Mateo 2:9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "Noé mete en el arca más animales limpios que animales impuros.",
+    "vrai": true,
+    "explication": "De los limpios entran de siete en siete; de los demás, solo una pareja.",
+    "reference": "Génesis 7:2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "Matusalén vivió 969 años.",
+    "vrai": true,
+    "explication": "Es la vida más larga que cuenta la Biblia.",
+    "reference": "Génesis 5:27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "Cuando los magos encuentran a Jesús, está en una casa.",
+    "vrai": true,
+    "explication": "Mateo habla de una casa. El pesebre es del relato de los pastores.",
+    "reference": "Mateo 2:11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "María Magdalena confunde a Jesús resucitado con el hortelano.",
+    "vrai": true,
+    "explication": "Lo reconoce cuando él la llama por su nombre.",
+    "reference": "Juan 20:14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "Moisés le dice a Dios que no habla bien.",
+    "vrai": true,
+    "explication": "Su hermano Aarón hablará al pueblo por él.",
+    "reference": "Éxodo 4:10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "Juan el Bautista comía langostas.",
+    "vrai": true,
+    "explication": "Langostas y miel silvestre: esa era su comida en el desierto.",
+    "reference": "Mateo 3:4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "Es Aarón, el hermano de Moisés, quien fabrica el becerro de oro.",
+    "vrai": true,
+    "explication": "El pueblo se impacienta, y Aarón funde sus zarcillos de oro.",
+    "reference": "Éxodo 32:1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "El apóstol Pedro estaba casado.",
+    "vrai": true,
+    "explication": "Jesús cura a su suegra, que está en cama con fiebre.",
+    "reference": "Mateo 8:14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "Lázaro lleva cuatro días en la tumba cuando llega Jesús.",
+    "vrai": true,
+    "explication": "Marta teme incluso el olor en el momento de abrir la tumba.",
+    "reference": "Juan 11:17, 39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "La reina Ester era huérfana.",
+    "vrai": true,
+    "explication": "Su primo Mardoqueo la había adoptado al morir sus padres.",
+    "reference": "Ester 2:7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "Elías sube al cielo sentado en un carro de fuego.",
+    "vrai": false,
+    "explication": "El carro lo separa de Eliseo, pero sube al cielo en un torbellino.",
+    "reference": "2 Reyes 2:11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "Según el Evangelio de Juan, el propio Jesús bautizaba.",
+    "vrai": false,
+    "explication": "Juan aclara que quienes bautizaban eran sus discípulos.",
+    "reference": "Juan 4:1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "Jesús le cambia a Saulo el nombre por Pablo en el camino de Damasco.",
+    "vrai": false,
+    "explication": "Jesús lo llama Saulo. Mucho después, los Hechos dicen que Saulo «también es Pablo».",
+    "reference": "Hechos 9:4; 13:9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "Los doce hijos de Jacob tienen todos la misma madre.",
+    "vrai": false,
+    "explication": "Tienen cuatro madres: Lea, Raquel, Bilha y Zilpa.",
+    "reference": "Génesis 35:22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "La Biblia cuenta la muerte de Enoc, el padre de Matusalén.",
+    "vrai": false,
+    "explication": "Camina con Dios, y luego Dios se lo lleva. La carta a los Hebreos dice que no vio la muerte.",
+    "reference": "Génesis 5:24; Hebreos 11:5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "Marcos y Lucas estaban entre los doce apóstoles.",
+    "vrai": false,
+    "explication": "Ninguno de los dos está en la lista. Mateo y Juan, sí.",
+    "reference": "Lucas 6:13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "Naamán queda sano tras sumergirse tres veces en el Jordán.",
+    "vrai": false,
+    "explication": "Eliseo le había dicho que se lavara allí siete veces.",
+    "reference": "2 Reyes 5:10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "Moisés es mayor que su hermano Aarón.",
+    "vrai": false,
+    "explication": "Ante el Faraón, Moisés tiene ochenta años y Aarón ochenta y tres.",
+    "reference": "Éxodo 7:7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "Pablo escribió de su puño y letra toda la carta a los Romanos.",
+    "vrai": false,
+    "explication": "La dictó. Tercio, que la escribía, incluso añade su propio saludo.",
+    "reference": "Romanos 16:22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "Isaac es el único hijo de Abraham.",
+    "vrai": false,
+    "explication": "También está Ismael, hijo de Agar, y seis hijos que tuvo con Cetura.",
+    "reference": "Génesis 16:15; 25:1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "En hebreo, el libro de Ester nunca nombra a Dios.",
+    "vrai": true,
+    "explication": "Mardoqueo solo habla de una liberación que vendrá «de otra parte».",
+    "reference": "Ester 4:14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "Nehemías y el pueblo reconstruyen el muro de Jerusalén en menos de dos meses.",
+    "vrai": true,
+    "explication": "La obra se termina en cincuenta y dos días, a pesar de las amenazas.",
+    "reference": "Nehemías 6:15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "El capítulo más largo de la Biblia es un salmo.",
+    "vrai": true,
+    "explication": "Es el Salmo 119, con sus 176 versículos.",
+    "reference": "Salmo 119:1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "En la Biblia, una burra le habla a su dueño.",
+    "vrai": true,
+    "explication": "La burra de Balaam le pregunta por qué le ha pegado tres veces.",
+    "reference": "Números 22:28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "Bernabé es un sobrenombre: su verdadero nombre era José.",
+    "vrai": true,
+    "explication": "Los apóstoles le dieron ese sobrenombre a un levita de Chipre.",
+    "reference": "Hechos 4:36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "Jeremías compra un campo mientras el enemigo asedia Jerusalén.",
+    "vrai": true,
+    "explication": "Con ese gesto, Dios anuncia que el pueblo volverá a vivir en el país.",
+    "reference": "Jeremías 32:2, 9, 15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "A los ochenta y cinco años, Caleb dice que aún está listo para pelear.",
+    "vrai": true,
+    "explication": "Le pide a Josué el monte que Dios le había prometido.",
+    "reference": "Josué 14:10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "Josías llega a ser rey a los ocho años.",
+    "vrai": true,
+    "explication": "Reina treinta y un años en Jerusalén.",
+    "reference": "2 Reyes 22:1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "Hay una frase de Jesús que está en los Hechos y no en los Evangelios.",
+    "vrai": true,
+    "explication": "«Más bienaventurada cosa es dar que recibir»: es Pablo quien la transmite.",
+    "reference": "Hechos 20:35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "El padre de Timoteo era griego.",
+    "vrai": true,
+    "explication": "Su madre era una mujer judía que se había hecho cristiana.",
+    "reference": "Hechos 16:1"
+  }
+]

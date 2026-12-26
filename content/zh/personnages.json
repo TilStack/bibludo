@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "noe",
+    "niveau": 1,
+    "nom": "挪亚",
+    "suspects": [
+      "亚伯拉罕",
+      "摩西",
+      "亚当",
+      "雅各",
+      "约伯",
+      "以诺",
+      "约书亚"
+    ],
+    "indices": [
+      {
+        "texte": "我与神同行。",
+        "reference": "创世记 6:9"
+      },
+      {
+        "texte": "我筑了一座坛，向耶和华献祭。",
+        "reference": "创世记 8:20"
+      },
+      {
+        "texte": "我有三个儿子。",
+        "reference": "创世记 6:10"
+      },
+      {
+        "texte": "我等了很久，水才退去。",
+        "reference": "创世记 8:6-12"
+      },
+      {
+        "texte": "我造了方舟。",
+        "reference": "创世记 6:14"
+      }
+    ],
+    "explication": "Enoch also walked with God, and Abraham also built altars."
+  },
+  {
+    "id": "moise",
+    "niveau": 1,
+    "nom": "摩西",
+    "suspects": [
+      "约瑟",
+      "亚伦",
+      "约书亚",
+      "大卫",
+      "雅各",
+      "以利亚",
+      "撒母耳"
+    ],
+    "indices": [
+      {
+        "texte": "我给岳父放羊。",
+        "reference": "出埃及记 3:1"
+      },
+      {
+        "texte": "我在王宫里长大，那位王却不是我本族的人。",
+        "reference": "出埃及记 2:10"
+      },
+      {
+        "texte": "我觉得自己不会说话。",
+        "reference": "出埃及记 4:10"
+      },
+      {
+        "texte": "神从燃烧的荆棘中对我说话。",
+        "reference": "出埃及记 3:4"
+      },
+      {
+        "texte": "我领受了十诫。",
+        "reference": "出埃及记 34:28"
+      }
+    ],
+    "explication": "David and Jacob also looked after flocks, and Joseph also lived at Pharaoh's court."
+  },
+  {
+    "id": "david",
+    "niveau": 1,
+    "nom": "大卫",
+    "suspects": [
+      "约瑟",
+      "扫罗",
+      "所罗门",
+      "摩西",
+      "基甸",
+      "撒母耳",
+      "阿摩司"
+    ],
+    "indices": [
+      {
+        "texte": "我给父亲放羊。",
+        "reference": "撒母耳记上 16:11"
+      },
+      {
+        "texte": "撒母耳把油倒在我头上。",
+        "reference": "撒母耳记上 16:13"
+      },
+      {
+        "texte": "我弹琴，使一位王舒畅。",
+        "reference": "撒母耳记上 16:23"
+      },
+      {
+        "texte": "约拿单是我最好的朋友。",
+        "reference": "撒母耳记上 18:1"
+      },
+      {
+        "texte": "我打败了歌利亚。",
+        "reference": "撒母耳记上 17:49-50"
+      }
+    ],
+    "explication": "Joseph, Moses and Amos also looked after flocks, and Saul was also anointed by Samuel."
+  },
+  {
+    "id": "jonas",
+    "niveau": 1,
+    "nom": "约拿",
+    "suspects": [
+      "保罗",
+      "耶利米",
+      "以利亚",
+      "彼得",
+      "阿摩司",
+      "以赛亚",
+      "何西阿"
+    ],
+    "indices": [
+      {
+        "texte": "神差遣我去对外邦人说话。",
+        "reference": "约拿书 1:1-2"
+      },
+      {
+        "texte": "我在海上遇到了大风暴。",
+        "reference": "约拿书 1:4"
+      },
+      {
+        "texte": "我灰心得只求一死。",
+        "reference": "约拿书 4:3"
+      },
+      {
+        "texte": "我坐船逃避神。",
+        "reference": "约拿书 1:3"
+      },
+      {
+        "texte": "一条大鱼把我吞了。",
+        "reference": "约拿书 1:17"
+      }
+    ],
+    "explication": "Paul also went through a storm on a ship, and Elijah also asked to die."
+  },
+  {
+    "id": "marie",
+    "niveau": 1,
+    "nom": "马利亚",
+    "suspects": [
+      "伊利莎白",
+      "哈拿",
+      "撒拉",
+      "马大",
+      "路得",
+      "利百加",
+      "拉结"
+    ],
+    "indices": [
+      {
+        "texte": "我用优美的话语颂赞神。",
+        "reference": "路加福音 1:46-55"
+      },
+      {
+        "texte": "天使告诉我，我要生一个孩子。",
+        "reference": "路加福音 1:30-31"
+      },
+      {
+        "texte": "我去探望亲戚伊利莎白。",
+        "reference": "路加福音 1:39-40"
+      },
+      {
+        "texte": "我和丈夫、孩子一起逃到埃及。",
+        "reference": "马太福音 2:14"
+      },
+      {
+        "texte": "我把头生的儿子放在马槽里。",
+        "reference": "路加福音 2:7"
+      }
+    ],
+    "explication": "Hannah and Elisabeth also blessed God for the birth of a child."
+  },
+  {
+    "id": "pierre",
+    "niveau": 1,
+    "nom": "彼得",
+    "suspects": [
+      "约翰",
+      "安得烈",
+      "雅各（使徒）",
+      "腓力",
+      "多马",
+      "马太",
+      "保罗"
+    ],
+    "indices": [
+      {
+        "texte": "耶稣呼召我的时候，我是渔夫。",
+        "reference": "马太福音 4:18-19"
+      },
+      {
+        "texte": "我在山上看见耶稣的脸面发光。",
+        "reference": "马太福音 17:1-2"
+      },
+      {
+        "texte": "耶稣治好了我的岳母。",
+        "reference": "马太福音 8:14-15"
+      },
+      {
+        "texte": "我在水面上走，后来害怕了。",
+        "reference": "马太福音 14:29-30"
+      },
+      {
+        "texte": "鸡叫以前，我三次不认耶稣。",
+        "reference": "马太福音 26:74-75"
+      }
+    ],
+    "explication": "John, James and Andrew were also fishermen, and the first two were also on the mountain."
+  },
+  {
+    "id": "joseph",
+    "niveau": 1,
+    "nom": "约瑟",
+    "suspects": [
+      "但以理",
+      "耶利米",
+      "摩西",
+      "保罗",
+      "尼希米",
+      "雅各",
+      "大卫"
+    ],
+    "indices": [
+      {
+        "texte": "我被人带离家乡，身不由己。",
+        "reference": "创世记 37:28"
+      },
+      {
+        "texte": "我没有做错事，却坐了监。",
+        "reference": "创世记 39:20"
+      },
+      {
+        "texte": "我给一位王解梦。",
+        "reference": "创世记 41:25"
+      },
+      {
+        "texte": "我在七个丰年里让人积蓄粮食。",
+        "reference": "创世记 41:47-49"
+      },
+      {
+        "texte": "卖掉我的是我的亲哥哥们。",
+        "reference": "创世记 45:4"
+      }
+    ],
+    "explication": "Daniel was also taken far from home and explained dreams to a king."
+  },
+  {
+    "id": "daniel",
+    "niveau": 1,
+    "nom": "但以理",
+    "suspects": [
+      "约瑟",
+      "尼希米",
+      "以西结",
+      "耶利米",
+      "以赛亚",
+      "以利亚",
+      "撒母耳"
+    ],
+    "indices": [
+      {
+        "texte": "我远离家乡，服侍外邦的王。",
+        "reference": "但以理书 1:3-6"
+      },
+      {
+        "texte": "我给一位王解梦。",
+        "reference": "但以理书 2:28"
+      },
+      {
+        "texte": "我不肯吃王的膳食。",
+        "reference": "但以理书 1:8"
+      },
+      {
+        "texte": "虽然有禁令，我还是一天三次祷告。",
+        "reference": "但以理书 6:10"
+      },
+      {
+        "texte": "我和狮子一起过了一夜。",
+        "reference": "但以理书 6:16-22"
+      }
+    ],
+    "explication": "Joseph and Nehemiah also served a foreign king, and Joseph also explained dreams."
+  },
+  {
+    "id": "esther",
+    "niveau": 1,
+    "nom": "以斯帖",
+    "suspects": [
+      "路得",
+      "底波拉",
+      "瓦实提",
+      "喇合",
+      "亚比该",
+      "哈拿",
+      "利百加"
+    ],
+    "indices": [
+      {
+        "texte": "圣经说我容貌俊美。",
+        "reference": "以斯帖记 2:7"
+      },
+      {
+        "texte": "我住在波斯王的宫里。",
+        "reference": "以斯帖记 2:16-17"
+      },
+      {
+        "texte": "我请王来赴宴席。",
+        "reference": "以斯帖记 5:4"
+      },
+      {
+        "texte": "堂兄末底改把我养大。",
+        "reference": "以斯帖记 2:7"
+      },
+      {
+        "texte": "我冒死去见王，为要救我的同胞。",
+        "reference": "以斯帖记 4:16"
+      }
+    ],
+    "explication": "Vashti was queen before her, in the same palace."
+  },
+  {
+    "id": "samson",
+    "niveau": 1,
+    "nom": "参孙",
+    "suspects": [
+      "撒母耳",
+      "基甸",
+      "大卫",
+      "扫罗",
+      "耶弗他",
+      "约书亚",
+      "以撒"
+    ],
+    "indices": [
+      {
+        "texte": "我出生以前，我母亲不能生育。",
+        "reference": "士师记 13:2-3"
+      },
+      {
+        "texte": "我杀死过一头狮子。",
+        "reference": "士师记 14:5-6"
+      },
+      {
+        "texte": "我喜欢给人出谜语。",
+        "reference": "士师记 14:12"
+      },
+      {
+        "texte": "不可用剃刀剃我的头。",
+        "reference": "士师记 13:5"
+      },
+      {
+        "texte": "大利拉探出了我力气的秘密。",
+        "reference": "士师记 16:18-19"
+      }
+    ],
+    "explication": "Samuel didn't cut his hair either, and David also killed a lion."
+  },
+  {
+    "id": "ruth",
+    "niveau": 2,
+    "nom": "路得",
+    "suspects": [
+      "喇合",
+      "撒拉",
+      "以斯帖",
+      "哈拿",
+      "利百加",
+      "底波拉",
+      "拉结"
+    ],
+    "indices": [
+      {
+        "texte": "我是外邦女子，马太把我写进了耶稣的家谱。",
+        "reference": "马太福音 1:5"
+      },
+      {
+        "texte": "我的第一个丈夫死了。",
+        "reference": "路得记 1:4-5"
+      },
+      {
+        "texte": "我离开本国，跟随一个我所爱的人。",
+        "reference": "路得记 1:16"
+      },
+      {
+        "texte": "我跟在收割的人后面拾麦穗。",
+        "reference": "路得记 2:3"
+      },
+      {
+        "texte": "拿俄米是我的婆婆。",
+        "reference": "路得记 1:22"
+      }
+    ],
+    "explication": "Rahab was also a foreigner named among the ancestors of Jesus."
+  },
+  {
+    "id": "abraham",
+    "niveau": 2,
+    "nom": "亚伯拉罕",
+    "suspects": [
+      "雅各",
+      "以撒",
+      "挪亚",
+      "摩西",
+      "罗得",
+      "约瑟",
+      "约伯"
+    ],
+    "indices": [
+      {
+        "texte": "我住帐棚，有很多牛羊。",
+        "reference": "创世记 13:2-5"
+      },
+      {
+        "texte": "神给我改了名字。",
+        "reference": "创世记 17:5"
+      },
+      {
+        "texte": "我在树下接待了三位客人。",
+        "reference": "创世记 18:1-4"
+      },
+      {
+        "texte": "我一百岁的时候生了儿子。",
+        "reference": "创世记 21:5"
+      },
+      {
+        "texte": "神应许我的后裔像天上的星那样多。",
+        "reference": "创世记 15:5"
+      }
+    ],
+    "explication": "Jacob also had his name changed and left his country, and Isaac also had children late."
+  },
+  {
+    "id": "jacob",
+    "niveau": 2,
+    "nom": "雅各",
+    "suspects": [
+      "亚伯拉罕",
+      "以撒",
+      "以扫",
+      "约瑟",
+      "摩西",
+      "拉班",
+      "大卫"
+    ],
+    "indices": [
+      {
+        "texte": "我给岳父放羊。",
+        "reference": "创世记 30:29-31"
+      },
+      {
+        "texte": "神给我起了新名字。",
+        "reference": "创世记 32:28"
+      },
+      {
+        "texte": "为了娶心爱的女子，我做了许多年的工。",
+        "reference": "创世记 29:20"
+      },
+      {
+        "texte": "我有十二个儿子。",
+        "reference": "创世记 35:23-26"
+      },
+      {
+        "texte": "父亲眼睛昏花，我就假扮成哥哥。",
+        "reference": "创世记 27:18-23"
+      }
+    ],
+    "explication": "Moses also looked after his father-in-law's flocks, and Abraham was also given a new name."
+  },
+  {
+    "id": "samuel",
+    "niveau": 2,
+    "nom": "撒母耳",
+    "suspects": [
+      "参孙",
+      "大卫",
+      "以利亚",
+      "拿单",
+      "亚伦",
+      "约书亚",
+      "耶利米"
+    ],
+    "indices": [
+      {
+        "texte": "我出生以前，我母亲不能生育。",
+        "reference": "撒母耳记上 1:5-20"
+      },
+      {
+        "texte": "我是先知，也是以色列的士师。",
+        "reference": "撒母耳记上 3:20、7:15"
+      },
+      {
+        "texte": "我在神的殿里长大，跟着一位老祭司。",
+        "reference": "撒母耳记上 2:11"
+      },
+      {
+        "texte": "我膏立了两位王。",
+        "reference": "撒母耳记上 10:1、16:13"
+      },
+      {
+        "texte": "我小时候回答说：“请说，仆人敬听！”",
+        "reference": "撒母耳记上 3:10"
+      }
+    ],
+    "explication": "Samson's mother also could not have children at first, and Nathan was also a prophet in the days of David."
+  },
+  {
+    "id": "salomon",
+    "niveau": 2,
+    "nom": "所罗门",
+    "suspects": [
+      "大卫",
+      "扫罗",
+      "希西家",
+      "约西亚",
+      "罗波安",
+      "亚哈",
+      "希律"
+    ],
+    "indices": [
+      {
+        "texte": "我在耶路撒冷作王。",
+        "reference": "列王纪上 2:12"
+      },
+      {
+        "texte": "我非常富有。",
+        "reference": "列王纪上 10:23"
+      },
+      {
+        "texte": "许多箴言是我写的。",
+        "reference": "列王纪上 4:32"
+      },
+      {
+        "texte": "有一位女王从远方来，用难题问我。",
+        "reference": "列王纪上 10:1"
+      },
+      {
+        "texte": "我建造了耶路撒冷的第一座圣殿。",
+        "reference": "列王纪上 6:1"
+      }
+    ],
+    "explication": "Hezekiah and Josiah had the temple repaired, but they did not build it."
+  },
+  {
+    "id": "elie",
+    "niveau": 2,
+    "nom": "以利亚",
+    "suspects": [
+      "以利沙",
+      "摩西",
+      "耶利米",
+      "约拿",
+      "撒母耳",
+      "以赛亚",
+      "阿摩司"
+    ],
+    "indices": [
+      {
+        "texte": "我让一位母亲死去的儿子活了过来。",
+        "reference": "列王纪上 17:22-23"
+      },
+      {
+        "texte": "我灰心得只求一死。",
+        "reference": "列王纪上 19:4"
+      },
+      {
+        "texte": "我在山上显现，站在耶稣旁边。",
+        "reference": "马太福音 17:3"
+      },
+      {
+        "texte": "乌鸦给我叼饼和肉来。",
+        "reference": "列王纪上 17:6"
+      },
+      {
+        "texte": "我乘旋风升天。",
+        "reference": "列王纪下 2:11"
+      }
+    ],
+    "explication": "Elisha also gave a child back to his mother, and Moses also appeared beside Jesus."
+  },
+  {
+    "id": "paul",
+    "niveau": 2,
+    "nom": "保罗",
+    "suspects": [
+      "彼得",
+      "司提反",
+      "巴拿巴",
+      "西拉",
+      "腓力",
+      "路加",
+      "提摩太"
+    ],
+    "indices": [
+      {
+        "texte": "我在好几个国家传讲耶稣。",
+        "reference": "使徒行传 13:4-5"
+      },
+      {
+        "texte": "我因为信仰坐过监。",
+        "reference": "使徒行传 16:23"
+      },
+      {
+        "texte": "我会做帐棚。",
+        "reference": "使徒行传 18:3"
+      },
+      {
+        "texte": "我遇到船难，活了下来。",
+        "reference": "使徒行传 27:41-44"
+      },
+      {
+        "texte": "我信主以前，曾经逼迫信徒。",
+        "reference": "使徒行传 9:1-5"
+      }
+    ],
+    "explication": "Peter was also put in prison, and Silas sang with Paul in the one at Philippi."
+  },
+  {
+    "id": "jean-baptiste",
+    "niveau": 2,
+    "nom": "施洗约翰",
+    "suspects": [
+      "彼得",
+      "约翰（使徒）",
+      "安得烈",
+      "以利亚",
+      "耶稣",
+      "司提反",
+      "腓力"
+    ],
+    "indices": [
+      {
+        "texte": "我说了真话，因此被杀。",
+        "reference": "马可福音 6:18-27"
+      },
+      {
+        "texte": "我给许多人施洗。",
+        "reference": "马可福音 1:5"
+      },
+      {
+        "texte": "天使把我出生的消息告诉了我父亲。",
+        "reference": "路加福音 1:13"
+      },
+      {
+        "texte": "我吃的是蝗虫和野蜜。",
+        "reference": "马太福音 3:4"
+      },
+      {
+        "texte": "耶稣来到约旦河，受了我的洗。",
+        "reference": "马太福音 3:13"
+      }
+    ],
+    "explication": "Stephen also died for telling the truth, and Philip also baptised."
+  },
+  {
+    "id": "zachee",
+    "niveau": 2,
+    "nom": "撒该",
+    "suspects": [
+      "马太",
+      "尼哥德慕",
+      "拉撒路",
+      "巴底买",
+      "长大麻风的西门",
+      "睚鲁",
+      "亚利马太的约瑟"
+    ],
+    "indices": [
+      {
+        "texte": "耶稣到我家里住。",
+        "reference": "路加福音 19:5-6"
+      },
+      {
+        "texte": "我很有钱。",
+        "reference": "路加福音 19:2"
+      },
+      {
+        "texte": "人们说我是罪人。",
+        "reference": "路加福音 19:7"
+      },
+      {
+        "texte": "我在耶利哥收税。",
+        "reference": "路加福音 19:1-2"
+      },
+      {
+        "texte": "我爬上桑树看耶稣。",
+        "reference": "路加福音 19:4"
+      }
+    ],
+    "explication": "Matthew also collected taxes, and Bartimaeus also met Jesus in Jericho."
+  },
+  {
+    "id": "josue",
+    "niveau": 2,
+    "nom": "约书亚",
+    "suspects": [
+      "迦勒",
+      "摩西",
+      "基甸",
+      "亚伦",
+      "扫罗",
+      "参孙",
+      "撒母耳"
+    ],
+    "indices": [
+      {
+        "texte": "我带领百姓打仗。",
+        "reference": "出埃及记 17:9-10"
+      },
+      {
+        "texte": "我和以色列人一起出了埃及。",
+        "reference": "民数记 14:30"
+      },
+      {
+        "texte": "我和另外十一个人去窥探应许之地。",
+        "reference": "民数记 13:8-16"
+      },
+      {
+        "texte": "我接替了摩西。",
+        "reference": "约书亚记 1:1-2"
+      },
+      {
+        "texte": "耶利哥的城墙在我面前倒塌。",
+        "reference": "约书亚记 6:20"
+      }
+    ],
+    "explication": "Caleb also explored the promised land and went into it."
+  },
+  {
+    "id": "gedeon",
+    "niveau": 3,
+    "nom": "基甸",
+    "suspects": [
+      "摩西",
+      "参孙",
+      "耶弗他",
+      "巴拉",
+      "扫罗",
+      "大卫",
+      "约书亚"
+    ],
+    "indices": [
+      {
+        "texte": "我觉得自己太微小，担不起神给我的使命。",
+        "reference": "士师记 6:15"
+      },
+      {
+        "texte": "我把以色列人从仇敌手里救出来。",
+        "reference": "士师记 8:28"
+      },
+      {
+        "texte": "我偷偷打麦子的时候，天使对我说话。",
+        "reference": "士师记 6:11-12"
+      },
+      {
+        "texte": "我用一团羊毛求证据。",
+        "reference": "士师记 6:36-40"
+      },
+      {
+        "texte": "我带三百人打败了米甸人。",
+        "reference": "士师记 7:7"
+      }
+    ],
+    "explication": "Moses also felt too small for his mission, and Saul also came from a humble family."
+  },
+  {
+    "id": "rahab",
+    "niveau": 3,
+    "nom": "喇合",
+    "suspects": [
+      "路得",
+      "底波拉",
+      "雅亿",
+      "以斯帖",
+      "亚比该",
+      "她玛",
+      "大利拉"
+    ],
+    "indices": [
+      {
+        "texte": "我不是以色列人，却帮助了他们。",
+        "reference": "约书亚记 2:1-4"
+      },
+      {
+        "texte": "马太把我写进了耶稣的家谱。",
+        "reference": "马太福音 1:5"
+      },
+      {
+        "texte": "希伯来书把我的信心当作榜样。",
+        "reference": "希伯来书 11:31"
+      },
+      {
+        "texte": "我把两个人藏在房顶上。",
+        "reference": "约书亚记 2:4-6"
+      },
+      {
+        "texte": "窗户上的朱红线绳救了我全家。",
+        "reference": "约书亚记 2:18"
+      }
+    ],
+    "explication": "Ruth and Tamar are also named among the ancestors of Jesus, and Jael also helped Israel without being an Israelite."
+  },
+  {
+    "id": "anne",
+    "niveau": 3,
+    "nom": "哈拿",
+    "suspects": [
+      "撒拉",
+      "拉结",
+      "利百加",
+      "伊利莎白",
+      "马利亚",
+      "拿俄米",
+      "路得"
+    ],
+    "indices": [
+      {
+        "texte": "我盼了很久才有儿子。",
+        "reference": "撒母耳记上 1:5"
+      },
+      {
+        "texte": "我丈夫还有另一个妻子，她有儿女。",
+        "reference": "撒母耳记上 1:2"
+      },
+      {
+        "texte": "儿子生下来以后，我用歌颂赞神。",
+        "reference": "撒母耳记上 2:1"
+      },
+      {
+        "texte": "我祷告的时候，有人以为我喝醉了。",
+        "reference": "撒母耳记上 1:13-15"
+      },
+      {
+        "texte": "我把儿子撒母耳献给耶和华。",
+        "reference": "撒母耳记上 1:20-28"
+      }
+    ],
+    "explication": "Sarah, Rachel, Rebekah and Elisabeth also waited a long time for a child."
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "nom": "尼希米",
+    "suspects": [
+      "以斯拉",
+      "但以理",
+      "约瑟",
+      "所罗巴伯",
+      "末底改",
+      "耶利米",
+      "以西结"
+    ],
+    "indices": [
+      {
+        "texte": "我住在外邦的帝国里，离耶路撒冷很远。",
+        "reference": "尼希米记 1:1-3"
+      },
+      {
+        "texte": "我为波斯王做事。",
+        "reference": "尼希米记 2:1"
+      },
+      {
+        "texte": "王准许我去耶路撒冷。",
+        "reference": "尼希米记 2:5-6"
+      },
+      {
+        "texte": "我是王的酒政，给王递酒。",
+        "reference": "尼希米记 1:11、2:1"
+      },
+      {
+        "texte": "我带人用五十二天修好了耶路撒冷的城墙。",
+        "reference": "尼希米记 6:15"
+      }
+    ],
+    "explication": "Ezra also went to Jerusalem with the permission of a king of Persia, and Daniel and Mordecai also lived close to a foreign king."
+  },
+  {
+    "id": "elisee",
+    "niveau": 3,
+    "nom": "以利沙",
+    "suspects": [
+      "以利亚",
+      "撒母耳",
+      "摩西",
+      "拿单",
+      "以赛亚",
+      "约拿",
+      "阿摩司"
+    ],
+    "indices": [
+      {
+        "texte": "因为我，一个寡妇的油没有用完。",
+        "reference": "列王纪下 4:1-7"
+      },
+      {
+        "texte": "我从干地上走过约旦河。",
+        "reference": "列王纪下 2:14"
+      },
+      {
+        "texte": "我让一位母亲死去的儿子活了过来。",
+        "reference": "列王纪下 4:32-37"
+      },
+      {
+        "texte": "我正赶着牛耕地，一位先知呼召了我。",
+        "reference": "列王纪上 19:19"
+      },
+      {
+        "texte": "我叫乃缦在约旦河里洗七次。",
+        "reference": "列王纪下 5:10"
+      }
+    ],
+    "explication": "Elijah also made a widow's oil last, gave a child back to his mother and crossed the Jordan on dry ground."
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "底波拉",
+    "suspects": [
+      "雅亿",
+      "以斯帖",
+      "哈拿",
+      "米利暗",
+      "户勒大",
+      "喇合",
+      "亚比该"
+    ],
+    "indices": [
+      {
+        "texte": "我的故事和以色列的一次大胜仗有关。",
+        "reference": "士师记 4:14-15"
+      },
+      {
+        "texte": "圣经称我为女先知。",
+        "reference": "士师记 4:4"
+      },
+      {
+        "texte": "得胜以后，我唱了一首歌。",
+        "reference": "士师记 5:1"
+      },
+      {
+        "texte": "没有我同去，巴拉就不肯上阵。",
+        "reference": "士师记 4:8"
+      },
+      {
+        "texte": "我坐在棕树下，作以色列的士师。",
+        "reference": "士师记 4:4-5"
+      }
+    ],
+    "explication": "Miriam and Huldah were also prophetesses, and Jael played a part in the same battle."
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "司提反",
+    "suspects": [
+      "腓力",
+      "雅各（使徒）",
+      "彼得",
+      "保罗",
+      "巴拿巴",
+      "西拉",
+      "施洗约翰"
+    ],
+    "indices": [
+      {
+        "texte": "我因为信仰被捉拿。",
+        "reference": "使徒行传 6:12"
+      },
+      {
+        "texte": "我在百姓中行了神迹。",
+        "reference": "使徒行传 6:8"
+      },
+      {
+        "texte": "我是被选出来管理饭食的七个人之一。",
+        "reference": "使徒行传 6:2-5"
+      },
+      {
+        "texte": "我的面貌好像天使的面貌。",
+        "reference": "使徒行传 6:15"
+      },
+      {
+        "texte": "我被石头打死的时候，还为打我的人祷告。",
+        "reference": "使徒行传 7:59-60"
+      }
+    ],
+    "explication": "Philip was also one of the seven, and James and John the Baptist were also put to death."
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "nom": "巴拿巴",
+    "suspects": [
+      "西拉",
+      "提摩太",
+      "路加",
+      "司提反",
+      "腓力",
+      "马可",
+      "亚波罗"
+    ],
+    "indices": [
+      {
+        "texte": "我和保罗一起出行。",
+        "reference": "使徒行传 13:2-4"
+      },
+      {
+        "texte": "我是利未人，生在塞浦路斯。",
+        "reference": "使徒行传 4:36"
+      },
+      {
+        "texte": "我卖了田地，帮助教会里穷乏的人。",
+        "reference": "使徒行传 4:37"
+      },
+      {
+        "texte": "在路司得，众人把我当成宙斯。",
+        "reference": "使徒行传 14:12"
+      },
+      {
+        "texte": "使徒给我起了名字，意思是“劝慰子”。",
+        "reference": "使徒行传 4:36"
+      }
+    ],
+    "explication": "Silas, Timothy and Luke also travelled with Paul."
+  },
+  {
+    "id": "lydie",
+    "niveau": 3,
+    "nom": "吕底亚",
+    "suspects": [
+      "百基拉",
+      "多加",
+      "非比",
+      "马大",
+      "抹大拉的马利亚",
+      "友妮基",
+      "大马哩"
+    ],
+    "indices": [
+      {
+        "texte": "我接待保罗住在我家。",
+        "reference": "使徒行传 16:15"
+      },
+      {
+        "texte": "我有自己的生意。",
+        "reference": "使徒行传 16:14"
+      },
+      {
+        "texte": "我和别的妇女在河边祷告。",
+        "reference": "使徒行传 16:13"
+      },
+      {
+        "texte": "我和全家在腓立比受了洗。",
+        "reference": "使徒行传 16:12-15"
+      },
+      {
+        "texte": "我卖紫色布。",
+        "reference": "使徒行传 16:14"
+      }
+    ],
+    "explication": "Priscilla also had a trade and welcomed Paul into her home."
+  },
+  {
+    "id": "jeremie",
+    "niveau": 3,
+    "nom": "耶利米",
+    "suspects": [
+      "以赛亚",
+      "以西结",
+      "但以理",
+      "阿摩司",
+      "何西阿",
+      "约拿",
+      "弥迦"
+    ],
+    "indices": [
+      {
+        "texte": "神差遣我去警告他的百姓。",
+        "reference": "耶利米书 1:7"
+      },
+      {
+        "texte": "我出身祭司家庭。",
+        "reference": "耶利米书 1:1"
+      },
+      {
+        "texte": "我觉得自己太年轻，不会说话。",
+        "reference": "耶利米书 1:6"
+      },
+      {
+        "texte": "我被人扔进满是淤泥的牢狱。",
+        "reference": "耶利米书 38:6"
+      },
+      {
+        "texte": "我口述，巴录把我的话写下来。",
+        "reference": "耶利米书 36:4"
+      }
+    ],
+    "explication": "Ezekiel was also a priest, and God also sent Isaiah and Amos to warn his people."
+  }
+]

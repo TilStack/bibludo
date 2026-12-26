@@ -19,7 +19,7 @@ chaqueLangue((langue) => {
     for (const q of questions) {
       assert.equal(new Set([q.bonne, ...q.mauvaises]).size, 4, q.id);
       assert.ok([1, 2, 3].includes(q.niveau), q.id);
-      assert.ok(q.question.endsWith("?") && q.explication && VERSET.test(q.reference), q.id);
+      assert.ok(/[?？]$/.test(q.question) && q.explication && VERSET.test(q.reference), q.id);
     }
   });
 

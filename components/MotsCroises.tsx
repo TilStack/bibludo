@@ -2,7 +2,7 @@
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
-  creerCroises, type MotACroiser, motTrouve, pointsCroises, POINTS_MOT, premieresLettresOffertes, PRIX_LETTRE, SCORE_MAXIMUM,
+  clavierDe, creerCroises, type MotACroiser, motTrouve, pointsCroises, POINTS_MOT, premieresLettresOffertes, PRIX_LETTRE, SCORE_MAXIMUM,
 } from "@/lib/mots-croises";
 import { enLettres } from "@/lib/mots-meles";
 import type { Niveau } from "@/lib/quiz";
@@ -32,10 +32,14 @@ export function MotsCroises({ mots }: { mots: MotACroiser[] }) {
 }
 
 function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau; rejouer: () => void }) {
-  const { motsCroises: t, partie: commun, auNiveau } = useTextes();
-  const [{ grille, offertes }] = useState(() => {
+  const { motsCroises: t, partie: commun, auNiveau, ponctuation } = useTextes();
+  const [{ grille, offertes, clavier }] = useState(() => {
     const creee = creerCroises(mots, niveau, dejaVus("mots-croises"));
-    return { grille: creee, offertes: premieresLettresOffertes(niveau) ? creee.mots.map((m) => m.cases[0]) : [] };
+    return {
+      grille: creee,
+      offertes: premieresLettresOffertes(niveau) ? creee.mots.map((m) => m.cases[0]) : [],
+      clavier: t.clavier ? [...t.clavier] : clavierDe(creee, mots),
+    };
   });
   const [lettres, setLettres] = useState(() => grille.lettres.map((l, c) => (offertes.includes(c) ? l : "")));
   const [devoilees, setDevoilees] = useState<number[]>([]);
@@ -91,7 +95,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
     const nouveaux = grille.mots.filter((m) => juste(m) && !trouves.includes(m));
     if (nouveaux.length > 0) {
       for (const m of nouveaux) marquerVu("mots-croises", m.mot);
-      setMessage(t.bravo(nouveaux.map((m) => `${m.mot}, ${m.reference}`).join(". ")));
+      setMessage(t.bravo(nouveaux.map((m) => `${m.mot}${ponctuation.virgule}${m.reference}`).join(ponctuation.point)));
       sonJuste();
     }
     if (juste(mot)) {
@@ -177,7 +181,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
     return (
       <PageJeu {...PAGE} points={points}>
         <Resultat titreRef={titreRef} points={points} maximum={SCORE_MAXIMUM} record={record} rejouer={rejouer}>
-          {commun.motsTrouves(trouves.length, grille.mots.length)}, {auNiveau(niveau)}. {t.conseil(POINTS_MOT, PRIX_LETTRE)}
+          {commun.motsTrouves(trouves.length, grille.mots.length)}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.conseil(POINTS_MOT, PRIX_LETTRE)}
         </Resultat>
       </PageJeu>
     );
@@ -212,7 +216,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
           <div role="status" className="croises-indice">
             {!termine && (
               <>
-                <div>{t.sens(mot.numero, mot.vertical)}, {commun.lettres(mot.cases.length)}</div>
+                <div>{t.sens(mot.numero, mot.vertical)}{ponctuation.virgule}{commun.lettres(mot.cases.length)}</div>
                 <p key={actif}>{typo(mot.indice)}</p>
               </>
             )}
@@ -228,7 +232,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
           ) : (
             <>
               <div className="clavier" role="group" aria-label={t.nomClavier}>
-                {[...t.clavier].map((l) => <button key={l} type="button" onClick={() => ecrire(l)}>{l}</button>)}
+                {clavier.map((l) => <button key={l} type="button" onClick={() => ecrire(l)}>{l}</button>)}
                 <button type="button" className="clavier-effacer" onClick={effacer}>{t.effacer}</button>
               </div>
               <div className="actions">
@@ -245,7 +249,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
                   <strong>{m.numero}</strong>
                   <span>
                     {typo(m.indice)}
-                    {(trouves.includes(m) || abandon) && <small>{m.mot}, {m.reference}</small>}
+                    {(trouves.includes(m) || abandon) && <small>{m.mot}{ponctuation.virgule}{m.reference}</small>}
                   </span>
                 </button>
               ))}

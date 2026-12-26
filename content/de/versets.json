@@ -1,0 +1,512 @@
+[
+  {
+    "id": "genese-1-1",
+    "niveau": 1,
+    "texte": "Am [Anfang] schuf Gott [Himmel] und [Erde].",
+    "intrus": [
+      "Abend",
+      "Wasser",
+      "Licht"
+    ],
+    "reference": "1. Mose 1,1"
+  },
+  {
+    "id": "psaume-23-1",
+    "niveau": 1,
+    "texte": "Der [HERR] ist mein [Hirte]; mir wird nichts [mangeln].",
+    "intrus": [
+      "König",
+      "Freund",
+      "geschehen"
+    ],
+    "reference": "Psalm 23,1"
+  },
+  {
+    "id": "psaume-23-2",
+    "niveau": 1,
+    "texte": "Er weidet mich auf grüner [Aue]\nund führet mich zum [frischen] [Wasser].",
+    "intrus": [
+      "Insel",
+      "tiefen",
+      "Brunnen"
+    ],
+    "reference": "Psalm 23,2"
+  },
+  {
+    "id": "psaume-119-105",
+    "niveau": 1,
+    "texte": "Dein [Wort] ist meines Fußes [Leuchte]\nund ein Licht auf meinem [Wege].",
+    "intrus": [
+      "Name",
+      "Stütze",
+      "Haupte"
+    ],
+    "reference": "Psalm 119,105"
+  },
+  {
+    "id": "jean-3-16",
+    "niveau": 1,
+    "texte": "Also hat Gott die [Welt] geliebt, daß er seinen eingeborenen [Sohn] gab, auf daß alle, die an ihn [glauben], nicht verloren werden, sondern das ewige Leben haben.",
+    "intrus": [
+      "Menschen",
+      "Engel",
+      "denken"
+    ],
+    "reference": "Johannes 3,16"
+  },
+  {
+    "id": "philippiens-4-13",
+    "niveau": 1,
+    "texte": "Ich [vermag] [alles] durch den, der mich [mächtig] macht, Christus.",
+    "intrus": [
+      "glaube",
+      "vieles",
+      "fröhlich"
+    ],
+    "reference": "Philipper 4,13"
+  },
+  {
+    "id": "matthieu-7-7",
+    "niveau": 1,
+    "texte": "[Bittet], so wird euch gegeben; [suchet], so werdet ihr finden; [klopfet] an, so wird euch aufgetan.",
+    "intrus": [
+      "Redet",
+      "laufet",
+      "klaget"
+    ],
+    "reference": "Matthäus 7,7"
+  },
+  {
+    "id": "jean-14-6",
+    "niveau": 1,
+    "texte": "Ich bin der [Weg] und die [Wahrheit] und das [Leben]; niemand kommt zum Vater denn durch mich.",
+    "intrus": [
+      "Hirte",
+      "Tür",
+      "Licht"
+    ],
+    "reference": "Johannes 14,6"
+  },
+  {
+    "id": "matthieu-5-14",
+    "niveau": 1,
+    "texte": "Ihr seid das [Licht] der [Welt]. Es kann die Stadt, die auf einem [Berge] liegt, nicht verborgen sein.",
+    "intrus": [
+      "Salz",
+      "Freude",
+      "Felsen"
+    ],
+    "reference": "Matthäus 5,14"
+  },
+  {
+    "id": "matthieu-11-28",
+    "niveau": 1,
+    "texte": "Kommet her zu mir alle, die ihr [mühselig] und [beladen] seid; ich will euch [erquicken].",
+    "intrus": [
+      "hungrig",
+      "gefangen",
+      "speisen"
+    ],
+    "reference": "Matthäus 11,28"
+  },
+  {
+    "id": "luc-2-11",
+    "niveau": 1,
+    "texte": "Denn euch ist heute der [Heiland] [geboren], welcher ist Christus, der HERR, in der [Stadt] Davids.",
+    "intrus": [
+      "Prophet",
+      "erschienen",
+      "Hütte"
+    ],
+    "reference": "Lukas 2,11"
+  },
+  {
+    "id": "luc-2-14",
+    "niveau": 1,
+    "texte": "Ehre sei Gott in der [Höhe] und [Frieden] auf Erden und den [Menschen] ein Wohlgefallen.",
+    "intrus": [
+      "Stille",
+      "Freude",
+      "Engeln"
+    ],
+    "reference": "Lukas 2,14"
+  },
+  {
+    "id": "psaume-121-2",
+    "niveau": 1,
+    "texte": "Meine [Hilfe] kommt von dem HERRN, der [Himmel] und [Erde] gemacht hat.",
+    "intrus": [
+      "Freude",
+      "Berge",
+      "Meer"
+    ],
+    "reference": "Psalm 121,2"
+  },
+  {
+    "id": "matthieu-19-14",
+    "niveau": 1,
+    "texte": "Lasset die [Kindlein] zu mir [kommen] und wehret ihnen nicht, denn solcher ist das [Reich] Gottes.",
+    "intrus": [
+      "Lämmer",
+      "laufen",
+      "Haus"
+    ],
+    "reference": "Matthäus 19,14"
+  },
+  {
+    "id": "1-jean-4-8",
+    "niveau": 1,
+    "texte": "Wer nicht [liebhat], der [kennt] Gott nicht; denn Gott ist [Liebe].",
+    "intrus": [
+      "zuhört",
+      "sucht",
+      "Licht"
+    ],
+    "reference": "1. Johannes 4,8"
+  },
+  {
+    "id": "exode-20-12",
+    "niveau": 2,
+    "texte": "Du sollst deinen [Vater] und deine [Mutter] ehren, auf daß du [lange] lebest in dem Lande, das dir der HERR, dein Gott, gibt.",
+    "intrus": [
+      "Bruder",
+      "Schwester",
+      "fröhlich"
+    ],
+    "reference": "2. Mose 20,12"
+  },
+  {
+    "id": "josue-1-9",
+    "niveau": 2,
+    "texte": "Laß dir nicht [grauen] und [entsetze] dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du [tun] wirst.",
+    "intrus": [
+      "raten",
+      "beeile",
+      "sagen"
+    ],
+    "reference": "Josua 1,9"
+  },
+  {
+    "id": "psaume-23-4",
+    "niveau": 2,
+    "texte": "Und ob ich schon wanderte im finstern [Tal], fürchte ich kein [Unglück]; denn du bist bei mir, dein Stecken und dein Stab [trösten] mich.",
+    "intrus": [
+      "Wald",
+      "Gewitter",
+      "führen"
+    ],
+    "reference": "Psalm 23,4"
+  },
+  {
+    "id": "psaume-46-2",
+    "niveau": 2,
+    "texte": "Gott ist unsre [Zuversicht] und [Stärke]. Eine Hilfe in den großen [Nöten], die uns getroffen haben.",
+    "intrus": [
+      "Burg",
+      "Freude",
+      "Stürmen"
+    ],
+    "reference": "Psalm 46,2"
+  },
+  {
+    "id": "proverbes-3-5",
+    "niveau": 2,
+    "texte": "Verlaß dich auf den [HERRN] von ganzem [Herzen] und verlaß dich nicht auf deinen [Verstand].",
+    "intrus": [
+      "Freund",
+      "Geist",
+      "Reichtum"
+    ],
+    "reference": "Sprüche 3,5"
+  },
+  {
+    "id": "proverbes-15-1",
+    "niveau": 2,
+    "texte": "Eine [linde] Antwort stillt den [Zorn]; aber ein [hartes] Wort richtet Grimm an.",
+    "intrus": [
+      "kluge",
+      "Sturm",
+      "falsches"
+    ],
+    "reference": "Sprüche 15,1"
+  },
+  {
+    "id": "romains-8-28",
+    "niveau": 2,
+    "texte": "Wir wissen aber, daß denen, die Gott [lieben], alle Dinge zum [Besten] dienen, denen, die nach dem Vorsatz [berufen] sind.",
+    "intrus": [
+      "suchen",
+      "Frieden",
+      "gesegnet"
+    ],
+    "reference": "Römer 8,28"
+  },
+  {
+    "id": "romains-12-12",
+    "niveau": 2,
+    "texte": "Seid [fröhlich] in Hoffnung, [geduldig] in Trübsal, haltet an am [Gebet].",
+    "intrus": [
+      "sicher",
+      "schweigsam",
+      "Fasten"
+    ],
+    "reference": "Römer 12,12"
+  },
+  {
+    "id": "1-corinthiens-13-13",
+    "niveau": 2,
+    "texte": "Nun aber bleibt [Glaube], [Hoffnung], Liebe, diese drei; aber die Liebe ist die [größte] unter ihnen.",
+    "intrus": [
+      "Friede",
+      "Freude",
+      "schönste"
+    ],
+    "reference": "1. Korinther 13,13"
+  },
+  {
+    "id": "matthieu-5-9",
+    "niveau": 2,
+    "texte": "Selig sind die [Friedfertigen]; denn sie werden Gottes [Kinder] [heißen].",
+    "intrus": [
+      "Barmherzigen",
+      "Freunde",
+      "hören"
+    ],
+    "reference": "Matthäus 5,9"
+  },
+  {
+    "id": "matthieu-5-16",
+    "niveau": 2,
+    "texte": "Also laßt euer [Licht] leuchten vor den Leuten, daß sie eure guten [Werke] sehen und euren Vater im Himmel [preisen].",
+    "intrus": [
+      "Lampe",
+      "Herzen",
+      "bitten"
+    ],
+    "reference": "Matthäus 5,16"
+  },
+  {
+    "id": "jeremie-29-11",
+    "niveau": 2,
+    "texte": "Denn ich weiß wohl, was ich für Gedanken über euch habe, [spricht] der HERR: Gedanken des [Friedens] und nicht des [Leidens].",
+    "intrus": [
+      "singt",
+      "Zornes",
+      "Reichtums"
+    ],
+    "reference": "Jeremia 29,11"
+  },
+  {
+    "id": "jean-8-12",
+    "niveau": 2,
+    "texte": "Ich bin das Licht der [Welt]; wer mir [nachfolgt], der wird nicht wandeln in der [Finsternis].",
+    "intrus": [
+      "Völker",
+      "zuhört",
+      "Wüste"
+    ],
+    "reference": "Johannes 8,12"
+  },
+  {
+    "id": "2-corinthiens-5-17",
+    "niveau": 2,
+    "texte": "Darum, ist jemand in Christo, so ist er eine neue [Kreatur]; das [Alte] ist [vergangen], siehe, es ist alles neu geworden!",
+    "intrus": [
+      "Seele",
+      "Böse",
+      "vergeben"
+    ],
+    "reference": "2. Korinther 5,17"
+  },
+  {
+    "id": "psaume-133-1",
+    "niveau": 2,
+    "texte": "Siehe, wie [fein] und [lieblich] ist's, daß [Brüder] einträchtig beieinander wohnen!",
+    "intrus": [
+      "selten",
+      "wichtig",
+      "Freunde"
+    ],
+    "reference": "Psalm 133,1"
+  },
+  {
+    "id": "psaume-1-3",
+    "niveau": 3,
+    "texte": "Der ist wie ein [Baum], gepflanzt an den Wasserbächen, der seine [Frucht] bringt zu seiner [Zeit], und seine [Blätter] verwelken nicht.",
+    "intrus": [
+      "Weinstock",
+      "Ernte",
+      "Freude",
+      "Zweige"
+    ],
+    "reference": "Psalm 1,3"
+  },
+  {
+    "id": "psaume-139-14",
+    "niveau": 3,
+    "texte": "Ich [danke] dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine [Werke], und das [erkennt] meine [Seele] wohl.",
+    "intrus": [
+      "singe",
+      "Gedanken",
+      "vergißt",
+      "Hand"
+    ],
+    "reference": "Psalm 139,14"
+  },
+  {
+    "id": "proverbes-17-22",
+    "niveau": 3,
+    "texte": "Ein [fröhlich] Herz macht das [Leben] lustig; aber ein [betrübter] Mut vertrocknet das [Gebein].",
+    "intrus": [
+      "geduldig",
+      "Fest",
+      "neidischer",
+      "Auge"
+    ],
+    "reference": "Sprüche 17,22"
+  },
+  {
+    "id": "proverbes-22-6",
+    "niveau": 3,
+    "texte": "Wie man einen [Knaben] [gewöhnt], so [läßt] er nicht davon, wenn er [alt] wird.",
+    "intrus": [
+      "Mann",
+      "straft",
+      "weiß",
+      "reich"
+    ],
+    "reference": "Sprüche 22,6"
+  },
+  {
+    "id": "esaie-9-5",
+    "niveau": 3,
+    "texte": "Denn uns ist ein [Kind] geboren, ein [Sohn] ist uns gegeben, und die [Herrschaft] ist auf seiner [Schulter].",
+    "intrus": [
+      "König",
+      "Heiland",
+      "Krone",
+      "Stirn"
+    ],
+    "reference": "Jesaja 9,5"
+  },
+  {
+    "id": "esaie-40-31",
+    "niveau": 3,
+    "texte": "Aber die auf den HERRN [harren], kriegen neue [Kraft], daß sie auffahren mit Flügeln wie [Adler], daß sie laufen und nicht [matt] werden.",
+    "intrus": [
+      "zürnen",
+      "Hoffnung",
+      "Tauben",
+      "traurig"
+    ],
+    "reference": "Jesaja 40,31"
+  },
+  {
+    "id": "esaie-53-5",
+    "niveau": 3,
+    "texte": "Aber er ist um unsrer [Missetat] willen [verwundet] und um unsrer Sünde willen zerschlagen. Die [Strafe] liegt auf ihm, auf daß wir Frieden hätten, und durch seine Wunden sind wir [geheilt].",
+    "intrus": [
+      "Angst",
+      "verkauft",
+      "Trauer",
+      "gerichtet"
+    ],
+    "reference": "Jesaja 53,5"
+  },
+  {
+    "id": "lamentations-3-22",
+    "niveau": 3,
+    "texte": "Die [Güte] des HERRN ist's, daß wir nicht gar aus sind; seine [Barmherzigkeit] hat noch kein Ende, sondern sie ist alle [Morgen] neu, und deine [Treue] ist groß.",
+    "intrus": [
+      "Hand",
+      "Verheißung",
+      "Jahre",
+      "Macht"
+    ],
+    "reference": "Klagelieder 3,22-23"
+  },
+  {
+    "id": "michee-6-8",
+    "niveau": 3,
+    "texte": "Es ist dir gesagt, Mensch, was [gut] ist und was der HERR von dir fordert, nämlich Gottes [Wort] halten und [Liebe] üben und [demütig] sein vor deinem Gott.",
+    "intrus": [
+      "neu",
+      "Tage",
+      "Geduld",
+      "tapfer"
+    ],
+    "reference": "Micha 6,8"
+  },
+  {
+    "id": "sophonie-3-17",
+    "niveau": 3,
+    "texte": "Denn der HERR, dein Gott, ist bei dir, ein starker [Heiland]; er wird sich über dich [freuen] und dir freundlich sein und [vergeben] und wird über dir mit [Schall] fröhlich sein.",
+    "intrus": [
+      "Krieger",
+      "wundern",
+      "dienen",
+      "Posaunen"
+    ],
+    "reference": "Zephanja 3,17"
+  },
+  {
+    "id": "philippiens-4-6",
+    "niveau": 3,
+    "texte": "[Sorget] nichts! sondern in allen Dingen lasset eure [Bitten] im [Gebet] und Flehen mit [Danksagung] vor Gott kund werden.",
+    "intrus": [
+      "Redet",
+      "Sünden",
+      "Fasten",
+      "Tränen"
+    ],
+    "reference": "Philipper 4,6"
+  },
+  {
+    "id": "ephesiens-2-8",
+    "niveau": 3,
+    "texte": "Denn aus [Gnade] seid ihr [selig] geworden durch den [Glauben], und das nicht aus euch: Gottes [Gabe] ist es.",
+    "intrus": [
+      "Furcht",
+      "reich",
+      "Gehorsam",
+      "Gesetz"
+    ],
+    "reference": "Epheser 2,8"
+  },
+  {
+    "id": "2-timothee-1-7",
+    "niveau": 3,
+    "texte": "Denn Gott hat uns nicht gegeben den Geist der [Furcht], sondern der [Kraft] und der [Liebe] und der [Zucht].",
+    "intrus": [
+      "Trauer",
+      "Freude",
+      "Hoffnung",
+      "Ehre"
+    ],
+    "reference": "2. Timotheus 1,7"
+  },
+  {
+    "id": "hebreux-4-12",
+    "niveau": 3,
+    "texte": "Denn das Wort Gottes ist [lebendig] und kräftig und schärfer denn kein zweischneidig [Schwert], und dringt durch, bis daß es scheidet [Seele] und Geist, auch [Mark] und Bein.",
+    "intrus": [
+      "heilig",
+      "Messer",
+      "Himmel",
+      "Blut"
+    ],
+    "reference": "Hebräer 4,12"
+  },
+  {
+    "id": "hebreux-11-1",
+    "niveau": 3,
+    "texte": "Es ist aber der [Glaube] eine gewisse [Zuversicht] des, das man [hofft], und ein Nichtzweifeln an dem, das man nicht [sieht].",
+    "intrus": [
+      "Friede",
+      "Freude",
+      "verliert",
+      "sagt"
+    ],
+    "reference": "Hebräer 11,1"
+  }
+]

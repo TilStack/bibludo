@@ -5,7 +5,7 @@ import {
   pointsMots, REGLES, type Theme, trouver,
 } from "../lib/mots-meles.ts";
 import type { Niveau } from "../lib/quiz.ts";
-import { chaqueLangue, lireContenu, VERSET } from "./langues.ts";
+import { chaqueLangue, cite, lireContenu, motDeGrille, VERSET } from "./langues.ts";
 
 const niveaux: Niveau[] = [0, 1, 2];
 const envers = (mot: string) => [...mot].reverse().join("");
@@ -18,9 +18,10 @@ chaqueLangue((langue) => {
     for (const theme of themes) {
       const mots = theme.mots.map((m) => enLettres(m.mot));
       assert.equal(new Set(mots).size, 10, theme.id);
-      for (const m of theme.mots) assert.ok(m.indice && VERSET.test(m.reference), m.mot);
+      for (const m of theme.mots) assert.ok(m.indice && VERSET.test(m.reference) && !cite(enLettres(m.indice), enLettres(m.mot), langue), m.mot);
       for (const mot of mots) {
-        assert.match(mot, /^[A-Z]{4,9}$/);
+        assert.match(mot, motDeGrille(langue));
+        assert.notEqual(mot, envers(mot), "un palindrome se lirait deux fois");
         for (const autre of mots) {
           if (autre !== mot) assert.ok(!autre.includes(mot) && !autre.includes(envers(mot)), `${mot} dans ${autre}`);
         }
@@ -35,7 +36,7 @@ chaqueLangue((langue) => {
           const { lignes, mots, directions } = REGLES[niveau];
           const grille = creerGrille(theme, niveau, langue);
           assert.equal(grille.lettres.length, COLONNES * lignes);
-          assert.ok(grille.lettres.every((l) => /^[A-Z]$/.test(l)));
+          assert.ok(grille.lettres.every((l) => (langue === "zh" ? /^\p{Script=Han}$/u : /^[A-Z]$/).test(l)));
           assert.equal(grille.mots.length, mots);
           for (const m of grille.mots) {
             assert.deepEqual(trouver(grille.lettres, enLettres(m.mot)), [m.cases]);

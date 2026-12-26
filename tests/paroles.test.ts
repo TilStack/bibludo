@@ -14,7 +14,7 @@ chaqueLangue((langue) => {
     assert.equal(new Set(liste.map((p) => p.parole)).size, liste.length);
     for (const p of liste) {
       assert.ok(p.contexte && p.explication, p.id);
-      assert.match(p.parole, /[.?!]$/, p.id);
+      assert.match(p.parole, /[.?!。？！]$/, p.id);
       assert.match(p.reference, VERSET, p.id);
     }
   });

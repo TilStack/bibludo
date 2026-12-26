@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { type CSSProperties, useRef, useState } from "react";
 import { chercherJeux, decorDe, type Jeu, JEUX, TYPES, type TypeJeu } from "@/lib/jeux";
+import { sansCesures } from "@/lib/texte";
 import { EnTete } from "./EnTete";
 import { Lien, useLangue, useTextes } from "./Langue";
 
@@ -19,7 +20,7 @@ export function Catalogue() {
   const [choisi, setChoisi] = useState(JEUX[0]);
   const affiche = useRef<HTMLElement>(null);
 
-  const jeux = chercherJeux(JEUX, nom, texte, type);
+  const jeux = chercherJeux(JEUX, (jeu) => sansCesures(nom(jeu)), texte, type);
   const rangs = TYPES.map((genre) => ({ type: genre, jeux: jeux.filter((jeu) => jeu.type === genre) })).filter((r) => r.jeux.length > 0);
 
   function choisir(jeu: Jeu) {
@@ -43,7 +44,7 @@ export function Catalogue() {
           <h2 key={`nom-${choisi.id}`}>{nom(choisi)}</h2>
           <p key={`texte-${choisi.id}`}>{t.jeux[choisi.id].texte}</p>
           {choisi.lien ? (
-            <Lien className="affiche-jouer" href={choisi.lien} aria-label={t.catalogue.jouerA(nom(choisi))}>{t.site.jouer}</Lien>
+            <Lien className="affiche-jouer" href={choisi.lien} aria-label={t.catalogue.jouerA(sansCesures(nom(choisi)))}>{t.site.jouer}</Lien>
           ) : (
             <div className="affiche-bientot">{t.catalogue.bientot}</div>
           )}

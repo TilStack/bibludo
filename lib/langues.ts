@@ -5,6 +5,10 @@
 export const LANGUES = {
   fr: { nom: "Français", region: "fr_FR" },
   en: { nom: "English", region: "en_GB" },
+  de: { nom: "Deutsch", region: "de_DE" },
+  es: { nom: "Español", region: "es_ES" },
+  it: { nom: "Italiano", region: "it_IT" },
+  zh: { nom: "简体中文", region: "zh_CN" },
 } as const;
 
 export type Langue = keyof typeof LANGUES;
