@@ -19,9 +19,10 @@
   .contenu > :nth-child(2) { animation-delay: .06s; }
   .contenu > :nth-child(3) { animation-delay: .12s; }
   .bouton, .jouer, .jeu, .rond, .cafe, .retour, .vignette, .affiche-jouer, .filtres button, .choix button,
-  .reponses button, .qui-noms button, .vrai-choix button, .montants button { transition: scale .15s, translate .15s, background-color .2s, opacity .2s; }
+  .reponses button, .qui-noms button, .vrai-choix button, .montants button, .tetes button, .mots-libres button { transition: scale .15s, translate .15s, background-color .2s, opacity .2s; }
   .bouton:not(:disabled):active, .jouer:active, .jeu:active, .rond:active, .cafe:active, .retour:active, .vignette:active,
-  .affiche-jouer:active, .filtres button:active, .reponses button:not(:disabled):active, .qui-noms button:not(:disabled):active { scale: .95; }
+  .affiche-jouer:active, .filtres button:active, .reponses button:not(:disabled):active, .qui-noms button:not(:disabled):active,
+  .tetes button:not(:disabled):active, .mots-libres button:active { scale: .95; }
   .retour:active { translate: -4px 0; }
   .vagues { left: -4%; width: 108%; animation: houle-page 7s ease-in-out infinite alternate; }
   @keyframes houle-page { from { translate: -2.5% 0; } to { translate: 2.5% 6px; } }
@@ -100,6 +101,16 @@
   .arche-pont svg { animation: retourne .25s ease-out; }
   .arche-pont [data-etat="trouvee"] { animation: bravo .5s ease-out; }
   .frise-carte h1, .frise-carte svg { animation: surgit-doux .4s ease-out; }
+  .bulle { animation: surgit-doux .4s ease-out; }
+  .tetes button { animation: monte .35s ease-out backwards; }
+  .tetes button:nth-child(2) { animation-delay: .06s; }
+  .tetes button:nth-child(3) { animation-delay: .12s; }
+  .tetes button:nth-child(4) { animation-delay: .18s; }
+  .tetes [data-etat="juste"], .trou[data-etat="juste"] { animation: bravo .45s ease-out; }
+  .tetes [data-etat="faux"], .trou[data-etat="faux"], .verset-message[data-etat="faux"] { animation: secoue .4s; }
+  .parchemin { animation: deroule .5s ease-out; }
+  @keyframes deroule { from { opacity: 0; scale: 1 .3; } }
+  .trou[data-etat="rempli"] { animation: surgit .3s ease-out; }
 
   /* Résultat */
   .resultat { position: relative; overflow: hidden; }

@@ -1,7 +1,7 @@
 import type { Niveau } from "./quiz";
 import { ecrire, lire } from "./stockage";
 
-export type JeuMarque = "quiz" | "mots-meles" | "qui-suis-je" | "vrai-faux" | "memory" | "livres" | "frise";
+export type JeuMarque = "quiz" | "mots-meles" | "qui-suis-je" | "vrai-faux" | "memory" | "livres" | "frise" | "qui-a-dit" | "verset-a-trous";
 type Records = Partial<Record<Niveau, number>>;
 
 /** Enregistre le score et indique le record précédent de ce niveau. */
@@ -13,7 +13,7 @@ export function enregistrerScore(jeu: JeuMarque, niveau: Niveau, points: number)
   return ancien;
 }
 
-/** Questions, thèmes, personnages, affirmations ou événements déjà joués, du plus ancien au plus récent. */
+/** Questions, thèmes, personnages, affirmations, événements, paroles ou versets déjà joués, du plus ancien au plus récent. */
 export const dejaVus = (jeu: JeuMarque) => lire<string[]>(`bibludo.${jeu}.vues`, []);
 
 export function marquerVu(jeu: JeuMarque, id: string) {

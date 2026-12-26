@@ -26,11 +26,11 @@ export const JEUX: Jeu[] = [
   { id: "mots-croises", nom: "Mots croisés", type: "Mots", teinte: "#dfeaff", texte: "Neuf mots de la Bible à croiser, avec des indices malins." },
   { id: "memory", nom: "Memory de l'arche", type: "Mémoire", teinte: "#dff4f3", texte: "Retrouve les animaux deux par deux et fais-les monter à bord.", lien: "/jeux/memory" },
   { id: "vrai-faux", nom: "Vrai ou faux", type: "Quiz", teinte: "#e2f5ea", texte: "On croit le savoir, et pourtant. Attention aux idées reçues.", lien: "/jeux/vrai-faux" },
-  { id: "verset-a-trous", nom: "Verset à trous", type: "Mots", teinte: "#ffe7ea", texte: "Complète le parchemin, mais des mots sont en trop." },
+  { id: "verset-a-trous", nom: "Verset à trous", type: "Mots", teinte: "#ffe7ea", texte: "Complète le parchemin, mais des mots sont en trop.", lien: "/jeux/verset-a-trous" },
   { id: "livres", nom: "Les livres en ordre", type: "Réflexion", teinte: "#f7e6cb", texte: "Range l'étagère de la Bible en échangeant les livres.", lien: "/jeux/livres" },
   { id: "labyrinthe", nom: "Labyrinthe du désert", type: "Réflexion", teinte: "#ffecc0", texte: "Trouve trois cruches d'eau, puis rejoins l'oasis." },
   { id: "frise", nom: "La frise de la Bible", type: "Réflexion", teinte: "#e0ecfa", texte: "Place les événements dans l'ordre. Tu as trois vies.", lien: "/jeux/frise" },
-  { id: "qui-a-dit", nom: "Qui a dit ça\u00a0?", type: "Quiz", teinte: "#ffe3de", texte: "Une parole, quatre personnages. À qui est-elle\u00a0?" },
+  { id: "qui-a-dit", nom: "Qui a dit ça\u00a0?", type: "Quiz", teinte: "#ffe3de", texte: "Une parole, quatre personnages. À qui est-elle\u00a0?", lien: "/jeux/qui-a-dit" },
   { id: "voyages-paul", nom: "Les voyages de Paul", type: "Réflexion", teinte: "#e2f3f0", texte: "Suis l'apôtre de ville en ville et trace sa route." },
 ];
 

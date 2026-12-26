@@ -1,0 +1,842 @@
+[
+  {
+    "id": "cain-gardien",
+    "niveau": 1,
+    "parole": "Suis-je le gardien de mon frère ?",
+    "contexte": "En réponse à une question de Dieu",
+    "bonne": "Caïn",
+    "mauvaises": [
+      "Ésaü",
+      "Joseph",
+      "Adam"
+    ],
+    "explication": "Caïn vient de tuer Abel, et Dieu lui demande où est son frère.",
+    "reference": "Genèse 4.9"
+  },
+  {
+    "id": "ruth-iras",
+    "niveau": 1,
+    "parole": "Où tu iras j'irai, où tu demeureras je demeurerai.",
+    "contexte": "À quelqu'un qui voulait partir seul",
+    "bonne": "Ruth",
+    "mauvaises": [
+      "Esther",
+      "Naomi",
+      "Rahab"
+    ],
+    "explication": "Ruth refuse de laisser Naomi, sa belle-mère, rentrer seule à Bethléhem.",
+    "reference": "Ruth 1.16"
+  },
+  {
+    "id": "goliath-chien",
+    "niveau": 1,
+    "parole": "Suis-je un chien, pour que tu viennes à moi avec des bâtons ?",
+    "contexte": "Juste avant un combat",
+    "bonne": "Goliath",
+    "mauvaises": [
+      "Samson",
+      "Pharaon",
+      "Saül"
+    ],
+    "explication": "Le géant se moque de David, qui arrive avec son bâton et sa fronde.",
+    "reference": "1 Samuel 17.43"
+  },
+  {
+    "id": "david-javelot",
+    "niveau": 1,
+    "parole": "Tu marches contre moi avec l'épée, la lance et le javelot ; et moi, je marche contre toi au nom de l'Éternel des armées.",
+    "contexte": "Face à un ennemi bien mieux armé",
+    "bonne": "David",
+    "mauvaises": [
+      "Samson",
+      "Gédéon",
+      "Josué"
+    ],
+    "explication": "David répond à Goliath avant de le vaincre avec une fronde et une pierre.",
+    "reference": "1 Samuel 17.45"
+  },
+  {
+    "id": "marie-servante",
+    "niveau": 1,
+    "parole": "Je suis la servante du Seigneur ; qu'il me soit fait selon ta parole !",
+    "contexte": "À un messager",
+    "bonne": "Marie",
+    "mauvaises": [
+      "Élisabeth",
+      "Anne",
+      "Marthe"
+    ],
+    "explication": "Marie répond à l'ange Gabriel, qui lui annonce la naissance de Jésus.",
+    "reference": "Luc 1.38"
+  },
+  {
+    "id": "thomas-seigneur",
+    "niveau": 1,
+    "parole": "Mon Seigneur et mon Dieu !",
+    "contexte": "Après avoir refusé de croire sans voir",
+    "bonne": "Thomas",
+    "mauvaises": [
+      "Pierre",
+      "Paul",
+      "Nathanaël"
+    ],
+    "explication": "Huit jours plus tôt, Thomas ne croyait pas que Jésus était ressuscité.",
+    "reference": "Jean 20.28"
+  },
+  {
+    "id": "samuel-ecoute",
+    "niveau": 1,
+    "parole": "Parle, car ton serviteur écoute.",
+    "contexte": "Pendant la nuit",
+    "bonne": "Samuel",
+    "mauvaises": [
+      "David",
+      "Ésaïe",
+      "Joseph"
+    ],
+    "explication": "Le jeune Samuel croyait que le prêtre Éli l'appelait. C'était Dieu.",
+    "reference": "1 Samuel 3.10"
+  },
+  {
+    "id": "pierre-christ",
+    "niveau": 1,
+    "parole": "Tu es le Christ, le Fils du Dieu vivant.",
+    "contexte": "En réponse à une question de Jésus",
+    "bonne": "Pierre",
+    "mauvaises": [
+      "Thomas",
+      "Zachée",
+      "Paul"
+    ],
+    "explication": "Jésus vient de demander à ses disciples : « Et vous, qui dites-vous que je suis ? »",
+    "reference": "Matthieu 16.16"
+  },
+  {
+    "id": "pierre-connais",
+    "niveau": 1,
+    "parole": "Je ne connais pas cet homme.",
+    "contexte": "La nuit, dans une cour",
+    "bonne": "Pierre",
+    "mauvaises": [
+      "Pilate",
+      "Thomas",
+      "Nicodème"
+    ],
+    "explication": "C'est la troisième fois que Pierre renie Jésus. Aussitôt, le coq chante.",
+    "reference": "Matthieu 26.74"
+  },
+  {
+    "id": "adam-femme",
+    "niveau": 1,
+    "parole": "La femme que tu as mise auprès de moi m'a donné de l'arbre, et j'en ai mangé.",
+    "contexte": "Pour s'excuser",
+    "bonne": "Adam",
+    "mauvaises": [
+      "Samson",
+      "Abraham",
+      "Caïn"
+    ],
+    "explication": "Quand Dieu l'interroge, Adam rejette la faute sur Ève.",
+    "reference": "Genèse 3.12"
+  },
+  {
+    "id": "eve-serpent",
+    "niveau": 1,
+    "parole": "Le serpent m'a séduite, et j'en ai mangé.",
+    "contexte": "Pour se justifier",
+    "bonne": "Ève",
+    "mauvaises": [
+      "Sara",
+      "Dalila",
+      "Agar"
+    ],
+    "explication": "Après Adam, Ève aussi accuse quelqu'un d'autre.",
+    "reference": "Genèse 3.13"
+  },
+  {
+    "id": "joseph-bien",
+    "niveau": 1,
+    "parole": "Vous aviez médité de me faire du mal : Dieu l'a changé en bien.",
+    "contexte": "À des gens qui demandent pardon",
+    "bonne": "Joseph",
+    "mauvaises": [
+      "David",
+      "Moïse",
+      "Jacob"
+    ],
+    "explication": "Joseph pardonne à ses frères, qui l'avaient vendu comme esclave.",
+    "reference": "Genèse 50.20"
+  },
+  {
+    "id": "moise-qui",
+    "niveau": 1,
+    "parole": "Qui suis-je, pour aller vers Pharaon, et pour faire sortir d'Égypte les enfants d'Israël ?",
+    "contexte": "Au pied d'une montagne",
+    "bonne": "Moïse",
+    "mauvaises": [
+      "Joseph",
+      "Josué",
+      "Abraham"
+    ],
+    "explication": "Dieu parle à Moïse depuis le buisson en feu et l'envoie libérer son peuple.",
+    "reference": "Exode 3.11"
+  },
+  {
+    "id": "pharaon-eternel",
+    "niveau": 1,
+    "parole": "Qui est l'Éternel, pour que j'obéisse à sa voix, en laissant aller Israël ?",
+    "contexte": "À deux frères venus lui parler",
+    "bonne": "Pharaon",
+    "mauvaises": [
+      "Goliath",
+      "Nebucadnetsar",
+      "Pilate"
+    ],
+    "explication": "Pharaon refuse la demande de Moïse et d'Aaron. Les plaies vont commencer.",
+    "reference": "Exode 5.2"
+  },
+  {
+    "id": "isaac-agneau",
+    "niveau": 1,
+    "parole": "Voici le feu et le bois ; mais où est l'agneau pour l'holocauste ?",
+    "contexte": "En marchant avec son père",
+    "bonne": "Isaac",
+    "mauvaises": [
+      "Jacob",
+      "Samuel",
+      "Joseph"
+    ],
+    "explication": "Isaac interroge Abraham sur le chemin du pays de Morija.",
+    "reference": "Genèse 22.7"
+  },
+  {
+    "id": "jean-agneau",
+    "niveau": 1,
+    "parole": "Voici l'Agneau de Dieu, qui ôte le péché du monde.",
+    "contexte": "En voyant quelqu'un s'approcher",
+    "bonne": "Jean-Baptiste",
+    "mauvaises": [
+      "Pierre",
+      "Siméon",
+      "Paul"
+    ],
+    "explication": "Jean-Baptiste montre Jésus à ceux qui l'entourent.",
+    "reference": "Jean 1.29"
+  },
+  {
+    "id": "pilate-verite",
+    "niveau": 1,
+    "parole": "Qu'est-ce que la vérité ?",
+    "contexte": "Pendant un interrogatoire",
+    "bonne": "Pilate",
+    "mauvaises": [
+      "Thomas",
+      "Agrippa",
+      "Nicodème"
+    ],
+    "explication": "Pilate interroge Jésus, mais sort sans attendre la réponse.",
+    "reference": "Jean 18.38"
+  },
+  {
+    "id": "zachee-pauvres",
+    "niveau": 1,
+    "parole": "Voici, Seigneur, je donne aux pauvres la moitié de mes biens.",
+    "contexte": "Après avoir reçu Jésus chez lui",
+    "bonne": "Zachée",
+    "mauvaises": [
+      "Nicodème",
+      "Pierre",
+      "Salomon"
+    ],
+    "explication": "Ce chef des publicains était monté sur un sycomore pour voir Jésus.",
+    "reference": "Luc 19.8"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "parole": "Mon Dieu a envoyé son ange et fermé la gueule des lions.",
+    "contexte": "Au petit matin, à un roi",
+    "bonne": "Daniel",
+    "mauvaises": [
+      "Samson",
+      "David",
+      "Jonas"
+    ],
+    "explication": "Daniel a passé la nuit dans la fosse aux lions, sans une égratignure.",
+    "reference": "Daniel 6.22"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 1,
+    "parole": "Coupez en deux l'enfant qui vit, et donnez-en la moitié à l'une et la moitié à l'autre.",
+    "contexte": "Pour trancher une dispute",
+    "bonne": "Salomon",
+    "mauvaises": [
+      "Pharaon",
+      "Saül",
+      "Pilate"
+    ],
+    "explication": "Salomon devine ainsi qui est la vraie mère : celle qui préfère laisser l'enfant à l'autre.",
+    "reference": "1 Rois 3.25"
+  },
+  {
+    "id": "esaie-envoie",
+    "niveau": 2,
+    "parole": "Me voici, envoie-moi.",
+    "contexte": "Pendant une vision",
+    "bonne": "Ésaïe",
+    "mauvaises": [
+      "Jérémie",
+      "Jonas",
+      "Samuel"
+    ],
+    "explication": "Le Seigneur demandait : « Qui enverrai-je ? » Ésaïe se propose.",
+    "reference": "Ésaïe 6.8"
+  },
+  {
+    "id": "esther-perirai",
+    "niveau": 2,
+    "parole": "J'entrerai chez le roi, malgré la loi ; et si je dois périr, je périrai.",
+    "contexte": "Après avoir demandé trois jours de jeûne",
+    "bonne": "Esther",
+    "mauvaises": [
+      "Ruth",
+      "Débora",
+      "Rahab"
+    ],
+    "explication": "Personne ne pouvait se présenter devant le roi sans être appelé.",
+    "reference": "Esther 4.16"
+  },
+  {
+    "id": "job-donne",
+    "niveau": 2,
+    "parole": "L'Éternel a donné, et l'Éternel a ôté ; que le nom de l'Éternel soit béni !",
+    "contexte": "Le jour où tout s'écroule",
+    "bonne": "Job",
+    "mauvaises": [
+      "Abraham",
+      "David",
+      "Jacob"
+    ],
+    "explication": "Job vient de perdre ses troupeaux, ses serviteurs et ses enfants.",
+    "reference": "Job 1.21"
+  },
+  {
+    "id": "josue-maison",
+    "niveau": 2,
+    "parole": "Moi et ma maison, nous servirons l'Éternel.",
+    "contexte": "Devant tout le peuple rassemblé",
+    "bonne": "Josué",
+    "mauvaises": [
+      "Moïse",
+      "Caleb",
+      "Gédéon"
+    ],
+    "explication": "À la fin de sa vie, Josué demande à Israël de choisir qui il veut servir.",
+    "reference": "Josué 24.15"
+  },
+  {
+    "id": "jacob-beni",
+    "niveau": 2,
+    "parole": "Je ne te laisserai point aller, que tu ne m'aies béni.",
+    "contexte": "À l'aurore, après une nuit de lutte",
+    "bonne": "Jacob",
+    "mauvaises": [
+      "Ésaü",
+      "Samson",
+      "Isaac"
+    ],
+    "explication": "Jacob a lutté toute la nuit. Il reçoit ce jour-là le nom d'Israël.",
+    "reference": "Genèse 32.26"
+  },
+  {
+    "id": "jacob-lieu",
+    "niveau": 2,
+    "parole": "Certainement, l'Éternel est en ce lieu, et moi, je ne le savais pas !",
+    "contexte": "Au réveil",
+    "bonne": "Jacob",
+    "mauvaises": [
+      "Joseph",
+      "Samuel",
+      "Élie"
+    ],
+    "explication": "Jacob vient de voir en songe une échelle qui touche le ciel.",
+    "reference": "Genèse 28.16"
+  },
+  {
+    "id": "jean-croisse",
+    "niveau": 2,
+    "parole": "Il faut qu'il croisse, et que je diminue.",
+    "contexte": "À ses disciples inquiets",
+    "bonne": "Jean-Baptiste",
+    "mauvaises": [
+      "Pierre",
+      "Paul",
+      "Élie"
+    ],
+    "explication": "Les foules vont maintenant vers Jésus, et Jean-Baptiste s'en réjouit.",
+    "reference": "Jean 3.30"
+  },
+  {
+    "id": "elisabeth-benie",
+    "niveau": 2,
+    "parole": "Tu es bénie entre les femmes, et le fruit de ton sein est béni.",
+    "contexte": "En recevant une visite",
+    "bonne": "Élisabeth",
+    "mauvaises": [
+      "Anne",
+      "Marthe",
+      "Naomi"
+    ],
+    "explication": "Élisabeth, qui attend Jean-Baptiste, accueille sa parente Marie.",
+    "reference": "Luc 1.42"
+  },
+  {
+    "id": "simeon-salut",
+    "niveau": 2,
+    "parole": "Maintenant, Seigneur, tu laisses ton serviteur s'en aller en paix, selon ta parole. Car mes yeux ont vu ton salut.",
+    "contexte": "Avec un bébé dans les bras",
+    "bonne": "Siméon",
+    "mauvaises": [
+      "Abraham",
+      "Nicodème",
+      "Jean-Baptiste"
+    ],
+    "explication": "Siméon attendait de voir le Christ avant de mourir. Il le rencontre au temple.",
+    "reference": "Luc 2.29-30"
+  },
+  {
+    "id": "marthe-seule",
+    "niveau": 2,
+    "parole": "Seigneur, cela ne te fait-il rien que ma sœur me laisse seule pour servir ?",
+    "contexte": "Au milieu des tâches de la maison",
+    "bonne": "Marthe",
+    "mauvaises": [
+      "Marie",
+      "Élisabeth",
+      "Ruth"
+    ],
+    "explication": "Pendant que Marthe s'affaire, sa sœur Marie écoute Jésus.",
+    "reference": "Luc 10.40"
+  },
+  {
+    "id": "etienne-peche",
+    "niveau": 2,
+    "parole": "Seigneur, ne leur impute pas ce péché !",
+    "contexte": "À genoux, sous les pierres",
+    "bonne": "Étienne",
+    "mauvaises": [
+      "Paul",
+      "Pierre",
+      "Jérémie"
+    ],
+    "explication": "Étienne prie pour ceux qui le lapident. Saul, le futur Paul, approuvait ce meurtre.",
+    "reference": "Actes 7.60"
+  },
+  {
+    "id": "pierre-argent",
+    "niveau": 2,
+    "parole": "Je n'ai ni argent, ni or ; mais ce que j'ai, je te le donne.",
+    "contexte": "À l'entrée du temple",
+    "bonne": "Pierre",
+    "mauvaises": [
+      "Paul",
+      "Étienne",
+      "Zachée"
+    ],
+    "explication": "Pierre s'adresse à un boiteux qui demandait l'aumône, et l'homme se met à marcher.",
+    "reference": "Actes 3.6"
+  },
+  {
+    "id": "elie-clocherez",
+    "niveau": 2,
+    "parole": "Jusqu'à quand clocherez-vous des deux côtés ?",
+    "contexte": "Sur une montagne, devant le peuple",
+    "bonne": "Élie",
+    "mauvaises": [
+      "Moïse",
+      "Josué",
+      "Élisée"
+    ],
+    "explication": "Au mont Carmel, Élie demande de choisir entre l'Éternel et Baal.",
+    "reference": "1 Rois 18.21"
+  },
+  {
+    "id": "paul-combat",
+    "niveau": 2,
+    "parole": "J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi.",
+    "contexte": "Dans une lettre, vers la fin de sa vie",
+    "bonne": "Paul",
+    "mauvaises": [
+      "Pierre",
+      "David",
+      "Étienne"
+    ],
+    "explication": "Paul écrit à Timothée, qu'il appelle son enfant bien-aimé.",
+    "reference": "2 Timothée 4.7"
+  },
+  {
+    "id": "jeremie-enfant",
+    "niveau": 2,
+    "parole": "Voici, je ne sais point parler, car je suis un enfant.",
+    "contexte": "Quand Dieu l'appelle",
+    "bonne": "Jérémie",
+    "mauvaises": [
+      "Moïse",
+      "Samuel",
+      "Daniel"
+    ],
+    "explication": "Moïse aussi disait mal parler, mais c'est Jérémie qui se trouve trop jeune.",
+    "reference": "Jérémie 1.6"
+  },
+  {
+    "id": "gedeon-pauvre",
+    "niveau": 2,
+    "parole": "Voici, ma famille est la plus pauvre en Manassé, et je suis le plus petit dans la maison de mon père.",
+    "contexte": "Quand on lui demande de sauver Israël",
+    "bonne": "Gédéon",
+    "mauvaises": [
+      "David",
+      "Saül",
+      "Samson"
+    ],
+    "explication": "Gédéon battra pourtant les Madianites avec trois cents hommes.",
+    "reference": "Juges 6.15"
+  },
+  {
+    "id": "nathan-homme",
+    "niveau": 2,
+    "parole": "Tu es cet homme-là !",
+    "contexte": "À un roi, après une histoire de brebis volée",
+    "bonne": "Nathan",
+    "mauvaises": [
+      "Samuel",
+      "Élie",
+      "Daniel"
+    ],
+    "explication": "Le prophète Nathan fait comprendre à David la faute qu'il a commise.",
+    "reference": "2 Samuel 12.7"
+  },
+  {
+    "id": "esau-ainesse",
+    "niveau": 2,
+    "parole": "Voici, je m'en vais mourir ; à quoi me sert ce droit d'aînesse ?",
+    "contexte": "En rentrant des champs, épuisé",
+    "bonne": "Ésaü",
+    "mauvaises": [
+      "Jacob",
+      "Joseph",
+      "Caïn"
+    ],
+    "explication": "Ésaü cède son droit d'aînesse à Jacob contre un potage de lentilles.",
+    "reference": "Genèse 25.32"
+  },
+  {
+    "id": "jonas-mer",
+    "niveau": 2,
+    "parole": "Prenez-moi, et jetez-moi dans la mer, et la mer se calmera envers vous.",
+    "contexte": "En pleine tempête",
+    "bonne": "Jonas",
+    "mauvaises": [
+      "Paul",
+      "Pierre",
+      "Job"
+    ],
+    "explication": "Jonas fuyait la mission que Dieu lui avait confiée à Ninive.",
+    "reference": "Jonas 1.12"
+  },
+  {
+    "id": "abraham-agneau",
+    "niveau": 2,
+    "parole": "Mon fils, Dieu se pourvoira lui-même de l'agneau pour l'holocauste.",
+    "contexte": "À un enfant qui s'interroge",
+    "bonne": "Abraham",
+    "mauvaises": [
+      "Isaac",
+      "Jacob",
+      "Adam"
+    ],
+    "explication": "Isaac demandait où était l'agneau. Un bélier sera sacrifié à sa place.",
+    "reference": "Genèse 22.8"
+  },
+  {
+    "id": "naomi-vides",
+    "niveau": 3,
+    "parole": "J'étais dans l'abondance à mon départ, et l'Éternel me ramène les mains vides.",
+    "contexte": "De retour dans sa ville",
+    "bonne": "Naomi",
+    "mauvaises": [
+      "Ruth",
+      "Agar",
+      "Sara"
+    ],
+    "explication": "Naomi a perdu son mari et ses deux fils au pays de Moab.",
+    "reference": "Ruth 1.21"
+  },
+  {
+    "id": "naaman-fleuves",
+    "niveau": 3,
+    "parole": "Les fleuves de Damas, l'Abana et le Parpar, ne valent-ils pas mieux que toutes les eaux d'Israël ?",
+    "contexte": "En colère contre un conseil trop simple",
+    "bonne": "Naaman",
+    "mauvaises": [
+      "Nebucadnetsar",
+      "Goliath",
+      "Pharaon"
+    ],
+    "explication": "Élisée lui a dit de se laver sept fois dans le Jourdain pour guérir de sa lèpre.",
+    "reference": "2 Rois 5.12"
+  },
+  {
+    "id": "rahab-bonte",
+    "niveau": 3,
+    "parole": "Jurez-moi par l'Éternel que vous aurez pour la maison de mon père la même bonté que j'ai eue pour vous.",
+    "contexte": "À deux hommes cachés chez elle",
+    "bonne": "Rahab",
+    "mauvaises": [
+      "Débora",
+      "Ruth",
+      "Esther"
+    ],
+    "explication": "Rahab protège les espions envoyés à Jéricho. Sa famille sera épargnée.",
+    "reference": "Josué 2.12"
+  },
+  {
+    "id": "anne-enfant",
+    "niveau": 3,
+    "parole": "C'était pour cet enfant que je priais, et l'Éternel a exaucé la prière que je lui adressais.",
+    "contexte": "En amenant son fils au prêtre",
+    "bonne": "Anne",
+    "mauvaises": [
+      "Sara",
+      "Élisabeth",
+      "Marie"
+    ],
+    "explication": "Anne confie le petit Samuel à Éli, comme elle l'avait promis.",
+    "reference": "1 Samuel 1.27"
+  },
+  {
+    "id": "nehemie-ouvrage",
+    "niveau": 3,
+    "parole": "J'ai un grand ouvrage à exécuter, et je ne puis descendre.",
+    "contexte": "À des ennemis qui veulent l'attirer ailleurs",
+    "bonne": "Néhémie",
+    "mauvaises": [
+      "Salomon",
+      "Moïse",
+      "Daniel"
+    ],
+    "explication": "Néhémie rebâtit la muraille de Jérusalem et flaire le piège.",
+    "reference": "Néhémie 6.3"
+  },
+  {
+    "id": "nebucadnetsar-quatre",
+    "niveau": 3,
+    "parole": "Eh bien, je vois quatre hommes sans liens, qui marchent au milieu du feu.",
+    "contexte": "Stupéfait, devant une fournaise",
+    "bonne": "Nebucadnetsar",
+    "mauvaises": [
+      "Daniel",
+      "Pharaon",
+      "Agrippa"
+    ],
+    "explication": "Il n'avait fait jeter que trois hommes dans la fournaise.",
+    "reference": "Daniel 3.25"
+  },
+  {
+    "id": "sara-rire",
+    "niveau": 3,
+    "parole": "Dieu m'a fait un sujet de rire ; quiconque l'apprendra rira de moi.",
+    "contexte": "Après une naissance",
+    "bonne": "Sara",
+    "mauvaises": [
+      "Élisabeth",
+      "Anne",
+      "Agar"
+    ],
+    "explication": "Sara met Isaac au monde dans sa vieillesse. Son nom évoque le rire.",
+    "reference": "Genèse 21.6"
+  },
+  {
+    "id": "elisee-nombre",
+    "niveau": 3,
+    "parole": "Ne crains point, car ceux qui sont avec nous sont en plus grand nombre que ceux qui sont avec eux.",
+    "contexte": "À un serviteur effrayé",
+    "bonne": "Élisée",
+    "mauvaises": [
+      "Élie",
+      "Gédéon",
+      "Josué"
+    ],
+    "explication": "Une armée entoure la ville, mais Élisée voit des chevaux et des chars de feu.",
+    "reference": "2 Rois 6.16"
+  },
+  {
+    "id": "samson-force",
+    "niveau": 3,
+    "parole": "Souviens-toi de moi, je te prie ; ô Dieu ! donne-moi de la force seulement cette fois.",
+    "contexte": "Dans une dernière prière",
+    "bonne": "Samson",
+    "mauvaises": [
+      "Gédéon",
+      "David",
+      "Goliath"
+    ],
+    "explication": "Aveugle et enchaîné, Samson va faire tomber le bâtiment sur les Philistins.",
+    "reference": "Juges 16.28"
+  },
+  {
+    "id": "dalila-aime",
+    "niveau": 3,
+    "parole": "Comment peux-tu dire : Je t'aime ! puisque ton cœur n'est pas avec moi ?",
+    "contexte": "Pour arracher un secret",
+    "bonne": "Dalila",
+    "mauvaises": [
+      "Sara",
+      "Ève",
+      "Esther"
+    ],
+    "explication": "Dalila veut savoir d'où vient la force de Samson.",
+    "reference": "Juges 16.15"
+  },
+  {
+    "id": "saul-juste",
+    "niveau": 3,
+    "parole": "Tu es plus juste que moi ; car tu m'as fait du bien, et moi je t'ai fait du mal.",
+    "contexte": "À celui qui vient de l'épargner",
+    "bonne": "Saül",
+    "mauvaises": [
+      "Ésaü",
+      "Caïn",
+      "Jonathan"
+    ],
+    "explication": "David aurait pu tuer Saül dans une caverne. Il a seulement coupé un pan de son manteau.",
+    "reference": "1 Samuel 24.17-18"
+  },
+  {
+    "id": "jonathan-nombre",
+    "niveau": 3,
+    "parole": "Rien n'empêche l'Éternel de sauver au moyen d'un petit nombre comme d'un grand nombre.",
+    "contexte": "Avant d'attaquer un poste à deux",
+    "bonne": "Jonathan",
+    "mauvaises": [
+      "Gédéon",
+      "David",
+      "Caleb"
+    ],
+    "explication": "On pense à Gédéon et à ses trois cents hommes, mais c'est Jonathan, seul avec son porteur d'armes.",
+    "reference": "1 Samuel 14.6"
+  },
+  {
+    "id": "caleb-montons",
+    "niveau": 3,
+    "parole": "Montons, emparons-nous du pays, nous y serons vainqueurs !",
+    "contexte": "Quand les autres ont peur",
+    "bonne": "Caleb",
+    "mauvaises": [
+      "Josué",
+      "Moïse",
+      "Gédéon"
+    ],
+    "explication": "Caleb revient d'explorer Canaan. Josué aussi y croyait, mais c'est Caleb qui parle ici.",
+    "reference": "Nombres 13.30"
+  },
+  {
+    "id": "agar-enfant",
+    "niveau": 3,
+    "parole": "Que je ne voie pas mourir mon enfant !",
+    "contexte": "Perdue dans le désert",
+    "bonne": "Agar",
+    "mauvaises": [
+      "Naomi",
+      "Anne",
+      "Rahab"
+    ],
+    "explication": "Agar et Ismaël n'ont plus d'eau. Dieu lui montre alors un puits.",
+    "reference": "Genèse 21.16"
+  },
+  {
+    "id": "mardochee-temps",
+    "niveau": 3,
+    "parole": "Et qui sait si ce n'est pas pour un temps comme celui-ci que tu es parvenue à la royauté ?",
+    "contexte": "À une reine qui hésite",
+    "bonne": "Mardochée",
+    "mauvaises": [
+      "Néhémie",
+      "Nathan",
+      "Daniel"
+    ],
+    "explication": "Mardochée encourage Esther à parler au roi pour sauver les Juifs.",
+    "reference": "Esther 4.14"
+  },
+  {
+    "id": "debora-leve",
+    "niveau": 3,
+    "parole": "Lève-toi, car voici le jour où l'Éternel livre Sisera entre tes mains.",
+    "contexte": "À un chef d'armée",
+    "bonne": "Débora",
+    "mauvaises": [
+      "Samuel",
+      "Josué",
+      "Esther"
+    ],
+    "explication": "La prophétesse Débora donne à Barak le signal de l'attaque.",
+    "reference": "Juges 4.14"
+  },
+  {
+    "id": "nathanael-nazareth",
+    "niveau": 3,
+    "parole": "Peut-il venir de Nazareth quelque chose de bon ?",
+    "contexte": "Quand on lui parle de Jésus",
+    "bonne": "Nathanaël",
+    "mauvaises": [
+      "Thomas",
+      "Pilate",
+      "Gamaliel"
+    ],
+    "explication": "Philippe lui répond : « Viens, et vois. »",
+    "reference": "Jean 1.46"
+  },
+  {
+    "id": "gamaliel-oeuvre",
+    "niveau": 3,
+    "parole": "Si cette entreprise ou cette œuvre vient des hommes, elle se détruira.",
+    "contexte": "Pour calmer une assemblée en colère",
+    "bonne": "Gamaliel",
+    "mauvaises": [
+      "Pilate",
+      "Nicodème",
+      "Étienne"
+    ],
+    "explication": "Le pharisien Gamaliel conseille de laisser partir les apôtres.",
+    "reference": "Actes 5.38"
+  },
+  {
+    "id": "agrippa-chretien",
+    "niveau": 3,
+    "parole": "Tu vas bientôt me persuader de devenir chrétien !",
+    "contexte": "À un prisonnier qui se défend",
+    "bonne": "Agrippa",
+    "mauvaises": [
+      "Pilate",
+      "Gamaliel",
+      "Naaman"
+    ],
+    "explication": "Le roi Agrippa vient d'écouter Paul raconter sa rencontre avec Jésus.",
+    "reference": "Actes 26.28"
+  },
+  {
+    "id": "nicodeme-naitre",
+    "niveau": 3,
+    "parole": "Comment un homme peut-il naître quand il est vieux ?",
+    "contexte": "La nuit, pendant une conversation",
+    "bonne": "Nicodème",
+    "mauvaises": [
+      "Abraham",
+      "Zachée",
+      "Siméon"
+    ],
+    "explication": "Jésus vient de dire à Nicodème qu'il faut naître de nouveau.",
+    "reference": "Jean 3.4"
+  }
+]
