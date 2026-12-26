@@ -1,0 +1,12 @@
+[
+  {"id": "apotres", "titre": "Fische die zwölf Apostel", "reference": "Matthäus 10,2-4", "bons": ["Petrus", "Andreas", "Thomas", "Matthäus", "Thaddäus", "Philippus"], "intrus": ["Lukas", "Markus", "Timotheus", "Barnabas", "Silas"]},
+  {"id": "esprit", "titre": "Fische die Frucht des Geistes", "reference": "Galater 5,22", "bons": ["Liebe", "Freude", "Friede", "Geduld", "Glaube", "Sanftmut"], "intrus": ["Reichtum", "Ruhm", "Macht", "Schönheit", "Erfolg"]},
+  {"id": "moise", "titre": "Fische die Bücher Mose", "reference": "1. bis 5. Mose", "bons": ["Genesis", "Exodus", "Levitikus", "Numeri", "Deuteronomium"], "intrus": ["Josua", "Richter", "Psalmen", "Ruth", "Daniel", "Jesaja"]},
+  {"id": "lettres", "titre": "Fische die Briefe des Paulus", "reference": "Die dreizehn Briefe mit dem Namen des Paulus", "bons": ["Römer", "Galater", "Epheser", "Philipper", "Titus", "Philemon"], "intrus": ["Psalmen", "Jakobus", "Judas", "Markus", "Richter"]},
+  {"id": "rois", "titre": "Fische die Könige von Israel und Juda", "reference": "1. und 2. Samuel, 1. und 2. Könige", "bons": ["Saul", "David", "Salomo", "Josia", "Hiskia", "Ahab"], "intrus": ["Mose", "Aaron", "Josua", "Gideon", "Abraham"]},
+  {"id": "tribus", "titre": "Fische die Söhne Jakobs", "reference": "2. Mose 1,1-5", "bons": ["Ruben", "Simeon", "Levi", "Juda", "Benjamin", "Joseph"], "intrus": ["Esau", "Isaak", "Mose", "Josua", "Samuel"]},
+  {"id": "plaies", "titre": "Fische die Plagen in Ägypten", "reference": "2. Mose 7 bis 12", "bons": ["Blut", "Frösche", "Ungeziefer", "Hagel", "Heuschrecken", "Finsternis"], "intrus": ["Löwen", "Schnee", "Wölfe", "Sintflut", "Schlangen"]},
+  {"id": "armure", "titre": "Fische die Waffenrüstung Gottes", "reference": "Epheser 6,14-17", "bons": ["Gürtel", "Panzer", "Schuhe", "Schild", "Helm", "Schwert"], "intrus": ["Speer", "Bogen", "Schleuder", "Wagen", "Krone"]},
+  {"id": "creation", "titre": "Fische was Gott am Anfang schafft", "reference": "1. Mose 1", "bons": ["Licht", "Meer", "Gras", "Sterne", "Fische", "Vögel"], "intrus": ["Turm", "Schiff", "Schwert", "Wagen", "Krone"]},
+  {"id": "prophetes", "titre": "Fische die Propheten", "reference": "Von Jesaja bis Maleachi", "bons": ["Jesaja", "Jeremia", "Hesekiel", "Hosea", "Amos", "Joel"], "intrus": ["Matthäus", "Salomo", "Kain", "Lukas", "Goliath"]}
+]

@@ -10,13 +10,17 @@ interface Props {
   /** Record à ce niveau avant cette partie. */
   record: number;
   rejouer: () => void;
+  /** Texte du bouton, si « Rejouer » ne convient pas. */
+  bouton?: string;
+  /** Autres boutons, avant « Tous les jeux ». */
+  actions?: React.ReactNode;
   children: React.ReactNode;
 }
 
 const COULEURS = ["#e23b2e", "#ffc629", "#2fa866", "#3f86d4", "#f99b3d"];
 
 /** Positions et rythmes variés, mais fixes. Invisibles si le joueur préfère moins d'animations. */
-function Confettis() {
+export function Confettis() {
   return (
     <div className="confettis" aria-hidden="true">
       {Array.from({ length: 30 }, (_, i) => (
@@ -33,7 +37,7 @@ function Confettis() {
 }
 
 /** Écran de fin commun à tous les jeux. */
-export function Resultat({ titreRef, points, maximum, record, rejouer, children }: Props) {
+export function Resultat({ titreRef, points, maximum, record, rejouer, bouton, actions, children }: Props) {
   const { partie: t, site } = useTextes();
   const n = etoiles(points, maximum);
   const battu = points > record;
@@ -53,7 +57,8 @@ export function Resultat({ titreRef, points, maximum, record, rejouer, children 
         <p><strong>{battu ? (record > 0 ? t.nouveauRecord(record) : t.premierRecord) : t.record(record)}</strong></p>
       )}
       <div className="actions">
-        <button type="button" className="bouton bouton-rouge" onClick={rejouer}>{t.rejouer}</button>
+        <button type="button" className="bouton bouton-rouge" onClick={rejouer}>{bouton ?? t.rejouer}</button>
+        {actions}
         <Lien href="/jeux" className="bouton bouton-doux">{site.tousLesJeux}</Lien>
       </div>
     </section>

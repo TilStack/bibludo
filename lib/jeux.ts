@@ -2,7 +2,7 @@ import type { Textes } from "../textes/index.ts";
 import type { Langue } from "./langues.ts";
 import { sansAccents } from "./texte.ts";
 
-export const TYPES = ["Quiz", "Mots", "Réflexion", "Mémoire"] as const;
+export const TYPES = ["Quiz", "Mots", "Réflexion", "Mémoire", "Adresse", "À plusieurs"] as const;
 export type TypeJeu = (typeof TYPES)[number];
 export type IdJeu = keyof Textes["jeux"];
 
@@ -33,6 +33,12 @@ export const JEUX: Jeu[] = [
   { id: "frise", type: "Réflexion", teinte: "#e0ecfa", lien: "/jeux/frise" },
   { id: "qui-a-dit", type: "Quiz", teinte: "#ffe3de", lien: "/jeux/qui-a-dit" },
   { id: "voyages-paul", type: "Réflexion", teinte: "#e2f3f0", lien: "/jeux/voyages-paul" },
+  { id: "mot-du-jour", type: "Mots", teinte: "#dfeaff", lien: "/jeux/mot-du-jour" },
+  { id: "arche", type: "Réflexion", teinte: "#d3eef0", lien: "/jeux/arche" },
+  { id: "jericho", type: "Mémoire", teinte: "#fbe6c4", lien: "/jeux/jericho" },
+  { id: "david", type: "Adresse", teinte: "#e6f3d8", lien: "/jeux/david" },
+  { id: "peche", type: "Adresse", teinte: "#d6eef6", lien: "/jeux/peche" },
+  { id: "deviner", type: "À plusieurs", teinte: "#fde0d2", lien: "/jeux/deviner" },
 ];
 
 /** Décors où des mots sont dessinés : ils ont un fichier par langue, `<id>.<langue>.svg`. */
