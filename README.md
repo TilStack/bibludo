@@ -25,7 +25,7 @@ npm run dev      # http://localhost:3000
 - **Grilles de mots mêlés :** `content/mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
 - **Personnages de « Qui suis-je ? » :** `content/personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
 - **Contacts, comptes de don, vœux :** `lib/site.ts`.
-- **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
+- **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
 - **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts` et `lib/qui-suis-je.ts`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
