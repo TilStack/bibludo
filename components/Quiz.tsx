@@ -11,6 +11,7 @@ import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { EnTete } from "./EnTete";
 import { useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 import { Points } from "./Points";
 import { Resultat } from "./Resultat";
 
@@ -136,6 +137,7 @@ function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau:
             </div>
             {repondu ? (
               <div role="status" className="verdict">
+                <Mascotte pose={juste ? "joie" : "encourager"} />
                 <div>
                   <h2>{juste ? t.exact(valeur) : t.rate(question.bonne)}</h2>
                   <p>{typo(question.explication)} <strong>{typo(question.reference)}</strong></p>
@@ -145,13 +147,14 @@ function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau:
                 </button>
               </div>
             ) : (
-              <div>
+              <div className="quiz-aide">
                 <button
                   type="button" className="bouton bouton-clair" disabled={jokerPris}
                   onClick={() => { setJokerPris(true); setRetirees(reponsesRetirees(question)); }}
                 >
                   {jokerPris ? t.jokerPris : t.joker}
                 </button>
+                <Mascotte pose="reflechir" />
               </div>
             )}
           </>
