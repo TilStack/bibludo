@@ -7,7 +7,7 @@
  * C'est aussi la première page à chaque ouverture : elle recopie d'abord la mémoire native du
  * téléphone dans le `localStorage`, avant que les jeux ne le lisent (voir `lib/stockage.ts`).
  */
-import { writeFileSync } from "node:fs";
+import { rmSync, writeFileSync } from "node:fs";
 import { CODES, LANGUE_PAR_DEFAUT } from "../lib/langues.ts";
 import { CLE_REGLAGES } from "../lib/script-initial.ts";
 import { PREFIXE } from "../lib/stockage.ts";
@@ -26,6 +26,9 @@ if(codes.indexOf(p.split("/")[1])<0)p="/"+langue;
 location.replace(p.replace(/\\/$/,"")+"/index.html"+location.search+location.hash)}
 setTimeout(partir,${ATTENTE_MAXIMUM});
 try{restaurer().then(partir,partir)}catch(e){partir()}})()`;
+
+// Aucun bouton n'y mène dans l'application (voir `DON`, dans `lib/site.ts`).
+for (const langue of CODES) rmSync(`out/${langue}/don`, { recursive: true });
 
 writeFileSync("out/index.html", `<!doctype html>
 <html lang="${LANGUE_PAR_DEFAUT}">

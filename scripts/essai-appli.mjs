@@ -68,6 +68,7 @@ await aller("/fr/jeux/");
 await attendre(`document.querySelector('a[href*="/fr/jeux/"]')`, "catalogue");
 await pause(1500);
 await capture("catalogue");
+if (await lire(`document.querySelector('a[href*="/don"]')`) !== null) soucis.push("lien vers la page de don");
 await verifierImages("catalogue");
 
 const { JEUX } = await import("../lib/jeux.ts");

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { melanger, type Niveau } from "@/lib/quiz";
 import { changerReglages, decorActif, useMonte, useReglages } from "@/lib/reglages";
-import { SITE } from "@/lib/site";
+import { DON, SITE } from "@/lib/site";
 import { Choix } from "./Choix";
 import { Arche } from "./decors/Arche";
 import { Berger } from "./decors/Berger";
@@ -88,7 +88,7 @@ export function Accueil() {
           >
             <Icone nom={sombre ? "soleil" : "lune"} />
           </button>
-          <Lien href="/don" className="rond rond-cafe" aria-label={t.site.cafe}><Icone nom="tasse" /></Lien>
+          {DON && <Lien href="/don" className="rond rond-cafe" aria-label={t.site.cafe}><Icone nom="tasse" /></Lien>}
           <Lien href="/reglages#langue" className="rond rond-langue" aria-label={t.site.changerLangue}>{langue.toUpperCase()}</Lien>
           <Lien href="/reglages" className="rond" aria-label={t.site.reglages}><Icone nom="curseurs" /></Lien>
         </div>
@@ -139,7 +139,7 @@ export function Accueil() {
         </div>
         <div className="signature">
           <Signature />
-          <Lien href="/don"><Icone nom="tasse" taille={22} />{t.site.cafe}</Lien>
+          {DON && <Lien href="/don"><Icone nom="tasse" taille={22} />{t.site.cafe}</Lien>}
         </div>
       </footer>
     </div>
