@@ -1,0 +1,27 @@
+[
+  {
+    "id": "repos",
+    "texte": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo.",
+    "reference": "Matteo 11:28"
+  },
+  {
+    "id": "lampe",
+    "texte": "La tua parola è una lampada al mio piè ed una luce sul mio sentiero.",
+    "reference": "Salmo 119:105"
+  },
+  {
+    "id": "boue",
+    "texte": "Egli m'ha tratto fuori da una fossa di perdizione, dal pantano fangoso; ha fatto posare i miei piedi sulla roccia, ed ha stabilito i miei passi.",
+    "reference": "Salmo 40:2"
+  },
+  {
+    "id": "promesse",
+    "texte": "Io non ti lascerò, e non ti abbandonerò.",
+    "reference": "Ebrei 13:5"
+  },
+  {
+    "id": "porte",
+    "texte": "Chiedete e vi sarà dato; cercate e troverete; picchiate e vi sarà aperto.",
+    "reference": "Matteo 7:7"
+  }
+]

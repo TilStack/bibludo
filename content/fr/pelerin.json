@@ -1,0 +1,27 @@
+[
+  {
+    "id": "repos",
+    "texte": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+    "reference": "Matthieu 11.28"
+  },
+  {
+    "id": "lampe",
+    "texte": "Ta parole est une lampe à mes pieds, et une lumière sur mon sentier.",
+    "reference": "Psaume 119.105"
+  },
+  {
+    "id": "boue",
+    "texte": "Il m'a retiré de la fosse de destruction, du fond de la boue ; et il a dressé mes pieds sur le roc, il a affermi mes pas.",
+    "reference": "Psaume 40.3"
+  },
+  {
+    "id": "promesse",
+    "texte": "Je ne te délaisserai point, et je ne t'abandonnerai point.",
+    "reference": "Hébreux 13.5"
+  },
+  {
+    "id": "porte",
+    "texte": "Demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira.",
+    "reference": "Matthieu 7.7"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "repos",
+    "texte": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+    "reference": "Mateo 11:28"
+  },
+  {
+    "id": "lampe",
+    "texte": "Lámpara es á mis pies tu palabra, y lumbrera á mi camino.",
+    "reference": "Salmo 119:105"
+  },
+  {
+    "id": "boue",
+    "texte": "E hízome sacar de un lago de miseria, del lodo cenagoso; y puso mis pies sobre peña, y enderezó mis pasos.",
+    "reference": "Salmo 40:2"
+  },
+  {
+    "id": "promesse",
+    "texte": "No te desampararé, ni te dejaré.",
+    "reference": "Hebreos 13:5"
+  },
+  {
+    "id": "porte",
+    "texte": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+    "reference": "Mateo 7:7"
+  }
+]

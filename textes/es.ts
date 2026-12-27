@@ -7,7 +7,7 @@ const cita = (texto: string) => `«${texto}»`;
 export const es: Textes = {
   niveaux: ["Fácil", "Medio", "Difícil"],
   auNiveau: (n) => `nivel ${["fácil", "medio", "difícil"][n]}`,
-  types: { "Quiz": "Preguntas", "Mots": "Palabras", "Réflexion": "Ingenio", "Mémoire": "Memoria", "Adresse": "Habilidad", "À plusieurs": "En grupo" },
+  types: { "Aventure": "Aventura", "Quiz": "Preguntas", "Mots": "Palabras", "Réflexion": "Ingenio", "Mémoire": "Memoria", "Adresse": "Habilidad", "À plusieurs": "En grupo" },
   citer: cita,
   ponctuation: { virgule: ", ", point: ". " },
 
@@ -19,6 +19,11 @@ export const es: Textes = {
     don: { titre: "Invítame a un café", description: "Apoya al creador de Bibludo con Orange Money o MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "El progreso del peregrino",
+      texte: "Corre, salta y lleva tu carga hasta la puerta estrecha.",
+      description: "Un juego de aventura basado en el libro de John Bunyan: guía a Cristiano por el Pantano del Desaliento hasta la puerta estrecha.",
+    },
     "quiz": {
       nom: "Preguntas bíblicas",
       texte: "Diez preguntas cada vez más difíciles. Las trampas también.",
@@ -146,6 +151,7 @@ export const es: Textes = {
   },
 
   agneau: {
+    nouveaute: "Nuevo: ¡viaja con el peregrino!",
     accueil: [
       "¡Hola! ¿Jugamos juntos?",
       "¿Ya viste todos los juegos?",
@@ -163,6 +169,7 @@ export const es: Textes = {
   },
 
   decors: {
+    pelerin: "Cristiano, con su carga a la espalda, en el camino que sube a la Ciudad Celestial",
     arche: "El arca de Noé en el mar, bajo un arcoíris",
     berger: "La silueta misteriosa de un pastor y sus ovejas delante de un gran sol",
     creche: "El pesebre de Belén bajo la estrella: María, José y el niño Jesús",
@@ -175,6 +182,7 @@ export const es: Textes = {
     choisi: "Juego elegido",
     jouerA: (nom) => `Jugar a ${nom}`,
     bientot: "Muy pronto",
+    nouveau: "Nuevo",
     type: "Tipo de juego",
     tous: "Todos",
     chercher: "Buscar un juego",
@@ -612,6 +620,61 @@ export const es: Textes = {
     fin: (prises, total) => `${prises} de ${total} peces buenos`,
     recit: "Simón Pedro trajo a tierra la red llena de ciento cincuenta y tres grandes peces, y la red no se rompió.",
     reference: "Juan 21:11",
+  },
+
+  pelerin: {
+    attente: "Cristiano se prepara para salir…",
+    etapes: [
+      "El Pantano del Desaliento",
+      "La Cruz",
+      "El collado Dificultad",
+      "El valle de Humillación",
+      "La Feria de Vanidad y el castillo de la Duda",
+      "El río y la Ciudad Celestial",
+    ],
+    rang: (n, total) => `Etapa ${n} de ${total}`,
+    histoire: "Cristiano deja la ciudad de Destrucción con una pesada carga a la espalda. Busca la puerta estrecha, donde brilla la luz. Pero un pantano le corta el paso.",
+    regles: [
+      "Recoge las luces y los rollos. El barro y las dudas cuestan un corazón.",
+      "Las matas de hierba se hunden más rápido y la niebla se espesa.",
+      "Tres corazones, niebla espesa y ninguna segunda oportunidad.",
+    ],
+    tactile: "Avanza con las flechas y toca Saltar. Mantén pulsado para saltar más alto.",
+    clavier: "Con el teclado: flechas para avanzar, espacio para saltar, P para la pausa.",
+    voyage: "El viaje",
+    partir: "En camino",
+    gauche: "Ir a la izquierda",
+    droite: "Ir a la derecha",
+    sauter: "Saltar",
+    pause: "Pausa",
+    reprendre: "Seguir",
+    scene: "El camino de Cristiano",
+    coeurs: (n, total) => `${plural(n, "corazón", "corazones")} de ${total}`,
+    lumieres: (n, total) => `${plural(n, "luz", "luces")} de ${total}`,
+    rouleaux: (n, total) => `${plural(n, "rollo", "rollos")} de ${total}`,
+    personnages: { evangeliste: "Evangelista", agneau: "El cordero", secourable: "Auxilio" },
+    paroles: {
+      depart: "¡Adelante! Tu carga pesa mucho: no saltas muy alto.",
+      evangeliste: "¿Ves aquella luz? No apartes los ojos de ella y camina hasta la puerta estrecha.",
+      doutes: "Una duda ronda por aquí. Toma el rollo de arriba: la luz de un versículo ahuyenta las dudas.",
+      bourbier: "Este es el pantano. Salta de piedra en piedra. Si caes, ¡salta rápido para salir del barro!",
+      touffes: "Las matas de hierba se hunden bajo tu peso. No te quedes en ellas.",
+      secourable: "Soy Auxilio. Las piedras son firmes, como las promesas de Dios. Búscalas en la niebla.",
+      porte: "¡La luz está muy cerca! La puerta estrecha está en lo alto de los escalones.",
+    },
+    boue: "¡Rápido, salta!",
+    secours: "Dame la mano, yo te saco de ahí.",
+    touche: "Una duda te ha golpeado. Salta por encima o toma un rollo.",
+    dissipe: "La luz ha ahuyentado la duda.",
+    epuise: "Cristiano está sin fuerzas",
+    epuiseTexte: "El desaliento ha pasado por aquí. Levántate, el camino sigue.",
+    epuiseDur: "Esta vez ha ganado el pantano. Vuelve a empezar el camino.",
+    relever: "Levantarse",
+    recommencer: "Volver a empezar",
+    fin: "La puerta estrecha se abre y Cristiano entra",
+    trouves: "Tus versículos",
+    suite: "Próxima etapa: la Cruz, donde caerá la carga.",
+    releve: "Te levantaste por el camino: esta vez los corazones no dan puntos.",
   },
 
   ballons: {

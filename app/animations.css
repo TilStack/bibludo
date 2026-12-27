@@ -33,7 +33,8 @@
   @keyframes coeur { 0%, 40%, 100% { scale: 1; } 15%, 30% { scale: 1.22; } 22% { scale: 1.05; } }
 
   /* Accueil */
-  .scene svg { animation: fondu .6s ease-out; }
+  .scene svg, .scene > img:not(.mascotte) { animation: fondu .6s ease-out; }
+  .etiquette { animation: appel 4s 1s ease-in-out infinite; }
   .liste > * { animation: monte .45s ease-out backwards; }
   .liste > :nth-child(2) { animation-delay: .07s; }
   .liste > :nth-child(3) { animation-delay: .14s; }
@@ -160,6 +161,10 @@
   .jericho-cors button { transition: translate .08s, background-color .1s; }
   .charge-cale svg { animation: surgit .35s ease-out; }
   .charge-cale [data-possible]::after { animation: goutte 1.2s ease-in-out infinite alternate; }
+
+  /* Son animation gênerait le plein écran des téléphones couchés */
+  .contenu > .pelerin { animation: none; }
+  .pelerin-parole p { animation: surgit-doux .3s ease-out; }
 
   /* Résultat */
   .resultat { position: relative; overflow: hidden; }

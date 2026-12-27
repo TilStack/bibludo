@@ -7,7 +7,7 @@ const zitat = (text: string) => `„${text}“`;
 export const de: Textes = {
   niveaux: ["Leicht", "Mittel", "Schwer"],
   auNiveau: (n) => `Stufe ${["Leicht", "Mittel", "Schwer"][n]}`,
-  types: { "Quiz": "Quiz", "Mots": "Wörter", "Réflexion": "Knobeln", "Mémoire": "Gedächtnis", "Adresse": "Geschick", "À plusieurs": "Zusammen" },
+  types: { "Aventure": "Abenteuer", "Quiz": "Quiz", "Mots": "Wörter", "Réflexion": "Knobeln", "Mémoire": "Gedächtnis", "Adresse": "Geschick", "À plusieurs": "Zusammen" },
   citer: zitat,
   ponctuation: { virgule: ", ", point: ". " },
 
@@ -19,6 +19,11 @@ export const de: Textes = {
     don: { titre: "Spendier mir einen Kaffee", description: "Unterstütze den Macher von Bibludo mit Orange Money oder MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "Die Pilgerreise",
+      texte: "Lauf, spring und trag deine Last bis zur engen Pforte.",
+      description: "Ein Abenteuerspiel nach dem Buch von John Bunyan: Führe Christ durch den Sumpf der Verzagtheit bis zur engen Pforte.",
+    },
     "quiz": {
       nom: "Bibelquiz",
       texte: "Zehn Fragen, die immer schwerer werden. Die Fallen auch.",
@@ -146,6 +151,7 @@ export const de: Textes = {
   },
 
   agneau: {
+    nouveaute: "Neu: Geh mit dem Pilger auf Reisen!",
     accueil: [
       "Hallo! Spielen wir zusammen?",
       "Kennst du schon alle Spiele?",
@@ -163,6 +169,7 @@ export const de: Textes = {
   },
 
   decors: {
+    pelerin: "Christ mit seiner Last auf dem Rücken, auf dem Weg hinauf zur Himmlischen Stadt",
     arche: "Die Arche Noah auf dem Meer, unter einem Regenbogen",
     berger: "Die geheimnisvolle Silhouette eines Hirten mit seinen Schafen vor einer großen Sonne",
     creche: "Die Krippe von Bethlehem unter dem Stern: Maria, Josef und das Jesuskind",
@@ -175,6 +182,7 @@ export const de: Textes = {
     choisi: "Ausgewähltes Spiel",
     jouerA: (nom) => `${nom} spielen`,
     bientot: "Kommt bald",
+    nouveau: "Neu",
     type: "Art des Spiels",
     tous: "Alle",
     chercher: "Spiel suchen",
@@ -612,6 +620,61 @@ export const de: Textes = {
     fin: (prises, total) => `${prises} von ${total} richtigen Fischen gefangen`,
     recit: "Simon Petrus zog ein Netz voll großer Fische an Land, hundertdreiundfünfzig, und das Netz zerriss nicht.",
     reference: "Johannes 21,11",
+  },
+
+  pelerin: {
+    attente: "Christ macht sich bereit…",
+    etapes: [
+      "Der Sumpf der Verzagtheit",
+      "Das Kreuz",
+      "Der Hügel Beschwerde",
+      "Das Tal der Demut",
+      "Der Jahrmarkt der Eitelkeit und die Zweifelsburg",
+      "Der Fluss und die Himmlische Stadt",
+    ],
+    rang: (n, total) => `Etappe ${n} von ${total}`,
+    histoire: "Christ verlässt die Stadt Verderben mit einer schweren Last auf dem Rücken. Er sucht die enge Pforte, dort, wo das Licht scheint. Doch ein Sumpf versperrt ihm den Weg.",
+    regles: [
+      "Sammle die Lichter und die Schriftrollen. Schlamm und Zweifel kosten ein Herz.",
+      "Die Grasbüschel sinken schneller und der Nebel wird dichter.",
+      "Drei Herzen, dichter Nebel und keine zweite Chance.",
+    ],
+    tactile: "Lauf mit den Pfeilen und tippe auf Springen. Halte gedrückt, um höher zu springen.",
+    clavier: "Mit der Tastatur: Pfeile zum Laufen, Leertaste zum Springen, P für Pause.",
+    voyage: "Die Reise",
+    partir: "Los geht's",
+    gauche: "Nach links",
+    droite: "Nach rechts",
+    sauter: "Springen",
+    pause: "Pause",
+    reprendre: "Weiter",
+    scene: "Der Weg von Christ",
+    coeurs: (n, total) => `${n} von ${total} Herzen`,
+    lumieres: (n, total) => `${n} von ${total} Lichtern`,
+    rouleaux: (n, total) => `${n} von ${total} Schriftrollen`,
+    personnages: { evangeliste: "Evangelist", agneau: "Das Lamm", secourable: "Helfer" },
+    paroles: {
+      depart: "Vorwärts! Deine Last ist schwer, du springst nicht sehr hoch.",
+      evangeliste: "Siehst du das Licht dort drüben? Behalte es im Auge und geh bis zur engen Pforte.",
+      doutes: "Ein Zweifel schleicht herum. Hol dir die Schriftrolle dort oben: Das Licht eines Verses vertreibt Zweifel.",
+      bourbier: "Hier ist der Sumpf. Spring von Stein zu Stein. Wenn du hineinfällst, spring schnell aus dem Schlamm!",
+      touffes: "Grasbüschel sinken unter deinem Gewicht. Bleib nicht darauf stehen.",
+      secourable: "Ich bin Helfer. Die Steine sind fest wie die Verheißungen Gottes. Such sie im Nebel.",
+      porte: "Das Licht ist ganz nah! Die enge Pforte ist oben an der Treppe.",
+    },
+    boue: "Schnell, spring!",
+    secours: "Gib mir die Hand, ich ziehe dich heraus.",
+    touche: "Ein Zweifel hat dich getroffen. Spring darüber oder hol dir eine Schriftrolle.",
+    dissipe: "Das Licht hat den Zweifel vertrieben.",
+    epuise: "Christ ist am Ende seiner Kräfte",
+    epuiseTexte: "Die Verzagtheit hat zugeschlagen. Steh auf, der Weg geht weiter.",
+    epuiseDur: "Diesmal hat der Sumpf gewonnen. Beginne den Weg von vorn.",
+    relever: "Aufstehen",
+    recommencer: "Neu beginnen",
+    fin: "Die enge Pforte öffnet sich und Christ tritt ein",
+    trouves: "Deine Verse",
+    suite: "Nächste Etappe: das Kreuz, wo die Last abfällt.",
+    releve: "Du bist unterwegs wieder aufgestanden: Herzen bringen diesmal keine Punkte.",
   },
 
   ballons: {

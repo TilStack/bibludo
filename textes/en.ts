@@ -7,7 +7,7 @@ const quote = (text: string) => `“${text}”`;
 export const en: Textes = {
   niveaux: ["Easy", "Medium", "Hard"],
   auNiveau: (n) => `${["easy", "medium", "hard"][n]} level`,
-  types: { "Quiz": "Quiz", "Mots": "Words", "Réflexion": "Puzzle", "Mémoire": "Memory", "Adresse": "Skill", "À plusieurs": "With friends" },
+  types: { "Aventure": "Adventure", "Quiz": "Quiz", "Mots": "Words", "Réflexion": "Puzzle", "Mémoire": "Memory", "Adresse": "Skill", "À plusieurs": "With friends" },
   citer: quote,
   ponctuation: { virgule: ", ", point: ". " },
 
@@ -19,6 +19,11 @@ export const en: Textes = {
     don: { titre: "Buy me a coffee", description: "Support the creator of Bibludo with Orange Money or MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "The Pilgrim's Progress",
+      texte: "Run, jump and carry your burden to the narrow gate.",
+      description: "An adventure game based on John Bunyan's book: guide Christian through the Slough of Despond to the narrow gate.",
+    },
     "quiz": {
       nom: "Bible quiz",
       texte: "Ten questions that get harder and harder. So do the traps.",
@@ -146,6 +151,7 @@ export const en: Textes = {
   },
 
   agneau: {
+    nouveaute: "New: set out with the pilgrim!",
     accueil: [
       "Hi! Shall we play together?",
       "Have you seen all the games?",
@@ -163,6 +169,7 @@ export const en: Textes = {
   },
 
   decors: {
+    pelerin: "Christian, his burden on his back, on the path climbing to the Celestial City",
     arche: "Noah's ark on the sea, under a rainbow",
     berger: "The mystery outline of a shepherd and his sheep in front of a big sun",
     creche: "The nativity in Bethlehem under the star: Mary, Joseph and baby Jesus",
@@ -175,6 +182,7 @@ export const en: Textes = {
     choisi: "Selected game",
     jouerA: (nom) => `Play ${nom}`,
     bientot: "Coming soon",
+    nouveau: "New",
     type: "Type of game",
     tous: "All",
     chercher: "Find a game",
@@ -612,6 +620,61 @@ export const en: Textes = {
     fin: (prises, total) => `${prises} of ${total} right fish caught`,
     recit: "Simon Peter drew the net to land full of a hundred and fifty-three great fish, and the net was not broken.",
     reference: "John 21:11",
+  },
+
+  pelerin: {
+    attente: "Christian is getting ready to leave…",
+    etapes: [
+      "The Slough of Despond",
+      "The Cross",
+      "The Hill Difficulty",
+      "The Valley of Humiliation",
+      "Vanity Fair and Doubting Castle",
+      "The River and the Celestial City",
+    ],
+    rang: (n, total) => `Stage ${n} of ${total}`,
+    histoire: "Christian leaves the City of Destruction with a heavy burden on his back. He is looking for the narrow gate, where the light shines. But a swamp blocks his way.",
+    regles: [
+      "Collect the lights and the scrolls. Mud and doubts cost a heart.",
+      "The grass tufts sink faster and the fog gets thicker.",
+      "Three hearts, thick fog, and no second chance.",
+    ],
+    tactile: "Move with the arrows and tap Jump. Hold it to jump higher.",
+    clavier: "On a keyboard: arrows to move, space to jump, P to pause.",
+    voyage: "The journey",
+    partir: "Set out",
+    gauche: "Go left",
+    droite: "Go right",
+    sauter: "Jump",
+    pause: "Pause",
+    reprendre: "Resume",
+    scene: "Christian's path",
+    coeurs: (n, total) => `${n} of ${total} hearts`,
+    lumieres: (n, total) => `${n} of ${total} lights`,
+    rouleaux: (n, total) => `${n} of ${total} scrolls`,
+    personnages: { evangeliste: "Evangelist", agneau: "The lamb", secourable: "Help" },
+    paroles: {
+      depart: "Off we go! Your burden is heavy, so you can't jump very high.",
+      evangeliste: "Do you see that light over there? Keep your eyes on it and walk to the narrow gate.",
+      doutes: "A doubt is on the prowl. Take the scroll up there: the light of a verse drives doubts away.",
+      bourbier: "Here is the slough. Jump from stone to stone. If you fall in, jump quickly to get out of the mud!",
+      touffes: "Grass tufts sink under your weight. Don't stay on them.",
+      secourable: "My name is Help. The stones are firm, like the promises of God. Look for them in the fog.",
+      porte: "The light is very close! The narrow gate is at the top of the steps.",
+    },
+    boue: "Quick, jump!",
+    secours: "Give me your hand, I'll pull you out.",
+    touche: "A doubt hit you. Jump over it, or take a scroll.",
+    dissipe: "The light drove the doubt away.",
+    epuise: "Christian is worn out",
+    epuiseTexte: "Despondency has struck. Get up, the path goes on.",
+    epuiseDur: "The slough won this time. Start the road again from the beginning.",
+    relever: "Get up",
+    recommencer: "Start again",
+    fin: "The narrow gate opens and Christian goes in",
+    trouves: "Your verses",
+    suite: "Next stage: the Cross, where the burden will fall.",
+    releve: "You got back up on the way, so hearts earn no points this time.",
   },
 
   ballons: {

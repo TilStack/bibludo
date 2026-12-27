@@ -6,7 +6,7 @@ const citer = (texte: string) => `“${texte}”`;
 export const zh: Textes = {
   niveaux: ["简单", "中等", "困难"],
   auNiveau: (n) => `${["简单", "中等", "困难"][n]}级别`,
-  types: { "Quiz": "问答", "Mots": "文字", "Réflexion": "思考", "Mémoire": "记忆", "Adresse": "技巧", "À plusieurs": "多人" },
+  types: { "Aventure": "冒险", "Quiz": "问答", "Mots": "文字", "Réflexion": "思考", "Mémoire": "记忆", "Adresse": "技巧", "À plusieurs": "多人" },
   citer,
   ponctuation: { virgule: "，", point: "。" },
 
@@ -18,6 +18,11 @@ export const zh: Textes = {
     don: { titre: "请我喝杯咖啡", description: "用 Orange Money 或 MTN MoMo 支持 Bibludo 的作者。" },
   },
   jeux: {
+    "pelerin": {
+      nom: "天路历程",
+      texte: "奔跑、跳跃，背着重担走到窄门。",
+      description: "根据约翰·班扬的名著改编的冒险游戏：带领基督徒穿过灰心沼，来到窄门。",
+    },
     "quiz": {
       nom: "圣经问答",
       texte: "十道题越来越难，陷阱也越来越多。",
@@ -145,6 +150,7 @@ export const zh: Textes = {
   },
 
   agneau: {
+    nouveaute: "新游戏：和天路客一起出发！",
     accueil: [
       "你好！一起玩吧？",
       "所有游戏都看过了吗？",
@@ -162,6 +168,7 @@ export const zh: Textes = {
   },
 
   decors: {
+    pelerin: "基督徒背着重担，走在通往天城的路上",
     arche: "彩虹下，挪亚方舟在海上",
     berger: "大太阳前，一位牧羊人和羊群的神秘剪影",
     creche: "星星下的伯利恒马槽：马利亚、约瑟和婴孩耶稣",
@@ -174,6 +181,7 @@ export const zh: Textes = {
     choisi: "已选游戏",
     jouerA: (nom) => `开始${nom}`,
     bientot: "即将推出",
+    nouveau: "新",
     type: "游戏类型",
     tous: "全部",
     chercher: "搜索游戏",
@@ -607,6 +615,61 @@ export const zh: Textes = {
     fin: (prises, total) => `${total} 条对的鱼中抓到了 ${prises} 条`,
     recit: "西门彼得把网拉到岸上，网里满了一百五十三条大鱼，网却没有破。",
     reference: "约翰福音 21:11",
+  },
+
+  pelerin: {
+    attente: "基督徒正准备出发…",
+    etapes: [
+      "灰心沼",
+      "十字架",
+      "艰难山",
+      "屈辱谷",
+      "虚华市与怀疑堡",
+      "大河与天城",
+    ],
+    rang: (n, total) => `第 ${n} 站，共 ${total} 站`,
+    histoire: "基督徒离开毁灭城，背上压着重担。他要寻找那有光照耀的窄门，可是一片沼泽挡住了去路。",
+    regles: [
+      "收集亮光和书卷。陷入淤泥或碰到疑惑会失去一颗心。",
+      "草丛沉得更快，雾也更浓。",
+      "三颗心，浓雾，没有第二次机会。",
+    ],
+    tactile: "用箭头前进，点「跳」来跳跃。按住不放可以跳得更高。",
+    clavier: "键盘：方向键前进，空格键跳跃，P 键暂停。",
+    voyage: "旅程",
+    partir: "出发",
+    gauche: "向左走",
+    droite: "向右走",
+    sauter: "跳",
+    pause: "暂停",
+    reprendre: "继续",
+    scene: "基督徒的道路",
+    coeurs: (n, total) => `${total} 颗心中还有 ${n} 颗`,
+    lumieres: (n, total) => `${total} 个亮光中找到 ${n} 个`,
+    rouleaux: (n, total) => `${total} 个书卷中找到 ${n} 个`,
+    personnages: { evangeliste: "传道者", agneau: "小羊", secourable: "帮助" },
+    paroles: {
+      depart: "出发吧！重担很沉，你跳不了太高。",
+      evangeliste: "你看见远处的亮光吗？定睛看着它，一直走到窄门。",
+      doutes: "有个疑惑在附近徘徊。去拿上面的书卷：经文的光能赶走疑惑。",
+      bourbier: "这就是沼泽。从一块石头跳到另一块。如果掉下去，快跳出淤泥！",
+      touffes: "草丛会在你脚下慢慢沉下去，别在上面停留。",
+      secourable: "我叫帮助。这些石头很稳固，就像神的应许。在雾里寻找它们吧。",
+      porte: "亮光就在眼前！窄门在台阶的顶上。",
+    },
+    boue: "快跳！",
+    secours: "把手给我，我拉你上来。",
+    touche: "疑惑击中了你。跳过去，或者拿一个书卷。",
+    dissipe: "亮光赶走了疑惑。",
+    epuise: "基督徒筋疲力尽了",
+    epuiseTexte: "灰心来过了。站起来，路还在前面。",
+    epuiseDur: "这次沼泽赢了。从头再走一次吧。",
+    relever: "站起来",
+    recommencer: "重新开始",
+    fin: "窄门开了，基督徒走了进去",
+    trouves: "你找到的经文",
+    suite: "下一站：十字架，重担将在那里脱落。",
+    releve: "你在路上重新站起来过，所以这次的心不计分。",
   },
 
   ballons: {

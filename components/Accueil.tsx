@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { decorDe } from "@/lib/jeux";
 import { melanger, type Niveau } from "@/lib/quiz";
 import { changerReglages, decorActif, useMonte, useReglages } from "@/lib/reglages";
 import { SITE } from "@/lib/site";
@@ -17,31 +18,42 @@ import { Mascotte } from "./Mascotte";
 import { Phrases } from "./Phrases";
 import { Signature } from "./Signature";
 
+/** Le premier de la liste est choisi à l'ouverture. `nouveau` l'annonce : étiquette, et première phrase de l'agneau. */
 const JEUX_ACCUEIL = [
+  {
+    id: "pelerin",
+    jeu: "pelerin",
+    icone: "M13 4.500a3.500 3.500 0 1 1 0 7 3.500 3.500 0 0 1 0-7M12 14l-2 7-4 8M10 21l6 3 1 6M12 15l7 4M23 11v19M4 13h5v7H4z",
+    lien: "/jeux/pelerin",
+    nouveau: true,
+  },
   {
     id: "quiz",
     jeu: "quiz",
     icone: "M11 11a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4M16 24v.1M16 2.5a13.5 13.5 0 1 1 0 27 13.5 13.5 0 0 1 0-27",
     lien: "/jeux/quiz",
+    nouveau: false,
   },
   {
     id: "mots",
     jeu: "mots-meles",
     icone: "M4 4h24v24H4zM12 4v24M20 4v24M4 12h24M4 20h24",
     lien: "/jeux/mots-meles",
+    nouveau: false,
   },
   {
     id: "qui",
     jeu: "qui-suis-je",
     icone: "M16 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12M4 29c0-7 5-10 12-10s12 3 12 10",
     lien: "/jeux/qui-suis-je",
+    nouveau: false,
   },
 ] as const;
 
-/** Les vœux d'abord, pendant les fêtes, puis les autres phrases dans un ordre différent à chaque visite. */
+/** Les vœux d'abord, pendant les fêtes, puis la nouveauté, et les autres phrases dans un ordre différent à chaque visite. */
 function PhrasesAccueil({ fetes }: { fetes: boolean }) {
   const { agneau, site } = useTextes();
-  const [phrases] = useState(() => melanger(agneau.accueil));
+  const [phrases] = useState(() => [agneau.nouveaute, ...melanger(agneau.accueil)]);
   return <Phrases className="bulle-accueil" phrases={fetes ? [site.voeux, ...phrases] : phrases} />;
 }
 
@@ -58,6 +70,7 @@ export function Accueil() {
   return (
     <div className={`accueil accueil-${jeu.id}`}>
       <div className="scene">
+        {jeu.id === "pelerin" && <Image src={decorDe("pelerin", langue)} alt={t.decors.pelerin} width={1440} height={810} unoptimized loading="eager" />}
         {jeu.id === "quiz" && (
           <>
             <div className="fetes"><Creche /></div>
@@ -102,6 +115,7 @@ export function Accueil() {
                 <path d={j.icone} />
               </svg>
               <span>{t.jeux[j.jeu].nom}</span>
+              {j.nouveau && <small className="etiquette">{t.catalogue.nouveau}</small>}
             </button>
           ))}
           <Lien className="jeu tous" href="/jeux">
@@ -114,6 +128,7 @@ export function Accueil() {
 
         <section className="detail" aria-live="polite">
           <div key={jeu.id}>
+            {jeu.nouveau && <span className="etiquette">{t.catalogue.nouveau}</span>}
             <h1>{nom}</h1>
             <p>{texte}</p>
           </div>

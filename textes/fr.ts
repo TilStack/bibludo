@@ -5,7 +5,7 @@ const citer = (texte: string) => `«\u00a0${texte}\u00a0»`;
 export const fr = {
   niveaux: ["Facile", "Moyen", "Difficile"],
   auNiveau: (n: number) => `niveau ${["facile", "moyen", "difficile"][n]}`,
-  types: { "Quiz": "Quiz", "Mots": "Mots", "Réflexion": "Réflexion", "Mémoire": "Mémoire", "Adresse": "Adresse", "À plusieurs": "À plusieurs" },
+  types: { "Aventure": "Aventure", "Quiz": "Quiz", "Mots": "Mots", "Réflexion": "Réflexion", "Mémoire": "Mémoire", "Adresse": "Adresse", "À plusieurs": "À plusieurs" },
   citer,
   /** Entre deux éléments, puis entre deux phrases assemblées par les pages. */
   ponctuation: { virgule: ", ", point: ". " },
@@ -19,6 +19,11 @@ export const fr = {
     don: { titre: "Offre-moi un café", description: "Encourage le créateur de Bibludo par Orange Money ou MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "Le voyage du pèlerin",
+      texte: "Cours, saute et porte ton fardeau jusqu'à la porte étroite.",
+      description: "Un jeu d'aventure d'après le livre de John Bunyan\u00a0: guide Chrétien à travers le bourbier du Découragement, jusqu'à la porte étroite.",
+    },
     "quiz": {
       nom: "Quiz biblique",
       texte: "Dix questions, de plus en plus difficiles. Les pièges aussi.",
@@ -147,6 +152,7 @@ export const fr = {
 
   /** Ce que dit l'agneau, une phrase après l'autre. Courtes : la bulle est étroite sur téléphone. */
   agneau: {
+    nouveaute: "Nouveau\u00a0: pars en voyage avec le pèlerin\u00a0!",
     accueil: [
       "Salut\u00a0! On joue ensemble\u00a0?",
       "Tu as vu tous les jeux\u00a0?",
@@ -164,6 +170,7 @@ export const fr = {
   },
 
   decors: {
+    pelerin: "Chrétien, son fardeau sur le dos, sur le chemin qui monte vers la Cité céleste",
     arche: "L'arche de Noé sur la mer, sous un arc-en-ciel",
     berger: "La silhouette mystère d'un berger et de ses moutons devant un grand soleil",
     creche: "La crèche de Bethléhem sous l'étoile\u00a0: Marie, Joseph et l'enfant Jésus",
@@ -177,6 +184,7 @@ export const fr = {
     choisi: "Jeu choisi",
     jouerA: (nom: string) => `Jouer à ${nom}`,
     bientot: "Bientôt",
+    nouveau: "Nouveau",
     type: "Type de jeu",
     tous: "Tous",
     chercher: "Chercher un jeu",
@@ -619,6 +627,64 @@ export const fr = {
     fin: (prises: number, total: number) => `${pluriel(prises, "bon poisson", "bons poissons")} sur ${total}`,
     recit: "Simon Pierre tira à terre un filet plein de cent cinquante-trois grands poissons, et le filet ne se rompit point.",
     reference: "Jean 21.11",
+  },
+
+  pelerin: {
+    attente: "Chrétien prépare son départ…",
+    /** Dans l'ordre d'`ETAPES`. */
+    etapes: [
+      "Le bourbier du Découragement",
+      "La Croix",
+      "La colline Difficulté",
+      "La vallée de l'Humiliation",
+      "La Foire aux Vanités et le château du Doute",
+      "Le fleuve et la Cité céleste",
+    ],
+    rang: (n: number, total: number) => `Étape ${n} sur ${total}`,
+    histoire: "Chrétien quitte la ville de la Destruction, un lourd fardeau sur le dos. Il cherche la porte étroite, là où brille la lumière. Mais un bourbier lui barre la route.",
+    /** Une règle par niveau. */
+    regles: [
+      "Ramasse les lumières et les rouleaux. La boue et les doutes coûtent un cœur.",
+      "Les touffes d'herbe s'enfoncent plus vite et le brouillard s'épaissit.",
+      "Trois cœurs, un brouillard épais, et pas de seconde chance.",
+    ],
+    tactile: "Avance avec les flèches et touche Sauter. Un appui long saute plus haut.",
+    clavier: "Au clavier\u00a0: flèches pour avancer, espace pour sauter, P pour la pause.",
+    voyage: "Le voyage",
+    partir: "En route",
+    gauche: "Aller à gauche",
+    droite: "Aller à droite",
+    sauter: "Sauter",
+    pause: "Pause",
+    reprendre: "Reprendre",
+    scene: "Le chemin de Chrétien",
+    coeurs: (n: number, total: number) => `${pluriel(n, "cœur", "cœurs")} sur ${total}`,
+    lumieres: (n: number, total: number) => `${pluriel(n, "lumière", "lumières")} sur ${total}`,
+    rouleaux: (n: number, total: number) => `${pluriel(n, "rouleau", "rouleaux")} sur ${total}`,
+    personnages: { evangeliste: "Évangéliste", agneau: "L'agneau", secourable: "Secourable" },
+    /** Ce qu'on entend en chemin, par rencontre. Court : la bulle est au-dessus du jeu. */
+    paroles: {
+      depart: "En avant\u00a0! Ton fardeau est lourd\u00a0: tu ne sautes pas bien haut.",
+      evangeliste: "Vois-tu cette lumière au loin\u00a0? Garde les yeux sur elle et marche jusqu'à la porte étroite.",
+      doutes: "Un doute rôde. Prends le rouleau là-haut\u00a0: la lumière d'un verset fait fuir les doutes.",
+      bourbier: "Voici le bourbier. Saute de pierre en pierre. Si tu tombes, saute vite pour sortir de la boue\u00a0!",
+      touffes: "Les touffes d'herbe s'enfoncent sous ton poids. Ne t'y attarde pas.",
+      secourable: "Je suis Secourable. Les pierres sont solides, comme les promesses de Dieu. Cherche-les dans le brouillard.",
+      porte: "La lumière est toute proche\u00a0! La porte étroite est en haut des marches.",
+    },
+    boue: "Vite, saute\u00a0!",
+    secours: "Donne-moi la main, je te sors de là.",
+    touche: "Un doute t'a frappé. Saute par-dessus, ou prends un rouleau.",
+    dissipe: "La lumière a chassé le doute.",
+    epuise: "Chrétien est à bout de forces",
+    epuiseTexte: "Le découragement est passé par là. Relève-toi, le chemin continue.",
+    epuiseDur: "Le bourbier a gagné cette fois. Reprends la route depuis le début.",
+    relever: "Se relever",
+    recommencer: "Recommencer",
+    fin: "La porte étroite s'ouvre et Chrétien entre",
+    trouves: "Tes versets",
+    suite: "Prochaine étape\u00a0: la Croix, où le fardeau tombera.",
+    releve: "Tu t'es relevé en route\u00a0: les cœurs ne rapportent pas de points cette fois.",
   },
 
   ballons: {

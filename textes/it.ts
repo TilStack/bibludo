@@ -7,7 +7,7 @@ const cita = (testo: string) => `«${testo}»`;
 export const it: Textes = {
   niveaux: ["Facile", "Medio", "Difficile"],
   auNiveau: (n) => `livello ${["facile", "medio", "difficile"][n]}`,
-  types: { "Quiz": "Quiz", "Mots": "Parole", "Réflexion": "Logica", "Mémoire": "Memoria", "Adresse": "Abilità", "À plusieurs": "In gruppo" },
+  types: { "Aventure": "Avventura", "Quiz": "Quiz", "Mots": "Parole", "Réflexion": "Logica", "Mémoire": "Memoria", "Adresse": "Abilità", "À plusieurs": "In gruppo" },
   citer: cita,
   ponctuation: { virgule: ", ", point: ". " },
 
@@ -19,6 +19,11 @@ export const it: Textes = {
     don: { titre: "Offrimi un caffè", description: "Sostieni il creatore di Bibludo con Orange Money o MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "Il pellegrinaggio del cristiano",
+      texte: "Corri, salta e porta il tuo fardello fino alla porta stretta.",
+      description: "Un gioco d'avventura tratto dal libro di John Bunyan: guida Cristiano attraverso la Palude dello Scoraggiamento fino alla porta stretta.",
+    },
     "quiz": {
       nom: "Quiz biblico",
       texte: "Dieci domande sempre più difficili. Anche i tranelli.",
@@ -146,6 +151,7 @@ export const it: Textes = {
   },
 
   agneau: {
+    nouveaute: "Novità: parti con il pellegrino!",
     accueil: [
       "Ciao! Giochiamo insieme?",
       "Hai visto tutti i giochi?",
@@ -163,6 +169,7 @@ export const it: Textes = {
   },
 
   decors: {
+    pelerin: "Cristiano, con il fardello sulle spalle, sul sentiero che sale alla Città Celeste",
     arche: "L'arca di Noè sul mare, sotto un arcobaleno",
     berger: "La sagoma misteriosa di un pastore con le sue pecore davanti a un grande sole",
     creche: "Il presepe di Betlemme sotto la stella: Maria, Giuseppe e il bambino Gesù",
@@ -175,6 +182,7 @@ export const it: Textes = {
     choisi: "Gioco scelto",
     jouerA: (nom) => `Gioca a ${nom}`,
     bientot: "In arrivo",
+    nouveau: "Novità",
     type: "Tipo di gioco",
     tous: "Tutti",
     chercher: "Cerca un gioco",
@@ -612,6 +620,61 @@ export const it: Textes = {
     fin: (prises, total) => `${prises} pesci giusti su ${total}`,
     recit: "Simon Pietro tirò a terra la rete piena di centocinquantatré grossi pesci, e la rete non si strappò.",
     reference: "Giovanni 21:11",
+  },
+
+  pelerin: {
+    attente: "Cristiano si prepara a partire…",
+    etapes: [
+      "La Palude dello Scoraggiamento",
+      "La Croce",
+      "Il colle Difficoltà",
+      "La valle dell'Umiliazione",
+      "La Fiera della Vanità e il castello del Dubbio",
+      "Il fiume e la Città Celeste",
+    ],
+    rang: (n, total) => `Tappa ${n} di ${total}`,
+    histoire: "Cristiano lascia la città della Distruzione con un pesante fardello sulle spalle. Cerca la porta stretta, là dove brilla la luce. Ma una palude gli sbarra la strada.",
+    regles: [
+      "Raccogli le luci e i rotoli. Il fango e i dubbi costano un cuore.",
+      "I ciuffi d'erba affondano più in fretta e la nebbia si infittisce.",
+      "Tre cuori, nebbia fitta e nessuna seconda possibilità.",
+    ],
+    tactile: "Avanza con le frecce e tocca Salta. Tieni premuto per saltare più in alto.",
+    clavier: "Con la tastiera: frecce per avanzare, spazio per saltare, P per la pausa.",
+    voyage: "Il viaggio",
+    partir: "In cammino",
+    gauche: "Vai a sinistra",
+    droite: "Vai a destra",
+    sauter: "Salta",
+    pause: "Pausa",
+    reprendre: "Riprendi",
+    scene: "Il sentiero di Cristiano",
+    coeurs: (n, total) => `${plural(n, "cuore", "cuori")} su ${total}`,
+    lumieres: (n, total) => `${plural(n, "luce", "luci")} su ${total}`,
+    rouleaux: (n, total) => `${plural(n, "rotolo", "rotoli")} su ${total}`,
+    personnages: { evangeliste: "Evangelista", agneau: "L'agnello", secourable: "Aiuto" },
+    paroles: {
+      depart: "Avanti! Il tuo fardello è pesante: non salti molto in alto.",
+      evangeliste: "Vedi quella luce laggiù? Tieni gli occhi su di lei e cammina fino alla porta stretta.",
+      doutes: "Un dubbio si aggira qui. Prendi il rotolo lassù: la luce di un versetto scaccia i dubbi.",
+      bourbier: "Ecco la palude. Salta di pietra in pietra. Se cadi, salta subito per uscire dal fango!",
+      touffes: "I ciuffi d'erba affondano sotto il tuo peso. Non fermarti lì sopra.",
+      secourable: "Mi chiamo Aiuto. Le pietre sono salde, come le promesse di Dio. Cercale nella nebbia.",
+      porte: "La luce è vicinissima! La porta stretta è in cima ai gradini.",
+    },
+    boue: "Presto, salta!",
+    secours: "Dammi la mano, ti tiro fuori.",
+    touche: "Un dubbio ti ha colpito. Saltalo, oppure prendi un rotolo.",
+    dissipe: "La luce ha scacciato il dubbio.",
+    epuise: "Cristiano è allo stremo",
+    epuiseTexte: "Lo scoraggiamento è passato di qui. Rialzati, il cammino continua.",
+    epuiseDur: "Questa volta ha vinto la palude. Ricomincia il cammino dall'inizio.",
+    relever: "Rialzati",
+    recommencer: "Ricomincia",
+    fin: "La porta stretta si apre e Cristiano entra",
+    trouves: "I tuoi versetti",
+    suite: "Prossima tappa: la Croce, dove il fardello cadrà.",
+    releve: "Ti sei rialzato lungo la strada: questa volta i cuori non danno punti.",
   },
 
   ballons: {
