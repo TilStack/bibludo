@@ -210,6 +210,7 @@ h1:focus { outline: none; }
 @media (max-width: 760px) {
   .mascotte { height: 120px; }
   .mascotte-accueil { left: 16px; bottom: 4px; height: 88px; }
+  .mascotte-accueil:lang(de) { height: 76px; } /* vœux sur trois lignes */
   /* Ces deux décors sont plus bas que la crèche : les vœux occupent déjà sa place */
   [data-decor="fetes"] :is(.accueil-mots, .accueil-qui) .mascotte-accueil { display: none; }
   .aucun-jeu { flex-wrap: nowrap; }
