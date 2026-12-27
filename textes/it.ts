@@ -140,6 +140,23 @@ export const it: Textes = {
     logo: (nom) => `Logo della ${nom}`,
   },
 
+  agneau: {
+    accueil: [
+      "Ciao! Giochiamo insieme?",
+      "Hai visto tutti i giochi?",
+      "Una partita in famiglia?",
+      "Troppo facile? Cambia livello!",
+      "Hai trovato la parola del giorno?",
+      "Facciamo cadere le mura di Gerico?",
+      "Oggi si pesca bene!",
+      "Un errore? Impara e riprova.",
+      "Superi il tuo record oggi?",
+      `${cita("L'Eterno è il mio pastore.")} Salmo 23:1`,
+    ],
+    quiz: ["Penso insieme a te.", "Prenditi il tuo tempo.", "Rileggi bene la domanda.", "Occhio ai tranelli!"],
+    joker: "Un dubbio? Usa il jolly.",
+  },
+
   decors: {
     arche: "L'arca di Noè sul mare, sotto un arcobaleno",
     berger: "La sagoma misteriosa di un pastore con le sue pecore davanti a un grande sole",

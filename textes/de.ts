@@ -140,6 +140,23 @@ export const de: Textes = {
     logo: (nom) => `Logo der ${nom}`,
   },
 
+  agneau: {
+    accueil: [
+      "Hallo! Spielen wir zusammen?",
+      "Kennst du schon alle Spiele?",
+      "Spielst du mit deiner Familie?",
+      "Zu leicht? Ändere die Stufe!",
+      "Hast du das Wort des Tages schon?",
+      "Bringen wir Jerichos Mauern zu Fall?",
+      "Heute beißen die Fische an!",
+      "Ein Fehler? Lernen und nochmal!",
+      "Schaffst du heute einen Rekord?",
+      `${zitat("Der HERR ist mein Hirte.")} Psalm 23,1`,
+    ],
+    quiz: ["Ich denke mit dir nach.", "Lass dir Zeit.", "Lies die Frage noch einmal.", "Achtung, Fallen!"],
+    joker: "Unsicher? Nimm den Joker.",
+  },
+
   decors: {
     arche: "Die Arche Noah auf dem Meer, unter einem Regenbogen",
     berger: "Die geheimnisvolle Silhouette eines Hirten mit seinen Schafen vor einer großen Sonne",

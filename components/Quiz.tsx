@@ -12,6 +12,7 @@ import { typo } from "@/lib/texte";
 import { EnTete } from "./EnTete";
 import { useTextes } from "./Langue";
 import { Mascotte } from "./Mascotte";
+import { Phrases } from "./Phrases";
 import { Points } from "./Points";
 import { Resultat } from "./Resultat";
 
@@ -35,7 +36,7 @@ export function Quiz({ questions }: { questions: Question[] }) {
 }
 
 function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau: Niveau; rejouer: () => void }) {
-  const { quiz: t, partie: commun, jeux, niveaux, auNiveau, ponctuation } = useTextes();
+  const { quiz: t, partie: commun, agneau, jeux, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerPartie(questions, niveau, dejaVus("quiz")));
   const [index, setIndex] = useState(0);
   const [points, setPoints] = useState(0);
@@ -154,7 +155,10 @@ function Partie({ questions, niveau, rejouer }: { questions: Question[]; niveau:
                 >
                   {jokerPris ? t.jokerPris : t.joker}
                 </button>
-                <Mascotte pose="reflechir" />
+                <div className="quiz-agneau">
+                  <Phrases phrases={jokerPris ? agneau.quiz : [...agneau.quiz, agneau.joker]} depart={index} />
+                  <Mascotte pose="reflechir" />
+                </div>
               </div>
             )}
           </>

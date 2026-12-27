@@ -140,6 +140,24 @@ export const fr = {
     logo: (nom: string) => `Logo de la ${nom}`,
   },
 
+  /** Ce que dit l'agneau, une phrase après l'autre. Courtes : la bulle est étroite sur téléphone. */
+  agneau: {
+    accueil: [
+      "Salut\u00a0! On joue ensemble\u00a0?",
+      "Tu as vu tous les jeux\u00a0?",
+      "Une partie en famille, ça te dit\u00a0?",
+      "Trop facile\u00a0? Change de niveau\u00a0!",
+      "As-tu trouvé le mot du jour\u00a0?",
+      "On fait tomber les murs de Jéricho\u00a0?",
+      "La pêche est bonne aujourd'hui\u00a0!",
+      "Une erreur\u00a0? On apprend et on recommence.",
+      "On bat ton record aujourd'hui\u00a0?",
+      `${citer("L'Éternel est mon berger.")} Psaume 23.1`,
+    ],
+    quiz: ["Je réfléchis avec toi.", "Prends ton temps.", "Relis bien la question.", "Méfie-toi des pièges\u00a0!"],
+    joker: "Un doute\u00a0? Pense au joker.",
+  },
+
   decors: {
     arche: "L'arche de Noé sur la mer, sous un arc-en-ciel",
     berger: "La silhouette mystère d'un berger et de ses moutons devant un grand soleil",

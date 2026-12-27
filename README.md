@@ -65,7 +65,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
 - **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts`, `lib/voyages.ts`, `lib/mot-du-jour.ts`, `lib/deviner.ts`, `lib/visee.ts`, `lib/peche.ts`, `lib/jericho.ts` et `lib/arche.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
-- **Mascotte :** `components/Mascotte.tsx`, images sur fond transparent dans `public/mascotte/`. Une nouvelle pose s'ajoute à `POSES` avec ses dimensions.
+- **Mascotte :** `components/Mascotte.tsx`, images sur fond transparent dans `public/mascotte/`. Une nouvelle pose s'ajoute à `POSES` avec ses dimensions. Ses phrases sont dans `agneau`, dans `textes/<langue>.ts` ; leur rythme est dans `components/Phrases.tsx`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
 ## Logo de l'église

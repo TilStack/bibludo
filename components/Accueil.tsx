@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import type { Niveau } from "@/lib/quiz";
-import { changerReglages, useMonte, useReglages } from "@/lib/reglages";
+import { melanger, type Niveau } from "@/lib/quiz";
+import { changerReglages, decorActif, useMonte, useReglages } from "@/lib/reglages";
 import { SITE } from "@/lib/site";
 import { Choix } from "./Choix";
 import { Arche } from "./decors/Arche";
@@ -14,6 +14,7 @@ import { Guirlande } from "./Guirlande";
 import { Icone, Logo } from "./Icones";
 import { Lien, useLangue, useTextes } from "./Langue";
 import { Mascotte } from "./Mascotte";
+import { Phrases } from "./Phrases";
 import { Signature } from "./Signature";
 
 const JEUX_ACCUEIL = [
@@ -37,6 +38,13 @@ const JEUX_ACCUEIL = [
   },
 ] as const;
 
+/** Les vœux d'abord, pendant les fêtes, puis les autres phrases dans un ordre différent à chaque visite. */
+function PhrasesAccueil({ fetes }: { fetes: boolean }) {
+  const { agneau, site } = useTextes();
+  const [phrases] = useState(() => melanger(agneau.accueil));
+  return <Phrases className="bulle-accueil" phrases={fetes ? [site.voeux, ...phrases] : phrases} />;
+}
+
 export function Accueil() {
   const [choisi, setChoisi] = useState(0);
   const reglages = useReglages();
@@ -59,6 +67,8 @@ export function Accueil() {
         {jeu.id === "mots" && <Tablette />}
         {jeu.id === "qui" && <Berger />}
         <Mascotte pose="saluer" className="mascotte-accueil" />
+        {/* L'ordre est aléatoire : la bulle n'existe que dans le navigateur. */}
+        {monte && <PhrasesAccueil fetes={decorActif(reglages)} />}
       </div>
       <Guirlande />
 
