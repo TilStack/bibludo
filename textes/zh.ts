@@ -98,6 +98,11 @@ export const zh: Textes = {
       texte: "抓住对的鱼，放走不对的鱼。",
       description: "圣经词语从湖里游过：在它们溜走之前，抓住属于同一类的词。",
     },
+    "ballons": {
+      nom: "戳气球",
+      texte: "快快读，戳破对的气球，让其他的升上去。",
+      description: "写着圣经词语的气球升起来了：戳破罪恶、混进来的或假神，让其他的升上去。",
+    },
     "jericho": {
       nom: "耶利哥的城墙",
       texte: "听号角，照着吹，城墙就倒塌。",
@@ -602,6 +607,36 @@ export const zh: Textes = {
     fin: (prises, total) => `${total} 条对的鱼中抓到了 ${prises} 条`,
     recit: "西门彼得把网拉到岸上，网里满了一百五十三条大鱼，网却没有破。",
     reference: "约翰福音 21:11",
+  },
+
+  ballons: {
+    attente: "正在吹气球…",
+    rang: (n, total) => `第 ${n} 轮，共 ${total} 轮`,
+    depart: [
+      "点一下气球就能戳破。点错会失去一条命。",
+      "起风了。漏掉一个气球会中断连击，点错会失去一条命。",
+      "云会遮住词语。点错或漏掉一个气球都会失去一条命。",
+    ],
+    departCalme: "戳破对的气球，然后结束这一轮。",
+    aideCoeur: "金色气球会还你一条命。",
+    ballonCoeur: "金色气球",
+    ciel: "天空",
+    vies: (n, total) => `${total} 条命中还有 ${n} 条`,
+    eclate: (mot) => `${mot}：戳破了！`,
+    serie: (mot, n) => `${mot}：戳破了！连续 ${n} 个。`,
+    rate: (mot) => `${mot}应该升上去。失去一条命。`,
+    echappe: (mot) => `${mot}飞走了。`,
+    coeurPris: (vie, points) => vie ? `找回一条命，+${points} 分` : `金色气球，+${points} 分`,
+    lancer: "放飞气球",
+    terminer: "结束这一轮",
+    suivante: "下一轮",
+    plusDeVies: "命用完了",
+    parfait: "全部正确！",
+    manques: "还应该戳破",
+    accidents: "应该让它们升上去",
+    fin: (n, total) => `${total} 个对的气球中戳破了 ${n} 个`,
+    recit: "「将各样的计谋，各样拦阻人认识神的那些自高之事，一概攻破了。」",
+    reference: "哥林多后书 10:5",
   },
 
   jericho: {

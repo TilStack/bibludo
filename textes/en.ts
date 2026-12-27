@@ -99,6 +99,11 @@ export const en: Textes = {
       texte: "Catch the right fish and let the others go.",
       description: "Bible words swim across the lake: catch the ones that belong together before they get away.",
     },
+    "ballons": {
+      nom: "Pop the balloons",
+      texte: "Read fast, pop the right balloons, let the others rise.",
+      description: "Balloons rise with Bible words on them: pop the sins, the intruders or the false gods, and let the others go.",
+    },
     "jericho": {
       nom: "The walls of Jericho",
       texte: "Listen to the call, play it back, and the wall comes down.",
@@ -607,6 +612,36 @@ export const en: Textes = {
     fin: (prises, total) => `${prises} of ${total} right fish caught`,
     recit: "Simon Peter drew the net to land full of a hundred and fifty-three great fish, and the net was not broken.",
     reference: "John 21:11",
+  },
+
+  ballons: {
+    attente: "Blowing up the balloons…",
+    rang: (n, total) => `Round ${n} of ${total}`,
+    depart: [
+      "Tap a balloon to pop it. A mistake costs a life.",
+      "The wind is up. A missed balloon breaks your streak, a mistake costs a life.",
+      "Clouds hide the words. A mistake or a missed balloon costs a life.",
+    ],
+    departCalme: "Pop the right balloons, then end the round.",
+    aideCoeur: "The golden balloon gives back a life.",
+    ballonCoeur: "Golden balloon",
+    ciel: "The sky",
+    vies: (n, total) => `${n} of ${total} lives`,
+    eclate: (mot) => `${mot}: popped!`,
+    serie: (mot, n) => `${mot}: popped! ${n} in a row.`,
+    rate: (mot) => `${mot} should have been left to rise. One life lost.`,
+    echappe: (mot) => `${mot} got away.`,
+    coeurPris: (vie, points) => vie ? `A life back, +${points} points` : `Golden balloon, +${points} points`,
+    lancer: "Release the balloons",
+    terminer: "End the round",
+    suivante: "Next round",
+    plusDeVies: "No lives left",
+    parfait: "Not a single mistake!",
+    manques: "You also had to pop",
+    accidents: "You had to let these rise",
+    fin: (n, total) => `${n} of ${total} right balloons popped`,
+    recit: "“Casting down imaginations, and every high thing that exalteth itself against the knowledge of God.”",
+    reference: "2 Corinthians 10:5",
   },
 
   jericho: {

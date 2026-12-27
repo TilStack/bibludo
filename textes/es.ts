@@ -99,6 +99,11 @@ export const es: Textes = {
       texte: "Atrapa los peces buenos y deja pasar a los intrusos.",
       description: "Unas palabras de la Biblia cruzan el lago: atrapa las que van juntas antes de que se escapen.",
     },
+    "ballons": {
+      nom: "Revienta los globos",
+      texte: "Lee rápido, revienta los globos correctos y deja subir los demás.",
+      description: "Suben globos con palabras de la Biblia: revienta los pecados, los intrusos o los dioses falsos, y deja subir los demás.",
+    },
     "jericho": {
       nom: "Los muros de Jericó",
       texte: "Escucha el toque, repítelo, y el muro cae.",
@@ -607,6 +612,36 @@ export const es: Textes = {
     fin: (prises, total) => `${prises} de ${total} peces buenos`,
     recit: "Simón Pedro trajo a tierra la red llena de ciento cincuenta y tres grandes peces, y la red no se rompió.",
     reference: "Juan 21:11",
+  },
+
+  ballons: {
+    attente: "Inflando los globos…",
+    rang: (n, total) => `Ronda ${n} de ${total}`,
+    depart: [
+      "Toca un globo para reventarlo. Un error cuesta una vida.",
+      "Se levanta el viento. Un globo olvidado rompe tu racha, un error cuesta una vida.",
+      "Unas nubes tapan las palabras. Un error o un globo olvidado cuesta una vida.",
+    ],
+    departCalme: "Revienta los globos correctos y luego termina la ronda.",
+    aideCoeur: "El globo dorado devuelve una vida.",
+    ballonCoeur: "Globo dorado",
+    ciel: "El cielo",
+    vies: (n, total) => `${plural(n, "vida", "vidas")} de ${total}`,
+    eclate: (mot) => `${mot}: ¡reventado!`,
+    serie: (mot, n) => `${mot}: ¡reventado! ${n} seguidos.`,
+    rate: (mot) => `${mot} tenía que subir. Una vida menos.`,
+    echappe: (mot) => `${mot} se ha escapado.`,
+    coeurPris: (vie, points) => vie ? `Una vida recuperada, +${points} puntos` : `Globo dorado, +${points} puntos`,
+    lancer: "Soltar los globos",
+    terminer: "Terminar la ronda",
+    suivante: "Ronda siguiente",
+    plusDeVies: "No quedan vidas",
+    parfait: "¡Sin ningún error!",
+    manques: "También había que reventar",
+    accidents: "Había que dejar subir",
+    fin: (n, total) => `${n} de ${total} globos correctos reventados`,
+    recit: "«Destruyendo consejos, y toda altura que se levanta contra la ciencia de Dios.»",
+    reference: "2 Corintios 10:5",
   },
 
   jericho: {

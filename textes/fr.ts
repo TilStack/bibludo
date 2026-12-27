@@ -99,6 +99,11 @@ export const fr = {
       texte: "Attrape les bons poissons, laisse filer les intrus.",
       description: "Des mots de la Bible traversent le lac\u00a0: attrape ceux de la bonne famille avant qu'ils ne s'échappent.",
     },
+    "ballons": {
+      nom: "Éclate les ballons",
+      texte: "Lis vite, éclate les bons ballons, laisse monter les autres.",
+      description: "Des ballons montent avec des mots de la Bible\u00a0: éclate les péchés, les intrus ou les faux dieux, et laisse monter les autres.",
+    },
     "jericho": {
       nom: "Les murs de Jéricho",
       texte: "Écoute la sonnerie, rejoue-la, et la muraille tombe.",
@@ -614,6 +619,37 @@ export const fr = {
     fin: (prises: number, total: number) => `${pluriel(prises, "bon poisson", "bons poissons")} sur ${total}`,
     recit: "Simon Pierre tira à terre un filet plein de cent cinquante-trois grands poissons, et le filet ne se rompit point.",
     reference: "Jean 21.11",
+  },
+
+  ballons: {
+    attente: "On gonfle les ballons…",
+    rang: (n: number, total: number) => `Manche ${n} sur ${total}`,
+    /** Une règle par niveau. */
+    depart: [
+      "Touche un ballon pour l'éclater. Une erreur coûte une vie.",
+      "Le vent se lève. Un ballon oublié casse ta série, une erreur coûte une vie.",
+      "Des nuages cachent les mots. Une erreur ou un ballon oublié coûte une vie.",
+    ],
+    departCalme: "Éclate les bons ballons, puis termine la manche.",
+    aideCoeur: "Le ballon doré rend une vie.",
+    ballonCoeur: "Ballon doré",
+    ciel: "Le ciel",
+    vies: (n: number, total: number) => `${pluriel(n, "vie", "vies")} sur ${total}`,
+    eclate: (mot: string) => `${mot}\u00a0: éclaté\u00a0!`,
+    serie: (mot: string, n: number) => `${mot}\u00a0: éclaté\u00a0! ${n} de suite.`,
+    rate: (mot: string) => `${mot} devait monter. Une vie de moins.`,
+    echappe: (mot: string) => `${mot} s'est échappé.`,
+    coeurPris: (vie: boolean, points: number) => vie ? `Une vie retrouvée, +\u00a0${points} points` : `Ballon doré, +\u00a0${points} points`,
+    lancer: "Lâcher les ballons",
+    terminer: "Terminer la manche",
+    suivante: "Manche suivante",
+    plusDeVies: "Plus de vies",
+    parfait: "Sans faute\u00a0!",
+    manques: "Il fallait aussi éclater",
+    accidents: "Il fallait laisser monter",
+    fin: (n: number, total: number) => `${pluriel(n, "bon ballon éclaté", "bons ballons éclatés")} sur ${total}`,
+    recit: "«\u00a0Nous renversons les raisonnements et toute hauteur qui s'élève contre la connaissance de Dieu.\u00a0»",
+    reference: "2 Corinthiens 10.5",
   },
 
   jericho: {
