@@ -43,5 +43,6 @@ next-env.d.ts
 # essais de l'application
 /captures/
 /essai.log
+/partie.log
 /emulateur.log
 /gradle.log

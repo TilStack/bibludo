@@ -36,6 +36,17 @@ code=0
 node scripts/essai-appli.mjs http://localhost:9222 captures | tee essai.log || code=1
 while read -r ligne; do echo "::notice::$ligne"; done < <(grep -E "^SOUCI|^- |jeux ouverts" essai.log | head -8)
 
+# Des parties complètes, filmées une par une (Android limite un film à trois minutes).
+for jeu in quiz vrai-faux qui-a-dit memory ballons peche visee; do
+  adb shell screenrecord --size 720x1600 --bit-rate 3000000 --time-limit 175 "/sdcard/$jeu.mp4" &
+  film=$!
+  node scripts/parties-appli.mjs http://localhost:9222 "$jeu" | tee partie.log || code=1
+  while read -r ligne; do echo "::notice::$ligne"; done < partie.log
+  adb shell pkill -INT screenrecord || true
+  wait "$film" || true
+  adb pull -q "/sdcard/$jeu.mp4" "captures/partie-$jeu.mp4" || true
+done
+
 # Le bouton Retour du téléphone : du jeu vers l'accueil, puis il range l'application.
 page() { node scripts/essai-appli.mjs http://localhost:9222 --page "$1"; }
 sleep 8 # Android écrit la mémoire de la page sur le disque avec quelques secondes de retard.
