@@ -19,9 +19,12 @@ export const LANGUE_PAR_DEFAUT: Langue = "fr";
 
 export const estLangue = (code: string | undefined): code is Langue => code !== undefined && Object.hasOwn(LANGUES, code);
 
+/** Dans l'application mobile, aucun serveur ne réécrit les adresses : le français prend aussi son préfixe. */
+const SANS_PREFIXE = process.env.NEXT_PUBLIC_APPLI ? undefined : LANGUE_PAR_DEFAUT;
+
 /** Adresse d'une page dans une langue : `/jeux` devient `/en/jeux` en anglais. */
 export function adresse(langue: Langue, chemin: string) {
-  if (langue === LANGUE_PAR_DEFAUT) return chemin;
+  if (langue === SANS_PREFIXE) return chemin;
   return chemin === "/" ? `/${langue}` : `/${langue}${chemin}`;
 }
 

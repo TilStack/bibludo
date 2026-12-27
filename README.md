@@ -18,6 +18,14 @@ npm run dev      # http://localhost:3000
 | `npm run types` | Vérification TypeScript |
 | `npm run lint` | ESLint |
 | `npm run build` | Version de production, entièrement statique |
+| `npm run appli` | Copie du site dans l'application Android |
+
+## Application mobile
+
+Le dossier `android/` contient l'application, faite avec Capacitor : elle embarque tout le site et fonctionne sans Internet. `npm run appli` la remet à jour après un changement du site (Node.js 24). À chaque envoi sur `main`, GitHub fabrique l'APK d'essai et l'essaie sur un téléphone virtuel (`.github/workflows/android.yml`).
+
+- **Numéro de version :** `versionCode` et `versionName`, dans `android/app/build.gradle`. `versionCode` doit augmenter à chaque envoi au Play Store.
+- **Clé de signature :** ne jamais la mettre dans le dépôt, qui est public.
 
 ## Langues
 

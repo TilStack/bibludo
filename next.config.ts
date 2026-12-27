@@ -4,7 +4,17 @@ import { CODES, LANGUE_PAR_DEFAUT } from "./lib/langues.ts";
 /** Adresses déjà complètes. Le français en fait partie, sinon `/` deviendrait `/fr`, puis `/fr/fr`. */
 const completes = [...CODES, "_next"].join("|");
 
-const nextConfig: NextConfig = {
+/**
+ * Version pour l'application mobile (`npm run appli`) : des fichiers seuls, sans serveur.
+ * Ni redirections ni réécritures : le français y a aussi son préfixe (voir `adresse`).
+ */
+const appli: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  experimental: { globalNotFound: true },
+};
+
+const site: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   // Les pages sont sous `app/[langue]`, sans mise en page commune pour une page 404.
@@ -24,4 +34,4 @@ const nextConfig: NextConfig = {
   }),
 };
 
-export default nextConfig;
+export default process.env.NEXT_PUBLIC_APPLI ? appli : site;

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# essais de l'application
+/captures/
+/essai.log
+/emulateur.log
+/gradle.log

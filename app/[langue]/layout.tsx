@@ -4,6 +4,7 @@ import "@fontsource-variable/nunito/wght.css";
 import "../globals.css";
 import "../animations.css";
 import { FournisseurLangue } from "@/components/Langue";
+import { RetourAndroid } from "@/components/RetourAndroid";
 import { CODES } from "@/lib/langues";
 import { langueDeLaPage } from "@/lib/pages";
 import { SCRIPT_INITIAL } from "@/lib/script-initial";
@@ -25,7 +26,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_INITIAL }} />
       </head>
-      <body><FournisseurLangue langue={langue}>{children}</FournisseurLangue></body>
+      <body>
+        <FournisseurLangue langue={langue}>{children}</FournisseurLangue>
+        {process.env.NEXT_PUBLIC_APPLI && <RetourAndroid />}
+      </body>
     </html>
   );
 }

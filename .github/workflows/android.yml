@@ -1,0 +1,44 @@
+# Fabrique l'application Android et l'essaie sur un téléphone virtuel, sans réseau.
+# L'APK (pour essayer) et l'AAB (format du Play Store, non signé) sont en bas de la page de chaque exécution.
+name: Application Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, "claude/project-thread-9drl02"]
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - run: npm run appli
+      - name: Fabriquer l'APK et l'AAB
+        working-directory: android
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          ./gradlew --no-daemon assembleDebug bundleRelease 2>&1 | tee ../gradle.log | tail -40
+          exit "${PIPESTATUS[0]}"
+      - if: failure()
+        run: |
+          grep -iE "error|wrong|failed|could not|> " gradle.log | head -8 | while read -r l; do echo "::error::$l"; done
+      - uses: actions/upload-artifact@v5
+        with:
+          name: bibludo-android
+          path: |
+            android/app/build/outputs/apk/debug/app-debug.apk
+            android/app/build/outputs/bundle/release/app-release.aab
+      - name: Essayer sur un téléphone virtuel
+        run: bash scripts/essai-android.sh
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with: { name: captures, path: captures }

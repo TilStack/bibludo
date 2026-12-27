@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bibludo</string>
+    <string name="title_activity_main">Bibludo</string>
+    <string name="package_name">me.tilstack.bibludo</string>
+    <string name="custom_url_scheme">me.tilstack.bibludo</string>
+</resources>
