@@ -13,6 +13,7 @@ import { Tablette } from "./decors/Tablette";
 import { Guirlande } from "./Guirlande";
 import { Icone, Logo } from "./Icones";
 import { Lien, useLangue, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 import { Signature } from "./Signature";
 
 const JEUX_ACCUEIL = [
@@ -57,6 +58,7 @@ export function Accueil() {
         )}
         {jeu.id === "mots" && <Tablette />}
         {jeu.id === "qui" && <Berger />}
+        <Mascotte pose="saluer" className="mascotte-accueil" />
       </div>
       <Guirlande />
 

@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import { type Langue, LANGUE_PAR_DEFAUT, langueDe } from "@/lib/langues";
 import { EnTete } from "./EnTete";
 import { FournisseurLangue, Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 
 const sansAbonnement = () => () => {};
 
@@ -19,6 +20,7 @@ function Contenu() {
     <div className="page page-contact">
       <EnTete />
       <main className="contenu">
+        <Mascotte pose="dormir" />
         <h1 className="titre">{t.titre}</h1>
         <p className="intro">{t.texte}</p>
         <p><Lien className="bouton bouton-rouge" href="/">{t.bouton}</Lien></p>

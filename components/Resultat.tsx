@@ -2,6 +2,7 @@
 
 import { etoiles } from "@/lib/quiz";
 import { Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 
 interface Props {
   titreRef: React.RefObject<HTMLHeadingElement | null>;
@@ -44,6 +45,7 @@ export function Resultat({ titreRef, points, maximum, record, rejouer, bouton, a
   return (
     <section className="resultat">
       {n > 0 && <Confettis />}
+      <Mascotte pose={n > 1 ? "joie" : "encourager"} />
       <svg width="264" height="88" viewBox="0 0 264 88" role="img" aria-label={t.etoiles(n)}>
         {[
           "M44 8l11 23 25 3-18 17 5 25-23-12-23 12 5-25L8 34l25-3z",

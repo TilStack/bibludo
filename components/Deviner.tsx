@@ -7,6 +7,7 @@ import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste, sonTic } from "@/lib/son";
 import { Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 import { PageJeu } from "./PageJeu";
 import { Confettis } from "./Resultat";
 
@@ -119,6 +120,7 @@ function Partie({ cartes, niveau, rejouer }: { cartes: Carte[]; niveau: Niveau; 
       <PageJeu {...PAGE}>
         <section className="resultat">
           <Confettis />
+          <Mascotte pose="joie" />
           <h1 ref={titreRef} tabIndex={-1}>{equipeGagnante === null ? t.egalite : t.gagne(t.equipes[equipeGagnante])}</h1>
           {tableau(equipeGagnante)}
           <div className="actions">

@@ -6,6 +6,7 @@ import { chercherJeux, decorDe, type Jeu, JEUX, TYPES, type TypeJeu } from "@/li
 import { sansCesures } from "@/lib/texte";
 import { EnTete } from "./EnTete";
 import { Lien, useLangue, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 
 /** Le décor d'un jeu. Les SVG n'ont rien à gagner à passer par l'optimiseur d'images. */
 function Decor({ jeu }: { jeu: Jeu }) {
@@ -82,7 +83,10 @@ export function Catalogue() {
           ))}
         </div>
         {jeux.length === 0 && (
-          <p role="status" className="intro">{t.catalogue.aucun}</p>
+          <div className="aucun-jeu">
+            <Mascotte pose="reflechir" />
+            <p role="status" className="intro">{t.catalogue.aucun}</p>
+          </div>
         )}
       </main>
     </div>

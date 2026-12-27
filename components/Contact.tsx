@@ -7,6 +7,7 @@ import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
 import { Icone } from "./Icones";
 import { Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 
 const SUJETS: Sujet[] = ["jeu", "message"];
 
@@ -26,6 +27,7 @@ export function Contact() {
       <EnTete><Lien href="/reglages" className="bouton bouton-clair">{site.reglages}</Lien></EnTete>
       <main className="contenu duo">
         <div className="colonne">
+          <Mascotte pose="montrer" />
           <div>
             <h1 className="titre">{t.titre}</h1>
             <p className="intro">{t.intro}</p>
