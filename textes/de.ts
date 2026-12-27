@@ -99,6 +99,11 @@ export const de: Textes = {
       texte: "Fang die richtigen Fische und lass die anderen ziehen.",
       description: "Bibelwörter schwimmen durch den See: Fang alle, die zusammengehören, bevor sie entwischen.",
     },
+    "ballons": {
+      nom: "Lass Ballons platzen",
+      texte: "Lies schnell, triff die richtigen Ballons, lass die anderen steigen.",
+      description: "Ballons mit Bibelwörtern steigen auf: Lass Sünden, Eindringlinge oder falsche Götter platzen und die anderen ziehen.",
+    },
     "jericho": {
       nom: "Die Mauern von Jericho",
       texte: "Hör das Signal, spiel es nach, und die Mauer fällt.",
@@ -607,6 +612,36 @@ export const de: Textes = {
     fin: (prises, total) => `${prises} von ${total} richtigen Fischen gefangen`,
     recit: "Simon Petrus zog ein Netz voll großer Fische an Land, hundertdreiundfünfzig, und das Netz zerriss nicht.",
     reference: "Johannes 21,11",
+  },
+
+  ballons: {
+    attente: "Die Ballons werden aufgeblasen…",
+    rang: (n, total) => `Runde ${n} von ${total}`,
+    depart: [
+      "Tippe einen Ballon an, dann platzt er. Ein Fehler kostet ein Leben.",
+      "Wind kommt auf. Ein verpasster Ballon beendet deine Serie, ein Fehler kostet ein Leben.",
+      "Wolken verdecken die Wörter. Ein Fehler oder ein verpasster Ballon kostet ein Leben.",
+    ],
+    departCalme: "Lass die richtigen Ballons platzen und beende dann die Runde.",
+    aideCoeur: "Der goldene Ballon gibt ein Leben zurück.",
+    ballonCoeur: "Goldener Ballon",
+    ciel: "Der Himmel",
+    vies: (n, total) => `${n} von ${total} Leben`,
+    eclate: (mot) => `${mot}: geplatzt!`,
+    serie: (mot, n) => `${mot}: geplatzt! ${n} in Folge.`,
+    rate: (mot) => `${mot} sollte steigen. Ein Leben weniger.`,
+    echappe: (mot) => `${mot} ist entwischt.`,
+    coeurPris: (vie, points) => vie ? `Ein Leben zurück, +${points} Punkte` : `Goldener Ballon, +${points} Punkte`,
+    lancer: "Ballons loslassen",
+    terminer: "Runde beenden",
+    suivante: "Nächste Runde",
+    plusDeVies: "Keine Leben mehr",
+    parfait: "Fehlerfrei!",
+    manques: "Diese sollten auch platzen",
+    accidents: "Diese sollten steigen",
+    fin: (n, total) => `${n} von ${total} richtigen Ballons geplatzt`,
+    recit: "„Wir zerstören damit die Anschläge und alle Höhe, die sich erhebt wider die Erkenntnis Gottes.“",
+    reference: "2. Korinther 10,5",
   },
 
   jericho: {

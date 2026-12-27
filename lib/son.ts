@@ -27,6 +27,8 @@ function jouer(notes: number[], forme: OscillatorType, duree = 0.2, force = 0.16
 }
 
 export const sonJuste = () => jouer([523, 659, 784], "triangle");
+/** Un ballon qui éclate, de plus en plus aigu au fil de la série. */
+export const sonEclat = (serie: number) => jouer([150, 440 * 2 ** (Math.min(serie, 12) / 12)], "triangle", 0.12, 0.2);
 export const sonFaux = () => jouer([262, 208], "sine");
 export const sonFin = () => jouer([523, 659, 784, 1047], "triangle");
 export const sonTic = () => jouer([880], "sine", 0.08);

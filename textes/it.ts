@@ -99,6 +99,11 @@ export const it: Textes = {
       texte: "Prendi i pesci giusti e lascia passare gli intrusi.",
       description: "Alcune parole della Bibbia attraversano il lago: prendi quelle della stessa famiglia prima che scappino.",
     },
+    "ballons": {
+      nom: "Scoppia i palloncini",
+      texte: "Leggi in fretta, fai scoppiare quelli giusti, lascia salire gli altri.",
+      description: "Salgono palloncini con parole della Bibbia: fai scoppiare i peccati, gli intrusi o i falsi dèi, e lascia salire gli altri.",
+    },
     "jericho": {
       nom: "Le mura di Gerico",
       texte: "Ascolta lo squillo, ripetilo, e le mura crollano.",
@@ -607,6 +612,36 @@ export const it: Textes = {
     fin: (prises, total) => `${prises} pesci giusti su ${total}`,
     recit: "Simon Pietro tirò a terra la rete piena di centocinquantatré grossi pesci, e la rete non si strappò.",
     reference: "Giovanni 21:11",
+  },
+
+  ballons: {
+    attente: "Gonfiamo i palloncini…",
+    rang: (n, total) => `Turno ${n} di ${total}`,
+    depart: [
+      "Tocca un palloncino per farlo scoppiare. Un errore costa una vita.",
+      "Si alza il vento. Un palloncino dimenticato interrompe la serie, un errore costa una vita.",
+      "Le nuvole nascondono le parole. Un errore o un palloncino dimenticato costa una vita.",
+    ],
+    departCalme: "Fai scoppiare i palloncini giusti, poi termina il turno.",
+    aideCoeur: "Il palloncino dorato ridà una vita.",
+    ballonCoeur: "Palloncino dorato",
+    ciel: "Il cielo",
+    vies: (n, total) => `${plural(n, "vita", "vite")} su ${total}`,
+    eclate: (mot) => `${mot}: scoppiato!`,
+    serie: (mot, n) => `${mot}: scoppiato! ${n} di fila.`,
+    rate: (mot) => `${mot} doveva salire. Una vita in meno.`,
+    echappe: (mot) => `${mot} è volato via.`,
+    coeurPris: (vie, points) => vie ? `Una vita recuperata, +${points} punti` : `Palloncino dorato, +${points} punti`,
+    lancer: "Libera i palloncini",
+    terminer: "Termina il turno",
+    suivante: "Turno successivo",
+    plusDeVies: "Vite finite",
+    parfait: "Nessun errore!",
+    manques: "Dovevi far scoppiare anche",
+    accidents: "Dovevi lasciar salire",
+    fin: (n, total) => `${n} palloncini giusti scoppiati su ${total}`,
+    recit: "«Distruggiamo i ragionamenti ed ogni altezza che si eleva contro alla conoscenza di Dio.»",
+    reference: "2 Corinzi 10:5",
   },
 
   jericho: {

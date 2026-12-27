@@ -865,6 +865,56 @@ h1:focus { outline: none; }
   .peche-bas .bouton, .jericho-bas .bouton { flex: 1; }
 }
 
+/* Éclate les ballons : le bilan et la barre du bas sont ceux de la pêche */
+.page-ballons { --fond: #d9efff; --vague1: #b5dfc0; --vague2: #7cc294; }
+[data-theme="sombre"] .page-ballons { --fond: #12224d; --vague1: #1c4a5a; --vague2: #1f5f58; }
+.ballons-vies { display: flex; gap: 6px; }
+.ballons-vies path { fill: var(--rouge); stroke: var(--rouge); stroke-width: 2.5; }
+.ballons-vies [data-perdu] path { fill: none; stroke: var(--encre); opacity: .4; }
+.ballons-ciel { position: relative; height: 500px; border-radius: 28px; overflow: hidden; background: linear-gradient(#6db9e8, #d3eefb 80%); color: var(--nuit); touch-action: manipulation; }
+[data-theme="sombre"] .ballons-ciel { background: linear-gradient(#3f78b5, #9cc7e4 80%); }
+.ballons-collines { position: absolute; left: 0; bottom: 0; width: 100%; height: 80px; }
+.ballons-vol { position: absolute; inset: 0; }
+.ballon { --corps: #ffd04a; --largeur: 132px; position: absolute; left: calc(16px + var(--place) * (100% - var(--largeur) - 32px)); width: var(--largeur); height: 30%; padding: 0; background: transparent; color: var(--nuit); }
+.ballon[hidden] { display: none; }
+.ballon[data-couleur="1"] { --corps: #ffab8c; }
+.ballon[data-couleur="2"] { --corps: #fff; }
+.ballon[data-couleur="3"] { --corps: #aee3bd; }
+.ballon[data-couleur="4"] { --corps: #d9c4f5; }
+.ballon[data-couleur="or"] { --corps: #f5b400; }
+.ballon[data-etat] { color: #fff; pointer-events: none; }
+.ballon[data-etat="juste"] { --corps: var(--vert); }
+.ballon[data-etat="faux"] { --corps: #d23a22; }
+.ballon:focus-visible { outline-offset: -2px; border-radius: 40px; }
+.ballon svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ballon-corps { fill: var(--corps); }
+.ballon-fil { fill: none; stroke: var(--nuit); stroke-width: 2; opacity: .5; }
+.ballon-reflet { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; opacity: .7; }
+.ballon-coeur { fill: var(--rouge); }
+.ballon span { position: absolute; left: 5%; right: 5%; top: 0; height: 74%; display: grid; place-items: center; text-align: center; text-wrap: balance; font: var(--gras) calc(21px * var(--taille))/1.02 var(--titre); }
+.ballons-nuages { position: absolute; left: -30px; right: -30px; top: 36%; height: 26%; display: flex; justify-content: center; pointer-events: none; }
+.ballons-nuages svg { flex: none; width: 230px; height: 100%; margin: 0 -28px; fill: #fff; }
+.ballons-nuages svg:nth-child(even) { translate: 0 10%; fill: #eef7fd; }
+.ballons-consigne { position: absolute; left: 50%; top: 44%; translate: -50% -50%; width: min(560px, 90%); padding: 24px 28px; border-radius: 28px; background: var(--pan); color: var(--encre); display: flex; flex-direction: column; gap: 12px; text-align: center; }
+.ballons-consigne strong { font: var(--gras) 26px/1.15 var(--titre); }
+.ballons-dore { --corps: #f5b400; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.ballons-dore svg { flex: none; width: 34px; height: 47px; }
+.ballons-dore .ballon-fil { stroke: currentColor; }
+.ballons-ciel[data-bilan] { height: auto; padding: 22px 12px 56px; }
+.ballons-ciel ul { position: relative; margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.ballons-ciel li { position: relative; left: 0; height: 150px; }
+@media (max-width: 700px) {
+  .page-ballons .contenu { gap: 14px; padding-top: 14px; }
+  .ballons-ciel { height: clamp(340px, 100svh - 330px, 460px); margin: 0 -8px; border-radius: 22px; }
+  .ballon { --largeur: 104px; }
+  .ballon span { font-size: calc(17px * var(--taille)); }
+  .ballons-nuages svg { width: 170px; }
+  .ballons-consigne { padding: 18px; }
+  .ballons-consigne strong { font-size: 22px; }
+  .ballons-ciel li { --largeur: 88px; height: 118px; }
+  .ballons-ciel li span { font-size: calc(14px * var(--taille)); }
+}
+
 /* Les murs de Jéricho */
 .page-jericho { --fond: #fbe6c4; --vague1: #f0cd97; --vague2: #dda962; --perdue: #d9bf97; }
 [data-theme="sombre"] .page-jericho { --fond: #2b2140; --vague1: #46324a; --vague2: #5f4044; --perdue: #5a4a78; }

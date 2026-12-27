@@ -57,6 +57,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Le mot du jour :** pas de fichier à lui. Il reprend les mots de `mots-croises.json` et `mots-meles.json` qui ont de 4 à 7 lettres (3 à 5 caractères en chinois). Ajouter ou retirer un mot change le calendrier.
 - **Cartes de « Fais-moi deviner » :** `deviner.json`. Un mot et cinq mots interdits, du plus utile au moins utile : les niveaux facile et moyen n'en montrent que trois ou quatre. `niveau` vaut 1 (connu de tous) ou 2.
 - **Filets de la pêche miraculeuse :** `peche.json`. Une consigne, une référence, les bons mots, les intrus, et le verset où lire chaque bon mot (affiché quand il a été manqué).
+- **Ballons :** `ballons.json`. `titre` dit quoi éclater, `garde` quoi laisser monter. Six mots de chaque côté (`cibles` et `autres`), un verset, et un `niveau` de 1 (facile) à 3 (difficile) : chaque niveau a ses propres thèmes. La vitesse, le vent et les nuages se règlent dans `lib/ballons.ts`.
 - **Airs de Jéricho :** `AIRS` dans `lib/jericho.ts`, une note par trompette. Seulement des airs du domaine public. Leur titre est dans `textes/`.
 - **Scènes de « Vise juste ! » :** mesures et difficulté dans `lib/visee.ts`, dessins dans `components/decors/Visee.tsx`, textes et versets dans `textes/`.
 - **Pièces de l'arche :** formes et couleurs dans `lib/arche.ts`. Chaque partie est vérifiée : les animaux tirés remplissent toujours l'arche.
@@ -64,7 +65,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Animaux du Memory :** liste dans `lib/memory.ts`, noms dans `textes/<langue>.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`.
-- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts`, `lib/voyages.ts`, `lib/mot-du-jour.ts`, `lib/deviner.ts`, `lib/visee.ts`, `lib/peche.ts`, `lib/jericho.ts` et `lib/arche.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
+- **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts`, `lib/voyages.ts`, `lib/mot-du-jour.ts`, `lib/deviner.ts`, `lib/visee.ts`, `lib/peche.ts`, `lib/ballons.ts`, `lib/jericho.ts` et `lib/arche.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
 - **Mascotte :** `components/Mascotte.tsx`, images sur fond transparent dans `public/mascotte/`. Une nouvelle pose s'ajoute à `POSES` avec ses dimensions. Ses phrases sont dans `agneau`, dans `textes/<langue>.ts` ; leur rythme est dans `components/Phrases.tsx`.
 - **Couleurs et mise en page :** `app/globals.css`.
 
@@ -74,4 +75,4 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 
 ## Données des joueurs
 
-Réglages, records, questions, grilles, personnages, affirmations, événements, paroles, versets, mots croisés, voyages, cartes, filets et airs déjà vus, ainsi que le mot du jour commencé et les jours réussis de suite, restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact et le partage du mot du jour ouvrent WhatsApp ou la messagerie du visiteur.
+Réglages, records, questions, grilles, personnages, affirmations, événements, paroles, versets, mots croisés, voyages, cartes, filets, ballons et airs déjà vus, ainsi que le mot du jour commencé et les jours réussis de suite, restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact et le partage du mot du jour ouvrent WhatsApp ou la messagerie du visiteur.

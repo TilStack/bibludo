@@ -13,7 +13,7 @@ export function enregistrerScore(jeu: IdJeu, niveau: Niveau, points: number) {
   return ancien;
 }
 
-/** Questions, thèmes, personnages, affirmations, événements, paroles, versets, mots, voyages, cartes ou filets déjà joués, du plus ancien au plus récent. */
+/** Questions, thèmes, personnages, affirmations, événements, paroles, versets, mots, voyages, cartes, filets ou ballons déjà joués, du plus ancien au plus récent. */
 export const dejaVus = (jeu: IdJeu) => lire<string[]>(`bibludo.${jeu}.vues`, []);
 
 export function marquerVu(jeu: IdJeu, id: string) {
