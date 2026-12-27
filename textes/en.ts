@@ -140,6 +140,23 @@ export const en: Textes = {
     logo: (nom) => `${nom} logo`,
   },
 
+  agneau: {
+    accueil: [
+      "Hi! Shall we play together?",
+      "Have you seen all the games?",
+      "How about a family game?",
+      "Too easy? Change the level!",
+      "Found the word of the day yet?",
+      "Shall we bring down Jericho's walls?",
+      "The fish are biting today!",
+      "Made a mistake? Learn and try again.",
+      "Can you beat your best score today?",
+      `${quote("The LORD is my shepherd.")} Psalm 23:1`,
+    ],
+    quiz: ["I'm thinking with you.", "Take your time.", "Read the question again.", "Watch out for traps!"],
+    joker: "Not sure? Try the joker.",
+  },
+
   decors: {
     arche: "Noah's ark on the sea, under a rainbow",
     berger: "The mystery outline of a shepherd and his sheep in front of a big sun",

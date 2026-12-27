@@ -139,7 +139,7 @@ h1:focus { outline: none; }
 }
 @media (max-width: 760px) {
   .accueil { padding: 50px 16px 22px; }
-  .scene { position: relative; inset: auto; order: 1; height: clamp(230px, 30svh, 268px); margin: -102px -16px 0; overflow: hidden; }
+  .scene { position: relative; inset: auto; order: 1; height: 268px; margin: -102px -16px 0; overflow: hidden; }
   .scene svg { position: absolute; right: 0; bottom: -28px; width: 560px; height: 315px; }
   .scene .ville { display: block; }
   .scene .colombe { display: none; }
@@ -152,7 +152,6 @@ h1:focus { outline: none; }
   .outils { gap: 6px; }
   .marque { gap: 8px; font-size: 28px; }
   .marque svg { width: 42px; height: 42px; }
-  .voeux { display: block; position: absolute; left: 0; top: 78px; width: 140px; }
   .accueil-corps { order: 2; display: flex; flex-direction: column; align-items: stretch; gap: 20px; padding: 16px 0 0; }
   .liste { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .jeu { flex-direction: column; justify-content: center; gap: 6px; min-height: 88px; padding: 8px 4px; font-size: 16px; text-align: center; }
@@ -198,6 +197,11 @@ h1:focus { outline: none; }
 /* Mascotte */
 .mascotte { flex: none; display: block; width: auto; height: 150px; pointer-events: none; user-select: none; -webkit-user-select: none; }
 .mascotte-accueil { position: absolute; left: 400px; bottom: 26px; height: clamp(120px, 23svh, 200px); }
+.paroles-agneau { position: relative; max-width: 270px; padding: 10px 16px; border-radius: 18px; background: #fff; color: var(--nuit); font-weight: 800; font-size: 17px; line-height: 1.25; text-wrap: balance; }
+.paroles-agneau span { display: block; }
+.paroles-agneau::after { content: ""; position: absolute; right: -9px; top: 50%; border: 10px solid transparent; border-right: 0; border-left-color: #fff; transform: translateY(-50%); }
+.scene > .bulle-accueil { position: absolute; height: auto; right: calc(100% - 400px); bottom: 114px; }
+.quiz-agneau { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
 .aucun-jeu { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
 .quiz-aide { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .quiz-aide .mascotte, .verdict .mascotte { height: 124px; }
@@ -205,14 +209,21 @@ h1:focus { outline: none; }
 .colonne > .mascotte { align-self: flex-end; }
 /* Entre téléphone et ordinateur, ou sur un écran bas, le décor ne lui laisse pas de place */
 @media (min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (max-height: 640px) {
-  .mascotte-accueil { display: none; }
+  .mascotte-accueil, .scene > .bulle-accueil { display: none; }
+}
+@media (min-width: 761px) and (max-height: 719px) {
+  .scene > .bulle-accueil { display: none; }
 }
 @media (max-width: 760px) {
   .mascotte { height: 120px; }
   .mascotte-accueil { left: 16px; bottom: 4px; height: 88px; }
-  .mascotte-accueil:lang(de) { height: 76px; } /* vœux sur trois lignes */
-  /* Ces deux décors sont plus bas que la crèche : les vœux occupent déjà sa place */
-  [data-decor="fetes"] :is(.accueil-mots, .accueil-qui) .mascotte-accueil { display: none; }
+  .accueil:is(.accueil-mots, .accueil-qui) .mascotte-accueil { height: 76px; }
+  /* Au-dessus de lui, à gauche du décor. C'est lui qui souhaite la bonne année. */
+  .scene > .bulle-accueil { left: 14px; right: auto; bottom: 102px; width: max-content; max-width: min(158px, 42vw); padding: 7px 11px; border-radius: 14px; font-size: 14.5px; line-height: 1.2; }
+  .accueil:is(.accueil-mots, .accueil-qui) .scene > .bulle-accueil { bottom: 90px; }
+  .bulle-accueil::after { top: 100%; left: 26px; right: auto; border: 8px solid transparent; border-top-color: #fff; border-bottom: 0; transform: none; }
+  .quiz-aide { flex-direction: column; align-items: stretch; gap: 10px; }
+  .quiz-aide > .bouton { align-self: flex-start; }
   .aucun-jeu { flex-wrap: nowrap; }
   .quiz-aide .mascotte { height: 92px; }
   .verdict .mascotte { height: 84px; }
@@ -645,7 +656,7 @@ h1:focus { outline: none; }
   .laby-message { min-height: 52px; padding: 8px 16px; font-size: 16px; line-height: 1.25; }
 }
 
-@media (max-width: 860px) and (max-height: 700px) {
+@media (max-width: 860px) and (max-height: 719px) {
   .laby-fleches { grid-template-rows: 56px 56px 56px; }
 }
 
