@@ -108,7 +108,6 @@ for (const langue of ["en", "de", "es", "it", "zh"]) {
   await attendre(`document.documentElement.lang === "${langue}" && document.querySelector("main button")`, `quiz ${langue}`);
   await capture(`quiz-${langue}`);
 }
-await lire(`localStorage.setItem("essai", "gardé")`);
 await aller("/fr/");
 
 console.log(`\n${jeux.length} jeux ouverts, ${soucis.length} souci(s)`);

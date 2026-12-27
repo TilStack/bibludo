@@ -84,3 +84,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 ## Données des joueurs
 
 Réglages, records, questions, grilles, personnages, affirmations, événements, paroles, versets, mots croisés, voyages, cartes, filets, ballons et airs déjà vus, ainsi que le mot du jour commencé et les jours réussis de suite, restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact et le partage du mot du jour ouvrent WhatsApp ou la messagerie du visiteur.
+
+Tout passe par `lib/stockage.ts`, avec des clés en `bibludo.` : ne pas utiliser `localStorage` ailleurs. Dans l'application mobile, chaque écriture est aussi copiée dans la mémoire native du téléphone, puis relue à l'ouverture.
+
+Pour les futurs comptes, `toutLire`, `toutRemplacer` et `fusionner` (`lib/fusion.ts`) sont prêts mais pas encore utilisés : à la connexion, on réunit les données de l'appareil et celles du compte (meilleurs records, série la plus avancée) ; à la déconnexion, on vide l'appareil. Une nouvelle sorte de clé doit avoir sa règle dans `fusionner`.

@@ -49,7 +49,6 @@ done
 
 # Le bouton Retour du téléphone : du jeu vers l'accueil, puis il range l'application.
 page() { node scripts/essai-appli.mjs http://localhost:9222 --page "$1"; }
-sleep 8 # Android écrit la mémoire de la page sur le disque avec quelques secondes de retard.
 adb shell am force-stop "$paquet"
 adb shell am start -W -n "$paquet/.MainActivity"; sleep 6
 relier
@@ -69,12 +68,25 @@ page 'document.querySelector("a[href*=\"wa.me\"]").click()'; sleep 4
 echo "::notice::Lien WhatsApp : $(devant)"
 ecran telephone-whatsapp
 
-# Fermer puis rouvrir : les records et réglages doivent rester.
+# Les données du joueur survivent à une fermeture brutale, à un cache vidé et à une mise à jour.
+rouvrir() { adb shell am start -W -n "$paquet/.MainActivity"; sleep 6; relier; }
+verifier() {
+  local garde; garde=$(page 'localStorage.getItem("bibludo.quiz.records")+localStorage.getItem("bibludo.reglages")')
+  echo "::notice::Données après $1 : $garde"
+  [[ "$garde" == *'{"0":150}'* && "$garde" == *'"theme":"sombre"'* ]] || code=1
+}
+rouvrir
+page 'location.assign("/fr/reglages/")'; sleep 4
+page '[...document.querySelectorAll("button")].find((b) => b.innerText.trim() === "Sombre").click()'; sleep 1
 adb shell am force-stop "$paquet"
-adb shell am start -W -n "$paquet/.MainActivity"; sleep 6
-relier
-garde=$(page 'localStorage.getItem("essai")')
-echo "::notice::Mémoire après redémarrage : $garde"
-[ "$garde" = "gardé" ] || code=1
+rouvrir
+verifier "fermeture brutale, une seconde après un réglage"
+page 'localStorage.clear()'; sleep 8
+adb shell am force-stop "$paquet"
+rouvrir
+verifier "cache vidé"
+adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+rouvrir
+verifier "mise à jour"
 ecran telephone-reouvert
 exit "$code"
