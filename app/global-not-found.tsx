@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "@fontsource/lilita-one/latin-400.css";
 import "@fontsource-variable/nunito/wght.css";
 import "./globals.css";
+import "./ecrans.css";
 import "./animations.css";
 import { PageIntrouvable } from "@/components/PageIntrouvable";
 import { LANGUE_PAR_DEFAUT } from "@/lib/langues";

@@ -71,7 +71,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Catalogue :** `lib/jeux.ts`. Un jeu sort quand on lui donne un `lien`. Avec une date dans `sortie`, il s'affiche « Disponible le… » (`catalogue.disponible`, dans `textes/`) et s'ouvre tout seul à cette date. Son décor est dans `public/decors/<id>.svg`. L'accueil a sa propre liste courte dans `components/Accueil.tsx`. Dans les deux, `nouveau` affiche l'étiquette « Nouveau » ; à l'accueil, le premier jeu de la liste s'ouvre en grand. La phrase de l'agneau qui l'annonce est `agneau.annonce` avant la sortie, puis `agneau.nouveaute`, dans `textes/`.
 - **Dosage de la difficulté et points :** `lib/quiz.ts`, `lib/mots-meles.ts`, `lib/qui-suis-je.ts`, `lib/vrai-faux.ts`, `lib/memory.ts`, `lib/livres.ts`, `lib/frise.ts`, `lib/versets.ts`, `lib/mots-croises.ts`, `lib/labyrinthe.ts`, `lib/voyages.ts`, `lib/mot-du-jour.ts`, `lib/deviner.ts`, `lib/visee.ts`, `lib/peche.ts`, `lib/ballons.ts`, `lib/jericho.ts`, `lib/arche.ts` et `lib/pelerin.ts`. « Qui a dit ça ? » suit le dosage et les points du quiz.
 - **Mascotte :** `components/Mascotte.tsx`, images sur fond transparent dans `public/mascotte/`. Une nouvelle pose s'ajoute à `POSES` avec ses dimensions. Ses phrases sont dans `agneau`, dans `textes/<langue>.ts` ; leur rythme est dans `components/Phrases.tsx`.
-- **Couleurs et mise en page :** `app/globals.css`.
+- **Couleurs et mise en page :** `app/globals.css`. Les tailles propres aux très petits téléphones, aux téléphones couchés et aux très grands écrans sont dans `app/ecrans.css` : y vérifier tout nouveau jeu, en 320 × 568, 844 × 390 et 2560 × 1440.
 
 ## Logo de l'église
 
