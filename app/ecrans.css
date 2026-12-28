@@ -1,0 +1,256 @@
+/*
+ * Écrans particuliers : très petits téléphones, téléphones couchés, très grands écrans.
+ * Chargé après `globals.css`, dont il corrige les tailles.
+ */
+
+/* Un bouton passe à la ligne plutôt que de devenir plus étroit que son texte */
+.verdict .bouton, .peche-bas .bouton, .jericho-bas .bouton { flex-shrink: 0; }
+.visee-ligne span:first-child { flex: none; }
+@media (max-width: 700px) {
+  .verdict .bouton, .peche-bas .bouton, .jericho-bas .bouton { flex: 1 0 auto; max-width: 100%; }
+}
+
+/* --- Petits téléphones --- */
+@media (max-width: 400px) {
+  /* Les noms de jeux longs ont besoin de la place du texte */
+  .page-jeu .cafe { width: 44px; padding: 0; }
+  .page-jeu .cafe span { display: none; }
+  .vignette { hyphens: auto; overflow-wrap: anywhere; }
+  .deviner-scores { gap: 10px; }
+  .deviner-scores div { padding: 16px 6px; }
+  .deviner-scores span { font-size: 20px; }
+}
+@media (max-width: 359px) {
+  .entete { padding: 16px 14px 0; gap: 6px; }
+  .entete-lien { font-size: 18px; gap: 4px; overflow-wrap: anywhere; }
+  .retour { width: 40px; margin: 0 0 0 -10px; }
+  .points { padding: 9px 8px; font-size: 17px; }
+  .page:not(.page-catalogue) .cafe, .affiche .cafe { width: 44px; padding: 0; }
+  .page:not(.page-catalogue) .cafe span, .affiche .cafe span { display: none; }
+  .choix-langues { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vignettes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .peche-poisson { width: 122px; height: 48px; }
+  .peche-poisson span { font-size: calc(15px * var(--taille)); }
+  .visee-ligne { gap: 8px; font-size: 15px; }
+  .vrai-choix button { padding: 0 6px; }
+  .vrai-choix button:lang(es) { font-size: 20px; }
+  .voyages-choix button { padding: 8px 10px; font-size: 16px; }
+  .charge-nom { font-size: 11.5px; }
+}
+@media (max-width: 310px) {
+  .contenu { padding-left: 14px; padding-right: 14px; }
+  .entete-lien { font-size: 16px; }
+  .affiche h2 { font-size: 22px; hyphens: auto; overflow-wrap: anywhere; }
+  .vrai-choix button { font-size: 24px; gap: 4px; }
+  .vrai-choix button:lang(es) { font-size: 16px; }
+  .choix button, .choix a { padding: 0 2px; font-size: 15px; }
+  .accueil-tete { gap: 4px; }
+  .outils { gap: 2px; }
+  .rond { width: 32px; height: 32px; }
+  .marque { font-size: 20px; }
+  .ballon { --largeur: 82px; }
+  .ballon span { font-size: calc(14px * var(--taille)); }
+  .peche-poisson { width: 104px; height: 41px; }
+  .peche-poisson span { font-size: calc(13px * var(--taille)); }
+  .charge-forme { grid-template-columns: repeat(var(--colonnes), 11px); }
+  .charge-forme span { height: 11px; }
+  .pelerin-etat { gap: 8px; }
+  .pelerin-etat .ballons-vies svg { width: 18px; height: 18px; }
+}
+
+/* --- Tablette debout : les vingt-quatre cartes du niveau difficile tiennent dans l'écran --- */
+@media (min-width: 600px) and (max-width: 860px) {
+  .arche-pont:has(button:nth-child(17)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+/* --- Tablette debout : « Nouveau » se pose sur le coin et laisse sa place au nom du jeu --- */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .liste .jeu { position: relative; }
+  .liste .jeu .etiquette { position: absolute; right: 10px; top: -11px; padding: 2px 10px; font-size: 13px; }
+  .pelerin-voyage ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Le menu monte : le personnage du décor se voit en dessous */
+@media (min-width: 761px) and (min-height: 900px) and (orientation: portrait) {
+  .accueil-corps { align-items: start; padding-top: 48px; }
+}
+
+/* --- Téléphone couché : la zone de jeu tient dans l'écran, les commandes passent à côté --- */
+@media (orientation: landscape) and (max-height: 560px) {
+  .page {
+    /* Sous l'en-tête, si l'écran le permet */
+    --zone: max(100svh - 80px, min(280px, 100svh - 16px));
+    /* Les grilles aux petites cases prennent tout l'écran, l'en-tête défile */
+    --zone-grille: calc(100svh - 16px);
+  }
+  .page:not(.page-catalogue) .entete { padding-top: 8px; }
+  .page:not(.page-catalogue) .contenu { padding-top: 10px; gap: 12px; }
+  .page-quiz .contenu, .page-jeu .contenu { padding-bottom: 84px; }
+  .vagues { height: 70px; }
+  .titre-jeu, .memory-titre, .livres-titre { font-size: 24px; }
+
+  .mots-duo, .croises-duo, .pierres-duo { grid-template-columns: min(var(--zone-grille), 54%) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .laby-duo { grid-template-columns: min(var(--zone), 54%) minmax(0, 1fr); gap: 20px; align-items: center; }
+  .pierre, .croises-grille, .pierres-plateau { position: sticky; top: 8px; width: 100%; max-width: none; margin: 0; }
+  /* Neuf colonnes, et dix ou onze rangées aux niveaux plus durs */
+  .mots-duo:has(.grille button:nth-child(82)) .pierre { max-width: calc((var(--zone-grille) - 16px) * .9 + 16px); }
+  .mots-duo:has(.grille button:nth-child(91)) .pierre { max-width: calc((var(--zone-grille) - 16px) * .818 + 16px); }
+  .pierre { padding: 8px; border-radius: 20px; box-shadow: none; }
+  .grille button { border-width: 1px; border-radius: 9px; font-size: clamp(17px, 5.4svh, 26px); }
+  .mots-cote h1 { font-size: 26px; }
+  .croises-grille { padding: 8px; gap: 2px; border-radius: 18px; }
+  .croises-grille button { border-radius: 5px; font-size: clamp(15px, 5svh, 22px); }
+  .croises-grille small { left: 2px; top: 1px; font-size: 10px; }
+  .clavier { gap: 4px; }
+  .clavier button { height: 40px; }
+  .laby-cote { gap: 10px; }
+  .laby-fleches { grid-template-rows: 52px 52px 52px; }
+
+  .page-pierres .contenu { padding-bottom: 20px; }
+  .pierres-plateau { gap: 2px; padding: 6px; }
+  .pierres-plateau button { border-radius: 5px; font-size: 11px; }
+  .page-pierres .pierres-plateau [data-pierre] { font-size: clamp(15px, 5svh, 22px); }
+  .pierres-cote { gap: 8px; }
+
+  /* Autant de cartes par rangée qu'à l'ordinateur */
+  .arche-toit { display: none; }
+  .arche { width: 100%; max-width: calc((100svh - 40px) * var(--colonnes) / var(--rangees, 2)); margin: 0 auto; }
+  .arche:has(button:nth-child(17)) { --rangees: 3; }
+  .arche-pont { grid-template-columns: repeat(var(--colonnes), minmax(0, 1fr)); gap: 8px; padding: 10px; border-radius: 20px; }
+  .arche-pont button { aspect-ratio: 1; border-radius: 13px; }
+
+  .charge-duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .charge-toit { display: none; }
+  .charge-coque { max-width: calc(var(--zone) * 1.35); padding: 10px 12px 16px; border-radius: 12px 12px 36px 36px; }
+  .charge-quai { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px; }
+  .charge-quai button { min-height: 72px; padding: 4px 2px; }
+  .charge-forme { grid-template-columns: repeat(var(--colonnes), 12px); }
+  .charge-forme span { height: 12px; }
+  .charge-nom svg { display: none; }
+
+  .voyages-duo { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; }
+  .voyages-carte { max-height: var(--zone-grille); }
+  .voyages-cote h1 { font-size: 21px; }
+  .voyages-choix { grid-template-columns: minmax(0, 1fr); }
+  .voyages-choix button { min-height: 48px; }
+
+  /* La scène garde ses proportions : la visée se lit sur sa largeur et sa hauteur */
+  .visee-duo { grid-template-columns: min(var(--zone) * 1.538, 58%) minmax(0, 1fr); gap: 16px; align-items: start; }
+  .visee-reglages { padding: 10px 16px; gap: 2px; }
+  .visee-ligne { gap: 8px; font-size: 15px; }
+  .visee-cote { gap: 10px; }
+  .visee-cote .avis { font-size: 16px; min-height: 48px; padding: 8px 14px; }
+
+  .motjour-duo { grid-template-columns: auto minmax(0, 1fr); gap: 20px; align-items: start; }
+  .motjour-grille, .motjour-grille li { gap: 5px; }
+  .motjour-grille span { width: min(48px, (var(--zone) - 34px) / 6, 40vw / var(--lettres)); border-radius: 9px; font-size: clamp(18px, 6svh, 26px); }
+  .motjour-cote .clavier button { height: 42px; }
+
+  .frise-carte, .frise-message { min-height: 48px; }
+  .vrai-carte { min-height: 130px; padding: 16px 24px; font-size: 27px; }
+  .vrai-choix button { min-height: 72px; font-size: 28px; }
+  .rayon { padding-top: 24px; }
+  .deviner-duo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .deviner-carte h1 { padding: 12px; font-size: 32px; }
+  .deviner-carte ul { padding: 8px 14px 12px; gap: 5px; }
+  .deviner-carte li { padding: 5px; font-size: 18px; }
+  .deviner-tour { order: 0; }
+  .deviner-cote { gap: 12px; }
+  .deviner-trouve { min-height: 64px; font-size: 28px; }
+  .deviner-autres button { min-height: 52px; }
+
+  .jericho-mur { height: 120px; }
+  .jericho-bas { min-height: 0; }
+  .jericho-bas .avis { flex-basis: 220px; min-height: 48px; padding: 6px 16px; }
+  .jericho-cors { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+  .jericho-cors button { min-height: 80px; }
+  .jericho-cors svg { width: 46px; height: 30px; }
+
+  /* Pendant la partie, la scène à gauche, le titre et les boutons à droite */
+  .page-peche .contenu:has(> .peche-lac:not([data-bilan])),
+  .page-ballons .contenu:has(> .ballons-ciel:not([data-bilan])),
+  .page-maison .contenu:has(> .maison-cadre):not(:has(> .peche-bilan)) {
+    display: grid; grid-template-columns: minmax(0, 1fr) clamp(170px, 27%, 240px); grid-template-rows: auto auto 1fr; gap: 12px 16px; align-items: start;
+    > * { grid-column: 2; }
+    > :is(.peche-lac, .ballons-ciel, .maison-cadre) { grid-column: 1; grid-row: 1 / 4; height: var(--zone); margin: 0; border-radius: 22px; }
+    .titre-jeu { font-size: 21px; }
+    .progression { margin-top: 6px; font-size: 16px; }
+    > :is(.peche-bas, .maison-bas) { flex-direction: column; align-items: stretch; gap: 10px; min-height: 0; }
+    .avis { flex: none; min-height: 48px; padding: 8px 14px; font-size: 15px; }
+    .bouton-rouge { padding: 8px 14px; font-size: 20px; }
+  }
+  .peche-barque { width: 130px; margin-left: -65px; }
+  .peche-poisson { width: 128px; height: 50px; }
+  .peche-poisson span { font-size: calc(16px * var(--taille)); }
+  .ballon { --largeur: 100px; height: 34%; }
+  .ballon span { font-size: calc(16px * var(--taille)); }
+  .ballons-consigne { padding: 14px 18px; gap: 6px; font-size: 16px; }
+  .ballons-consigne strong { font-size: 21px; }
+  .maison-consigne { bottom: 8px; padding: 10px 16px; gap: 6px; font-size: 15px; line-height: 1.25; }
+  .maison-consigne strong { font-size: 19px; }
+  .maison-commandes button { width: 42px; height: 42px; }
+}
+
+@media (orientation: landscape) and (max-height: 560px) and (max-width: 760px) {
+  .mots-duo, .croises-duo, .pierres-duo { grid-template-columns: min(var(--zone-grille), 47%) minmax(0, 1fr); gap: 14px; }
+  .mots-indices li { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 12px; }
+  .mots-aide { flex-direction: row; gap: 10px; padding: 0; }
+  .visee-reglages { padding: 10px 12px; }
+  .visee-ligne { gap: 5px; font-size: 14px; }
+  .visee-ligne span:last-child { gap: 5px; }
+  .clavier { gap: 3px; }
+  .clavier button { font-size: 16px; border-radius: 9px; }
+  .clavier .clavier-effacer { font-size: 14px; }
+  .pierres-scores .mascotte { display: none; }
+  .pierres-main { gap: 3px; padding: 5px; }
+  .pierres-main [data-pierre] { font-size: 20px; }
+  .pierres-main [data-pierre] small { right: 2px; bottom: 4px; font-size: 9px; }
+}
+/* L'accueil d'un téléphone couché : « Jouer » se voit sans défiler */
+@media (min-width: 761px) and (max-height: 480px) {
+  .accueil { padding: 34px 32px 16px; }
+  .accueil-corps { padding: 14px 0; }
+  .liste { gap: 8px; }
+  .jeu { min-height: 46px; padding: 6px 14px; border-radius: 16px; font-size: 17px; }
+  .jeu svg { width: 24px; height: 24px; }
+  .liste .jeu:has(.etiquette) { font-size: 17px; }
+  .detail { gap: 12px; }
+  .detail .etiquette { display: none; }
+  .detail h1, .accueil-pelerin .detail h1 { font-size: 34px; }
+  .detail p { margin-top: 6px; font-size: 17px; line-height: 1.3; }
+  .jouer { min-height: 60px; font-size: 28px; }
+}
+
+/* --- Très grands écrans : tout grandit, au lieu de rester petit au milieu --- */
+@media (min-width: 2200px) and (min-height: 1200px) {
+  :root { --grand: 1.4; }
+}
+@media (min-width: 3200px) and (min-height: 1700px) {
+  :root { --grand: 2; }
+}
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .entete, .contenu, .affiche-texte, .accueil-tete, .accueil-corps, .accueil-pied, .mascotte-accueil, .scene > .bulle-accueil { zoom: var(--grand); }
+  .accueil-pelerin .mascotte-accueil { height: 130px; }
+  .accueil-pelerin .scene > .bulle-accueil { left: 526px; }
+  .affiche { height: calc(500px * var(--grand)); }
+  /* Ces jeux lisent la place du doigt ou de la souris : d'anciens Safari s'y trompent avec `zoom` */
+  :is(.page-mots, .page-visee, .page-pierres, .page-maison) .contenu { zoom: 1; }
+  :is(.page-mots, .page-visee, .page-pierres, .page-maison) .contenu { max-width: calc(1160px * var(--grand)); }
+  .mots-duo { grid-template-columns: minmax(0, calc(560px * var(--grand))) minmax(0, 1fr); }
+  .grille button { font-size: calc(31px * var(--grand)); }
+  .mots-cote > * { zoom: var(--grand); }
+  .pierres-duo { grid-template-columns: minmax(0, calc(580px * var(--grand))) minmax(0, 1fr); }
+  .page-pierres .pierres-plateau [data-pierre] { font-size: calc(25px * var(--grand)); }
+  .page-pierres .pierres-plateau [data-pierre] small { font-size: calc(11px * var(--grand)); }
+  .pierres-plateau button { font-size: calc(13px * var(--grand)); }
+  .pierres-cote > :not(.pierres-main), .pierres-depart { zoom: var(--grand); }
+  .pierres-main [data-pierre] { font-size: calc(25px * var(--grand)); }
+  .pierres-main [data-pierre] small { font-size: calc(11px * var(--grand)); }
+  .visee-duo { grid-template-columns: minmax(0, 1fr) calc(340px * var(--grand)); }
+  .visee-cote > *, .page-visee .contenu > div:first-child { zoom: var(--grand); }
+  .maison-cadre { height: min(100svh - 390px * var(--grand), 680px * var(--grand)); }
+  .maison-etat, .maison-bas, .maison-liste, .maison-consigne, .maison-commandes, .page-maison .peche-bilan { zoom: var(--grand); }
+  /* Le résultat n'a pas de zone à viser */
+  .page .contenu > .resultat { zoom: var(--grand); }
+  .page:not(.page-mots, .page-visee, .page-pierres, .page-maison) .contenu > .resultat { zoom: 1; }
+  .vagues { height: calc(150px * var(--grand)); }
+}
