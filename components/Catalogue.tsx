@@ -41,7 +41,7 @@ export function Catalogue() {
         <div key={choisi.id} className="affiche-decor"><Decor jeu={choisi} /></div>
         <EnTete retour="/"><Lien href="/reglages" className="bouton bouton-clair">{t.site.reglages}</Lien></EnTete>
         <div className="affiche-texte" aria-live="polite">
-          <div className="affiche-type">{t.types[choisi.type]}</div>
+          <div className="affiche-type">{t.types[choisi.type]}{choisi.nouveau && <span className="etiquette">{t.catalogue.nouveau}</span>}</div>
           <h2 key={`nom-${choisi.id}`}>{nom(choisi)}</h2>
           <p key={`texte-${choisi.id}`}>{t.jeux[choisi.id].texte}</p>
           {choisi.lien ? (
@@ -73,7 +73,7 @@ export function Catalogue() {
                   <button key={jeu.id} type="button" className="vignette" aria-pressed={jeu.id === choisi.id} onClick={() => choisir(jeu)}>
                     <span className="vignette-image">
                       <Decor jeu={jeu} />
-                      {!jeu.lien && <small>{t.catalogue.bientot}</small>}
+                      {!jeu.lien ? <small>{t.catalogue.bientot}</small> : jeu.nouveau && <small className="etiquette">{t.catalogue.nouveau}</small>}
                     </span>
                     <span>{nom(jeu)}</span>
                   </button>

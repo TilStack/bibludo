@@ -2,7 +2,7 @@ import type { Textes } from "../textes/index.ts";
 import type { Langue } from "./langues.ts";
 import { sansAccents } from "./texte.ts";
 
-export const TYPES = ["Quiz", "Mots", "Réflexion", "Mémoire", "Adresse", "À plusieurs"] as const;
+export const TYPES = ["Aventure", "Quiz", "Mots", "Réflexion", "Mémoire", "Adresse", "À plusieurs"] as const;
 export type TypeJeu = (typeof TYPES)[number];
 export type IdJeu = keyof Textes["jeux"];
 
@@ -14,6 +14,8 @@ export interface Jeu {
   teinte: string;
   /** Adresse du jeu. Absente tant que le jeu n'est pas sorti. */
   lien?: string;
+  /** Signalé par une étiquette dans le catalogue. */
+  nouveau?: boolean;
 }
 
 /**
@@ -21,10 +23,12 @@ export interface Jeu {
  * Pour sortir un jeu, il suffit de lui donner un `lien`.
  */
 export const JEUX: Jeu[] = [
+  { id: "pelerin", type: "Aventure", teinte: "#ffe6b3", lien: "/jeux/pelerin", nouveau: true },
   { id: "quiz", type: "Quiz", teinte: "#dff3f3", lien: "/jeux/quiz" },
   { id: "mots-meles", type: "Mots", teinte: "#ffe9b8", lien: "/jeux/mots-meles" },
   { id: "qui-suis-je", type: "Quiz", teinte: "#fbdccb", lien: "/jeux/qui-suis-je" },
   { id: "mots-croises", type: "Mots", teinte: "#dfeaff", lien: "/jeux/mots-croises" },
+  { id: "pierres", type: "Mots", teinte: "#f3e6d3", lien: "/jeux/pierres" },
   { id: "memory", type: "Mémoire", teinte: "#dff4f3", lien: "/jeux/memory" },
   { id: "vrai-faux", type: "Quiz", teinte: "#e2f5ea", lien: "/jeux/vrai-faux" },
   { id: "verset-a-trous", type: "Mots", teinte: "#ffe7ea", lien: "/jeux/verset-a-trous" },
