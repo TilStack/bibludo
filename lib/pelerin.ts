@@ -74,16 +74,14 @@ export interface Regles {
   sommeil: number;
   /** Secondes de lumière données par un rouleau. */
   lampe: number;
-  /** Peut-on repartir du dernier abri quand il n'y a plus de cœurs ? */
-  relever: boolean;
   /** Force du brouillard, de 0 à 1. */
   brume: number;
 }
 
 export const REGLES: Record<Niveau, Regles> = {
-  0: { coeurs: 5, vitesse: 130, boue: 26, touffe: 26, doute: 34, tronc: 1, rocher: 60, lion: 26, reveil: 4, sommeil: 6, lampe: 11, relever: true, brume: 0.35 },
-  1: { coeurs: 4, vitesse: 150, boue: 34, touffe: 42, doute: 48, tronc: 1.15, rocher: 80, lion: 36, reveil: 6, sommeil: 5, lampe: 9, relever: true, brume: 0.65 },
-  2: { coeurs: 3, vitesse: 170, boue: 44, touffe: 62, doute: 64, tronc: 1.3, rocher: 100, lion: 46, reveil: 8, sommeil: 4, lampe: 7, relever: false, brume: 0.85 },
+  0: { coeurs: 5, vitesse: 130, boue: 26, touffe: 26, doute: 34, tronc: 1, rocher: 60, lion: 26, reveil: 4, sommeil: 6, lampe: 11, brume: 0.35 },
+  1: { coeurs: 4, vitesse: 150, boue: 34, touffe: 42, doute: 48, tronc: 1.15, rocher: 80, lion: 36, reveil: 6, sommeil: 5, lampe: 9, brume: 0.65 },
+  2: { coeurs: 3, vitesse: 170, boue: 44, touffe: 62, doute: 64, tronc: 1.3, rocher: 100, lion: 46, reveil: 8, sommeil: 4, lampe: 7, brume: 0.85 },
 };
 
 export interface Sol { x: number; y: number; largeur: number }
@@ -457,8 +455,6 @@ export interface Partie {
   /** Il s'est déjà arrêté sous la tonnelle. */
   dormi: boolean;
   coeurs: number;
-  /** Combien de fois le pèlerin s'est relevé après avoir perdu tous ses cœurs. */
-  releves: number;
   lumieres: boolean[];
   rouleaux: boolean[];
   dissipes: boolean[];
@@ -474,18 +470,10 @@ export function commencer(parcours: Parcours, niveau: Niveau): Partie {
   return {
     temps: 0, x: parcours.depart, y: 300, vx: 0, vy: 0, auSol: true, dansBoue: false, vue: 0, pose: 300, appui: -1,
     enfonces: parcours.appuis.map(() => 0), sursis: 0, memoireSaut: 0, sautAvant: false, invincible: 0, lampe: 0,
-    abri: { x: parcours.depart, y: 300 }, secours: 0, attend: false, libre: parcours.libre ?? false, delivrance: 0, sommeil: 0, reveil: 0, dormi: false, coeurs: REGLES[niveau].coeurs, releves: 0,
+    abri: { x: parcours.depart, y: 300 }, secours: 0, attend: false, libre: parcours.libre ?? false, delivrance: 0, sommeil: 0, reveil: 0, dormi: false, coeurs: REGLES[niveau].coeurs,
     lumieres: parcours.lumieres.map(() => false), rouleaux: parcours.rouleaux.map(() => false),
     dissipes: parcours.doutes.map(() => false), rencontres: parcours.rencontres.map(() => false), finie: null,
   };
-}
-
-/** Repart du dernier abri, avec tous ses cœurs. */
-export function relever(partie: Partie, niveau: Niveau) {
-  Object.assign(partie, {
-    ...partie.abri, pose: partie.abri.y, vx: 0, vy: 0, auSol: true, dansBoue: false, appui: -1, secours: 0, attend: true, invincible: INVINCIBLE,
-    coeurs: REGLES[niveau].coeurs, releves: partie.releves + 1, finie: null,
-  });
 }
 
 /** Place d'un appui à cet instant. */
@@ -722,9 +710,9 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
 
 const compter = (liste: readonly boolean[]) => liste.filter(Boolean).length;
 
-/** Les cœurs ne comptent qu'une fois la porte franchie, et si le pèlerin ne s'est jamais relevé. */
+/** Les cœurs ne comptent qu'une fois l'étape finie. */
 export const calculerPoints = (partie: Partie) =>
-  compter(partie.lumieres) * POINTS.lumiere + compter(partie.rouleaux) * POINTS.rouleau + (partie.finie === "arrivee" && partie.releves === 0 ? partie.coeurs * POINTS.coeur : 0);
+  compter(partie.lumieres) * POINTS.lumiere + compter(partie.rouleaux) * POINTS.rouleau + (partie.finie === "arrivee" ? partie.coeurs * POINTS.coeur : 0);
 
 export const scoreMaximum = (parcours: Parcours, niveau: Niveau) =>
   parcours.lumieres.length * POINTS.lumiere + parcours.rouleaux.length * POINTS.rouleau + REGLES[niveau].coeurs * POINTS.coeur;

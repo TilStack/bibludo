@@ -3,16 +3,18 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
   avancer, calculerPoints, commencer, type Etape, type EtapeJouable, etapeOuverte, ETAPES, etapeSortie, type Evenement, HAUTEUR_MONDE, type Parcours,
-  PARCOURS, PAS, type Partie as UnePartie, REGLES, relever, scoreMaximum,
+  PARCOURS, PAS, type Partie as UnePartie, REGLES, scoreMaximum,
 } from "@/lib/pelerin";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
+import { useSorti } from "@/lib/sortie";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonBoue, sonFaux, sonFin, sonJuste, sonLibre, sonLumiere, sonSaut } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { IconeCoeur } from "./decors/Ciel";
 import { dessiner, type Effet, effetFini } from "./decors/pelerin";
-import { useTextes } from "./Langue";
+import { Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
@@ -39,10 +41,27 @@ export function Pelerin({ versets }: { versets: Verset[] }) {
   const t = useTextes().pelerin;
   const monte = useMonte();
   const { niveau } = useReglages();
+  const sorti = useSorti("pelerin");
 
   // Le niveau choisi et les étapes finies ne sont connus que dans le navigateur.
   if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  if (!sorti && !etapeOuverte(etapeDemandee() as Etape, [], etapeDemandee())) return <Attente />;
   return <Voyage versets={versets} niveau={niveau} />;
+}
+
+/** Avant la sortie : la date. Une étape demandée dans l'adresse s'ouvre quand même, pour l'essayer. */
+function Attente() {
+  const { jeux, catalogue, site } = useTextes();
+  return (
+    <PageJeu {...PAGE}>
+      <section className="resultat">
+        <Mascotte pose="saluer" />
+        <h1>{catalogue.disponible}</h1>
+        <p>{jeux.pelerin.texte}</p>
+        <div className="actions"><Lien href="/jeux" className="bouton bouton-rouge">{site.tousLesJeux}</Lien></div>
+      </section>
+    </PageJeu>
+  );
 }
 
 /** L'étape demandée dans l'adresse, comme `/jeux/pelerin#croix`. */
@@ -102,7 +121,6 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
   const [mesures, setMesures] = useState(() => mesurer(commencer(parcours, niveau), parcours));
   const [bulle, setBulle] = useState<Bulle | null>(null);
   const [record, setRecord] = useState(0);
-  const [releve, setReleve] = useState(false);
 
   const partie = useRef<UnePartie | null>(null);
   /** Vrai depuis que le joueur a touché l'écran, jusqu'au pas de calcul qui en tient compte. */
@@ -209,7 +227,6 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
         sonFin();
         marquerVu("pelerin", etape);
         setRecord(enregistrerScore(`pelerin.${etape}`, niveau, calculerPoints(p)));
-        setReleve(p.releves > 0);
         return setPhase("arrivee");
     }
   }
@@ -307,17 +324,6 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
     };
   }, [phase]);
 
-  function reprendre() {
-    if (phase === "perdu") {
-      if (!regles.relever) return rejouer();
-      const p = partie.current!;
-      relever(p, niveau);
-      setMesures(mesurer(p, parcours));
-      setBulle(null);
-    }
-    setPhase("jeu");
-  }
-
   // Finir une étape ouvre la suivante : on relit la progression à chaque affichage de la liste.
   const liste = phase === "pret" || phase === "arrivee";
   const finies = liste ? dejaVus("pelerin") : [];
@@ -376,7 +382,6 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
           )}
         >
           {recit.fin}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{recit.suite}
-          {releve && <> {t.releve}</>}
         </Resultat>
         <section className="pelerin-versets">
           <h2>{t.trouves}</h2>
@@ -424,13 +429,12 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
           {phase !== "jeu" && (
             <div className="pelerin-arret">
               <section>
-                <h2>{phase === "pause" ? t.pause : t.epuise}</h2>
-                {phase === "perdu" && <p>{regles.relever ? t.epuiseTexte : t.epuiseDur}</p>}
+                <h2>{phase === "pause" ? t.pause : t.perdu}</h2>
+                {phase === "perdu" && <p>{t.perduTexte}</p>}
                 <div className="actions">
-                  <button type="button" className="bouton bouton-rouge" ref={boutonRef} onClick={reprendre}>
-                    {phase === "pause" ? t.reprendre : regles.relever ? t.relever : t.recommencer}
-                  </button>
-                  {(phase === "pause" || regles.relever) && <button type="button" className="bouton bouton-doux" onClick={rejouer}>{t.recommencer}</button>}
+                  {phase === "pause" && <button type="button" className="bouton bouton-rouge" ref={boutonRef} onClick={() => setPhase("jeu")}>{t.reprendre}</button>}
+                  <button type="button" className={phase === "pause" ? "bouton bouton-doux" : "bouton bouton-rouge"} ref={phase === "perdu" ? boutonRef : undefined} onClick={rejouer}>{t.recommencer}</button>
+                  {phase === "perdu" && <Lien href="/jeux" className="bouton bouton-doux">{t.quitter}</Lien>}
                 </div>
               </section>
             </div>

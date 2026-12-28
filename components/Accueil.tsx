@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { decorDe } from "@/lib/jeux";
+import { useSorti } from "@/lib/sortie";
 import { melanger, type Niveau } from "@/lib/quiz";
 import { changerReglages, decorActif, useMonte, useReglages } from "@/lib/reglages";
 import { SITE } from "@/lib/site";
@@ -18,7 +19,10 @@ import { Mascotte } from "./Mascotte";
 import { Phrases } from "./Phrases";
 import { Signature } from "./Signature";
 
-/** Le premier de la liste est choisi à l'ouverture. `nouveau` l'annonce : étiquette, et première phrase de l'agneau. */
+/**
+ * Le premier de la liste est choisi à l'ouverture. `nouveau` l'annonce : étiquette, et première phrase de l'agneau.
+ * Avant sa date de sortie, on annonce cette date, et on ne peut pas encore y jouer.
+ */
 const JEUX_ACCUEIL = [
   {
     id: "pelerin",
@@ -53,7 +57,9 @@ const JEUX_ACCUEIL = [
 /** Les vœux d'abord, pendant les fêtes, puis la nouveauté, et les autres phrases dans un ordre différent à chaque visite. */
 function PhrasesAccueil({ fetes }: { fetes: boolean }) {
   const { agneau, site } = useTextes();
-  const [phrases] = useState(() => [agneau.nouveaute, ...melanger(agneau.accueil)]);
+  const sorti = useSorti(JEUX_ACCUEIL[0].jeu);
+  const [autres] = useState(() => melanger(agneau.accueil));
+  const phrases = [sorti ? agneau.nouveaute : agneau.annonce, ...autres];
   return <Phrases className="bulle-accueil" phrases={fetes ? [site.voeux, ...phrases] : phrases} />;
 }
 
@@ -65,6 +71,9 @@ export function Accueil() {
   const t = useTextes();
   const jeu = JEUX_ACCUEIL[choisi];
   const { nom, texte } = t.jeux[jeu.jeu];
+  const annonceSortie = useSorti(JEUX_ACCUEIL[0].jeu);
+  const etiquette = annonceSortie === false ? t.catalogue.bientot : t.catalogue.nouveau;
+  const sorti = jeu.nouveau ? annonceSortie : true;
   const sombre = monte && document.documentElement.dataset.theme === "sombre";
 
   return (
@@ -115,7 +124,7 @@ export function Accueil() {
                 <path d={j.icone} />
               </svg>
               <span>{t.jeux[j.jeu].nom}</span>
-              {j.nouveau && <small className="etiquette">{t.catalogue.nouveau}</small>}
+              {j.nouveau && <small className="etiquette" data-attente={annonceSortie === null || undefined}>{etiquette}</small>}
             </button>
           ))}
           <Lien className="jeu tous" href="/jeux">
@@ -128,7 +137,7 @@ export function Accueil() {
 
         <section className="detail" aria-live="polite">
           <div key={jeu.id}>
-            {jeu.nouveau && <span className="etiquette">{t.catalogue.nouveau}</span>}
+            {jeu.nouveau && <span className="etiquette" data-attente={annonceSortie === null || undefined}>{etiquette}</span>}
             <h1>{nom}</h1>
             <p>{texte}</p>
           </div>
@@ -136,12 +145,14 @@ export function Accueil() {
             nom={t.site.niveau} options={t.niveaux.map((niveau, i) => ({ valeur: i as Niveau, texte: niveau }))} valeur={monte ? reglages.niveau : undefined}
             onChange={(niveau) => changerReglages({ niveau })}
           />
-          <Lien className="jouer" href={jeu.lien}>
-            <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
-              <path d="M4 3L23 14 4 25Z" fill="#fff" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
-            </svg>
-            {t.site.jouer}
-          </Lien>
+          {sorti === false ? <p className="sortie">{t.catalogue.disponible}</p> : (
+            <Lien className="jouer" href={jeu.lien} data-attente={sorti === null || undefined}>
+              <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
+                <path d="M4 3L23 14 4 25Z" fill="#fff" stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
+              </svg>
+              {t.site.jouer}
+            </Lien>
+          )}
         </section>
       </main>
 

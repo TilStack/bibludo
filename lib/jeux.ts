@@ -16,14 +16,19 @@ export interface Jeu {
   lien?: string;
   /** Signalé par une étiquette dans le catalogue. */
   nouveau?: boolean;
+  /** Le jeu s'ouvre tout seul à cet instant, en millisecondes. Sans date, il est ouvert. */
+  sortie?: number;
 }
+
+/** Le 1er janvier 2027 à minuit au Cameroun, une heure avant minuit en temps universel. */
+export const NOUVEL_AN = Date.UTC(2026, 11, 31, 23);
 
 /**
  * Le catalogue. Chaque jeu a son décor dans `public/decors/<id>.svg` (1440 × 810, sujet à droite).
- * Pour sortir un jeu, il suffit de lui donner un `lien`.
+ * Pour sortir un jeu, il suffit de lui donner un `lien`, et une date dans `sortie` pour qu'il s'ouvre plus tard, tout seul.
  */
 export const JEUX: Jeu[] = [
-  { id: "pelerin", type: "Aventure", teinte: "#ffe6b3", lien: "/jeux/pelerin", nouveau: true },
+  { id: "pelerin", type: "Aventure", teinte: "#ffe6b3", lien: "/jeux/pelerin", nouveau: true, sortie: NOUVEL_AN },
   { id: "quiz", type: "Quiz", teinte: "#dff3f3", lien: "/jeux/quiz" },
   { id: "mots-meles", type: "Mots", teinte: "#ffe9b8", lien: "/jeux/mots-meles" },
   { id: "qui-suis-je", type: "Quiz", teinte: "#fbdccb", lien: "/jeux/qui-suis-je" },

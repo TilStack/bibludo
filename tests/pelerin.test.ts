@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { avancer, calculerPoints, commencer, etapeOuverte, PARCOURS, REGLES, relever, scoreMaximum } from "../lib/pelerin.ts";
+import { avancer, calculerPoints, commencer, etapeOuverte, PARCOURS, REGLES, scoreMaximum } from "../lib/pelerin.ts";
 
 const parcours = PARCOURS.bourbier;
 
@@ -65,9 +65,6 @@ test("sans cœur, la partie s'arrête", () => {
   for (let i = 0; i < 600; i++) avancer(p, parcours, 0, false);
   assert.equal(p.finie, "perdu");
   assert.deepEqual(avancer(p, parcours, 0, true), []);
-  relever(p, 0);
-  assert.equal(p.coeurs, REGLES[0].coeurs);
-  assert.equal(p.finie, null);
 });
 
 test("les cœurs restants ne comptent qu'à l'arrivée, et le maximum est atteignable", () => {
@@ -77,8 +74,6 @@ test("les cœurs restants ne comptent qu'à l'arrivée, et le maximum est atteig
   p.rouleaux.fill(true);
   p.finie = "arrivee";
   assert.equal(calculerPoints(p), scoreMaximum(parcours, 0));
-  p.releves = 1;
-  assert.ok(calculerPoints(p) < scoreMaximum(parcours, 0));
 });
 
 test("à la Croix, le fardeau tombe : Chrétien s'arrête, attend le joueur, puis saute bien plus haut", () => {

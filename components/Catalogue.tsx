@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { type CSSProperties, useRef, useState } from "react";
 import { chercherJeux, decorDe, type Jeu, JEUX, TYPES, type TypeJeu } from "@/lib/jeux";
+import { useSorti } from "@/lib/sortie";
 import { sansCesures } from "@/lib/texte";
 import { EnTete } from "./EnTete";
 import { Lien, useLangue, useTextes } from "./Langue";
@@ -13,12 +14,21 @@ function Decor({ jeu }: { jeu: Jeu }) {
   return <Image src={decorDe(jeu.id, useLangue())} alt="" fill unoptimized loading="eager" />;
 }
 
+/** « Bientôt » tant que le jeu n'est pas sorti, puis « Nouveau » s'il l'est. */
+function Etiquette({ jeu }: { jeu: Jeu }) {
+  const { catalogue } = useTextes();
+  const sorti = useSorti(jeu.id);
+  if (sorti === false || !jeu.lien) return <small>{catalogue.bientot}</small>;
+  return jeu.nouveau && <small className="etiquette" data-attente={sorti === null || undefined}>{catalogue.nouveau}</small>;
+}
+
 export function Catalogue() {
   const t = useTextes();
   const nom = (jeu: Jeu) => t.jeux[jeu.id].nom;
   const [texte, setTexte] = useState("");
   const [type, setType] = useState<TypeJeu | null>(null);
   const [choisi, setChoisi] = useState(JEUX[0]);
+  const sorti = useSorti(choisi.id);
   const affiche = useRef<HTMLElement>(null);
 
   const jeux = chercherJeux(JEUX, (jeu) => sansCesures(nom(jeu)), texte, type);
@@ -41,13 +51,13 @@ export function Catalogue() {
         <div key={choisi.id} className="affiche-decor"><Decor jeu={choisi} /></div>
         <EnTete retour="/"><Lien href="/reglages" className="bouton bouton-clair">{t.site.reglages}</Lien></EnTete>
         <div className="affiche-texte" aria-live="polite">
-          <div className="affiche-type">{t.types[choisi.type]}{choisi.nouveau && <span className="etiquette">{t.catalogue.nouveau}</span>}</div>
+          <div className="affiche-type">{t.types[choisi.type]}{choisi.nouveau && sorti !== false && <span className="etiquette" data-attente={sorti === null || undefined}>{t.catalogue.nouveau}</span>}</div>
           <h2 key={`nom-${choisi.id}`}>{nom(choisi)}</h2>
           <p key={`texte-${choisi.id}`}>{t.jeux[choisi.id].texte}</p>
-          {choisi.lien ? (
-            <Lien className="affiche-jouer" href={choisi.lien} aria-label={t.catalogue.jouerA(sansCesures(nom(choisi)))}>{t.site.jouer}</Lien>
+          {choisi.lien && sorti !== false ? (
+            <Lien className="affiche-jouer" data-attente={sorti === null || undefined} href={choisi.lien} aria-label={t.catalogue.jouerA(sansCesures(nom(choisi)))}>{t.site.jouer}</Lien>
           ) : (
-            <div className="affiche-bientot">{t.catalogue.bientot}</div>
+            <div className="affiche-bientot">{sorti === false ? t.catalogue.disponible : t.catalogue.bientot}</div>
           )}
         </div>
       </section>
@@ -73,7 +83,7 @@ export function Catalogue() {
                   <button key={jeu.id} type="button" className="vignette" aria-pressed={jeu.id === choisi.id} onClick={() => choisir(jeu)}>
                     <span className="vignette-image">
                       <Decor jeu={jeu} />
-                      {!jeu.lien ? <small>{t.catalogue.bientot}</small> : jeu.nouveau && <small className="etiquette">{t.catalogue.nouveau}</small>}
+                      <Etiquette jeu={jeu} />
                     </span>
                     <span>{nom(jeu)}</span>
                   </button>

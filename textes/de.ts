@@ -156,6 +156,7 @@ export const de: Textes = {
   },
 
   agneau: {
+    annonce: "Am 1. Januar geht's mit dem Pilger auf Reisen!",
     nouveaute: "Neu: Geh mit dem Pilger auf Reisen!",
     accueil: [
       "Hallo! Spielen wir zusammen?",
@@ -187,6 +188,7 @@ export const de: Textes = {
     choisi: "Ausgewähltes Spiel",
     jouerA: (nom) => `${nom} spielen`,
     bientot: "Kommt bald",
+    disponible: "Ab 1. Januar verfügbar",
     nouveau: "Neu",
     type: "Art des Spiels",
     tous: "Alle",
@@ -710,7 +712,7 @@ export const de: Textes = {
         regles: [
           "Sammle die Lichter und die Schriftrollen. Schlamm und Zweifel kosten ein Herz.",
           "Christ läuft schneller, die Grasbüschel sinken und der Nebel wird dichter.",
-          "Drei Herzen, dichter Nebel und keine zweite Chance.",
+          "Drei Herzen und dichter Nebel.",
         ],
         fin: "Die enge Pforte öffnet sich und Christ tritt ein",
         suite: "Nächste Etappe: das Kreuz, wo die Last abfällt.",
@@ -720,7 +722,7 @@ export const de: Textes = {
         regles: [
           "Sammle die Lichter und die Schriftrollen. Schluchten, Dornen und Zweifel kosten ein Herz.",
           "Christ läuft schneller, die Bretter geben früher nach und es gibt mehr Dornen.",
-          "Drei Herzen, Bretter, die sehr schnell nachgeben, und keine zweite Chance.",
+          "Drei Herzen und Bretter, die sehr schnell nachgeben.",
         ],
         fin: "Die Last ist am Fuß des Kreuzes geblieben, und Christ trinkt aus der Quelle",
         suite: "Nächste Etappe: der Hügel Beschwerde.",
@@ -730,7 +732,7 @@ export const de: Textes = {
         regles: [
           "Spring über die rollenden Steine und die angeketteten Löwen. Jeder Stoß kostet ein Herz.",
           "Die Steine rollen schneller, und Christ schläft tiefer.",
-          "Drei Herzen, ein sehr tiefer Schlaf, eine dunkle Nacht und keine zweite Chance.",
+          "Drei Herzen, ein sehr tiefer Schlaf und eine dunkle Nacht.",
         ],
         fin: "Der Palast Prachtvoll öffnet seine Tore, und Christ kann endlich ausruhen",
         suite: "Nächste Etappe: das Tal der Demut, wo man eine Rüstung braucht.",
@@ -788,13 +790,11 @@ export const de: Textes = {
     retard: "Christ hat zu lange geschlafen. Weiter, es wird Nacht.",
     dissipe: "Das Licht hat den Zweifel vertrieben.",
     liberation: "Deine Sünden sind dir vergeben. Hier ist ein neues Gewand für den Weg.",
-    epuise: "Christ ist am Ende seiner Kräfte",
-    epuiseTexte: "Die Verzagtheit hat zugeschlagen. Steh auf, der Weg geht weiter.",
-    epuiseDur: "Diesmal war das Hindernis stärker. Beginne den Weg von vorn.",
-    relever: "Aufstehen",
+    perdu: "Du hast verloren",
+    perduTexte: "Christ hat keine Herzen mehr. Beginne die Etappe von vorn oder verlass das Spiel.",
+    quitter: "Verlassen",
     recommencer: "Neu beginnen",
     trouves: "Deine Verse",
-    releve: "Du bist unterwegs wieder aufgestanden: Herzen bringen diesmal keine Punkte.",
   },
 
   ballons: {

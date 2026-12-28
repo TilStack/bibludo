@@ -156,6 +156,7 @@ export const en: Textes = {
   },
 
   agneau: {
+    annonce: "On January 1, set out with the pilgrim!",
     nouveaute: "New: set out with the pilgrim!",
     accueil: [
       "Hi! Shall we play together?",
@@ -187,6 +188,7 @@ export const en: Textes = {
     choisi: "Selected game",
     jouerA: (nom) => `Play ${nom}`,
     bientot: "Coming soon",
+    disponible: "Available on January 1",
     nouveau: "New",
     type: "Type of game",
     tous: "All",
@@ -710,7 +712,7 @@ export const en: Textes = {
         regles: [
           "Collect the lights and the scrolls. Mud and doubts cost a heart.",
           "Christian walks faster, the grass tufts sink and the fog gets thicker.",
-          "Three hearts, thick fog, and no second chance.",
+          "Three hearts and thick fog.",
         ],
         fin: "The narrow gate opens and Christian goes in",
         suite: "Next stage: the Cross, where the burden will fall.",
@@ -720,7 +722,7 @@ export const en: Textes = {
         regles: [
           "Collect the lights and the scrolls. Ravines, thorns and doubts cost a heart.",
           "Christian walks faster, the planks give way sooner and there are more thorns.",
-          "Three hearts, planks that give way very quickly, and no second chance.",
+          "Three hearts, and planks that give way very quickly.",
         ],
         fin: "The burden stayed at the foot of the Cross, and Christian drinks from the spring",
         suite: "Next stage: the Hill Difficulty.",
@@ -730,7 +732,7 @@ export const en: Textes = {
         regles: [
           "Jump over the rolling stones and the chained lions. Each blow costs a heart.",
           "The stones roll faster, and Christian sleeps more deeply.",
-          "Three hearts, a very heavy sleep, a dark night, and no second chance.",
+          "Three hearts, a very heavy sleep, and a dark night.",
         ],
         fin: "The Palace Beautiful opens its doors, and Christian can rest at last",
         suite: "Next stage: the Valley of Humiliation, where armour will be needed.",
@@ -788,13 +790,11 @@ export const en: Textes = {
     retard: "Christian slept too long. Let's go, night is falling.",
     dissipe: "The light drove the doubt away.",
     liberation: "Your sins are forgiven. Here are new clothes for the road.",
-    epuise: "Christian is worn out",
-    epuiseTexte: "Despondency has struck. Get up, the path goes on.",
-    epuiseDur: "This time the obstacle was stronger. Start the road again from the beginning.",
-    relever: "Get up",
+    perdu: "You lost",
+    perduTexte: "Christian has no hearts left. Start the stage again from the beginning, or leave the game.",
+    quitter: "Leave",
     recommencer: "Start again",
     trouves: "Your verses",
-    releve: "You got back up on the way, so hearts earn no points this time.",
   },
 
   ballons: {
