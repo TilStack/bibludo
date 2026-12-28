@@ -2,13 +2,13 @@
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
-  avancer, calculerPoints, commencer, ETAPES, type Evenement, HAUTEUR_MONDE, PARCOURS, PAS, type Partie as UnePartie, REGLES,
-  relever, scoreMaximum,
+  avancer, calculerPoints, commencer, type Etape, type EtapeJouable, etapeOuverte, ETAPES, etapeSortie, type Evenement, HAUTEUR_MONDE, type Parcours,
+  PARCOURS, PAS, type Partie as UnePartie, REGLES, relever, scoreMaximum,
 } from "@/lib/pelerin";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
-import { enregistrerScore, marquerVu } from "@/lib/scores";
-import { sonBoue, sonFaux, sonFin, sonJuste, sonLumiere, sonSaut } from "@/lib/son";
+import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
+import { sonBoue, sonFaux, sonFin, sonJuste, sonLibre, sonLumiere, sonSaut } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { IconeCoeur } from "./decors/Ciel";
 import { dessiner, type Effet, effetFini } from "./decors/pelerin";
@@ -21,9 +21,6 @@ const PAGE = {
   jeu: "pelerin",
   decor: ["M0 90Q300 10 700 80T1440 40V170H0Z", "M0 130Q420 70 860 126T1440 100V170H0Z"],
 } as const;
-
-const ETAPE = "bourbier";
-const parcours = PARCOURS[ETAPE]!;
 
 /** Un appareil lent ralentit le jeu au lieu de sauter des obstacles. */
 const RETARD_MAXIMUM = 0.1;
@@ -42,26 +39,66 @@ export function Pelerin({ versets }: { versets: Verset[] }) {
   const t = useTextes().pelerin;
   const monte = useMonte();
   const { niveau } = useReglages();
-  const [numero, setNumero] = useState(0);
 
-  // Le niveau choisi et les préférences de l'appareil ne sont connus que dans le navigateur.
+  // Le niveau choisi et les étapes finies ne sont connus que dans le navigateur.
   if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
-  return <Partie key={numero} versets={versets} niveau={niveau} premiere={numero === 0} rejouer={() => setNumero(numero + 1)} />;
+  return <Voyage versets={versets} niveau={niveau} />;
 }
 
-const mesurer = (partie: UnePartie) => ({
+/** L'étape demandée dans l'adresse, comme `/jeux/pelerin#croix`. */
+const etapeDemandee = () => location.hash.slice(1);
+
+/** La première étape ouverte qui n'est pas finie, sinon la dernière ouverte. */
+function etapeDeDepart(): EtapeJouable {
+  const finies = dejaVus("pelerin");
+  const ouvertes = ETAPES.filter((etape) => etapeOuverte(etape, finies, etapeDemandee()));
+  return ouvertes.find((etape) => etape === etapeDemandee()) ?? ouvertes.find((etape) => !finies.includes(etape)) ?? ouvertes[ouvertes.length - 1];
+}
+
+function Voyage({ versets, niveau }: { versets: Verset[]; niveau: Niveau }) {
+  const [{ etape, numero, premiere }, setCourante] = useState(() => ({ etape: etapeDeDepart(), numero: 0, premiere: true }));
+  return (
+    <Partie
+      key={numero}
+      versets={versets}
+      niveau={niveau}
+      etape={etape}
+      premiere={premiere}
+      rejouer={() => setCourante({ etape, numero: numero + 1, premiere: false })}
+      choisir={(autre) => {
+        setCourante({ etape: autre, numero: numero + 1, premiere: true });
+        scrollTo({ top: 0 });
+      }}
+    />
+  );
+}
+
+const mesurer = (partie: UnePartie, parcours: Parcours) => ({
   coeurs: partie.coeurs,
   lumieres: partie.lumieres.filter(Boolean).length,
   rouleaux: parcours.rouleaux.filter((_, i) => partie.rouleaux[i]).map((r) => r.id),
   points: calculerPoints(partie),
-  attend: partie.attend,
+  attend: partie.attend && partie.delivrance === 0,
 });
 
-function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niveau: Niveau; premiere: boolean; rejouer: () => void }) {
+interface PropsPartie {
+  versets: Verset[];
+  niveau: Niveau;
+  etape: EtapeJouable;
+  /** On raconte l'étape avant la première partie, pas quand le joueur recommence. */
+  premiere: boolean;
+  rejouer: () => void;
+  choisir: (etape: EtapeJouable) => void;
+}
+
+function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPartie) {
   const { pelerin: t, auNiveau, ponctuation, catalogue } = useTextes();
+  const parcours = PARCOURS[etape];
+  const recit = t.recit[etape];
+  const rang = ETAPES.indexOf(etape);
   const [phase, setPhase] = useState<Phase>(premiere ? "pret" : "jeu");
   /** Ce que la page affiche de la partie. Le reste vit dans `partie`, hors de React, et change soixante fois par seconde. */
-  const [mesures, setMesures] = useState(() => mesurer(commencer(parcours, niveau)));
+  const [mesures, setMesures] = useState(() => mesurer(commencer(parcours, niveau), parcours));
   const [bulle, setBulle] = useState<Bulle | null>(null);
   const [record, setRecord] = useState(0);
   const [releve, setReleve] = useState(false);
@@ -71,8 +108,8 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
   const saut = useRef(false);
   const effets = useRef<Effet[]>([]);
   const finBulle = useRef(0);
-  /** Une phrase qui attend la fin du verset affiché. */
-  const suivante = useRef<Bulle | null>(null);
+  /** Les phrases qui attendent la fin de celle qui est affichée. */
+  const suivantes = useRef<Bulle[]>([]);
   const toile = useRef<HTMLCanvasElement>(null);
   const agneau = useRef<HTMLImageElement | null>(null);
   const sceneRef = useRef<HTMLDivElement>(null);
@@ -81,6 +118,10 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
 
   const regles = REGLES[niveau];
   const verset = (id: string) => versets.find((v) => v.id === id)!;
+  const citer = (id: string): Bulle => {
+    const { texte, reference } = verset(id);
+    return { texte: typo(texte), reference, etat: "juste" };
+  };
 
   useEffect(() => {
     const image = new Image();
@@ -97,15 +138,20 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     } else if (phase !== "pret") boutonRef.current?.focus({ preventScroll: true });
   }, [phase]);
 
-  function dire(message: Bulle) {
-    suivante.current = null;
+  function afficher(message: Bulle) {
     setBulle(message);
     finBulle.current = (partie.current?.temps ?? 0) + lecture(message.texte);
   }
 
+  function dire(...messages: Bulle[]) {
+    const [message, ...suite] = messages;
+    suivantes.current = suite;
+    afficher(message);
+  }
+
   /** Laisse le temps de lire un verset avant de parler d'autre chose. */
   function direEnsuite(message: Bulle) {
-    if (bulle?.reference) suivante.current = message;
+    if (bulle?.reference || suivantes.current.length > 0) suivantes.current.push(message);
     else dire(message);
   }
 
@@ -119,8 +165,7 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
       case "rouleau": {
         effet("eclat");
         sonJuste();
-        const { texte, reference } = verset(evenement.id);
-        return dire({ texte: typo(texte), reference, etat: "juste" });
+        return dire(citer(evenement.id));
       }
       case "rencontre": {
         const { qui } = parcours.rencontres.find((r) => r.id === evenement.id)!;
@@ -132,19 +177,25 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
         return dire({ texte: t.boue, etat: "faux" });
       case "secours":
         sonFaux();
-        return dire({ nom: t.personnages.secourable, texte: t.secours });
+        return dire(parcours.fond === "boue" ? { nom: t.personnages.secourable, texte: t.secours } : { nom: t.personnages.agneau, texte: t.ravin });
       case "touche":
         sonFaux();
         return dire({ texte: t.touche, etat: "faux" });
+      case "ronces":
+        sonFaux();
+        return dire({ texte: t.ronces, etat: "faux" });
+      case "liberation":
+        sonLibre();
+        return dire({ nom: t.personnages.lumiere, texte: t.liberation }, citer("libre"));
       case "dissipe":
         effet("fumee");
         sonJuste();
-        return bulle?.reference ? undefined : dire({ texte: t.dissipe, etat: "juste" });
+        return bulle?.reference || suivantes.current.length > 0 ? undefined : dire({ texte: t.dissipe, etat: "juste" });
       case "perdu": return setPhase("perdu");
       case "arrivee":
         sonFin();
-        marquerVu("pelerin", ETAPE);
-        setRecord(enregistrerScore(`pelerin.${ETAPE}`, niveau, calculerPoints(p)));
+        marquerVu("pelerin", etape);
+        setRecord(enregistrerScore(`pelerin.${etape}`, niveau, calculerPoints(p)));
         setReleve(p.releves > 0);
         return setPhase("arrivee");
     }
@@ -155,9 +206,10 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     const evenements = avancer(p, parcours, niveau, saut.current);
     saut.current = false;
     evenements.forEach((evenement) => reagir(evenement, p));
-    if (evenements.length > 0 || p.attend !== mesures.attend) setMesures(mesurer(p));
+    if (evenements.length > 0 || mesurer(p, parcours).attend !== mesures.attend) setMesures(mesurer(p, parcours));
     if (bulle && p.temps > finBulle.current) {
-      if (suivante.current) dire(suivante.current);
+      const prochaine = suivantes.current.shift();
+      if (prochaine) afficher(prochaine);
       else setBulle(null);
     }
     effets.current = effets.current.filter((effet) => !effetFini(effet, p.temps));
@@ -171,15 +223,15 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     if (!enJeu || !canevas || !contexte) return;
     const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let p = (partie.current ??= commencer(parcours, niveau));
-    let ancien = { x: p.x, y: p.y, temps: p.temps };
+    let ancien = { x: p.x, y: p.y, vue: p.vue, temps: p.temps };
     let reste = 0;
 
     function peindre(part: number) {
       const echelle = canevas!.height / HAUTEUR_MONDE;
       contexte!.setTransform(echelle, 0, 0, echelle, 0, 0);
-      const lisser = (cle: "x" | "y" | "temps") => ancien[cle] + (p[cle] - ancien[cle]) * part;
+      const lisser = (cle: "x" | "y" | "vue" | "temps") => ancien[cle] + (p[cle] - ancien[cle]) * part;
       dessiner(contexte!, {
-        parcours, partie: p, niveau, x: lisser("x"), y: lisser("y"), temps: lisser("temps"),
+        parcours, partie: p, niveau, x: lisser("x"), y: lisser("y"), vue: lisser("vue"), temps: lisser("temps"),
         largeur: canevas!.width / echelle, effets: effets.current, agneau: agneau.current, calme,
       });
     }
@@ -200,10 +252,10 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
       reste += Math.min(RETARD_MAXIMUM, (maintenant - (avant ?? maintenant)) / 1000);
       avant = maintenant;
       while (reste >= PAS && !p.finie) {
-        ancien = { x: p.x, y: p.y, temps: p.temps };
+        ancien = { x: p.x, y: p.y, vue: p.vue, temps: p.temps };
         p = passer();
-        // Ramené à l'abri par Secourable : il n'y glisse pas, il y est.
-        if (Math.abs(p.x - ancien.x) > 20) ancien = { x: p.x, y: p.y, temps: p.temps };
+        // Ramené à l'abri : il n'y glisse pas, il y est.
+        if (Math.abs(p.x - ancien.x) + Math.abs(p.y - ancien.y) > 20) ancien = { x: p.x, y: p.y, vue: p.vue, temps: p.temps };
         reste -= PAS;
       }
       peindre(p.finie ? 1 : reste / PAS);
@@ -213,7 +265,7 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
       cancelAnimationFrame(image);
       surTaille.disconnect();
     };
-  }, [enJeu, phase, niveau]);
+  }, [enJeu, phase, niveau, parcours]);
 
   // Toucher n'importe où fait sauter, sauf sur un bouton ou un lien.
   useEffect(() => {
@@ -247,22 +299,35 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
       if (!regles.relever) return rejouer();
       const p = partie.current!;
       relever(p, niveau);
-      setMesures(mesurer(p));
+      setMesures(mesurer(p, parcours));
       setBulle(null);
     }
     setPhase("jeu");
   }
 
-  const etapes = (
+  // Finir une étape ouvre la suivante : on relit la progression à chaque affichage de la liste.
+  const liste = phase === "pret" || phase === "arrivee";
+  const finies = liste ? dejaVus("pelerin") : [];
+  const ouverte = (une: Etape) => etapeOuverte(une, finies, etapeDemandee());
+  const etapes = liste && (
     <section className="pelerin-voyage">
       <h2>{t.voyage}</h2>
       <ol>
-        {t.etapes.map((nom, i) => (
-          <li key={nom} data-ouverte={PARCOURS[ETAPES[i]] ? true : undefined}>
-            <span>{nom}</span>
-            {!PARCOURS[ETAPES[i]] && <small>{catalogue.bientot}</small>}
-          </li>
-        ))}
+        {ETAPES.map((une, i) => {
+          const ici = une === etape && phase === "pret";
+          return (
+            <li key={une} data-ouverte={ouverte(une) || undefined} data-finie={finies.includes(une) || undefined}>
+              {ouverte(une) ? (
+                <button type="button" aria-current={ici ? "step" : undefined} onClick={() => { if (!ici) choisir(une); }}>{t.etapes[i]}</button>
+              ) : (
+                <>
+                  <span>{t.etapes[i]}</span>
+                  <small>{etapeSortie(une) ? t.fermee(i) : catalogue.bientot}</small>
+                </>
+              )}
+            </li>
+          );
+        })}
       </ol>
     </section>
   );
@@ -271,12 +336,12 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     return (
       <PageJeu {...PAGE}>
         <div>
-          <h1 className="titre-jeu">{t.etapes[0]}</h1>
-          <p className="progression">{t.rang(1, ETAPES.length)}</p>
+          <h1 className="titre-jeu">{t.etapes[rang]}</h1>
+          <p className="progression">{t.rang(rang + 1, ETAPES.length)}</p>
         </div>
         <section className="pelerin-depart">
-          <p className="pelerin-histoire">{t.histoire}</p>
-          <p>{t.regles[niveau]}</p>
+          <p className="pelerin-histoire">{recit.histoire}</p>
+          <p>{recit.regles[niveau]}</p>
           <p className="pelerin-aide-tactile">{t.tactile}</p>
           <p className="pelerin-aide-clavier">{t.clavier}</p>
           <button type="button" className="bouton bouton-rouge" onClick={() => setPhase("jeu")}>{t.partir}</button>
@@ -288,11 +353,16 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
 
   const { coeurs, lumieres, rouleaux, points, attend } = mesures;
   if (phase === "arrivee") {
-    const trouves = [...versets.filter((v) => v.id === "repos" || v.id === "porte"), ...rouleaux.map(verset)];
+    const trouves = [...parcours.versets, ...rouleaux].map(verset);
+    const suivante = ETAPES[rang + 1];
     return (
       <PageJeu {...PAGE} points={points}>
-        <Resultat titreRef={titreRef} points={points} maximum={scoreMaximum(parcours, niveau)} record={record} rejouer={rejouer}>
-          {t.fin}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{t.suite}
+        <Resultat titreRef={titreRef} points={points} maximum={scoreMaximum(parcours, niveau)} record={record} rejouer={rejouer}
+          actions={etapeOuverte(suivante, finies, etapeDemandee()) && (
+            <button type="button" className="bouton bouton-vert" onClick={() => choisir(suivante)}>{t.suivante}</button>
+          )}
+        >
+          {recit.fin}{ponctuation.virgule}{auNiveau(niveau)}{ponctuation.point}{recit.suite}
           {releve && <> {t.releve}</>}
         </Resultat>
         <section className="pelerin-versets">
@@ -308,7 +378,7 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
   return (
     <PageJeu {...PAGE} points={points}>
       <div className="pelerin">
-        <h1 className="invisible">{t.etapes[0]}</h1>
+        <h1 className="invisible">{t.etapes[rang]}</h1>
         <div className="pelerin-etat">
           <span className="ballons-vies" role="img" aria-label={t.coeurs(coeurs, regles.coeurs)}>
             {Array.from({ length: regles.coeurs }, (_, i) => <IconeCoeur key={i} perdu={i >= coeurs} />)}

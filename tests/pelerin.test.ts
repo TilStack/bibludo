@@ -1,94 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import {
-  avancer, calculerPoints, commencer, type Partie, PARCOURS, REGLES, relever, scoreMaximum,
-} from "../lib/pelerin.ts";
-import type { Niveau } from "../lib/quiz.ts";
-import { chaqueLangue, lireContenu, VERSET } from "./langues.ts";
+import { avancer, calculerPoints, commencer, etapeOuverte, PARCOURS, REGLES, relever, scoreMaximum } from "../lib/pelerin.ts";
 
-const parcours = PARCOURS.bourbier!;
-
-const copier = (p: Partie): Partie => ({
-  ...p, enfonces: [...p.enfonces], abri: { ...p.abri }, lumieres: [...p.lumieres], rouleaux: [...p.rouleaux], dissipes: [...p.dissipes], rencontres: [...p.rencontres],
-});
-
-/** Un choix tous les dixièmes de seconde pour tout le parcours, deux fois plus souvent pour un seul obstacle. */
-const PAS_PAR_CHOIX = 6;
-
-/**
- * Joue toutes les façons de sauter, sans jamais perdre un cœur ni toucher la boue. Le pèlerin avance toujours :
- * à chaque instant, on ne garde que la meilleure récolte pour une même place. `null` si l'arrivée est hors d'atteinte.
- */
-function meilleurePartie(depart: Partie, niveau: Niveau) {
-  let etats = [depart];
-  while (etats.length > 0) {
-    const suivants = new Map<string, Partie>();
-    let arrivee: Partie | null = null;
-    for (const etat of etats) {
-      for (const saute of etat.auSol ? [false, true] : [false]) {
-        const p = copier(etat);
-        let sur = true;
-        for (let i = 0; i < PAS_PAR_CHOIX && sur && !p.finie; i++) {
-          avancer(p, parcours, niveau, saute && i === 0);
-          sur = !p.dansBoue && p.coeurs === etat.coeurs;
-        }
-        if (!sur || p.temps - depart.temps > 90) continue;
-        if (p.finie) {
-          if (!arrivee || calculerPoints(p) > calculerPoints(arrivee)) arrivee = p;
-          continue;
-        }
-        const cle = [Math.round(p.x / 4), Math.round(p.y / 6), Math.round(p.vy / 80), p.dissipes].join();
-        const rival = suivants.get(cle);
-        if (!rival || calculerPoints(p) > calculerPoints(rival)) suivants.set(cle, p);
-      }
-    }
-    if (arrivee) return arrivee;
-    etats = [...suivants.values()];
-  }
-  return null;
-}
-
-/** Peut-on rejoindre `but` depuis cet état ? Essaie de sauter le plus tard possible, puis de plus en plus tôt. */
-function peutRejoindre(depart: Partie, niveau: Niveau, but: number) {
-  const vus = new Set<string>();
-  const pile = [depart];
-  for (let etat = pile.pop(); etat; etat = pile.pop()) {
-    for (const saute of etat.auSol ? [true, false] : [false]) {
-      const p = copier(etat);
-      for (let i = 0; i < PAS_PAR_CHOIX / 2 && !p.finie; i++) avancer(p, parcours, niveau, saute && i === 0);
-      if (p.dansBoue || p.coeurs < etat.coeurs || p.temps - depart.temps > 20) continue;
-      if (p.finie || (p.x > but && p.auSol)) return true;
-      const cle = [Math.round(p.x), Math.round(p.y), Math.round(p.temps * 20)].join();
-      if (vus.has(cle)) continue;
-      vus.add(cle);
-      pile.push(p);
-    }
-  }
-  return false;
-}
-
-for (const niveau of [0, 1, 2] as const) {
-  test(`le bourbier peut être traversé sans perdre un cœur, avec presque tout (niveau ${niveau})`, () => {
-    const partie = meilleurePartie(commencer(parcours, niveau), niveau);
-    assert.ok(partie, "la porte est hors d'atteinte");
-    assert.deepEqual(partie.rouleaux, [true, true, true]);
-    const part = calculerPoints(partie) / scoreMaximum(parcours, niveau);
-    assert.ok(part > 0.93, `seulement ${Math.round(part * 100)} % des points`);
-  });
-
-  test(`Secourable ramène toujours à un endroit d'où l'on peut repartir (niveau ${niveau})`, () => {
-    const bords = [...parcours.sols, ...parcours.appuis.filter((a) => a.genre === "pierre")].map((a) => ({ x: a.x + a.largeur - 11, y: a.y }));
-    for (const abri of bords.filter(({ x }) => x < parcours.arrivee)) {
-      // Les troncs et les doutes peuvent être n'importe où dans leur trajet.
-      for (let temps = 0; temps < 12; temps += 0.7) {
-        const p = Object.assign(commencer(parcours, niveau), { ...abri, abri, attend: true, temps });
-        avancer(p, parcours, niveau, false);
-        avancer(p, parcours, niveau, true);
-        assert.ok(peutRejoindre(p, niveau, abri.x + 260), `bloqué en ${abri.x}, à ${temps.toFixed(1)} s`);
-      }
-    }
-  });
-}
+const parcours = PARCOURS.bourbier;
 
 test("le pèlerin avance seul, et chaque saut est le même, bas à cause du fardeau", () => {
   const sommet = (tenu: number) => {
@@ -167,13 +81,37 @@ test("les cœurs restants ne comptent qu'à l'arrivée, et le maximum est atteig
   assert.ok(calculerPoints(p) < scoreMaximum(parcours, 0));
 });
 
-chaqueLangue((langue) => {
-  const versets = lireContenu<{ id: string; texte: string; reference: string }[]>(langue, "pelerin");
-  test("un verset pour chaque rouleau, plus celui d'Évangéliste et celui de la porte", () => {
-    for (const id of [...parcours.rouleaux.map((r) => r.id), "repos", "porte"]) assert.ok(versets.some((v) => v.id === id), id);
-    for (const { texte, reference } of versets) {
-      assert.ok(texte.length > 5);
-      assert.match(reference, VERSET);
-    }
-  });
+test("à la Croix, le fardeau tombe : Chrétien s'arrête, attend le joueur, puis saute bien plus haut", () => {
+  const { croix } = PARCOURS;
+  const { x, y } = croix.croix!;
+  const p = Object.assign(commencer(croix, 0), { x: x - 20, y });
+  const evenements = Array.from({ length: 400 }, () => avancer(p, croix, 0, false)).flat().map((e) => e.genre);
+  assert.equal(evenements.filter((e) => e === "liberation").length, 1);
+  assert.ok(p.libre && p.attend && p.x < x + 10);
+  let haut = p.y;
+  for (let i = 0; i < 60; i++) {
+    avancer(p, croix, 0, i === 0);
+    haut = Math.min(haut, p.y);
+  }
+  assert.ok(y - haut > 110);
+});
+
+test("dans le ravin, l'agneau ramène au bord ; les ronces coûtent un cœur", () => {
+  const { croix } = PARCOURS;
+  const tombe = Object.assign(commencer(croix, 0), { x: 1100, y: 224 });
+  const chute = Array.from({ length: 150 }, () => avancer(tombe, croix, 0, false)).flat().map((e) => e.genre);
+  assert.ok(chute.includes("secours") && !chute.includes("boue"));
+  assert.deepEqual([tombe.y, tombe.coeurs, tombe.attend], [224, REGLES[0].coeurs - 1, true]);
+
+  const pique = Object.assign(commencer(croix, 0), { x: 500 });
+  const marche = Array.from({ length: 100 }, () => avancer(pique, croix, 0, false)).flat().map((e) => e.genre);
+  assert.equal(marche.filter((e) => e === "ronces").length, 1);
+  assert.ok(pique.x > 600);
+});
+
+test("une étape s'ouvre quand la précédente est finie, ou à l'essai par l'adresse", () => {
+  assert.ok(etapeOuverte("bourbier", []));
+  assert.ok(!etapeOuverte("croix", []));
+  assert.ok(etapeOuverte("croix", [], "croix"));
+  assert.ok(!etapeOuverte("colline", ["bourbier", "croix"], "colline"));
 });

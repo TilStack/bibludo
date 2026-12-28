@@ -23,5 +23,35 @@
     "id": "porte",
     "texte": "Demandez, et l'on vous donnera ; cherchez, et vous trouverez ; frappez, et l'on vous ouvrira.",
     "reference": "Matthieu 7.7"
+  },
+  {
+    "id": "espoir",
+    "texte": "Pourquoi t'abats-tu, mon âme, et gémis-tu au dedans de moi ? Espère en Dieu, car je le louerai encore.",
+    "reference": "Psaume 42.6"
+  },
+  {
+    "id": "fardeau",
+    "texte": "Remets ton sort à l'Éternel, et il te soutiendra, il ne laissera jamais chanceler le juste.",
+    "reference": "Psaume 55.23"
+  },
+  {
+    "id": "libre",
+    "texte": "Si donc le Fils vous affranchit, vous serez réellement libres.",
+    "reference": "Jean 8.36"
+  },
+  {
+    "id": "creature",
+    "texte": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées ; voici, toutes choses sont devenues nouvelles.",
+    "reference": "2 Corinthiens 5.17"
+  },
+  {
+    "id": "aigles",
+    "texte": "Ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles ; ils courent, et ne se lassent point.",
+    "reference": "Ésaïe 40.31"
+  },
+  {
+    "id": "source",
+    "texte": "Celui qui a pitié d'eux sera leur guide, et il les conduira vers des sources d'eaux.",
+    "reference": "Ésaïe 49.10"
   }
 ]

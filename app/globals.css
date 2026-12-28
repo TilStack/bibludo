@@ -955,8 +955,13 @@ h1:focus { outline: none; }
 .pelerin-voyage small { flex: none; font-size: 14px; }
 .pelerin-voyage [data-ouverte] { background: var(--pan); font-weight: 800; }
 .pelerin-voyage [data-ouverte]::before { background: var(--jaune); color: var(--nuit); }
+.pelerin-voyage li:has(button) { padding: 0; position: relative; }
+.pelerin-voyage li:has(button)::before { position: absolute; left: 14px; pointer-events: none; }
+.pelerin-voyage li button { background: none; color: inherit; width: 100%; min-height: inherit; padding: 10px 14px 10px 64px; border-radius: inherit; font-weight: 800; text-align: left; line-height: 1.2; }
+.pelerin-voyage [aria-current] { box-shadow: inset 0 0 0 3px var(--jaune); }
+.pelerin-voyage [data-finie]::before { content: "✓"; background: var(--vert); color: #fff; }
 .pelerin-versets ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.pelerin-versets cite { font-weight: 800; font-style: normal; }
+.pelerin-versets cite { white-space: nowrap; font-weight: 800; font-style: normal; }
 .pelerin { display: flex; flex-direction: column; gap: 12px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .pelerin-etat { display: flex; align-items: center; gap: 18px; }
 .pelerin-etat > span { display: flex; align-items: center; gap: 6px; font-weight: 800; }

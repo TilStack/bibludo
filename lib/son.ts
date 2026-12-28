@@ -33,6 +33,8 @@ export const sonEclat = (serie: number) => jouer([150, 440 * 2 ** (Math.min(seri
 export const sonSaut = () => jouer([330, 440], "triangle", 0.1, 0.07);
 export const sonLumiere = () => jouer([988, 1319], "triangle", 0.14, 0.09);
 export const sonBoue = () => jouer([150, 110], "sine", 0.18, 0.2);
+/** Le fardeau tombe. */
+export const sonLibre = () => jouer([392, 523, 659, 784, 1047, 1319], "triangle", 0.5, 0.13);
 export const sonFaux = () => jouer([262, 208], "sine");
 export const sonFin = () => jouer([523, 659, 784, 1047], "triangle");
 export const sonTic = () => jouer([880], "sine", 0.08);

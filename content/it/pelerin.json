@@ -23,5 +23,35 @@
     "id": "porte",
     "texte": "Chiedete e vi sarà dato; cercate e troverete; picchiate e vi sarà aperto.",
     "reference": "Matteo 7:7"
+  },
+  {
+    "id": "espoir",
+    "texte": "Perché t'abbatti anima mia? perché ti commuovi in me? Spera in Dio, perch'io lo celebrerò ancora.",
+    "reference": "Salmo 42:5"
+  },
+  {
+    "id": "fardeau",
+    "texte": "Getta sull'Eterno il tuo peso, ed egli ti sosterrà; egli non permetterà mai che il giusto sia smosso.",
+    "reference": "Salmo 55:22"
+  },
+  {
+    "id": "libre",
+    "texte": "Se dunque il Figliuolo vi farà liberi, sarete veramente liberi.",
+    "reference": "Giovanni 8:36"
+  },
+  {
+    "id": "creature",
+    "texte": "Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie son passate: ecco, son diventate nuove.",
+    "reference": "2 Corinzi 5:17"
+  },
+  {
+    "id": "aigles",
+    "texte": "Quelli che sperano nell'Eterno acquistan nuove forze, s'alzano a volo come aquile; corrono e non si stancano.",
+    "reference": "Isaia 40:31"
+  },
+  {
+    "id": "source",
+    "texte": "Colui che ha pietà di loro li guiderà, e li menerà alle sorgenti d'acqua.",
+    "reference": "Isaia 49:10"
   }
 ]

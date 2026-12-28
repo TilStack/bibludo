@@ -23,5 +23,35 @@
     "id": "porte",
     "texte": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
     "reference": "Mateo 7:7"
+  },
+  {
+    "id": "espoir",
+    "texte": "¿Por qué te abates, oh alma mía, y te conturbas en mí? Espera á Dios; porque aun le tengo de alabar.",
+    "reference": "Salmo 42:5"
+  },
+  {
+    "id": "fardeau",
+    "texte": "Echa sobre Jehová tu carga, y él te sustentará; no dejará para siempre caído al justo.",
+    "reference": "Salmo 55:22"
+  },
+  {
+    "id": "libre",
+    "texte": "Así que, si el Hijo os libertare, seréis verdaderamente libres.",
+    "reference": "Juan 8:36"
+  },
+  {
+    "id": "creature",
+    "texte": "Si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.",
+    "reference": "2 Corintios 5:17"
+  },
+  {
+    "id": "aigles",
+    "texte": "Los que esperan á Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán.",
+    "reference": "Isaías 40:31"
+  },
+  {
+    "id": "source",
+    "texte": "El que tiene de ellos misericordia los guiará, y los conducirá á manaderos de aguas.",
+    "reference": "Isaías 49:10"
   }
 ]

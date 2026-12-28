@@ -23,5 +23,35 @@
     "id": "porte",
     "texte": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.",
     "reference": "Matthew 7:7"
+  },
+  {
+    "id": "espoir",
+    "texte": "Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him.",
+    "reference": "Psalm 42:5"
+  },
+  {
+    "id": "fardeau",
+    "texte": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved.",
+    "reference": "Psalm 55:22"
+  },
+  {
+    "id": "libre",
+    "texte": "If the Son therefore shall make you free, ye shall be free indeed.",
+    "reference": "John 8:36"
+  },
+  {
+    "id": "creature",
+    "texte": "If any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+    "reference": "2 Corinthians 5:17"
+  },
+  {
+    "id": "aigles",
+    "texte": "They that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary.",
+    "reference": "Isaiah 40:31"
+  },
+  {
+    "id": "source",
+    "texte": "He that hath mercy on them shall lead them, even by the springs of water shall he guide them.",
+    "reference": "Isaiah 49:10"
   }
 ]

@@ -23,5 +23,35 @@
     "id": "porte",
     "texte": "Bittet, so wird euch gegeben; suchet, so werdet ihr finden; klopfet an, so wird euch aufgetan.",
     "reference": "Matthäus 7,7"
+  },
+  {
+    "id": "espoir",
+    "texte": "Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken.",
+    "reference": "Psalm 42,6"
+  },
+  {
+    "id": "fardeau",
+    "texte": "Wirf dein Anliegen auf den HERRN; der wird dich versorgen und wird den Gerechten nicht ewiglich in Unruhe lassen.",
+    "reference": "Psalm 55,23"
+  },
+  {
+    "id": "libre",
+    "texte": "So euch nun der Sohn frei macht, so seid ihr recht frei.",
+    "reference": "Johannes 8,36"
+  },
+  {
+    "id": "creature",
+    "texte": "Ist jemand in Christo, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!",
+    "reference": "2. Korinther 5,17"
+  },
+  {
+    "id": "aigles",
+    "texte": "Die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden.",
+    "reference": "Jesaja 40,31"
+  },
+  {
+    "id": "source",
+    "texte": "Ihr Erbarmer wird sie führen und wird sie an die Wasserquellen leiten.",
+    "reference": "Jesaja 49,10"
   }
 ]
