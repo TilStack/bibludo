@@ -109,6 +109,11 @@ export const es: Textes = {
       texte: "Atrapa los peces buenos y deja pasar a los intrusos.",
       description: "Unas palabras de la Biblia cruzan el lago: atrapa las que van juntas antes de que se escapen.",
     },
+    "couronne": {
+      nom: "Hacia la corona",
+      texte: "Lleva al cordero a la ciudad antes de que se cierre la puerta.",
+      description: "Una carrera en 3D hacia la ciudad celestial: pasa por la puerta estrecha, deja tus cargas en la cruz y llega antes de que se cierre la puerta.",
+    },
     "ballons": {
       nom: "Revienta los globos",
       texte: "Lee rápido, revienta los globos correctos y deja subir los demás.",
@@ -795,6 +800,24 @@ export const es: Textes = {
     recommencer: "Volver a empezar",
     trouves: "Tus versículos",
     releve: "Te levantaste por el camino: esta vez los corazones no dan puntos.",
+  },
+
+  couronne: {
+    attente: "Preparando el carro…",
+    reperes: ["Pasa por la puerta estrecha", "Evita las cargas", "Déjalas en la cruz"],
+    tactile: "Toca a la izquierda o a la derecha para girar.",
+    clavier: "Flechas izquierda y derecha para girar.",
+    partir: "Salir",
+    pause: "Pausa",
+    reprendre: "Seguir",
+    recommencer: "Volver a empezar",
+    scene: "La carrera hacia la ciudad. El carro avanza solo.",
+    chemin: (n: number) => `${n}\u00a0% del camino`,
+    reste: (n: number) => `La puerta se cierra en ${plural(n, "segundo", "segundos")}`,
+    perdu: "Has perdido",
+    ferme: "La puerta se ha cerrado.",
+    fin: (secondes: number, lumieres: number, total: number) => `${plural(secondes, "segundo", "segundos")}, ${plural(lumieres, "luz", "luces")} de ${total}`,
+    sans3d: "Este juego necesita 3D y tu dispositivo no puede mostrarlo. Prueba con otro navegador u otro teléfono.",
   },
 
   ballons: {

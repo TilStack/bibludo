@@ -109,6 +109,11 @@ export const en: Textes = {
       texte: "Catch the right fish and let the others go.",
       description: "Bible words swim across the lake: catch the ones that belong together before they get away.",
     },
+    "couronne": {
+      nom: "Race for the crown",
+      texte: "Drive the lamb to the city before the gate closes.",
+      description: "A 3D race to the heavenly city: go through the narrow gate, leave your burdens at the cross and arrive before the gate closes.",
+    },
     "ballons": {
       nom: "Pop the balloons",
       texte: "Read fast, pop the right balloons, let the others rise.",
@@ -795,6 +800,24 @@ export const en: Textes = {
     recommencer: "Start again",
     trouves: "Your verses",
     releve: "You got back up on the way, so hearts earn no points this time.",
+  },
+
+  couronne: {
+    attente: "Getting the chariot ready…",
+    reperes: ["Go through the narrow gate", "Avoid the burdens", "Leave them at the cross"],
+    tactile: "Touch left or right to steer.",
+    clavier: "Left and right arrows to steer.",
+    partir: "Go",
+    pause: "Pause",
+    reprendre: "Resume",
+    recommencer: "Start again",
+    scene: "The race to the city. The chariot moves on its own.",
+    chemin: (n: number) => `${n}% of the way`,
+    reste: (n: number) => `The gate closes in ${plural(n, "second", "seconds")}`,
+    perdu: "You lost",
+    ferme: "The gate has closed.",
+    fin: (secondes: number, lumieres: number, total: number) => `${plural(secondes, "second", "seconds")}, ${plural(lumieres, "light", "lights")} out of ${total}`,
+    sans3d: "This game needs 3D, and your device cannot display it. Try another browser or another phone.",
   },
 
   ballons: {

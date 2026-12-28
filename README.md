@@ -63,6 +63,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Airs de Jéricho :** `AIRS` dans `lib/jericho.ts`, une note par trompette. Seulement des airs du domaine public. Leur titre est dans `textes/`.
 - **Scènes de « Vise juste ! » :** mesures et difficulté dans `lib/visee.ts`, dessins dans `components/decors/Visee.tsx`, textes et versets dans `textes/`.
 - **Pièces de l'arche :** formes et couleurs dans `lib/arche.ts`. Chaque partie est vérifiée : les animaux tirés remplissent toujours l'arche.
+- **« Vers la couronne » :** les trois routes, les vitesses, le temps avant la fermeture de la porte et les points sont dans `lib/couronne.ts` ; `couronne.json` contient les versets du bilan. Les dessins en 3D (three.js) sont dans `lib/couronne-decor.ts`, la caméra et les animations dans `lib/couronne-rendu.ts`. Tout ce qui bouge est dans un `Coureur` : un deuxième joueur serait un deuxième coureur sur la même course. `npm test` fait rouler un pilote sur les trois routes : le relancer après tout changement.
 - **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Bible de chaque langue, indiquée dans la partie « Langues ». Toute correction doit suivre ce texte.
 - **Animaux du Memory :** liste dans `lib/memory.ts`, noms dans `textes/<langue>.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.
