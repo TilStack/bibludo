@@ -5,7 +5,7 @@ const citer = (texte: string) => `«\u00a0${texte}\u00a0»`;
 export const fr = {
   niveaux: ["Facile", "Moyen", "Difficile"],
   auNiveau: (n: number) => `niveau ${["facile", "moyen", "difficile"][n]}`,
-  types: { "Quiz": "Quiz", "Mots": "Mots", "Réflexion": "Réflexion", "Mémoire": "Mémoire", "Adresse": "Adresse", "À plusieurs": "À plusieurs" },
+  types: { "Aventure": "Aventure", "Quiz": "Quiz", "Mots": "Mots", "Réflexion": "Réflexion", "Mémoire": "Mémoire", "Adresse": "Adresse", "À plusieurs": "À plusieurs" },
   citer,
   /** Entre deux éléments, puis entre deux phrases assemblées par les pages. */
   ponctuation: { virgule: ", ", point: ". " },
@@ -19,6 +19,11 @@ export const fr = {
     don: { titre: "Offre-moi un café", description: "Encourage le créateur de Bibludo par Orange Money ou MTN MoMo." },
   },
   jeux: {
+    "pelerin": {
+      nom: "Le voyage du pèlerin",
+      texte: "Cours, saute et porte ton fardeau jusqu'à la porte étroite.",
+      description: "Un jeu d'aventure d'après le livre de John Bunyan\u00a0: guide Chrétien à travers le bourbier du Découragement, jusqu'à la porte étroite.",
+    },
     "quiz": {
       nom: "Quiz biblique",
       texte: "Dix questions, de plus en plus difficiles. Les pièges aussi.",
@@ -152,6 +157,7 @@ export const fr = {
 
   /** Ce que dit l'agneau, une phrase après l'autre. Courtes : la bulle est étroite sur téléphone. */
   agneau: {
+    nouveaute: "Nouveau\u00a0: pars en voyage avec le pèlerin\u00a0!",
     accueil: [
       "Salut\u00a0! On joue ensemble\u00a0?",
       "Tu as vu tous les jeux\u00a0?",
@@ -169,6 +175,7 @@ export const fr = {
   },
 
   decors: {
+    pelerin: "Chrétien, son fardeau sur le dos, sur le chemin qui monte vers la Cité céleste",
     arche: "L'arche de Noé sur la mer, sous un arc-en-ciel",
     berger: "La silhouette mystère d'un berger et de ses moutons devant un grand soleil",
     creche: "La crèche de Bethléhem sous l'étoile\u00a0: Marie, Joseph et l'enfant Jésus",
@@ -182,6 +189,7 @@ export const fr = {
     choisi: "Jeu choisi",
     jouerA: (nom: string) => `Jouer à ${nom}`,
     bientot: "Bientôt",
+    nouveau: "Nouveau",
     type: "Type de jeu",
     tous: "Tous",
     chercher: "Chercher un jeu",
@@ -690,6 +698,115 @@ export const fr = {
     fin: (prises: number, total: number) => `${pluriel(prises, "bon poisson", "bons poissons")} sur ${total}`,
     recit: "Simon Pierre tira à terre un filet plein de cent cinquante-trois grands poissons, et le filet ne se rompit point.",
     reference: "Jean 21.11",
+  },
+
+  pelerin: {
+    attente: "Chrétien prépare son départ…",
+    /** Dans l'ordre d'`ETAPES`. */
+    etapes: [
+      "Le bourbier du Découragement",
+      "La Croix",
+      "La colline Difficulté",
+      "La vallée de l'Humiliation",
+      "La Foire aux Vanités et le château du Doute",
+      "Le fleuve et la Cité céleste",
+    ],
+    rang: (n: number, total: number) => `Étape ${n} sur ${total}`,
+    /** Ce qui change d'une étape à l'autre. */
+    recit: {
+      bourbier: {
+        histoire: "Chrétien quitte la ville de la Destruction, un lourd fardeau sur le dos. Il cherche la porte étroite, là où brille la lumière. Mais un bourbier lui barre la route.",
+        /** Une règle par niveau. */
+        regles: [
+          "Ramasse les lumières et les rouleaux. La boue et les doutes coûtent un cœur.",
+          "Chrétien marche plus vite, les touffes d'herbe s'enfoncent et le brouillard s'épaissit.",
+          "Trois cœurs, un brouillard épais, et pas de seconde chance.",
+        ],
+        fin: "La porte étroite s'ouvre et Chrétien entre",
+        suite: "Prochaine étape\u00a0: la Croix, où le fardeau tombera.",
+      },
+      croix: {
+        histoire: "Au bout de la muraille, une croix se dresse sur la colline. Chrétien grimpe vers elle, courbé sous son fardeau. Mais des ravins coupent le chemin.",
+        regles: [
+          "Ramasse les lumières et les rouleaux. Les ravins, les ronces et les doutes coûtent un cœur.",
+          "Chrétien marche plus vite, les planches cèdent plus tôt et il y a davantage de ronces.",
+          "Trois cœurs, des planches qui cèdent très vite, et pas de seconde chance.",
+        ],
+        fin: "Le fardeau est resté au pied de la Croix, et Chrétien boit à la source",
+        suite: "Prochaine étape\u00a0: la colline Difficulté.",
+      },
+      colline: {
+        histoire: "La nuit approche, et le chemin monte tout droit. D'autres voyageurs préfèrent contourner la colline Difficulté. Chrétien boit à la source, puis il commence à grimper.",
+        regles: [
+          "Saute par-dessus les pierres qui roulent et les lions enchaînés. Chaque choc coûte un cœur.",
+          "Les pierres roulent plus vite, et Chrétien dort plus profondément.",
+          "Trois cœurs, un sommeil très lourd, une nuit noire, et pas de seconde chance.",
+        ],
+        fin: "Le palais Plein-de-Beauté ouvre ses portes, et Chrétien peut enfin se reposer",
+        suite: "Prochaine étape\u00a0: la vallée de l'Humiliation, où il faudra une armure.",
+      },
+    },
+    tactile: "Chrétien avance tout seul. Touche l'écran, n'importe où, pour le faire sauter.",
+    clavier: "Chrétien avance tout seul. Clique ou appuie sur espace pour le faire sauter.",
+    voyage: "Le voyage",
+    suivante: "Étape suivante",
+    /** Sous une étape encore fermée ; `n` est celle à finir avant. */
+    fermee: (n: number) => `Finis l'étape ${n}`,
+    partir: "En route",
+    pause: "Pause",
+    reprendre: "Reprendre",
+    scene: "Le chemin de Chrétien",
+    coeurs: (n: number, total: number) => `${pluriel(n, "cœur", "cœurs")} sur ${total}`,
+    lumieres: (n: number, total: number) => `${pluriel(n, "lumière", "lumières")} sur ${total}`,
+    rouleaux: (n: number, total: number) => `${pluriel(n, "rouleau", "rouleaux")} sur ${total}`,
+    personnages: {
+      evangeliste: "Évangéliste", agneau: "L'agneau", secourable: "Secourable", facile: "Facile", interprete: "L'Interprète", lumiere: "Un être de lumière",
+      formaliste: "Formaliste et Hypocrite", timide: "Timide et Défiance", vigilant: "Vigilant",
+    },
+    /** Ce qu'on entend en chemin, par rencontre. Court : la bulle est au-dessus du jeu. */
+    paroles: {
+      depart: "En avant\u00a0! Touche l'écran pour sauter. Ton fardeau est lourd\u00a0: tu ne sautes pas bien haut.",
+      evangeliste: "Vois-tu cette lumière au loin\u00a0? Garde les yeux sur elle et marche jusqu'à la porte étroite.",
+      doutes: "Un doute rôde. Prends le rouleau là-haut\u00a0: la lumière d'un verset fait fuir les doutes.",
+      bourbier: "Voici le bourbier. Saute de pierre en pierre. Si tu tombes, saute vite pour sortir de la boue\u00a0!",
+      touffes: "Les touffes d'herbe s'enfoncent sous ton poids. Saute avant d'arriver au bord.",
+      facile: "C'est ça, le bonheur promis\u00a0? Je suis couvert de boue. Continue sans moi, je rentre\u00a0!",
+      secourable: "Je suis Secourable. Les pierres sont solides, comme les promesses de Dieu. Cherche-les dans le brouillard.",
+      porte: "La lumière est toute proche\u00a0! La porte étroite est en haut des marches.",
+      interprete: "Je suis l'Interprète. Suis la muraille\u00a0: ce chemin monte tout droit jusqu'à la Croix.",
+      ronces: "Des ronces\u00a0! Saute par-dessus, elles piquent.",
+      ravin: "Attention, un ravin. Ton fardeau te tire vers le bas\u00a0: saute au dernier moment.",
+      planches: "Ces planches sont vieilles. Ne t'attarde pas, elles cèdent sous ton poids.",
+      sommet: "Courage, la Croix est toute proche\u00a0! Encore quelques sauts.",
+      nuages: "Plus de fardeau\u00a0! Tu sautes assez haut pour marcher sur les nuages.",
+      source: "Écoute, c'est la source\u00a0! Viens boire avant la prochaine colline.",
+      formaliste: "Grimper là-haut\u00a0? Quelle idée\u00a0! Nous, on contourne la colline, c'est bien plus facile.",
+      grimper: "Les chemins faciles se perdent. Le bon chemin monte\u00a0: courage\u00a0!",
+      eboulis: "Des pierres dévalent la pente. Regarde bien et saute par-dessus.",
+      timide: "Fais demi-tour\u00a0! Plus haut, il y a des lions. Nous, on rentre\u00a0!",
+      nuit: "Le soleil se couche. Continue, le palais n'est plus très loin.",
+      vigilant: "N'aie pas peur des lions\u00a0: ils sont enchaînés. Saute et continue tout droit.",
+      palais: "Tu as réussi\u00a0! On t'attend au palais.",
+    },
+    boue: "Vite, saute\u00a0!",
+    secours: "Donne-moi la main, je te sors de là.",
+    ravin: "Je te tiens\u00a0! On repart du bord.",
+    repartir: "Touche l'écran pour repartir",
+    touche: "Un doute t'a frappé. Saute par-dessus, ou prends un rouleau.",
+    ronces: "Aïe, des ronces\u00a0! Saute par-dessus.",
+    rocher: "Une pierre t'a renversé. Saute par-dessus.",
+    lion: "Un coup de patte\u00a0! Saute plus tôt par-dessus le lion.",
+    reveiller: "Touche vite l'écran pour réveiller Chrétien\u00a0!",
+    retard: "Chrétien a dormi trop longtemps. En route, la nuit tombe.",
+    dissipe: "La lumière a chassé le doute.",
+    liberation: "Tes péchés sont pardonnés. Voici un habit neuf pour la route.",
+    epuise: "Chrétien est à bout de forces",
+    epuiseTexte: "Le découragement est passé par là. Relève-toi, le chemin continue.",
+    epuiseDur: "Cette fois, l'obstacle a été le plus fort. Reprends la route depuis le début.",
+    relever: "Se relever",
+    recommencer: "Recommencer",
+    trouves: "Tes versets",
+    releve: "Tu t'es relevé en route\u00a0: les cœurs ne rapportent pas de points cette fois.",
   },
 
   ballons: {
