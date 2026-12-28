@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "Idolatría", "objet": "Becerro de oro", "reference": "1 Juan 5:21", "verset": "Hijitos, guardaos de los ídolos."},
+  {"id": "ivresse", "nom": "Embriaguez", "objet": "Botella de vino", "reference": "Efesios 5:18", "verset": "Y no os embriaguéis de vino, en lo cual hay disolución; mas sed llenos de Espíritu…"},
+  {"id": "orgueil", "nom": "Soberbia", "objet": "Pavo real", "reference": "Proverbios 16:18", "verset": "Antes del quebrantamiento es la soberbia; y antes de la caída la altivez de espíritu."},
+  {"id": "avarice", "nom": "Avaricia", "objet": "Saco de dinero", "reference": "Hebreos 13:5", "verset": "Sean las costumbres vuestras sin avaricia; contentos de lo presente…"},
+  {"id": "colere", "nom": "Ira", "objet": "Llama", "reference": "Efesios 4:31", "verset": "Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros…"},
+  {"id": "mensonge", "nom": "Mentira", "objet": "Máscara", "reference": "Efesios 4:25", "verset": "Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo…"},
+  {"id": "divination", "nom": "Adivinación", "objet": "Bola de cristal", "reference": "Deuteronomio 18:10", "verset": "No sea hallado en ti […] practicante de adivinaciones, ni agorero, ni sortílego, ni hechicero…"},
+  {"id": "regard", "nom": "Malas imágenes", "objet": "Móvil con ojo rojo", "reference": "Salmo 101:3", "verset": "No pondré delante de mis ojos cosa injusta…"},
+  {"id": "vol", "nom": "Robo", "objet": "Cofre robado", "reference": "Efesios 4:28", "verset": "El que hurtaba, no hurte más; antes trabaje…"},
+  {"id": "paresse", "nom": "Pereza", "objet": "Telaraña", "reference": "Eclesiastés 10:18", "verset": "Por la pereza se cae la techumbre, y por flojedad de manos se llueve la casa."},
+  {"id": "rancune", "nom": "Rencor", "objet": "Corazón de piedra", "reference": "Colosenses 3:13", "verset": "… de la manera que Cristo os perdonó, así también hacedlo vosotros."},
+  {"id": "tentation", "nom": "Tentación", "objet": "Serpiente", "reference": "Santiago 4:7", "verset": "Someteos pues á Dios; resistid al diablo, y de vosotros huirá."},
+  {"id": "bible", "nom": "Palabra de Dios", "objet": "Biblia", "reference": "Salmo 119:105", "verset": "Lámpara es á mis pies tu palabra, y lumbrera á mi camino."},
+  {"id": "lampe", "nom": "Luz", "objet": "Farol", "reference": "Mateo 5:15", "verset": "… mas sobre el candelero, y alumbra á todos los que están en casa."},
+  {"id": "pain", "nom": "Pan de cada día", "objet": "Cesta de pan", "reference": "Mateo 6:11", "verset": "Danos hoy nuestro pan cotidiano."},
+  {"id": "croix", "nom": "Salvación", "objet": "Cruz", "reference": "1 Corintios 1:18", "verset": "… á los que se salvan, es á saber, á nosotros, es potencia de Dios."},
+  {"id": "colombe", "nom": "Paz del Espíritu", "objet": "Paloma", "reference": "Mateo 3:16", "verset": "… vió al Espíritu de Dios que descendía como paloma, y venía sobre él."},
+  {"id": "harpe", "nom": "Alabanza", "objet": "Arpa", "reference": "Salmo 33:2", "verset": "Celebrad á Jehová con arpa…"},
+  {"id": "cruche", "nom": "Agua viva", "objet": "Cántaro de agua", "reference": "Juan 4:14", "verset": "Mas el que bebiere del agua que yo le daré, para siempre no tendrá sed…"},
+  {"id": "amour", "nom": "Amor a los demás", "objet": "Corazón rojo", "reference": "Juan 13:35", "verset": "En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros."}
+]

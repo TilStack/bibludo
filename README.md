@@ -63,6 +63,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 - **Airs de Jéricho :** `AIRS` dans `lib/jericho.ts`, une note par trompette. Seulement des airs du domaine public. Leur titre est dans `textes/`.
 - **Scènes de « Vise juste ! » :** mesures et difficulté dans `lib/visee.ts`, dessins dans `components/decors/Visee.tsx`, textes et versets dans `textes/`.
 - **Pièces de l'arche :** formes et couleurs dans `lib/arche.ts`. Chaque partie est vérifiée : les animaux tirés remplissent toujours l'arche.
+- **« La maison sainte » :** `maison.json` donne à chaque objet ce qu'on voit (`objet`), ce qu'il représente (`nom`) et un verset. La liste des objets à retirer ou à garder, les cachettes, les niveaux et les points sont dans `lib/maison.ts`. Les dessins en 3D (three.js) sont des assemblages de formes simples : la maison et ses meubles dans `lib/maison-decor.ts`, les objets dans `lib/maison-objets.ts`. Les gestes, la lumière et les animations sont dans `lib/maison-rendu.ts`. `npm test` vérifie que chaque cachette se voit et se touche en tournant la maison : le relancer après avoir déplacé un meuble.
 - **Texte biblique :** les paroles et les versets cités (dont ceux du labyrinthe) sont recopiés de la Bible de chaque langue, indiquée dans la partie « Langues ». Toute correction doit suivre ce texte.
 - **Animaux du Memory :** liste dans `lib/memory.ts`, noms dans `textes/<langue>.ts`, dessins dans `components/decors/Animal.tsx`.
 - **Contacts et comptes de don :** `lib/site.ts`. Les vœux sont dans `textes/<langue>.ts`.

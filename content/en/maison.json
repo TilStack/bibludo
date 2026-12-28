@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "Idolatry", "objet": "Golden calf", "reference": "1 John 5:21", "verset": "Little children, keep yourselves from idols."},
+  {"id": "ivresse", "nom": "Drunkenness", "objet": "Bottle of wine", "reference": "Ephesians 5:18", "verset": "And be not drunk with wine, wherein is excess; but be filled with the Spirit…"},
+  {"id": "orgueil", "nom": "Pride", "objet": "Peacock", "reference": "Proverbs 16:18", "verset": "Pride goeth before destruction, and a haughty spirit before a fall."},
+  {"id": "avarice", "nom": "Love of money", "objet": "Bag of money", "reference": "Hebrews 13:5", "verset": "Let your conversation be without covetousness; and be content with such things as ye have…"},
+  {"id": "colere", "nom": "Anger", "objet": "Flame", "reference": "Ephesians 4:31", "verset": "Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you…"},
+  {"id": "mensonge", "nom": "Lying", "objet": "Mask", "reference": "Ephesians 4:25", "verset": "Wherefore putting away lying, speak every man truth with his neighbour…"},
+  {"id": "divination", "nom": "Fortune-telling", "objet": "Crystal ball", "reference": "Deuteronomy 18:10", "verset": "There shall not be found among you any one […] that useth divination…"},
+  {"id": "regard", "nom": "Wicked images", "objet": "Phone with a red eye", "reference": "Psalm 101:3", "verset": "I will set no wicked thing before mine eyes…"},
+  {"id": "vol", "nom": "Theft", "objet": "Stolen chest", "reference": "Ephesians 4:28", "verset": "Let him that stole steal no more: but rather let him labour…"},
+  {"id": "paresse", "nom": "Laziness", "objet": "Cobweb", "reference": "Ecclesiastes 10:18", "verset": "By much slothfulness the building decayeth; and through idleness of the hands the house droppeth through."},
+  {"id": "rancune", "nom": "Grudges", "objet": "Heart of stone", "reference": "Colossians 3:13", "verset": "… even as Christ forgave you, so also do ye."},
+  {"id": "tentation", "nom": "Temptation", "objet": "Snake", "reference": "James 4:7", "verset": "Submit yourselves therefore to God. Resist the devil, and he will flee from you."},
+  {"id": "bible", "nom": "God's Word", "objet": "Bible", "reference": "Psalm 119:105", "verset": "Thy word is a lamp unto my feet, and a light unto my path."},
+  {"id": "lampe", "nom": "Light", "objet": "Lantern", "reference": "Matthew 5:15", "verset": "… but on a candlestick; and it giveth light unto all that are in the house."},
+  {"id": "pain", "nom": "Daily bread", "objet": "Basket of bread", "reference": "Matthew 6:11", "verset": "Give us this day our daily bread."},
+  {"id": "croix", "nom": "Salvation", "objet": "Cross", "reference": "1 Corinthians 1:18", "verset": "… unto us which are saved it is the power of God."},
+  {"id": "colombe", "nom": "Peace of the Spirit", "objet": "Dove", "reference": "Matthew 3:16", "verset": "… he saw the Spirit of God descending like a dove…"},
+  {"id": "harpe", "nom": "Praise", "objet": "Harp", "reference": "Psalm 33:2", "verset": "Praise the Lord with harp…"},
+  {"id": "cruche", "nom": "Living water", "objet": "Water jug", "reference": "John 4:14", "verset": "… whosoever drinketh of the water that I shall give him shall never thirst…"},
+  {"id": "amour", "nom": "Love for others", "objet": "Red heart", "reference": "John 13:35", "verset": "By this shall all men know that ye are my disciples, if ye have love one to another."}
+]
