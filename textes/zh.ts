@@ -108,6 +108,11 @@ export const zh: Textes = {
       texte: "抓住对的鱼，放走不对的鱼。",
       description: "圣经词语从湖里游过：在它们溜走之前，抓住属于同一类的词。",
     },
+    "couronne": {
+      nom: "奔向冠冕",
+      texte: "城门关上以前，驾车把小羊送进城。",
+      description: "奔向天城的3D赛跑：走窄门，在十字架前放下重担，赶在城门关上以前到达。",
+    },
     "ballons": {
       nom: "戳气球",
       texte: "快快读，戳破对的气球，让其他的升上去。",
@@ -795,6 +800,24 @@ export const zh: Textes = {
     quitter: "退出",
     recommencer: "重新开始",
     trouves: "你找到的经文",
+  },
+
+  couronne: {
+    attente: "正在准备车子……",
+    reperes: ["走窄门", "避开重担", "在十字架前放下重担"],
+    tactile: "点左边或右边来转弯。",
+    clavier: "按左右方向键转弯。",
+    partir: "出发",
+    pause: "暂停",
+    reprendre: "继续",
+    recommencer: "重新开始",
+    scene: "奔向天城的路。车子会自己前进。",
+    chemin: (n: number) => `已走${n}%`,
+    reste: (n: number) => `城门还有${n}秒关上`,
+    perdu: "你输了",
+    ferme: "城门已经关上了。",
+    fin: (secondes: number, lumieres: number, total: number) => `${secondes}秒，${total}盏灯中得到${lumieres}盏`,
+    sans3d: "这个游戏需要3D，你的设备无法显示。请换一个浏览器或另一部手机试试。",
   },
 
   ballons: {

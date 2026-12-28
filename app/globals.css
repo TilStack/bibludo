@@ -1139,6 +1139,50 @@ h1:focus { outline: none; }
   .pelerin-arret { z-index: 3; }
 }
 
+/* Vers la couronne : la pause et les aides sont celles du pèlerin */
+.page-couronne { --fond: #ffe9b5; --vague1: #cfe3a0; --vague2: #93cc72; }
+[data-theme="sombre"] .page-couronne { --fond: #2a2350; --vague1: #3f4a63; --vague2: #35605a; }
+.couronne { display: flex; flex-direction: column; gap: 12px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.couronne-etat { display: flex; align-items: center; gap: 12px; }
+.couronne-etat > svg { flex: none; }
+.couronne-etat strong { min-width: 62px; padding: 7px 10px; border-radius: 16px; background: var(--pan); font: var(--gras) 24px/1 var(--titre); text-align: center; }
+.couronne-etat strong[data-presse] { background: var(--rouge); color: #fff; }
+.couronne-chemin { position: relative; flex: 1; height: 16px; margin: 0 8px; border-radius: 8px; background: linear-gradient(90deg, #e2a45c 34%, #8fcb70 42% 68%, #ffd04a 82%); }
+.couronne-chemin i { position: absolute; inset: 0 0 0 var(--part); border-radius: 8px; background: var(--pan); opacity: .72; }
+.couronne-chemin b { position: absolute; left: var(--part); top: 50%; width: 26px; height: 26px; translate: -50% -50%; border-radius: 50%; border: 4px solid var(--rouge); background: #fff2d9; }
+.couronne-scene { position: relative; height: clamp(360px, 100svh - 230px, 640px); border-radius: 28px; overflow: hidden; background: #ffe2ae; color: var(--nuit); }
+.couronne-scene:focus { outline: none; }
+.couronne-hote { position: absolute; inset: 0; }
+.couronne-hote canvas { display: block; width: 100%; height: 100%; }
+.couronne-depart { position: absolute; left: 50%; bottom: 18px; translate: -50% 0; width: min(620px, 100% - 28px); padding: 16px 20px; border-radius: 26px; background: var(--pan); color: var(--encre); display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.couronne-depart ul { width: 100%; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.couronne-depart li { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 16px; font-weight: 800; line-height: 1.2; text-wrap: balance; }
+.couronne-depart li svg { width: 54px; height: 54px; }
+.couronne-depart > p { font-size: 16px; line-height: 1.25; }
+.couronne-compte { position: absolute; inset: 0 0 34%; display: grid; place-items: center; color: #fff; -webkit-text-stroke: 10px var(--rouge); paint-order: stroke fill; font: var(--gras) 130px/1 var(--titre); pointer-events: none; }
+.couronne-verset { padding: 20px 26px; border-radius: 26px; background: var(--pan); font-size: 19px; text-align: center; text-wrap: balance; }
+.couronne-verset cite { font-style: normal; font-weight: 800; white-space: nowrap; }
+/* Toute la page sert à tourner : elle ne doit ni défiler ni zoomer sous le doigt */
+.page-couronne:has(.couronne) { touch-action: none; }
+.page-couronne:has(.couronne) .contenu { padding-bottom: 20px; }
+@media (max-width: 760px) {
+  .page-couronne .contenu { padding-top: 10px; gap: 14px; }
+  .couronne-scene { height: calc(100svh - 160px); min-height: 330px; margin: 0 -10px; border-radius: 22px; }
+  .couronne-etat { gap: 8px; }
+  .couronne-depart { bottom: 12px; padding: 14px 12px; }
+  .couronne-depart li { font-size: 14.5px; }
+}
+/* Téléphone couché : la course prend tout l'écran */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 560px) {
+  .couronne { position: fixed; inset: 0; z-index: 20; background: #ffe2ae; }
+  .couronne-scene { height: 100%; min-height: 0; margin: 0; border-radius: 0; }
+  .couronne-etat { position: absolute; z-index: 2; left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); top: 8px; pointer-events: none; }
+  .couronne-etat > * { pointer-events: auto; }
+  .couronne-depart { bottom: 8px; padding: 10px 14px; gap: 8px; }
+  .couronne-depart li { flex-direction: row; text-align: left; }
+  .couronne-depart li svg { width: 40px; height: 40px; flex: none; }
+}
+
 /* Les murs de Jéricho */
 .page-jericho { --fond: #fbe6c4; --vague1: #f0cd97; --vague2: #dda962; --perdue: #d9bf97; }
 [data-theme="sombre"] .page-jericho { --fond: #2b2140; --vague1: #46324a; --vague2: #5f4044; --perdue: #5a4a78; }
