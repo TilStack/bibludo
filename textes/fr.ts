@@ -109,6 +109,11 @@ export const fr = {
       texte: "Attrape les bons poissons, laisse filer les intrus.",
       description: "Des mots de la Bible traversent le lac\u00a0: attrape ceux de la bonne famille avant qu'ils ne s'échappent.",
     },
+    "couronne": {
+      nom: "Vers la couronne",
+      texte: "Conduis l'agneau jusqu'à la ville avant que la porte se ferme.",
+      description: "Une course en 3D vers la cité céleste\u00a0: passe par la porte étroite, dépose tes fardeaux à la croix et arrive avant que la porte se ferme.",
+    },
     "ballons": {
       nom: "Éclate les ballons",
       texte: "Lis vite, éclate les bons ballons, laisse monter les autres.",
@@ -812,6 +817,25 @@ export const fr = {
     recommencer: "Recommencer",
     trouves: "Tes versets",
     releve: "Tu t'es relevé en route\u00a0: les cœurs ne rapportent pas de points cette fois.",
+  },
+
+  couronne: {
+    attente: "On prépare le char…",
+    /** Sous les trois dessins, avant le départ. */
+    reperes: ["Passe par la porte étroite", "Évite les fardeaux", "Dépose-les à la croix"],
+    tactile: "Touche à gauche ou à droite pour tourner.",
+    clavier: "Flèches gauche et droite pour tourner.",
+    partir: "Partir",
+    pause: "Pause",
+    reprendre: "Reprendre",
+    recommencer: "Recommencer",
+    scene: "La course vers la ville. Le char avance tout seul.",
+    chemin: (n: number) => `${n}\u00a0% du chemin`,
+    reste: (n: number) => `La porte se ferme dans ${pluriel(n, "seconde", "secondes")}`,
+    perdu: "Tu as perdu",
+    ferme: "La porte s'est fermée.",
+    fin: (secondes: number, lumieres: number, total: number) => `${pluriel(secondes, "seconde", "secondes")}, ${pluriel(lumieres, "lumière", "lumières")} sur ${total}`,
+    sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",
   },
 
   ballons: {
