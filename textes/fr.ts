@@ -720,7 +720,7 @@ export const fr = {
         regles: [
           "Ramasse les lumières et les rouleaux. La boue et les doutes coûtent un cœur.",
           "Chrétien marche plus vite, les touffes d'herbe s'enfoncent et le brouillard s'épaissit.",
-          "Trois cœurs, un brouillard épais, et pas de seconde chance.",
+          "Trois cœurs, et un brouillard épais.",
         ],
         fin: "La porte étroite s'ouvre et Chrétien entre",
         suite: "Prochaine étape\u00a0: la Croix, où le fardeau tombera.",
@@ -730,7 +730,7 @@ export const fr = {
         regles: [
           "Ramasse les lumières et les rouleaux. Les ravins, les ronces et les doutes coûtent un cœur.",
           "Chrétien marche plus vite, les planches cèdent plus tôt et il y a davantage de ronces.",
-          "Trois cœurs, des planches qui cèdent très vite, et pas de seconde chance.",
+          "Trois cœurs, et des planches qui cèdent très vite.",
         ],
         fin: "Le fardeau est resté au pied de la Croix, et Chrétien boit à la source",
         suite: "Prochaine étape\u00a0: la colline Difficulté.",
@@ -740,7 +740,7 @@ export const fr = {
         regles: [
           "Saute par-dessus les pierres qui roulent et les lions enchaînés. Chaque choc coûte un cœur.",
           "Les pierres roulent plus vite, et Chrétien dort plus profondément.",
-          "Trois cœurs, un sommeil très lourd, une nuit noire, et pas de seconde chance.",
+          "Trois cœurs, un sommeil très lourd, et une nuit noire.",
         ],
         fin: "Le palais Plein-de-Beauté ouvre ses portes, et Chrétien peut enfin se reposer",
         suite: "Prochaine étape\u00a0: la vallée de l'Humiliation, où il faudra une armure.",
@@ -800,13 +800,11 @@ export const fr = {
     retard: "Chrétien a dormi trop longtemps. En route, la nuit tombe.",
     dissipe: "La lumière a chassé le doute.",
     liberation: "Tes péchés sont pardonnés. Voici un habit neuf pour la route.",
-    epuise: "Chrétien est à bout de forces",
-    epuiseTexte: "Le découragement est passé par là. Relève-toi, le chemin continue.",
-    epuiseDur: "Cette fois, l'obstacle a été le plus fort. Reprends la route depuis le début.",
-    relever: "Se relever",
+    perdu: "Tu as perdu",
+    perduTexte: "Chrétien n'a plus de cœurs. Recommence l'étape depuis le début, ou quitte le jeu.",
+    quitter: "Quitter",
     recommencer: "Recommencer",
     trouves: "Tes versets",
-    releve: "Tu t'es relevé en route\u00a0: les cœurs ne rapportent pas de points cette fois.",
   },
 
   ballons: {

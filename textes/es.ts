@@ -710,7 +710,7 @@ export const es: Textes = {
         regles: [
           "Recoge las luces y los rollos. El barro y las dudas cuestan un corazón.",
           "Cristiano camina más rápido, las matas de hierba se hunden y la niebla se espesa.",
-          "Tres corazones, niebla espesa y ninguna segunda oportunidad.",
+          "Tres corazones y niebla espesa.",
         ],
         fin: "La puerta estrecha se abre y Cristiano entra",
         suite: "Próxima etapa: la Cruz, donde caerá la carga.",
@@ -720,7 +720,7 @@ export const es: Textes = {
         regles: [
           "Recoge las luces y los rollos. Los barrancos, las zarzas y las dudas cuestan un corazón.",
           "Cristiano camina más rápido, las tablas ceden antes y hay más zarzas.",
-          "Tres corazones, tablas que ceden muy rápido y ninguna segunda oportunidad.",
+          "Tres corazones y tablas que ceden muy rápido.",
         ],
         fin: "La carga se quedó al pie de la Cruz, y Cristiano bebe de la fuente",
         suite: "Próxima etapa: el collado Dificultad.",
@@ -730,7 +730,7 @@ export const es: Textes = {
         regles: [
           "Salta por encima de las piedras que ruedan y de los leones encadenados. Cada golpe cuesta un corazón.",
           "Las piedras ruedan más rápido, y Cristiano duerme más profundamente.",
-          "Tres corazones, un sueño muy pesado, una noche oscura y ninguna segunda oportunidad.",
+          "Tres corazones, un sueño muy pesado y una noche oscura.",
         ],
         fin: "El palacio Hermoso abre sus puertas, y Cristiano por fin puede descansar",
         suite: "Próxima etapa: el valle de Humillación, donde hará falta una armadura.",
@@ -788,13 +788,11 @@ export const es: Textes = {
     retard: "Cristiano ha dormido demasiado. En marcha, cae la noche.",
     dissipe: "La luz ha ahuyentado la duda.",
     liberation: "Tus pecados te son perdonados. Aquí tienes un vestido nuevo para el camino.",
-    epuise: "Cristiano está sin fuerzas",
-    epuiseTexte: "El desaliento ha pasado por aquí. Levántate, el camino sigue.",
-    epuiseDur: "Esta vez el obstáculo ha sido más fuerte. Vuelve a empezar el camino.",
-    relever: "Levantarse",
+    perdu: "Has perdido",
+    perduTexte: "A Cristiano no le quedan corazones. Vuelve a empezar la etapa desde el principio o sal del juego.",
+    quitter: "Salir",
     recommencer: "Volver a empezar",
     trouves: "Tus versículos",
-    releve: "Te levantaste por el camino: esta vez los corazones no dan puntos.",
   },
 
   ballons: {

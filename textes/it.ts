@@ -710,7 +710,7 @@ export const it: Textes = {
         regles: [
           "Raccogli le luci e i rotoli. Il fango e i dubbi costano un cuore.",
           "Cristiano cammina più in fretta, i ciuffi d'erba affondano e la nebbia si infittisce.",
-          "Tre cuori, nebbia fitta e nessuna seconda possibilità.",
+          "Tre cuori e nebbia fitta.",
         ],
         fin: "La porta stretta si apre e Cristiano entra",
         suite: "Prossima tappa: la Croce, dove il fardello cadrà.",
@@ -720,7 +720,7 @@ export const it: Textes = {
         regles: [
           "Raccogli le luci e i rotoli. I burroni, i rovi e i dubbi costano un cuore.",
           "Cristiano cammina più in fretta, le assi cedono prima e ci sono più rovi.",
-          "Tre cuori, assi che cedono in un attimo e nessuna seconda possibilità.",
+          "Tre cuori e assi che cedono in un attimo.",
         ],
         fin: "Il fardello è rimasto ai piedi della Croce, e Cristiano beve alla sorgente",
         suite: "Prossima tappa: il colle Difficoltà.",
@@ -730,7 +730,7 @@ export const it: Textes = {
         regles: [
           "Salta le pietre che rotolano e i leoni incatenati. Ogni colpo costa un cuore.",
           "Le pietre rotolano più in fretta, e Cristiano dorme più profondamente.",
-          "Tre cuori, un sonno pesantissimo, una notte buia e nessuna seconda possibilità.",
+          "Tre cuori, un sonno pesantissimo e una notte buia.",
         ],
         fin: "Il palazzo Bello apre le sue porte, e Cristiano può finalmente riposare",
         suite: "Prossima tappa: la valle dell'Umiliazione, dove servirà un'armatura.",
@@ -788,13 +788,11 @@ export const it: Textes = {
     retard: "Cristiano ha dormito troppo. In cammino, scende la notte.",
     dissipe: "La luce ha scacciato il dubbio.",
     liberation: "I tuoi peccati sono perdonati. Ecco una veste nuova per il viaggio.",
-    epuise: "Cristiano è allo stremo",
-    epuiseTexte: "Lo scoraggiamento è passato di qui. Rialzati, il cammino continua.",
-    epuiseDur: "Questa volta l'ostacolo è stato più forte. Ricomincia il cammino dall'inizio.",
-    relever: "Rialzati",
+    perdu: "Hai perso",
+    perduTexte: "Cristiano non ha più cuori. Ricomincia la tappa dall'inizio, oppure esci dal gioco.",
+    quitter: "Esci",
     recommencer: "Ricomincia",
     trouves: "I tuoi versetti",
-    releve: "Ti sei rialzato lungo la strada: questa volta i cuori non danno punti.",
   },
 
   ballons: {
