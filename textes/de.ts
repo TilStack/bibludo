@@ -156,6 +156,7 @@ export const de: Textes = {
   },
 
   agneau: {
+    annonce: "Am 1. Januar geht's mit dem Pilger auf Reisen!",
     nouveaute: "Neu: Geh mit dem Pilger auf Reisen!",
     accueil: [
       "Hallo! Spielen wir zusammen?",
@@ -187,6 +188,7 @@ export const de: Textes = {
     choisi: "Ausgewähltes Spiel",
     jouerA: (nom) => `${nom} spielen`,
     bientot: "Kommt bald",
+    disponible: "Ab 1. Januar verfügbar",
     nouveau: "Neu",
     type: "Art des Spiels",
     tous: "Alle",

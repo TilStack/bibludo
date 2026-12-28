@@ -157,6 +157,8 @@ export const fr = {
 
   /** Ce que dit l'agneau, une phrase après l'autre. Courtes : la bulle est étroite sur téléphone. */
   agneau: {
+    /** Avant la sortie, puis après. */
+    annonce: "Le 1er janvier, pars en voyage avec le pèlerin\u00a0!",
     nouveaute: "Nouveau\u00a0: pars en voyage avec le pèlerin\u00a0!",
     accueil: [
       "Salut\u00a0! On joue ensemble\u00a0?",
@@ -189,6 +191,7 @@ export const fr = {
     choisi: "Jeu choisi",
     jouerA: (nom: string) => `Jouer à ${nom}`,
     bientot: "Bientôt",
+    disponible: "Disponible le 1er janvier",
     nouveau: "Nouveau",
     type: "Type de jeu",
     tous: "Tous",

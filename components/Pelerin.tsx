@@ -7,12 +7,14 @@ import {
 } from "@/lib/pelerin";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
+import { useSorti } from "@/lib/sortie";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonBoue, sonFaux, sonFin, sonJuste, sonLibre, sonLumiere, sonSaut } from "@/lib/son";
 import { typo } from "@/lib/texte";
 import { IconeCoeur } from "./decors/Ciel";
 import { dessiner, type Effet, effetFini } from "./decors/pelerin";
 import { Lien, useTextes } from "./Langue";
+import { Mascotte } from "./Mascotte";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
@@ -39,10 +41,27 @@ export function Pelerin({ versets }: { versets: Verset[] }) {
   const t = useTextes().pelerin;
   const monte = useMonte();
   const { niveau } = useReglages();
+  const sorti = useSorti("pelerin");
 
   // Le niveau choisi et les étapes finies ne sont connus que dans le navigateur.
   if (!monte) return <PageJeu {...PAGE}><h1 className="question">{t.attente}</h1></PageJeu>;
+  if (!sorti && !etapeOuverte(etapeDemandee() as Etape, [], etapeDemandee())) return <Attente />;
   return <Voyage versets={versets} niveau={niveau} />;
+}
+
+/** Avant la sortie : la date. Une étape demandée dans l'adresse s'ouvre quand même, pour l'essayer. */
+function Attente() {
+  const { jeux, catalogue, site } = useTextes();
+  return (
+    <PageJeu {...PAGE}>
+      <section className="resultat">
+        <Mascotte pose="saluer" />
+        <h1>{catalogue.disponible}</h1>
+        <p>{jeux.pelerin.texte}</p>
+        <div className="actions"><Lien href="/jeux" className="bouton bouton-rouge">{site.tousLesJeux}</Lien></div>
+      </section>
+    </PageJeu>
+  );
 }
 
 /** L'étape demandée dans l'adresse, comme `/jeux/pelerin#croix`. */

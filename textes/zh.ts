@@ -155,6 +155,7 @@ export const zh: Textes = {
   },
 
   agneau: {
+    annonce: "1月1日，和天路客一起出发吧！",
     nouveaute: "新游戏：和天路客一起出发！",
     accueil: [
       "你好！一起玩吧？",
@@ -186,6 +187,7 @@ export const zh: Textes = {
     choisi: "已选游戏",
     jouerA: (nom) => `开始${nom}`,
     bientot: "即将推出",
+    disponible: "1月1日上线",
     nouveau: "新",
     type: "游戏类型",
     tous: "全部",

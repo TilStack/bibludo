@@ -156,6 +156,7 @@ export const es: Textes = {
   },
 
   agneau: {
+    annonce: "¡El 1 de enero, sal de viaje con el peregrino!",
     nouveaute: "Nuevo: ¡viaja con el peregrino!",
     accueil: [
       "¡Hola! ¿Jugamos juntos?",
@@ -187,6 +188,7 @@ export const es: Textes = {
     choisi: "Juego elegido",
     jouerA: (nom) => `Jugar a ${nom}`,
     bientot: "Muy pronto",
+    disponible: "Disponible el 1 de enero",
     nouveau: "Nuevo",
     type: "Tipo de juego",
     tous: "Todos",
