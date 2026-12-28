@@ -95,8 +95,9 @@ for (const lien of jeux) {
   await attendre(`location.pathname.startsWith(${JSON.stringify(adresse)}) && !document.querySelector(".page-catalogue") && document.querySelector("main")`, adresse);
   if (!(await lire("window.sansRechargement"))) soucis.push(`${nom} : page rechargée au lieu d'une navigation interne`);
   // Le premier bouton du jeu : commencer, ou choisir une réponse.
+  // Certains jeux chargent d'abord un dictionnaire ou un décor en 3D.
+  await attendre(`document.querySelector("main button:not(:disabled)")`, `premier bouton de ${nom}`);
   const boutons = await lire(`document.querySelectorAll("main button:not(:disabled)").length`);
-  if (!boutons) soucis.push(`${nom} : aucun bouton`);
   await lire(`document.querySelector("main button:not(:disabled)")?.click()`);
   await pause(700);
   await verifierImages(nom);
