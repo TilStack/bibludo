@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "拜偶像", "objet": "金牛犊", "reference": "约翰一书 5:21", "verset": "小子们哪，你们要自守，远避偶像！"},
+  {"id": "ivresse", "nom": "醉酒", "objet": "酒瓶", "reference": "以弗所书 5:18", "verset": "不要醉酒，酒能使人放荡；乃要被圣灵充满。"},
+  {"id": "orgueil", "nom": "骄傲", "objet": "孔雀", "reference": "箴言 16:18", "verset": "骄傲在败坏以先；狂心在跌倒之前。"},
+  {"id": "avarice", "nom": "贪财", "objet": "钱袋", "reference": "希伯来书 13:5", "verset": "你们存心不可贪爱钱财，要以自己所有的为足……"},
+  {"id": "colere", "nom": "怒气", "objet": "火焰", "reference": "以弗所书 4:31", "verset": "一切苦毒、恼恨、忿怒、嚷闹、毁谤，并一切的恶毒，都当从你们中间除掉；"},
+  {"id": "mensonge", "nom": "谎言", "objet": "面具", "reference": "以弗所书 4:25", "verset": "所以，你们要弃绝谎言，各人与邻舍说实话……"},
+  {"id": "divination", "nom": "占卜", "objet": "水晶球", "reference": "申命记 18:10", "verset": "你们中间不可有人……占卜的、观兆的、用法术的、行邪术的……"},
+  {"id": "regard", "nom": "邪恶的画面", "objet": "红眼手机", "reference": "诗篇 101:3", "verset": "邪僻的事，我都不摆在我眼前……"},
+  {"id": "vol", "nom": "偷窃", "objet": "偷来的箱子", "reference": "以弗所书 4:28", "verset": "从前偷窃的，不要再偷；总要劳力，亲手做正经事……"},
+  {"id": "paresse", "nom": "懒惰", "objet": "蜘蛛网", "reference": "传道书 10:18", "verset": "因人懒惰，房顶塌下；因人手懒，房屋滴漏。"},
+  {"id": "rancune", "nom": "怨恨", "objet": "石心", "reference": "歌罗西书 3:13", "verset": "主怎样饶恕了你们，你们也要怎样饶恕人。"},
+  {"id": "tentation", "nom": "试探", "objet": "蛇", "reference": "雅各书 4:7", "verset": "故此，你们要顺服神。务要抵挡魔鬼，魔鬼就必离开你们逃跑了。"},
+  {"id": "bible", "nom": "神的话", "objet": "圣经", "reference": "诗篇 119:105", "verset": "你的话是我脚前的灯，是我路上的光。"},
+  {"id": "lampe", "nom": "光", "objet": "灯笼", "reference": "马太福音 5:15", "verset": "……是放在灯台上，就照亮一家的人。"},
+  {"id": "pain", "nom": "日用的饮食", "objet": "一篮饼", "reference": "马太福音 6:11", "verset": "我们日用的饮食，今日赐给我们。"},
+  {"id": "croix", "nom": "救恩", "objet": "十字架", "reference": "哥林多前书 1:18", "verset": "……在我们得救的人，却为神的大能。"},
+  {"id": "colombe", "nom": "圣灵的平安", "objet": "鸽子", "reference": "马太福音 3:16", "verset": "他就看见神的灵仿佛鸽子降下，落在他身上。"},
+  {"id": "harpe", "nom": "赞美", "objet": "竖琴", "reference": "诗篇 33:2", "verset": "你们应当弹琴称谢耶和华……"},
+  {"id": "cruche", "nom": "活水", "objet": "水罐", "reference": "约翰福音 4:14", "verset": "人若喝我所赐的水就永远不渴。"},
+  {"id": "amour", "nom": "彼此相爱", "objet": "红心", "reference": "约翰福音 13:35", "verset": "你们若有彼此相爱的心，众人因此就认出你们是我的门徒了。"}
+]

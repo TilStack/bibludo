@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "Idolâtrie", "objet": "Veau d'or", "reference": "1 Jean 5.21", "verset": "Petits enfants, gardez-vous des idoles."},
+  {"id": "ivresse", "nom": "Ivresse", "objet": "Bouteille de vin", "reference": "Éphésiens 5.18", "verset": "Ne vous enivrez pas de vin: c'est de la débauche. Soyez, au contraire, remplis de l'Esprit…"},
+  {"id": "orgueil", "nom": "Orgueil", "objet": "Paon", "reference": "Proverbes 16.18", "verset": "L'arrogance précède la ruine, et l'orgueil précède la chute."},
+  {"id": "avarice", "nom": "Amour de l'argent", "objet": "Sac d'argent", "reference": "Hébreux 13.5", "verset": "Ne vous livrez pas à l'amour de l'argent; contentez-vous de ce que vous avez…"},
+  {"id": "colere", "nom": "Colère", "objet": "Flamme", "reference": "Éphésiens 4.31", "verset": "Que toute amertume, toute animosité, toute colère […] disparaissent du milieu de vous."},
+  {"id": "mensonge", "nom": "Mensonge", "objet": "Masque", "reference": "Éphésiens 4.25", "verset": "Renoncez au mensonge, et que chacun de vous parle selon la vérité à son prochain…"},
+  {"id": "divination", "nom": "Divination", "objet": "Boule de cristal", "reference": "Deutéronome 18.10", "verset": "Qu'on ne trouve chez toi […] personne qui exerce le métier de devin, d'astrologue, d'augure, de magicien…"},
+  {"id": "regard", "nom": "Mauvaises images", "objet": "Téléphone à l'œil rouge", "reference": "Psaume 101.3", "verset": "Je ne mettrai rien de mauvais devant mes yeux…"},
+  {"id": "vol", "nom": "Vol", "objet": "Coffre volé", "reference": "Éphésiens 4.28", "verset": "Que celui qui dérobait ne dérobe plus; mais plutôt qu'il travaille…"},
+  {"id": "paresse", "nom": "Paresse", "objet": "Toile d'araignée", "reference": "Ecclésiaste 10.18", "verset": "Quand les mains sont paresseuses, la charpente s'affaisse; et quand les mains sont lâches, la maison a des gouttières."},
+  {"id": "rancune", "nom": "Rancune", "objet": "Cœur de pierre", "reference": "Colossiens 3.13", "verset": "De même que Christ vous a pardonné, pardonnez-vous aussi."},
+  {"id": "tentation", "nom": "Tentation", "objet": "Serpent", "reference": "Jacques 4.7", "verset": "Soumettez-vous donc à Dieu; résistez au diable, et il fuira loin de vous."},
+  {"id": "bible", "nom": "Parole de Dieu", "objet": "Bible", "reference": "Psaume 119.105", "verset": "Ta parole est une lampe à mes pieds, et une lumière sur mon sentier."},
+  {"id": "lampe", "nom": "Lumière", "objet": "Lanterne", "reference": "Matthieu 5.15", "verset": "On la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison."},
+  {"id": "pain", "nom": "Pain quotidien", "objet": "Corbeille de pain", "reference": "Matthieu 6.11", "verset": "Donne-nous aujourd'hui notre pain quotidien…"},
+  {"id": "croix", "nom": "Salut", "objet": "Croix", "reference": "1 Corinthiens 1.18", "verset": "… pour nous qui sommes sauvés, elle est une puissance de Dieu."},
+  {"id": "colombe", "nom": "Paix de l'Esprit", "objet": "Colombe", "reference": "Matthieu 3.16", "verset": "… il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui."},
+  {"id": "harpe", "nom": "Louange", "objet": "Harpe", "reference": "Psaume 33.2", "verset": "Célébrez l'Éternel avec la harpe…"},
+  {"id": "cruche", "nom": "Eau vive", "objet": "Cruche d'eau", "reference": "Jean 4.14", "verset": "… celui qui boira de l'eau que je lui donnerai n'aura jamais soif…"},
+  {"id": "amour", "nom": "Amour des autres", "objet": "Cœur rouge", "reference": "Jean 13.35", "verset": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."}
+]
