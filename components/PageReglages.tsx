@@ -9,6 +9,7 @@ import { sonJuste } from "@/lib/son";
 import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
 import { Icone } from "./Icones";
+import { Installation } from "./Installation";
 import { Lien, useLangue, useTextes } from "./Langue";
 import { Signature } from "./Signature";
 
@@ -76,8 +77,8 @@ export function PageReglages() {
           </section>
           {!APPLI && (
             <section>
-              <h2><Icone nom="mobile" taille={26} />{t.mobile}</h2>
-              <p>{t.mobileBientot}</p>
+              <h2><Icone nom="mobile" taille={26} />{t.mobile.titre}</h2>
+              <Installation />
             </section>
           )}
           <section>

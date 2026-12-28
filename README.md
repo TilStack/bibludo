@@ -29,6 +29,17 @@ Le dossier `android/` contient l'application, faite avec Capacitor : elle embarq
 - **Signature automatique :** ajouter aux secrets GitHub du dépôt `CLE_ENVOI` (le fichier `.jks` en base64) et `CLE_ENVOI_MOT_DE_PASSE`. Chaque exécution sur `main` donne alors `bibludo-signe.aab`, à envoyer à la Play Console. Sans ces secrets, l'AAB n'est pas signé.
 - **Confidentialité :** `/confidentialite`, dont le texte est dans `content/<langue>/confidentialite.json` et la date dans `lib/site.ts`. À mettre à jour dès que l'application enregistre ou envoie une donnée de plus.
 
+## Installation depuis le navigateur
+
+Sur iPhone, « Partager » puis « Sur l'écran d'accueil » installe le site : il a son icône, s'ouvre en plein écran et marche sans connexion. Les étapes sont dans les Réglages.
+
+- **Nom, icônes et première page :** `app/[langue]/manifest.webmanifest/route.site.ts`, `public/icones/` et `app/apple-icon.png`.
+- **Hors connexion :** `lib/hors-connexion.js`, servi à l'adresse `/sw.js`. Il ne s'active que si le site est ouvert depuis l'écran d'accueil, et garde alors toutes les pages (environ 2,5 Mo). Un nouveau jeu ou un nouveau fichier de `public/` est pris en compte tout seul.
+- **Nouvelle version :** avec du réseau, les pages viennent toujours du site. La copie du téléphone se met à jour derrière.
+- L'app installée ne partage pas les records de Safari : iOS sépare les deux.
+
+L'application Android n'utilise rien de tout cela.
+
 ## Langues
 
 Le site existe en français, anglais, allemand, espagnol, italien et chinois simplifié. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.

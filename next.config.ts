@@ -15,6 +15,10 @@ const appli: NextConfig = {
 };
 
 const site: NextConfig = {
+  // Les fichiers `*.site.ts` servent à installer le site : l'application mobile n'en a pas besoin.
+  pageExtensions: ["site.ts", "tsx", "ts"],
+  // Change à chaque mise en ligne : voir `app/sw.js/route.site.ts`.
+  env: { VERSION: Date.now().toString(36) },
   cacheComponents: true,
   partialPrefetching: true,
   // Les pages sont sous `app/[langue]`, sans mise en page commune pour une page 404.

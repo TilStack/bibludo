@@ -1263,6 +1263,10 @@ h1:focus { outline: none; }
 [data-theme="sombre"] .panneau section:nth-child(even) { background: #233d78; }
 .panneau h2 { display: flex; align-items: center; gap: 10px; font-size: 23px; line-height: 1.1; }
 .panneau p { font-size: 16px; }
+
+.etapes { padding-left: 24px; font-size: 18px; display: flex; flex-direction: column; gap: 8px; }
+.etapes .icone { display: inline-block; vertical-align: -4px; margin-left: 4px; }
+.panneau .note { opacity: .85; }
 .panneau .actions { padding-bottom: 6px; }
 .interrupteur { width: 100%; min-height: 48px; padding: 0; background: transparent; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .piste { flex: none; width: 58px; height: 32px; padding: 4px; border-radius: 16px; background: #7a879c; display: flex; }
