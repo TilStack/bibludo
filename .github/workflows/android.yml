@@ -31,7 +31,7 @@ jobs:
       - if: failure()
         run: |
           grep -iE "error|wrong|failed|could not|> " gradle.log | head -8 | while read -r l; do echo "::error::$l"; done
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: bibludo-android
           path: |
@@ -40,5 +40,5 @@ jobs:
       - name: Essayer sur un téléphone virtuel
         run: bash scripts/essai-android.sh
       - if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with: { name: captures, path: captures }
