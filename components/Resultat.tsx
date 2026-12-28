@@ -8,8 +8,11 @@ interface Props {
   titreRef: React.RefObject<HTMLHeadingElement | null>;
   points: number;
   maximum: number;
-  /** Record à ce niveau avant cette partie. */
-  record: number;
+  /** Record à ce niveau avant cette partie. Absent si la partie n'est pas enregistrée. */
+  record?: number;
+  /** Titre et nombre d'étoiles, si le score ne se compte pas sur un maximum. */
+  titre?: string;
+  gagnees?: number;
   rejouer: () => void;
   /** Texte du bouton, si « Rejouer » ne convient pas. */
   bouton?: string;
@@ -38,10 +41,10 @@ export function Confettis() {
 }
 
 /** Écran de fin commun à tous les jeux. */
-export function Resultat({ titreRef, points, maximum, record, rejouer, bouton, actions, children }: Props) {
+export function Resultat({ titreRef, points, maximum, record, titre, gagnees, rejouer, bouton, actions, children }: Props) {
   const { partie: t, site } = useTextes();
-  const n = etoiles(points, maximum);
-  const battu = points > record;
+  const n = gagnees ?? etoiles(points, maximum);
+  const battu = record !== undefined && points > record;
   return (
     <section className="resultat">
       {n > 0 && <Confettis />}
@@ -53,9 +56,9 @@ export function Resultat({ titreRef, points, maximum, record, rejouer, bouton, a
           "M220 8l11 23 25 3-18 17 5 25-23-12-23 12 5-25-18-17 25-3z",
         ].map((d, i) => <path key={d} d={d} className={i < n ? "etoile pleine" : "etoile"} />)}
       </svg>
-      <h1 ref={titreRef} tabIndex={-1}>{t.score(points, maximum)}</h1>
+      <h1 ref={titreRef} tabIndex={-1}>{titre ?? t.score(points, maximum)}</h1>
       <p>{children}</p>
-      {(battu || record > 0) && (
+      {record !== undefined && (battu || record > 0) && (
         <p><strong>{battu ? (record > 0 ? t.nouveauRecord(record) : t.premierRecord) : t.record(record)}</strong></p>
       )}
       <div className="actions">
