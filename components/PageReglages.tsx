@@ -86,6 +86,12 @@ export function PageReglages() {
               <Lien href="/contact" className="bouton bouton-rouge">{t.proposer}</Lien>
             </div>
           </section>
+          <section>
+            <h2>{t.confidentialite}</h2>
+            <div className="actions">
+              <Lien href="/confidentialite" className="bouton bouton-jaune">{t.lireConfidentialite}</Lien>
+            </div>
+          </section>
         </div>
         <div className="pied-reglages">
           <Signature />

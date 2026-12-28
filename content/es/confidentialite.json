@@ -1,0 +1,50 @@
+{
+  "misAJour": "Última actualización:",
+  "introduction": "Bibludo es una aplicación y un sitio web de juegos bíblicos, creados y publicados por TilStack. Bibludo no pide cuenta, no muestra publicidad y no rastrea a sus jugadores.",
+  "sections": [
+    {
+      "titre": "Lo que se queda en tu dispositivo",
+      "texte": "Bibludo guarda tus ajustes, tus récords, las preguntas ya vistas, tu racha de la palabra del día y tus partidas en curso. Esta información solo sirve para que funcionen los juegos. No la recibimos y no podemos leerla."
+    },
+    {
+      "titre": "Copia de seguridad de Android",
+      "texte": "Si la copia de seguridad de tu teléfono está activada, Android puede copiar esta información en tu propia cuenta de Google, para recuperarla en un dispositivo nuevo. Nosotros no tenemos acceso a ella. Puedes desactivar esta copia en los ajustes del teléfono."
+    },
+    {
+      "titre": "Cuando nos escribes",
+      "texte": "La página de contacto abre WhatsApp o tu aplicación de correo, y nada se envía sin ti. Si envías el mensaje, recibimos tu número o tu dirección y lo que has escrito. Solo lo usamos para responderte y mejorar Bibludo. Borramos estos mensajes cuando lo pidas y, como máximo, doce meses después del último."
+    },
+    {
+      "titre": "Cuando compartes un resultado",
+      "texte": "Al compartir la palabra del día se abre WhatsApp, y tú eliges a quién enviarla. Entonces se aplican las normas de WhatsApp."
+    },
+    {
+      "titre": "El sitio web",
+      "texte": "El sitio está alojado en Vercel. Como cualquier proveedor de alojamiento, Vercel recibe datos técnicos, entre ellos la dirección IP, para mostrar y proteger el sitio. La aplicación, en cambio, contiene sus juegos y funciona sin conexión."
+    },
+    {
+      "titre": "Cesión y venta",
+      "texte": "No vendemos ni compartimos ningún dato personal."
+    },
+    {
+      "titre": "Niños",
+      "texte": "Los niños pueden jugar sin dar información personal. Les aconsejamos pedir permiso a sus padres antes de escribirnos."
+    },
+    {
+      "titre": "Borrar tus datos",
+      "texte": "Desinstala la aplicación o borra sus datos en los ajustes de Android. En el sitio web, borra los datos del sitio en tu navegador. Una copia hecha por la copia de seguridad de Android se elimina desde tu cuenta de Google."
+    },
+    {
+      "titre": "Seguridad",
+      "texte": "La información de los juegos se guarda en el espacio reservado a la aplicación, que las demás aplicaciones normalmente no pueden leer."
+    },
+    {
+      "titre": "Cambios",
+      "texte": "Si Bibludo ofrece algún día cuentas o una clasificación, esta página se actualizará antes de su apertura."
+    },
+    {
+      "titre": "Contacto",
+      "texte": "Para cualquier pregunta sobre tus datos, escríbenos a esta dirección:"
+    }
+  ]
+}

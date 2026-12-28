@@ -17,6 +17,7 @@ export const fr = {
     reglages: { titre: "Réglages", description: "Langue, niveau, apparence et son de Bibludo." },
     contact: { titre: "Contacter le développeur", description: "Propose un jeu ou écris au créateur de Bibludo." },
     don: { titre: "Offre-moi un café", description: "Encourage le créateur de Bibludo par Orange Money ou MTN MoMo." },
+    confidentialite: { titre: "Politique de confidentialité", description: "Ce que Bibludo garde sur ton appareil, et ce qui n'en sort jamais." },
   },
   jeux: {
     "pelerin": {
@@ -225,6 +226,8 @@ export const fr = {
     mobileBientot: "Bientôt sur Android et iPhone.",
     contacter: "Contacter le développeur",
     proposer: "Proposer un jeu",
+    confidentialite: "Confidentialité",
+    lireConfidentialite: "Lire la politique de confidentialité",
   },
 
   contact: {

@@ -16,6 +16,7 @@ export const zh: Textes = {
     reglages: { titre: "设置", description: "Bibludo 的语言、级别、外观和声音。" },
     contact: { titre: "联系开发者", description: "推荐一个游戏，或者写信给 Bibludo 的作者。" },
     don: { titre: "请我喝杯咖啡", description: "用 Orange Money 或 MTN MoMo 支持 Bibludo 的作者。" },
+    confidentialite: { titre: "隐私政策", description: "Bibludo 在你的设备上保存什么，以及什么永远不会离开设备。" },
   },
   jeux: {
     "pelerin": {
@@ -221,6 +222,8 @@ export const zh: Textes = {
     mobileBientot: "即将推出 Android 和 iPhone 版。",
     contacter: "联系开发者",
     proposer: "推荐一个游戏",
+    confidentialite: "隐私",
+    lireConfidentialite: "阅读隐私政策",
   },
 
   contact: {

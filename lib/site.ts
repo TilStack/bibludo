@@ -11,6 +11,8 @@ export const SITE = {
     whatsapp: "237678548542",
     whatsappAffiche: "678 54 85 42",
   },
+  /** Date de la politique de confidentialité, à changer avec son texte (`content/<langue>/confidentialite.json`). */
+  confidentialite: "2026-12-28",
   communaute: {
     nom: "Full Gospel Mission Cameroun",
     /**

@@ -39,6 +39,7 @@ function metadonnees(chemin: string, lire: (textes: Textes) => { titre: string; 
   };
 }
 
-export const metadonneesPage = (chemin: string, page: keyof Textes["pages"]) => metadonnees(chemin, (t) => t.pages[page]);
+export const metadonneesPage = (chemin: string, page: keyof Textes["pages"]) =>
+  metadonnees(chemin, (t) => ({ ...t.pages[page], titre: sansCesures(t.pages[page].titre) }));
 export const metadonneesJeu = (id: keyof Textes["jeux"]) =>
   metadonnees(`/jeux/${id}`, (t) => ({ titre: sansCesures(t.jeux[id].nom), description: t.jeux[id].description }));
