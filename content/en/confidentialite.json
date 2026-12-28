@@ -1,0 +1,50 @@
+{
+  "misAJour": "Last updated:",
+  "introduction": "Bibludo is an app and a website of Bible games, created and published by TilStack. Bibludo asks for no account, shows no ads and does not track its players.",
+  "sections": [
+    {
+      "titre": "What stays on your device",
+      "texte": "Bibludo saves your settings, your best scores, the questions you have already seen, your word of the day streak and your games in progress. This information is only used to make the games work. We do not receive it and cannot read it."
+    },
+    {
+      "titre": "Android backup",
+      "texte": "If backup is turned on for your phone, Android may copy this information to your own Google account, so you can get it back on a new device. We have no access to it. You can turn this backup off in your phone's settings."
+    },
+    {
+      "titre": "When you write to us",
+      "texte": "The contact page opens WhatsApp or your e-mail app, and nothing is sent without you. If you send the message, we receive your number or address and what you wrote. We only use it to answer you and to improve Bibludo. We delete these messages whenever you ask, and at the latest twelve months after the last one."
+    },
+    {
+      "titre": "When you share a result",
+      "texte": "Sharing the word of the day opens WhatsApp, and you choose who to send it to. WhatsApp's own rules then apply."
+    },
+    {
+      "titre": "The website",
+      "texte": "The website is hosted by Vercel. Like any host, Vercel receives technical data, including the IP address, to display and protect the site. The app contains its own games and works offline."
+    },
+    {
+      "titre": "Sharing and selling",
+      "texte": "We do not sell or share any personal data."
+    },
+    {
+      "titre": "Children",
+      "texte": "Children can play without giving any personal information. We advise them to ask a parent before writing to us."
+    },
+    {
+      "titre": "Deleting your data",
+      "texte": "Uninstall the app, or clear its data in Android settings. On the website, clear the site data in your browser. A copy made by Android backup can be deleted from your Google account."
+    },
+    {
+      "titre": "Security",
+      "texte": "Game information is kept in the space reserved for the app, which other apps normally cannot read."
+    },
+    {
+      "titre": "Changes",
+      "texte": "If Bibludo one day offers accounts or a leaderboard, this page will be updated before they open."
+    },
+    {
+      "titre": "Contact",
+      "texte": "For any question about your data, write to us at this address:"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "misAJour": "Zuletzt aktualisiert:",
+  "introduction": "Bibludo ist eine App und eine Website mit Bibelspielen, entwickelt und herausgegeben von TilStack. Bibludo verlangt kein Konto, zeigt keine Werbung und verfolgt seine Spieler nicht.",
+  "sections": [
+    {
+      "titre": "Was auf deinem Gerät bleibt",
+      "texte": "Bibludo speichert deine Einstellungen, deine Rekorde, die schon gesehenen Fragen, deine Serie beim Wort des Tages und deine laufenden Spiele. Diese Informationen dienen nur dazu, dass die Spiele funktionieren. Wir erhalten sie nicht und können sie nicht lesen."
+    },
+    {
+      "titre": "Android-Sicherung",
+      "texte": "Wenn die Sicherung deines Telefons eingeschaltet ist, kann Android diese Informationen in dein eigenes Google-Konto kopieren, damit du sie auf einem neuen Gerät wiederfindest. Wir haben darauf keinen Zugriff. Du kannst diese Sicherung in den Einstellungen des Telefons ausschalten."
+    },
+    {
+      "titre": "Wenn du uns schreibst",
+      "texte": "Die Kontaktseite öffnet WhatsApp oder deine E-Mail-App, und nichts wird ohne dich gesendet. Wenn du die Nachricht abschickst, erhalten wir deine Nummer oder Adresse und das, was du geschrieben hast. Wir nutzen das nur, um dir zu antworten und Bibludo zu verbessern. Wir löschen diese Nachrichten jederzeit auf Wunsch, spätestens zwölf Monate nach der letzten Nachricht."
+    },
+    {
+      "titre": "Wenn du ein Ergebnis teilst",
+      "texte": "Beim Teilen des Wortes des Tages öffnet sich WhatsApp, und du wählst, wem du es schickst. Dann gelten die Regeln von WhatsApp."
+    },
+    {
+      "titre": "Die Website",
+      "texte": "Die Website wird von Vercel gehostet. Wie jeder Hoster erhält Vercel technische Daten, darunter die IP-Adresse, um die Website anzuzeigen und zu schützen. Die App dagegen enthält ihre Spiele und funktioniert ohne Verbindung."
+    },
+    {
+      "titre": "Weitergabe und Verkauf",
+      "texte": "Wir verkaufen keine personenbezogenen Daten und geben keine weiter."
+    },
+    {
+      "titre": "Kinder",
+      "texte": "Kinder können spielen, ohne persönliche Angaben zu machen. Wir empfehlen ihnen, vor einer Nachricht an uns die Eltern zu fragen."
+    },
+    {
+      "titre": "Deine Daten löschen",
+      "texte": "Deinstalliere die App oder lösche ihre Daten in den Android-Einstellungen. Auf der Website löschst du die Websitedaten in deinem Browser. Eine Kopie aus der Android-Sicherung kannst du in deinem Google-Konto löschen."
+    },
+    {
+      "titre": "Sicherheit",
+      "texte": "Die Spielinformationen liegen in dem Bereich, der für die App reserviert ist und den andere Apps normalerweise nicht lesen können."
+    },
+    {
+      "titre": "Änderungen",
+      "texte": "Falls Bibludo eines Tages Konten oder eine Rangliste anbietet, wird diese Seite vorher aktualisiert."
+    },
+    {
+      "titre": "Kontakt",
+      "texte": "Bei Fragen zu deinen Daten schreib uns an diese Adresse:"
+    }
+  ]
+}

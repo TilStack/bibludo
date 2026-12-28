@@ -17,6 +17,7 @@ export const it: Textes = {
     reglages: { titre: "Impostazioni", description: "Lingua, livello, aspetto e audio di Bibludo." },
     contact: { titre: "Scrivi allo sviluppatore", description: "Proponi un gioco o scrivi al creatore di Bibludo." },
     don: { titre: "Offrimi un caffè", description: "Sostieni il creatore di Bibludo con Orange Money o MTN MoMo." },
+    confidentialite: { titre: "Informativa sulla privacy", description: "Che cosa Bibludo conserva sul tuo dispositivo e che cosa non ne esce mai." },
   },
   jeux: {
     "pelerin": {
@@ -222,6 +223,8 @@ export const it: Textes = {
     mobileBientot: "In arrivo su Android e iPhone.",
     contacter: "Scrivi allo sviluppatore",
     proposer: "Proponi un gioco",
+    confidentialite: "Privacy",
+    lireConfidentialite: "Leggi l'informativa sulla privacy",
   },
 
   contact: {

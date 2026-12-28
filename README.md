@@ -25,7 +25,9 @@ npm run dev      # http://localhost:3000
 Le dossier `android/` contient l'application, faite avec Capacitor : elle embarque tout le site et fonctionne sans Internet. `npm run appli` la remet à jour après un changement du site (Node.js 24). À chaque envoi sur `main`, GitHub fabrique l'APK d'essai et l'essaie sur un téléphone virtuel (`.github/workflows/android.yml`).
 
 - **Numéro de version :** `versionCode` et `versionName`, dans `android/app/build.gradle`. `versionCode` doit augmenter à chaque envoi au Play Store.
-- **Clé de signature :** ne jamais la mettre dans le dépôt, qui est public.
+- **Clé de signature :** ne jamais la mettre dans le dépôt, qui est public. Elle se crée une fois avec `keytool -genkeypair -v -keystore bibludo-envoi.jks -alias bibludo -keyalg RSA -keysize 4096 -validity 10000`, hors du dépôt.
+- **Signature automatique :** ajouter aux secrets GitHub du dépôt `CLE_ENVOI` (le fichier `.jks` en base64) et `CLE_ENVOI_MOT_DE_PASSE`. Chaque exécution sur `main` donne alors `bibludo-signe.aab`, à envoyer à la Play Console. Sans ces secrets, l'AAB n'est pas signé.
+- **Confidentialité :** `/confidentialite`, dont le texte est dans `content/<langue>/confidentialite.json` et la date dans `lib/site.ts`. À mettre à jour dès que l'application enregistre ou envoie une donnée de plus.
 
 ## Langues
 

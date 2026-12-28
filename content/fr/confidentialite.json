@@ -1,0 +1,50 @@
+{
+  "misAJour": "Dernière mise à jour :",
+  "introduction": "Bibludo est une application et un site de jeux bibliques, créés et édités par TilStack. Bibludo ne demande pas de compte, n'affiche pas de publicité et ne suit pas ses joueurs.",
+  "sections": [
+    {
+      "titre": "Ce qui reste sur ton appareil",
+      "texte": "Bibludo enregistre tes réglages, tes records, les questions déjà vues, ta série du mot du jour et tes parties en cours. Ces informations servent seulement à faire fonctionner les jeux. Nous ne les recevons pas et nous ne pouvons pas les lire."
+    },
+    {
+      "titre": "Sauvegarde Android",
+      "texte": "Si la sauvegarde de ton téléphone est activée, Android peut copier ces informations dans ton propre compte Google, pour les retrouver sur un nouvel appareil. Nous n'y avons pas accès. Tu peux désactiver cette sauvegarde dans les réglages du téléphone."
+    },
+    {
+      "titre": "Quand tu nous écris",
+      "texte": "La page de contact ouvre WhatsApp ou ton application d'e-mail, et rien ne part sans toi. Si tu envoies le message, nous recevons ton numéro ou ton adresse et ce que tu as écrit. Nous nous en servons seulement pour te répondre et améliorer Bibludo. Nous supprimons ces échanges sur simple demande, et au plus tard douze mois après le dernier message."
+    },
+    {
+      "titre": "Quand tu partages un résultat",
+      "texte": "Le partage du mot du jour ouvre WhatsApp, et tu choisis à qui l'envoyer. WhatsApp applique alors ses propres règles."
+    },
+    {
+      "titre": "Le site web",
+      "texte": "Le site est hébergé par Vercel. Comme tout hébergeur, Vercel reçoit des données techniques, dont l'adresse IP, pour afficher et protéger le site. L'application, elle, contient ses jeux et fonctionne sans connexion."
+    },
+    {
+      "titre": "Partage et vente",
+      "texte": "Nous ne vendons et ne partageons aucune donnée personnelle."
+    },
+    {
+      "titre": "Enfants",
+      "texte": "Les enfants peuvent jouer sans donner d'information personnelle. Nous leur conseillons de demander l'accord d'un parent avant de nous écrire."
+    },
+    {
+      "titre": "Effacer tes données",
+      "texte": "Désinstalle l'application, ou efface ses données dans les réglages d'Android. Sur le site, efface les données du site dans ton navigateur. Une copie faite par la sauvegarde Android se supprime depuis ton compte Google."
+    },
+    {
+      "titre": "Sécurité",
+      "texte": "Les informations de jeu sont gardées dans l'espace réservé à l'application, que les autres applications ne peuvent normalement pas lire."
+    },
+    {
+      "titre": "Changements",
+      "texte": "Si Bibludo propose un jour des comptes ou un classement, cette page sera mise à jour avant leur ouverture."
+    },
+    {
+      "titre": "Contact",
+      "texte": "Pour toute question sur tes données, écris-nous à cette adresse :"
+    }
+  ]
+}

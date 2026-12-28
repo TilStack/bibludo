@@ -17,6 +17,7 @@ export const es: Textes = {
     reglages: { titre: "Ajustes", description: "Idioma, nivel, aspecto y sonido de Bibludo." },
     contact: { titre: "Escribir al desarrollador", description: "Propón un juego o escribe al creador de Bibludo." },
     don: { titre: "Invítame a un café", description: "Apoya al creador de Bibludo con Orange Money o MTN MoMo." },
+    confidentialite: { titre: "Política de privacidad", description: "Lo que Bibludo guarda en tu dispositivo y lo que nunca sale de él." },
   },
   jeux: {
     "pelerin": {
@@ -222,6 +223,8 @@ export const es: Textes = {
     mobileBientot: "Muy pronto en Android y iPhone.",
     contacter: "Escribir al desarrollador",
     proposer: "Proponer un juego",
+    confidentialite: "Privacidad",
+    lireConfidentialite: "Leer la política de privacidad",
   },
 
   contact: {
