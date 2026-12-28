@@ -112,6 +112,7 @@ test("dans le ravin, l'agneau ramène au bord ; les ronces coûtent un cœur", (
 test("une étape s'ouvre quand la précédente est finie, ou à l'essai par l'adresse", () => {
   assert.ok(etapeOuverte("bourbier", []));
   assert.ok(!etapeOuverte("croix", []));
+  assert.ok(etapeOuverte("croix", ["bourbier"]));
   assert.ok(etapeOuverte("croix", [], "croix"));
   assert.ok(!etapeOuverte("colline", ["bourbier", "croix"], "colline"));
 });

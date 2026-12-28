@@ -12,7 +12,7 @@ export type Etape = (typeof ETAPES)[number];
 /** Les étapes déjà construites. */
 export type EtapeJouable = "bourbier" | "croix";
 /** Celles que tout le monde peut jouer. Les autres étapes construites ne s'ouvrent qu'à l'essai, par exemple avec `/jeux/pelerin#croix`. */
-const SORTIES: readonly Etape[] = ["bourbier"];
+const SORTIES: readonly Etape[] = ["bourbier", "croix"];
 
 export const HAUTEUR_MONDE = 400;
 /** Surface de la boue : dans le bourbier, elle remplit tout ce qui n'est pas du sol. */
