@@ -53,5 +53,30 @@
     "id": "source",
     "texte": "He that hath mercy on them shall lead them, even by the springs of water shall he guide them.",
     "reference": "Isaiah 49:10"
+  },
+  {
+    "id": "montagnes",
+    "texte": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.",
+    "reference": "Psalm 121:1-2"
+  },
+  {
+    "id": "biches",
+    "texte": "The LORD God is my strength, and he will make my feet like hinds' feet, and he will make me to walk upon mine high places.",
+    "reference": "Habakkuk 3:19"
+  },
+  {
+    "id": "lions",
+    "texte": "My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me.",
+    "reference": "Daniel 6:22"
+  },
+  {
+    "id": "reveil",
+    "texte": "Awake thou that sleepest, and arise from the dead, and Christ shall give thee light.",
+    "reference": "Ephesians 5:14"
+  },
+  {
+    "id": "perseverer",
+    "texte": "He that shall endure unto the end, the same shall be saved.",
+    "reference": "Matthew 24:13"
   }
 ]

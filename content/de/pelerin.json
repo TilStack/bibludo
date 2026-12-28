@@ -53,5 +53,30 @@
     "id": "source",
     "texte": "Ihr Erbarmer wird sie führen und wird sie an die Wasserquellen leiten.",
     "reference": "Jesaja 49,10"
+  },
+  {
+    "id": "montagnes",
+    "texte": "Ich hebe meine Augen auf zu den Bergen, von welchen mir Hilfe kommt. Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat.",
+    "reference": "Psalm 121,1-2"
+  },
+  {
+    "id": "biches",
+    "texte": "Der HERR ist meine Kraft und wird meine Füße machen wie Hirschfüße und wird mich auf meine Höhen führen.",
+    "reference": "Habakuk 3,19"
+  },
+  {
+    "id": "lions",
+    "texte": "Mein Gott hat seinen Engel gesandt, der den Löwen den Rachen zugehalten hat, daß sie mir kein Leid getan haben.",
+    "reference": "Daniel 6,23"
+  },
+  {
+    "id": "reveil",
+    "texte": "Wache auf, der du schläfst, und stehe auf von den Toten, so wird dich Christus erleuchten.",
+    "reference": "Epheser 5,14"
+  },
+  {
+    "id": "perseverer",
+    "texte": "Wer aber beharret bis ans Ende, der wird selig.",
+    "reference": "Matthäus 24,13"
   }
 ]

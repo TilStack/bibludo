@@ -39,7 +39,7 @@ export function verifierEtape(etape: EtapeJouable) {
             if (!arrivee || calculerPoints(p) > calculerPoints(arrivee)) arrivee = p;
             continue;
           }
-          const cle = [Math.round(p.x / 4), Math.round(p.y / 6), Math.round(p.vy / 80), p.dissipes].join();
+          const cle = [Math.round(p.x / 4), Math.round(p.y / 6), Math.round(p.vy / 80), p.reveil, p.dissipes].join();
           const rival = suivants.get(cle);
           if (!rival || calculerPoints(p) > calculerPoints(rival)) suivants.set(cle, p);
         }
@@ -60,7 +60,7 @@ export function verifierEtape(etape: EtapeJouable) {
         for (let i = 0; i < PAS_PAR_CHOIX / 2 && !p.finie; i++) avancer(p, parcours, niveau, saute && i === 0);
         if (p.dansBoue || p.coeurs < etat.coeurs || p.temps - depart.temps > 20) continue;
         if (p.finie || (p.x > but && p.auSol)) return true;
-        const cle = [Math.round(p.x), Math.round(p.y), Math.round(p.temps * 20)].join();
+        const cle = [Math.round(p.x), Math.round(p.y), Math.round(p.temps * 20), p.reveil].join();
         if (vus.has(cle)) continue;
         vus.add(cle);
         pile.push(p);
@@ -82,9 +82,9 @@ export function verifierEtape(etape: EtapeJouable) {
     test(`après une chute, on est toujours à un endroit d'où l'on peut repartir (niveau ${niveau})`, () => {
       const bords = [...parcours.sols, ...parcours.appuis.filter((a) => a.genre === "pierre")].map((a) => ({ x: a.x + a.largeur - 11, y: a.y }));
       for (const abri of bords.filter(({ x }) => x < parcours.arrivee)) {
-        // Les appuis qui flottent et les doutes peuvent être n'importe où dans leur trajet.
+        // Les appuis qui flottent, les doutes, les rochers et les lions peuvent être n'importe où dans leur trajet.
         for (let temps = 0; temps < 12; temps += 0.7) {
-          const p = Object.assign(commencer(parcours, niveau), { ...abri, abri, pose: abri.y, attend: true, temps, libre: parcours.croix !== undefined && abri.x > parcours.croix.x });
+          const p = Object.assign(commencer(parcours, niveau), { ...abri, abri, pose: abri.y, attend: true, temps, libre: parcours.libre ?? (parcours.croix !== undefined && abri.x > parcours.croix.x), dormi: parcours.tonnelle !== undefined && abri.x > parcours.tonnelle.x });
           avancer(p, parcours, niveau, false);
           avancer(p, parcours, niveau, true);
           assert.ok(peutRejoindre(p, niveau, abri.x + 260), `bloqué en ${abri.x}, à ${temps.toFixed(1)} s`);

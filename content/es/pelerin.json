@@ -53,5 +53,30 @@
     "id": "source",
     "texte": "El que tiene de ellos misericordia los guiará, y los conducirá á manaderos de aguas.",
     "reference": "Isaías 49:10"
+  },
+  {
+    "id": "montagnes",
+    "texte": "Alzaré mis ojos á los montes, de donde vendrá mi socorro. Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+    "reference": "Salmo 121:1-2"
+  },
+  {
+    "id": "biches",
+    "texte": "Jehová el Señor es mi fortaleza, el cual pondrá mis pies como de ciervas, y me hará andar sobre mis alturas.",
+    "reference": "Habacuc 3:19"
+  },
+  {
+    "id": "lions",
+    "texte": "El Dios mío envió su ángel, el cual cerró la boca de los leones, para que no me hiciesen mal.",
+    "reference": "Daniel 6:22"
+  },
+  {
+    "id": "reveil",
+    "texte": "Despiértate, tú que duermes, y levántate de los muertos, y te alumbrará Cristo.",
+    "reference": "Efesios 5:14"
+  },
+  {
+    "id": "perseverer",
+    "texte": "El que perseverare hasta el fin, éste será salvo.",
+    "reference": "Mateo 24:13"
   }
 ]

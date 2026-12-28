@@ -79,6 +79,7 @@ const mesurer = (partie: UnePartie, parcours: Parcours) => ({
   rouleaux: parcours.rouleaux.filter((_, i) => partie.rouleaux[i]).map((r) => r.id),
   points: calculerPoints(partie),
   attend: partie.attend && partie.delivrance === 0,
+  dort: partie.sommeil > 0,
 });
 
 interface PropsPartie {
@@ -187,6 +188,18 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
       case "liberation":
         sonLibre();
         return dire({ nom: t.personnages.lumiere, texte: t.liberation }, citer("libre"));
+      case "rocher":
+      case "lion":
+        sonFaux();
+        return dire({ texte: t[evenement.genre], etat: "faux" });
+      case "sommeil": return dire(citer("reveil"));
+      case "reveil":
+        effet("eclat");
+        sonJuste();
+        return setBulle(null);
+      case "retard":
+        sonFaux();
+        return dire({ texte: t.retard, etat: "faux" });
       case "dissipe":
         effet("fumee");
         sonJuste();
@@ -351,7 +364,7 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
     );
   }
 
-  const { coeurs, lumieres, rouleaux, points, attend } = mesures;
+  const { coeurs, lumieres, rouleaux, points, attend, dort } = mesures;
   if (phase === "arrivee") {
     const trouves = [...parcours.versets, ...rouleaux].map(verset);
     const suivante = ETAPES[rang + 1];
@@ -407,6 +420,7 @@ function Partie({ versets, niveau, etape, premiere, rejouer, choisir }: PropsPar
             )}
           </div>
           {attend && phase === "jeu" && <p className="pelerin-repartir">{t.repartir}</p>}
+          {dort && phase === "jeu" && <p className="pelerin-repartir">{t.reveiller}</p>}
           {phase !== "jeu" && (
             <div className="pelerin-arret">
               <section>

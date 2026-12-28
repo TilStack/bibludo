@@ -10,8 +10,8 @@ import type { Niveau } from "./quiz.ts";
 export const ETAPES = ["bourbier", "croix", "colline", "vallee", "foire", "fleuve"] as const;
 export type Etape = (typeof ETAPES)[number];
 /** Les étapes déjà construites. */
-export type EtapeJouable = "bourbier" | "croix";
-/** Celles que tout le monde peut jouer. Les autres étapes construites ne s'ouvrent qu'à l'essai, par exemple avec `/jeux/pelerin#croix`. */
+export type EtapeJouable = "bourbier" | "croix" | "colline";
+/** Celles que tout le monde peut jouer. Les autres étapes construites ne s'ouvrent qu'à l'essai, par exemple avec `/jeux/pelerin#colline`. */
 const SORTIES: readonly Etape[] = ["bourbier", "croix"];
 
 export const HAUTEUR_MONDE = 400;
@@ -41,6 +41,12 @@ const RAVIN = 230;
 const PLANCHE = 40;
 /** Hauteur des ronces : il faut sauter par-dessus. */
 const RONCES = 15;
+/** Ce qui blesse d'un rocher ou d'un lion : un peu moins que ce qu'on voit, pour pardonner un saut trop juste. */
+const ROCHER = { demi: 9, haut: 20 };
+const LION = { demi: 17, haut: 26 };
+/** Distance entre deux rochers qui se suivent, et celle parcourue en tombant de la marche du dessus. */
+const ECART_ROCHERS = 330;
+const ELAN_ROCHER = 44;
 /** Temps d'arrêt au pied de la Croix, pendant que le fardeau roule dans le tombeau. */
 export const DELIVRANCE = 5;
 /** Place des pieds dans l'image quand la vue monte avec le pèlerin. */
@@ -60,6 +66,12 @@ export interface Regles {
   doute: number;
   /** Rythme des troncs et des nuages, qui montent et descendent. */
   tronc: number;
+  /** Vitesse des rochers, puis celle des lions. */
+  rocher: number;
+  lion: number;
+  /** Sous la tonnelle : combien de fois toucher l'écran pour réveiller Chrétien, et en combien de secondes. */
+  reveil: number;
+  sommeil: number;
   /** Secondes de lumière données par un rouleau. */
   lampe: number;
   /** Peut-on repartir du dernier abri quand il n'y a plus de cœurs ? */
@@ -69,9 +81,9 @@ export interface Regles {
 }
 
 export const REGLES: Record<Niveau, Regles> = {
-  0: { coeurs: 5, vitesse: 130, boue: 26, touffe: 26, doute: 34, tronc: 1, lampe: 11, relever: true, brume: 0.35 },
-  1: { coeurs: 4, vitesse: 150, boue: 34, touffe: 42, doute: 48, tronc: 1.15, lampe: 9, relever: true, brume: 0.65 },
-  2: { coeurs: 3, vitesse: 170, boue: 44, touffe: 62, doute: 64, tronc: 1.3, lampe: 7, relever: false, brume: 0.85 },
+  0: { coeurs: 5, vitesse: 130, boue: 26, touffe: 26, doute: 34, tronc: 1, rocher: 60, lion: 26, reveil: 4, sommeil: 6, lampe: 11, relever: true, brume: 0.35 },
+  1: { coeurs: 4, vitesse: 150, boue: 34, touffe: 42, doute: 48, tronc: 1.15, rocher: 80, lion: 36, reveil: 6, sommeil: 5, lampe: 9, relever: true, brume: 0.65 },
+  2: { coeurs: 3, vitesse: 170, boue: 44, touffe: 62, doute: 64, tronc: 1.3, rocher: 100, lion: 46, reveil: 8, sommeil: 4, lampe: 7, relever: false, brume: 0.85 },
 };
 
 export interface Sol { x: number; y: number; largeur: number }
@@ -96,13 +108,21 @@ export interface Doute {
   niveau?: Niveau;
 }
 
+/** Des rochers qui dévalent un palier, de droite à gauche, l'un derrière l'autre. Ils tombent d'une marche haute de `chute`. */
+export interface Eboulis { de: number; a: number; y: number; chute: number }
+
+/** Un lion va et vient au bout de sa chaîne, entre ces deux bornes. */
+export interface Lion { de: number; a: number; y: number }
+
 /** Des ronces en travers du chemin, présentes à partir de ce niveau. */
 export interface Ronces extends Sol { niveau?: Niveau }
 
 /** `y` : hauteur du sol à cet endroit, 300 par défaut. */
-export interface Rencontre { id: string; x: number; y?: number; qui: "evangeliste" | "agneau" | "secourable" | "facile" | "interprete" }
+export interface Rencontre { id: string; x: number; y?: number; qui: "evangeliste" | "agneau" | "secourable" | "facile" | "interprete" | "formaliste" | "timide" | "vigilant" }
 
 export interface Parcours {
+  /** Le ciel et ce qu'on voit au bord du chemin. */
+  decor: EtapeJouable;
   /** Ce qui attend le pèlerin entre les sols : la boue, dont on peut sortir en sautant, ou le ravin. */
   fond: "boue" | "ravin";
   depart: number;
@@ -120,6 +140,12 @@ export interface Parcours {
   brume?: [number, number];
   /** Arrivé là, Chrétien perd son fardeau. */
   croix?: { x: number; y: number };
+  /** Il est parti sans fardeau : il saute haut dès le départ. */
+  libre?: boolean;
+  /** Arrivé là, Chrétien s'endort. */
+  tonnelle?: { x: number; y: number };
+  eboulis?: Eboulis[];
+  lions?: Lion[];
   /** Les versets reçus à chaque voyage, en plus de ceux des rouleaux. */
   versets: string[];
 }
@@ -134,6 +160,7 @@ const ligne = (x: number, y: number, nombre: number, ecart = 36) => Array.from({
 
 export const PARCOURS: Record<EtapeJouable, Parcours> = {
   bourbier: {
+    decor: "bourbier",
     fond: "boue",
     depart: 40,
     arrivee: 7550,
@@ -227,6 +254,7 @@ export const PARCOURS: Record<EtapeJouable, Parcours> = {
     versets: ["repos", "porte"],
   },
   croix: {
+    decor: "croix",
     fond: "ravin",
     depart: 40,
     arrivee: 7400,
@@ -305,6 +333,81 @@ export const PARCOURS: Record<EtapeJouable, Parcours> = {
     croix: { x: 3900, y: -110 },
     versets: ["libre", "source"],
   },
+  colline: {
+    decor: "colline",
+    fond: "ravin",
+    libre: true,
+    depart: 40,
+    arrivee: 7250,
+    fin: 7560,
+    sols: [
+      { x: -200, y: 300, largeur: 1100 },
+      { x: 900, y: 215, largeur: 660 },
+      { x: 1560, y: 125, largeur: 200 },
+      { x: 2110, y: -60, largeur: 590 },
+      { x: 2700, y: -145, largeur: 170 },
+      // Le palier de la tonnelle
+      { x: 3225, y: -310, largeur: 485 },
+      { x: 3710, y: -390, largeur: 440 },
+      { x: 4660, y: -610, largeur: 640 },
+      { x: 5300, y: -700, largeur: 190 },
+      // Les lions, puis le palais
+      { x: 6135, y: -870, largeur: 1500 },
+    ],
+    appuis: [
+      { genre: "pierre", x: 1830, y: 55, largeur: 78 },
+      { genre: "pierre", x: 1974, y: -15, largeur: 80 },
+      { genre: "planche", x: 2944, y: -200, largeur: 66 },
+      { genre: "pierre", x: 3080, y: -255, largeur: 78 },
+      { genre: "pierre", x: 4222, y: -450, largeur: 78 },
+      { genre: "planche", x: 4374, y: -505, largeur: 66 },
+      { genre: "pierre", x: 4512, y: -570, largeur: 80 },
+      { genre: "pierre", x: 5560, y: -760, largeur: 80 },
+      { genre: "planche", x: 5716, y: -800, largeur: 66 },
+      { genre: "planche", x: 5856, y: -815, largeur: 66 },
+      { genre: "pierre", x: 5994, y: -860, largeur: 78 },
+    ],
+    lumieres: [
+      ...ligne(330, 272, 4), ...arc(637, 200, 3, 80), ...arc(870, 150), ...ligne(980, 187, 3), ...ligne(1230, 187, 3), ...arc(1530, 60), ...ligne(1610, 97, 3),
+      ...arc(1798, -20, 1), ...arc(1942, -90, 1), ...arc(2084, -130, 1), ...ligne(2200, -88, 3), ...ligne(2450, -88, 3), ...arc(2670, -200), ...ligne(2750, -173, 3),
+      ...arc(2908, -272, 1), ...arc(3046, -325, 1), ...arc(3192, -375, 1), ...ligne(3290, -338, 3), ...ligne(3540, -338, 3), ...arc(3684, -450), ...ligne(3770, -418, 2), ...ligne(4040, -418, 2),
+      ...arc(4186, -520, 1), ...arc(4338, -575, 1), ...arc(4478, -640, 1), ...ligne(4740, -638, 3), ...ligne(5000, -638, 3), ...arc(5270, -755), ...ligne(5350, -728, 3),
+      ...arc(5526, -830, 1), ...arc(5680, -872, 1), ...arc(5820, -890, 1), ...arc(5958, -930, 1), ...arc(6104, -950, 1), ...ligne(6210, -898, 3), ...arc(6430, -985, 3, 80),
+      ...ligne(6580, -898, 3), ...arc(6760, -985, 3, 80), ...ligne(6980, -898, 6),
+    ],
+    rouleaux: [
+      { id: "montagnes", x: 2012, y: -130 },
+      { id: "biches", x: 4576, y: -685 },
+      { id: "lions", x: 6030, y: -975 },
+    ],
+    doutes: [
+      { de: 3850, a: 4080, y: -390 },
+    ],
+    ronces: [
+      { x: 615, y: 300, largeur: 44 },
+    ],
+    eboulis: [
+      { de: 910, a: 1550, y: 215, chute: 90 },
+      { de: 2200, a: 2690, y: -60, chute: 85 },
+      { de: 4680, a: 5290, y: -610, chute: 90 },
+    ],
+    lions: [
+      { de: 6370, a: 6490, y: -870 },
+      { de: 6700, a: 6820, y: -870 },
+    ],
+    tonnelle: { x: 3440, y: -310 },
+    rencontres: [
+      { id: "formaliste", x: 300, qui: "formaliste" },
+      { id: "eboulis", x: 780, qui: "agneau" },
+      { id: "grimper", x: 1590, y: 125, qui: "agneau" },
+      { id: "timide", x: 3650, y: -310, qui: "timide" },
+      { id: "nuit", x: 5400, y: -700, qui: "agneau" },
+      { id: "vigilant", x: 6250, y: -870, qui: "vigilant" },
+      { id: "palais", x: 6960, y: -870, qui: "agneau" },
+    ],
+    brume: [5900, 6950],
+    versets: ["reveil", "perseverer"],
+  },
 };
 
 /** L'étape est-elle ouverte à ce joueur ? `finies` : celles qu'il a déjà terminées ; `essai` : celle demandée dans l'adresse. */
@@ -348,6 +451,11 @@ export interface Partie {
   libre: boolean;
   /** Secondes d'arrêt restantes au pied de la Croix. */
   delivrance: number;
+  /** Secondes de sommeil restantes sous la tonnelle, et combien de fois toucher encore l'écran. */
+  sommeil: number;
+  reveil: number;
+  /** Il s'est déjà arrêté sous la tonnelle. */
+  dormi: boolean;
   coeurs: number;
   /** Combien de fois le pèlerin s'est relevé après avoir perdu tous ses cœurs. */
   releves: number;
@@ -359,14 +467,14 @@ export interface Partie {
 }
 
 export type Evenement =
-  | { genre: "saut" | "lumiere" | "boue" | "secours" | "touche" | "ronces" | "dissipe" | "liberation" | "arrivee" | "perdu" }
+  | { genre: "saut" | "lumiere" | "boue" | "secours" | "touche" | "ronces" | "rocher" | "lion" | "dissipe" | "liberation" | "sommeil" | "reveil" | "retard" | "arrivee" | "perdu" }
   | { genre: "rouleau" | "rencontre"; id: string };
 
 export function commencer(parcours: Parcours, niveau: Niveau): Partie {
   return {
     temps: 0, x: parcours.depart, y: 300, vx: 0, vy: 0, auSol: true, dansBoue: false, vue: 0, pose: 300, appui: -1,
     enfonces: parcours.appuis.map(() => 0), sursis: 0, memoireSaut: 0, sautAvant: false, invincible: 0, lampe: 0,
-    abri: { x: parcours.depart, y: 300 }, secours: 0, attend: false, libre: false, delivrance: 0, coeurs: REGLES[niveau].coeurs, releves: 0,
+    abri: { x: parcours.depart, y: 300 }, secours: 0, attend: false, libre: parcours.libre ?? false, delivrance: 0, sommeil: 0, reveil: 0, dormi: false, coeurs: REGLES[niveau].coeurs, releves: 0,
     lumieres: parcours.lumieres.map(() => false), rouleaux: parcours.rouleaux.map(() => false),
     dissipes: parcours.doutes.map(() => false), rencontres: parcours.rencontres.map(() => false), finie: null,
   };
@@ -387,11 +495,24 @@ export function placeAppui(appui: Appui, enfonce: number, temps: number, niveau:
   return { x: appui.x, y: appui.y + (appui.dy ?? 0) * phase };
 }
 
-export function placeDoute(doute: Doute, temps: number, niveau: Niveau) {
-  const trajet = doute.a - doute.de;
-  const parcouru = (temps * REGLES[niveau].doute) % (2 * trajet);
-  return parcouru < trajet ? { x: doute.de + parcouru, sens: 1 } : { x: doute.a - (parcouru - trajet), sens: -1 };
+export const placeDoute = ({ de, a }: Doute, temps: number, niveau: Niveau) => vaEtVient(de, a, temps * REGLES[niveau].doute);
+
+/** Les rochers d'un éboulis à cet instant, du plus avancé au dernier parti. `reste` : distance avant de se briser. */
+export function placeRochers({ de, a, y, chute }: Eboulis, temps: number, niveau: Niveau) {
+  const trajet = Math.ceil((a - de) / ECART_ROCHERS) * ECART_ROCHERS;
+  return Array.from({ length: trajet / ECART_ROCHERS }, (_, i) => (temps * REGLES[niveau].rocher + i * ECART_ROCHERS) % trajet)
+    .filter((parcouru) => parcouru < a - de)
+    .map((parcouru) => ({ x: a - parcouru, y: y - chute * Math.max(0, 1 - (parcouru / ELAN_ROCHER) ** 2), reste: a - de - parcouru }));
 }
+
+/** Aller et retour entre deux bornes. */
+function vaEtVient(de: number, a: number, distance: number) {
+  const trajet = a - de;
+  const parcouru = distance % (2 * trajet);
+  return parcouru < trajet ? { x: de + parcouru, sens: 1 } : { x: a - (parcouru - trajet), sens: -1 };
+}
+
+export const placeLion = ({ de, a }: Lion, temps: number, niveau: Niveau) => vaEtVient(de, a, temps * REGLES[niveau].lion);
 
 /** Ce doute ou ces ronces sont-ils là à ce niveau ? */
 export const present = (obstacle: Doute | Ronces, niveau: Niveau) => niveau >= (obstacle.niveau ?? 0);
@@ -430,8 +551,28 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
     return evenements;
   }
 
-  // Marche
+  const perdreCoeur = () => {
+    p.coeurs--;
+    p.invincible = INVINCIBLE;
+    if (p.coeurs > 0) return;
+    p.finie = "perdu";
+    evenements.push({ genre: "perdu" });
+  };
+
   const appuie = saut && !p.sautAvant;
+  // Sous la tonnelle, toucher l'écran réveille Chrétien. S'il dort trop longtemps, il perd un cœur.
+  if (p.sommeil > 0) {
+    p.sautAvant = saut;
+    p.sommeil = Math.max(0, p.sommeil - PAS);
+    if (appuie) p.reveil--;
+    if (p.reveil > 0 && p.sommeil > 0) return evenements;
+    evenements.push({ genre: p.reveil > 0 ? "retard" : "reveil" });
+    if (p.reveil > 0) perdreCoeur();
+    p.sommeil = 0;
+    return evenements;
+  }
+
+  // Marche
   if (appuie) p.attend = false;
   if (p.attend) p.invincible = INVINCIBLE;
   p.vx = approcher(p.vx, p.attend ? 0 : p.dansBoue ? VITESSE_BOUE : regles.vitesse, ACCELERATION * PAS);
@@ -460,6 +601,9 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
     p.x = sol.x - demi;
     p.vx = 0;
   }
+
+  // S'il arrive en sautant, il tombe tout droit sous la tonnelle.
+  if (parcours.tonnelle && !p.dormi && p.x >= parcours.tonnelle.x) Object.assign(p, { x: parcours.tonnelle.x, vx: 0 });
 
   // Chute
   const piedsAvant = p.y;
@@ -512,13 +656,11 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
     return evenements;
   }
 
-  const perdreCoeur = () => {
-    p.coeurs--;
-    p.invincible = INVINCIBLE;
-    if (p.coeurs > 0) return;
-    p.finie = "perdu";
-    evenements.push({ genre: "perdu" });
-  };
+  if (parcours.tonnelle && !p.dormi && p.auSol && p.x >= parcours.tonnelle.x) {
+    Object.assign(p, { dormi: true, sommeil: regles.sommeil, reveil: regles.reveil, vx: 0 });
+    evenements.push({ genre: "sommeil" });
+    return evenements;
+  }
 
   if (parcours.fond === "boue" ? p.dansBoue && p.y > BOUE + NOYADE : p.y > p.abri.y + RAVIN) {
     Object.assign(p, { ...p.abri, pose: p.abri.y, vx: 0, vy: 0, dansBoue: false, auSol: true, appui: -1, secours: DUREE_SECOURS, attend: true });
@@ -547,7 +689,7 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
     evenements.push({ genre: "rencontre", id });
   });
   /** Le choc l'arrête un instant, sans le jeter dans le vide. */
-  const heurter = (genre: "touche" | "ronces") => {
+  const heurter = (genre: "touche" | "ronces" | "rocher" | "lion") => {
     Object.assign(p, { vx: 0, vy: -170, auSol: false, appui: -1 });
     evenements.push({ genre });
     perdreCoeur();
@@ -556,6 +698,11 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut
     if (p.invincible > 0 || !present(ronces, niveau) || !surUnAppui(ronces.largeur, ronces.x)) continue;
     if (p.y > ronces.y - RONCES && p.y < ronces.y + 1) heurter("ronces");
   }
+  const contre = (x: number, y: number, { demi: large, haut }: typeof LION) => p.invincible === 0 && Math.abs(p.x - x) < demi + large && p.y > y - haut && p.y - TAILLE.hauteur < y;
+  for (const eboulis of parcours.eboulis ?? []) {
+    if (placeRochers(eboulis, p.temps, niveau).some(({ x, y }) => contre(x, y, ROCHER))) heurter("rocher");
+  }
+  for (const lion of parcours.lions ?? []) if (contre(placeLion(lion, p.temps, niveau).x, lion.y, LION)) heurter("lion");
   parcours.doutes.forEach((doute, i) => {
     if (p.dissipes[i] || !present(doute, niveau)) return;
     const { x } = placeDoute(doute, p.temps, niveau);

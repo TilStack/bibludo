@@ -53,5 +53,30 @@
     "id": "source",
     "texte": "Colui che ha pietà di loro li guiderà, e li menerà alle sorgenti d'acqua.",
     "reference": "Isaia 49:10"
+  },
+  {
+    "id": "montagnes",
+    "texte": "Io alzo gli occhi ai monti: donde mi verrà l'aiuto? Il mio aiuto vien dall'Eterno che ha fatto il cielo e la terra.",
+    "reference": "Salmo 121:1-2"
+  },
+  {
+    "id": "biches",
+    "texte": "L'Eterno, il Signore, è la mia forza; egli renderà i miei piedi come quelli delle cerve, e mi farà camminare sui miei alti luoghi.",
+    "reference": "Abacuc 3:19"
+  },
+  {
+    "id": "lions",
+    "texte": "Il mio Dio ha mandato il suo angelo e ha chiuso la bocca de' leoni che non m'hanno fatto alcun male.",
+    "reference": "Daniele 6:22"
+  },
+  {
+    "id": "reveil",
+    "texte": "Risvegliati, o tu che dormi, e risorgi da' morti, e Cristo t'inonderà di luce.",
+    "reference": "Efesini 5:14"
+  },
+  {
+    "id": "perseverer",
+    "texte": "Chi avrà perseverato sino alla fine sarà salvato.",
+    "reference": "Matteo 24:13"
   }
 ]

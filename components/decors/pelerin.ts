@@ -1,5 +1,5 @@
 import {
-  BOUE, DELIVRANCE, HAUTEUR_MONDE, NOYADE, type Parcours, type Partie, placeAppui, placeDoute, present, REGLES, type Sol, TAILLE,
+  BOUE, DELIVRANCE, type EtapeJouable, HAUTEUR_MONDE, NOYADE, type Parcours, type Partie, placeAppui, placeDoute, placeLion, placeRochers, present, REGLES, type Sol, TAILLE,
 } from "@/lib/pelerin";
 import type { Niveau } from "@/lib/quiz";
 
@@ -38,9 +38,9 @@ const melange = (a: Couleur, b: Couleur, part: number) =>
 
 /** Haut du ciel, bas du ciel, collines lointaines, collines proches, selon l'avancée dans l'étape. */
 type Heures = readonly { a: number; couleurs: readonly [Couleur, Couleur, Couleur, Couleur] }[];
-const HEURES: Record<Parcours["fond"], Heures> = {
+const HEURES: Record<EtapeJouable, Heures> = {
   // La ville en feu, le bourbier, puis la lumière
-  boue: [
+  bourbier: [
     { a: 0, couleurs: [[74, 44, 82], [240, 132, 92], [122, 66, 92], [92, 54, 74]] },
     { a: 0.14, couleurs: [[96, 128, 170], [248, 214, 170], [126, 152, 158], [98, 134, 118]] },
     { a: 0.25, couleurs: [[92, 118, 128], [196, 206, 168], [112, 136, 126], [82, 108, 92]] },
@@ -48,13 +48,22 @@ const HEURES: Record<Parcours["fond"], Heures> = {
     { a: 1, couleurs: [[92, 172, 226], [255, 236, 172], [146, 196, 178], [104, 170, 124]] },
   ],
   // Le matin, l'effort de la montée, l'or de la Croix, puis le grand jour
-  ravin: [
+  croix: [
     { a: 0, couleurs: [[104, 150, 202], [240, 228, 200], [150, 178, 176], [116, 158, 130]] },
     { a: 0.4, couleurs: [[82, 102, 150], [212, 192, 186], [124, 140, 156], [92, 122, 116]] },
     { a: 0.51, couleurs: [[238, 170, 92], [255, 240, 188], [218, 186, 140], [156, 170, 108]] },
     { a: 0.55, couleurs: [[238, 170, 92], [255, 240, 188], [218, 186, 140], [156, 170, 108]] },
     { a: 0.64, couleurs: [[76, 164, 234], [214, 242, 255], [150, 208, 200], [112, 186, 134]] },
     { a: 1, couleurs: [[70, 156, 232], [255, 244, 206], [146, 206, 184], [104, 178, 124]] },
+  ],
+  // Le grand jour, la sieste de l'après-midi, le soleil qui se couche, puis la nuit devant les lions
+  colline: [
+    { a: 0, couleurs: [[76, 164, 234], [214, 242, 255], [150, 208, 200], [112, 186, 134]] },
+    { a: 0.4, couleurs: [[92, 160, 220], [255, 240, 204], [160, 200, 176], [120, 178, 124]] },
+    { a: 0.6, couleurs: [[96, 104, 176], [255, 186, 122], [170, 132, 150], [112, 104, 122]] },
+    { a: 0.78, couleurs: [[44, 48, 104], [184, 112, 128], [92, 76, 116], [64, 62, 98]] },
+    { a: 0.86, couleurs: [[18, 26, 66], [62, 72, 128], [46, 54, 100], [34, 46, 84]] },
+    { a: 1, couleurs: [[22, 32, 78], [98, 92, 146], [54, 62, 110], [40, 54, 92]] },
   ],
 };
 
@@ -350,8 +359,8 @@ function tombeau(c: Contexte, x: number, sol: number) {
   rond(c, x - 42, sol - 21, 15, "#b1ab9e");
 }
 
-/** L'eau au pied de la colline Difficulté, qui attend à l'étape suivante. */
-function source(c: Contexte, x: number, sol: number, temps: number) {
+/** La colline Difficulté, qui attend à l'étape suivante. */
+function piedDeLaColline(c: Contexte, x: number, sol: number) {
   c.fillStyle = "#6f9f7b";
   c.beginPath();
   c.moveTo(x + 20, sol + 4);
@@ -361,6 +370,9 @@ function source(c: Contexte, x: number, sol: number, temps: number) {
   c.lineTo(x + 420, sol + 4);
   c.fill();
   trait(c, [x + 120, sol - 60, x + 190, sol - 96, x + 160, sol - 142, x + 230, sol - 178], 7, "#e2cfa0");
+}
+
+function source(c: Contexte, x: number, sol: number, temps: number) {
   halo(c, x + 50, sol - 24, 90, "214,244,255", 0.8);
   boite(c, x + 26, sol - 48, 48, 50, [22, 18, 4, 4], "#9aa1b3");
   boite(c, x + 34, sol - 40, 20, 12, 6, "#c3c9d6");
@@ -476,7 +488,8 @@ function chretien(c: Contexte, { partie: p, x, y, temps }: Vue) {
   c.arc(2, -38, 9.2, Math.PI * 0.92, Math.PI * 1.98);
   c.quadraticCurveTo(4, -42, -2, -35);
   c.fill();
-  rond(c, 7.5, -36, 1.5, "#22163a");
+  if (p.sommeil > 0) trait(c, [5.5, -35.5, 9, -35.5], 1.6, "#22163a");
+  else rond(c, 7.5, -36, 1.5, "#22163a");
   trait(c, [6, -32, 9, -32.5], 1.4, "#6b3f24");
   // Le livre dans la main
   trait(c, [3, -26, 11, -20 + pas * 2], 5, neuf ? "#eadcb8" : "#a9552c");
@@ -545,7 +558,149 @@ function decorCroix(c: Contexte, { parcours, partie }: Vue, visible: (gauche: nu
     }
     c.globalAlpha = 1;
   }
-  if (visible(arrivee - 60, 500)) source(c, arrivee + 20, sols[sols.length - 1].y, temps);
+  if (visible(arrivee - 60, 500)) {
+    piedDeLaColline(c, arrivee + 20, sols[sols.length - 1].y);
+    source(c, arrivee + 20, sols[sols.length - 1].y, temps);
+  }
+}
+
+function sapin(c: Contexte, x: number, sol: number, taille: number) {
+  boite(c, x - 4, sol - 20 * taille, 8, 20 * taille, 2, "#6b4527");
+  for (let i = 0; i < 3; i++) {
+    const [bas, demi] = [sol - (14 + 24 * i) * taille, (27 - 6 * i) * taille];
+    c.fillStyle = ["#2f7a58", "#37896a", "#43997a"][i];
+    c.beginPath();
+    c.moveTo(x - demi, bas);
+    c.lineTo(x, bas - 38 * taille);
+    c.lineTo(x + demi, bas);
+    c.fill();
+  }
+}
+
+/** Au pied de la colline, deux chemins faciles contournent la montée. */
+function panneau(c: Contexte, x: number, sol: number) {
+  boite(c, x - 4, sol - 78, 8, 78, 3, "#7a4d29");
+  for (const [y, sens] of [[-72, 1], [-50, -1]]) {
+    c.fillStyle = sens > 0 ? "#e8ab27" : "#b98250";
+    c.beginPath();
+    c.moveTo(x - 24 * sens, sol + y);
+    c.lineTo(x + 20 * sens, sol + y);
+    c.lineTo(x + 32 * sens, sol + y + 8);
+    c.lineTo(x + 20 * sens, sol + y + 16);
+    c.lineTo(x - 24 * sens, sol + y + 16);
+    c.fill();
+  }
+}
+
+/** La tonnelle fraîche, à mi-pente. `x` : là où Chrétien s'endort. */
+function tonnelle(c: Contexte, x: number, sol: number) {
+  boite(c, x - 34, sol - 20, 68, 7, 3, "#b98250");
+  for (const pied of [-28, 22]) boite(c, x + pied, sol - 14, 6, 14, 1, "#8a5a33");
+  for (const poteau of [-58, 50]) {
+    boite(c, x + poteau, sol - 98, 8, 98, 2, "#8a5a33");
+    for (let i = 0; i < 5; i++) rond(c, x + poteau + 4 + (i % 2 ? 6 : -6), sol - 20 - i * 17, 7, i % 2 ? "#5cae74" : "#479a61");
+  }
+  boite(c, x - 68, sol - 104, 136, 9, 3, "#a86f42");
+  for (let i = 0; i < 9; i++) rond(c, x - 66 + i * 16.5, sol - 108 - 7 * hasard(i), 13 + 4 * hasard(i + 2), i % 2 ? "#5cae74" : "#479a61");
+  for (let i = 0; i < 6; i++) {
+    const [place, haut] = [x - 52 + i * 21, sol - 88 + 8 * hasard(i + 6)];
+    for (const [dx, dy] of [[-3, 0], [3, 0], [0, 5]]) rond(c, place + dx, haut + dy, 3.4, "#8d5bb5");
+  }
+}
+
+/** Le palais Plein-de-Beauté, dont les fenêtres brillent dans la nuit. */
+function palais(c: Contexte, x: number, sol: number, temps: number) {
+  halo(c, x + 80, sol - 110, 300, "255,222,140", 0.6 + 0.05 * Math.sin(temps * 1.6));
+  const tour = (gauche: number, large: number, haut: number) => {
+    boite(c, x + gauche, sol - haut, large, haut, [4, 4, 0, 0], "#efe2c6");
+    boite(c, x + gauche + large - 12, sol - haut, 12, haut, [0, 4, 0, 0], "#d9c8a4");
+    c.fillStyle = "#3f86d4";
+    c.beginPath();
+    c.moveTo(x + gauche - 8, sol - haut);
+    c.lineTo(x + gauche + large / 2, sol - haut - 58);
+    c.lineTo(x + gauche + large + 8, sol - haut);
+    c.fill();
+    trait(c, [x + gauche + large / 2, sol - haut - 56, x + gauche + large / 2, sol - haut - 76], 2.5, "#7a4d29");
+    boite(c, x + gauche + large / 2, sol - haut - 76, 18 + 2 * Math.sin(temps * 3), 10, 2, "#d23a22");
+  };
+  boite(c, x - 6, sol - 124, 210, 124, 0, "#f6ecd6");
+  for (let i = 0; i < 8; i++) boite(c, x - 6 + i * 27, sol - 136, 17, 14, [3, 3, 0, 0], "#f6ecd6");
+  tour(-34, 56, 170);
+  tour(176, 56, 190);
+  boite(c, x + 58, sol - 86, 62, 86, [31, 31, 0, 0], "#8d5a2c");
+  boite(c, x + 65, sol - 78, 48, 78, [24, 24, 0, 0], "#ffd878");
+  for (const [dx, dy] of [[-14, 130], [-14, 84], [196, 150], [196, 100], [30, 100], [134, 100]]) boite(c, x + dx, sol - dy, 16, 26, [8, 8, 0, 0], "#ffcf6b");
+}
+
+function lion(c: Contexte, x: number, sol: number, sens: number, attache: number, temps: number) {
+  // La chaîne pend entre le piquet et le collier.
+  boite(c, attache - 4, sol - 26, 8, 26, 2, "#5b3a22");
+  c.strokeStyle = "#aeb3c2";
+  c.lineWidth = 3;
+  c.setLineDash([5, 3]);
+  c.beginPath();
+  c.moveTo(attache, sol - 20);
+  c.quadraticCurveTo((attache + x) / 2, sol + 4, x + sens * 8, sol - 20);
+  c.stroke();
+  c.setLineDash([]);
+  const pas = Math.sin(temps * 7);
+  c.save();
+  c.translate(x, sol);
+  c.scale(sens, 1);
+  trait(c, [-20, -20, -32, -26, -34, -36 + 2 * pas], 4, "#c98a35");
+  rond(c, -34, -37 + 2 * pas, 4.5, "#8a4f1d");
+  for (const [patte, decalage] of [[-15, 1], [-8, -1], [7, 1], [13, -1]]) trait(c, [patte, -12, patte + pas * decalage * 4, -2], 6, decalage > 0 ? "#d99a42" : "#c98a35");
+  boite(c, -22, -27, 40, 18, 9, "#e0a44c");
+  for (let i = 0; i < 9; i++) rond(c, 18 + 12 * Math.cos((i * 2 * Math.PI) / 9), -27 + 12 * Math.sin((i * 2 * Math.PI) / 9), 7, i % 2 ? "#8a4f1d" : "#9c5c24");
+  rond(c, 20, -27, 11, "#eeb85f");
+  rond(c, 17, -30, 1.8, "#22163a");
+  rond(c, 25, -30, 1.8, "#22163a");
+  boite(c, 19, -26, 6, 4, 2, "#5b3a22");
+  boite(c, 17, -21, 10, 4 + 1.5 * pas, 2, "#7d1f1f");
+  for (const dent of [18.5, 23.5]) boite(c, dent, -21, 2, 3, 0, "#fff");
+  c.restore();
+}
+
+function rocher(c: Contexte, x: number, sol: number, reste: number) {
+  // Au bout du palier, il se brise.
+  const taille = Math.min(1, reste / 26);
+  c.save();
+  c.translate(x, sol - 14 * taille);
+  c.scale(taille, taille);
+  c.rotate(x / 14);
+  c.fillStyle = "#7d8292";
+  c.beginPath();
+  for (const [i, rayon] of [15, 13, 15, 12.5, 14.5, 13.5, 15, 13].entries()) c.lineTo(rayon * Math.cos((i * Math.PI) / 4), rayon * Math.sin((i * Math.PI) / 4));
+  c.fill();
+  boite(c, -8, -9, 10, 7, 3, "#a3a8b7");
+  trait(c, [2, 4, 7, 0, 9, 5], 2, "#5f6474");
+  c.restore();
+}
+
+/** Ce qui borde la colline : sapins, panneau, tonnelle, palais. */
+function decorColline(c: Contexte, { parcours }: Vue, visible: (gauche: number, large: number) => boolean, temps: number) {
+  const { sols, arrivee, tonnelle: abri } = parcours;
+  for (const sol of sols) {
+    if (!visible(sol.x, sol.largeur)) continue;
+    for (let i = 0; i * 120 < sol.largeur - 50; i++) {
+      const place = sol.x + 34 + i * 120 + 50 * hasard(sol.x + i);
+      if ((place > -40 && place < 340) || (abri && Math.abs(place - abri.x) < 110) || place > arrivee - 90) continue;
+      sapin(c, place, sol.y, 0.8 + 0.5 * hasard(place));
+    }
+  }
+  if (visible(-60, 200)) source(c, -50, 300, temps);
+  if (visible(160, 80)) panneau(c, 200, 300);
+  if (abri && visible(abri.x - 80, 160)) tonnelle(c, abri.x, abri.y);
+  if (visible(arrivee - 60, 420)) palais(c, arrivee + 12, sols[sols.length - 1].y, temps);
+}
+
+/** Les étoiles se lèvent avec la nuit. */
+function etoiles(c: Contexte, largeur: number, temps: number, force: number) {
+  for (let i = 0; i * 26 < largeur; i++) {
+    c.globalAlpha = force * (0.55 + 0.45 * Math.sin(temps * 2 + i * 1.7));
+    rond(c, i * 26 + 20 * hasard(i), 14 + 190 * hasard(i + 60), 0.9 + 1.1 * hasard(i + 30), "#fff6cf");
+  }
+  c.globalAlpha = 1;
 }
 
 /** La boue passe devant : ce qui s'enfonce disparaît. */
@@ -578,6 +733,24 @@ function nuagesLointains(c: Contexte, camera: number, vue: number, largeur: numb
   c.globalAlpha = 1;
 }
 
+/** Il s'endort : tout s'assombrit, sauf s'il se réveille à temps. */
+function sommeil(c: Contexte, { partie, niveau, x, y, vue, largeur }: Vue, camera: number, temps: number) {
+  const { reveil, sommeil: duree } = REGLES[niveau];
+  const voile = c.createRadialGradient(x, y - 24, 30, x, y - 24, 260);
+  voile.addColorStop(0, "rgba(20,26,60,.1)");
+  voile.addColorStop(1, `rgba(20,26,60,${0.35 + 0.45 * (1 - partie.sommeil / duree)})`);
+  c.fillStyle = voile;
+  c.fillRect(camera, vue, largeur, HAUTEUR_MONDE);
+  for (let i = 0; i < 3; i++) {
+    const [gauche, taille] = [x + 30 + i * 13 + 2 * Math.sin(temps * 2 + i), 7 + i * 3];
+    const haut = y - 72 - i * 14;
+    trait(c, [gauche, haut, gauche + taille, haut, gauche, haut + taille, gauche + taille, haut + taille], 2.6, "#fff6cf");
+  }
+  // La jauge se remplit à chaque toucher.
+  boite(c, x - 26, y - 66, 52, 9, 4.5, "rgba(20,48,95,.7)");
+  boite(c, x - 26, y - 66, Math.max(9, 52 * (1 - partie.reveil / reveil)), 9, 4.5, "#ffd04a");
+}
+
 const APPUIS = { pierre, touffe, planche, tronc, nuage };
 
 export function dessiner(c: Contexte, image: Vue) {
@@ -587,7 +760,7 @@ export function dessiner(c: Contexte, image: Vue) {
   const camera = cadrer(image);
   const basImage = vue + HAUTEUR_MONDE + 20;
   const visible = (gauche: number, large: number) => gauche + large > camera - 40 && gauche < camera + largeur + 40;
-  const [haut, bas, loin, pres] = couleursDuJour(HEURES[parcours.fond], x / parcours.arrivee);
+  const [haut, bas, loin, pres] = couleursDuJour(HEURES[parcours.decor], x / parcours.arrivee);
 
   const ciel = c.createLinearGradient(0, 0, 0, 310);
   ciel.addColorStop(0, haut);
@@ -602,14 +775,17 @@ export function dessiner(c: Contexte, image: Vue) {
   halo(c, phare, 148, 50 + 110 * part, "255,240,176", 0.9);
   if (enBoue || phare > 0.8 * largeur) rond(c, phare, 148, 4 + 5 * part, "#fffbe6");
 
-  if (!enBoue) nuagesLointains(c, camera, vue, largeur, temps);
+  const nuit = parcours.decor === "colline" ? doux((part - 0.7) / 0.14) : 0;
+  if (nuit > 0) etoiles(c, largeur, temps, nuit);
+  if (!enBoue && nuit < 1) nuagesLointains(c, camera, vue, largeur, temps);
   collines(c, camera * 0.15, largeur, 232 - vue * 0.12, 22, 150, loin);
   collines(c, camera * 0.4, largeur, 272 - vue * 0.25, 18, 110, pres);
 
   c.save();
   c.translate(-camera, -vue);
   if (enBoue) decorBourbier(c, image, camera, temps);
-  else decorCroix(c, image, visible, temps);
+  else if (parcours.decor === "croix") decorCroix(c, image, visible, temps);
+  else decorColline(c, image, visible, temps);
 
   parcours.appuis.forEach((appui, i) => {
     const ici = placeAppui(appui, partie.enfonces[i], image.temps, niveau);
@@ -624,6 +800,18 @@ export function dessiner(c: Contexte, image: Vue) {
     else if (qui === "facile") {
       guide(c, place, sol, -1, "#7fa650", "#5f7f3a", "#a5622d", 8, false);
       for (const [dx, dy, rayon] of [[-7, -8, 5], [5, -14, 4], [1, -4, 6], [-3, -26, 3], [6, -50, 2.4]]) rond(c, place + dx, sol + dy, rayon, "#5e4b31");
+    } else if (qui === "formaliste") {
+      // Formaliste et Hypocrite prennent le chemin facile.
+      guide(c, place, sol, -1, "#c2557a", "#8f3355", "#3b2417", -6, false);
+      guide(c, place + 34, sol, -1, "#3a8f8a", "#25645f", "#c79a5b", 6, false);
+    } else if (qui === "timide") {
+      // Timide et Défiance redescendent en courant.
+      guide(c, place, sol, -1, "#d9b24a", "#a07f2c", "#5b3a22", -14, false);
+      guide(c, place + 32, sol, -1, "#7d8292", "#5f6474", "#2e1c14", -10);
+    } else if (qui === "vigilant") {
+      guide(c, place, sol, 1, "#2f6d4f", "#e8ab27", "#d8d3c8", -14);
+      halo(c, place + 25, sol - 52, 40, "255,214,120", 0.9);
+      boite(c, place + 20, sol - 60, 10, 14, 3, "#ffd04a");
     } else if (image.agneau) c.drawImage(image.agneau, place + 18, sol - 54, 41, 55);
   });
 
@@ -645,6 +833,14 @@ export function dessiner(c: Contexte, image: Vue) {
   if (enBoue) boue(c, camera, largeur, temps);
   parcours.sols.forEach((sol) => { if (visible(sol.x, sol.largeur)) dessinerSol(c, sol, basImage, enBoue && sol.x < 0); });
   for (const r of parcours.ronces) if (present(r, niveau) && visible(r.x, r.largeur)) ronces(c, r);
+  for (const e of parcours.eboulis ?? []) {
+    if (visible(e.de, e.a - e.de)) for (const r of placeRochers(e, image.temps, niveau)) rocher(c, r.x, r.y, r.reste);
+  }
+  for (const l of parcours.lions ?? []) {
+    if (!visible(l.de - 40, l.a - l.de + 80)) continue;
+    const ici = placeLion(l, image.temps, niveau);
+    lion(c, ici.x, l.y, ici.sens, (l.de + l.a) / 2, temps);
+  }
   parcours.doutes.forEach((d, i) => {
     if (partie.dissipes[i] || !present(d, niveau)) return;
     const ici = placeDoute(d, image.temps, niveau);
@@ -661,6 +857,8 @@ export function dessiner(c: Contexte, image: Vue) {
     c.fillRect(camera, vue + 320, largeur, 80);
   }
 
+  if (partie.sommeil > 0) sommeil(c, image, camera, temps);
+
   // Enfoncé dans la boue : il reste ce temps pour sauter.
   if (partie.dansBoue) {
     boite(c, x - 20, y - 66, 40, 7, 3.5, "rgba(20,48,95,.55)");
@@ -673,9 +871,10 @@ export function dessiner(c: Contexte, image: Vue) {
     if (entree > 0) {
       const eclaire = partie.lampe > 0 ? Math.min(1, partie.lampe) * 110 : 0;
       const milieu = y - TAILLE.hauteur / 2;
+      const teinte = parcours.decor === "colline" ? "14,20,52" : "58,70,84";
       const voile = c.createRadialGradient(x, milieu, 70 + eclaire, x, milieu, 210 + eclaire);
-      voile.addColorStop(0, "rgba(58,70,84,0)");
-      voile.addColorStop(1, `rgba(58,70,84,${REGLES[niveau].brume * entree})`);
+      voile.addColorStop(0, `rgba(${teinte},0)`);
+      voile.addColorStop(1, `rgba(${teinte},${REGLES[niveau].brume * entree})`);
       c.fillStyle = voile;
       c.fillRect(camera, vue, largeur, HAUTEUR_MONDE);
     }

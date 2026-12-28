@@ -53,5 +53,30 @@
     "id": "source",
     "texte": "Celui qui a pitié d'eux sera leur guide, et il les conduira vers des sources d'eaux.",
     "reference": "Ésaïe 49.10"
+  },
+  {
+    "id": "montagnes",
+    "texte": "Je lève mes yeux vers les montagnes... D'où me viendra le secours ? Le secours me vient de l'Éternel, qui a fait les cieux et la terre.",
+    "reference": "Psaume 121.1-2"
+  },
+  {
+    "id": "biches",
+    "texte": "L'Éternel, le Seigneur, est ma force ; il rend mes pieds semblables à ceux des biches, et il me fait marcher sur mes lieux élevés.",
+    "reference": "Habacuc 3.19"
+  },
+  {
+    "id": "lions",
+    "texte": "Mon Dieu a envoyé son ange et fermé la gueule des lions, qui ne m'ont fait aucun mal.",
+    "reference": "Daniel 6.22"
+  },
+  {
+    "id": "reveil",
+    "texte": "Réveille-toi, toi qui dors, relève-toi d'entre les morts, et Christ t'éclairera.",
+    "reference": "Éphésiens 5.14"
+  },
+  {
+    "id": "perseverer",
+    "texte": "Celui qui persévérera jusqu'à la fin sera sauvé.",
+    "reference": "Matthieu 24.13"
   }
 ]

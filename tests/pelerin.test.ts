@@ -114,5 +114,34 @@ test("une étape s'ouvre quand la précédente est finie, ou à l'essai par l'ad
   assert.ok(!etapeOuverte("croix", []));
   assert.ok(etapeOuverte("croix", ["bourbier"]));
   assert.ok(etapeOuverte("croix", [], "croix"));
-  assert.ok(!etapeOuverte("colline", ["bourbier", "croix"], "colline"));
+  assert.ok(!etapeOuverte("vallee", ["bourbier", "croix", "colline"], "vallee"));
+});
+
+test("sous la tonnelle, il faut toucher l'écran plusieurs fois pour réveiller Chrétien à temps", () => {
+  const { colline } = PARCOURS;
+  const { x, y } = colline.tonnelle!;
+  const dormir = (toucher: (i: number) => boolean) => {
+    const p = Object.assign(commencer(colline, 1), { x: x - 5, y });
+    const evenements = Array.from({ length: 330 }, (_, i) => avancer(p, colline, 1, p.sommeil > 0 && toucher(i))).flat().map((e) => e.genre);
+    return { p, evenements };
+  };
+  const reveille = dormir((i) => i % 12 === 0);
+  assert.ok(reveille.evenements.includes("reveil") && !reveille.evenements.includes("saut"));
+  assert.equal(reveille.p.coeurs, REGLES[1].coeurs);
+  // Garder le doigt posé ne compte qu'une fois.
+  for (const passif of [dormir(() => false), dormir(() => true)]) {
+    assert.ok(passif.evenements.includes("retard"));
+    assert.equal(passif.p.coeurs, REGLES[1].coeurs - 1);
+    assert.ok(passif.p.dormi && passif.p.x > x);
+  }
+});
+
+test("un rocher et un lion coûtent un cœur, mais on peut sauter par-dessus", () => {
+  const { colline } = PARCOURS;
+  for (const [genre, x, y] of [["rocher", 920, 215], ["lion", 6300, -870]] as const) {
+    const p = Object.assign(commencer(colline, 0), { x, y, dormi: true });
+    const evenements = Array.from({ length: 300 }, () => avancer(p, colline, 0, false)).flat().map((e) => e.genre);
+    assert.ok(evenements.includes(genre));
+    assert.ok(p.coeurs < REGLES[0].coeurs && p.y === y);
+  }
 });
