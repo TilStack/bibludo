@@ -65,7 +65,7 @@ await pause(1000);
 await capture("accueil");
 
 await aller("/fr/jeux/");
-await attendre(`document.querySelector('a[href*="/fr/jeux/"]')`, "catalogue");
+await attendre(`document.querySelector(".vignette")`, "catalogue");
 await pause(1500);
 await capture("catalogue");
 if (await lire(`document.querySelector('a[href*="/don"]')`) !== null) soucis.push("lien vers la page de don");
