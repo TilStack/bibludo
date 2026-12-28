@@ -27,6 +27,17 @@ Le dossier `android/` contient l'application, faite avec Capacitor : elle embarq
 - **Numéro de version :** `versionCode` et `versionName`, dans `android/app/build.gradle`. `versionCode` doit augmenter à chaque envoi au Play Store.
 - **Clé de signature :** ne jamais la mettre dans le dépôt, qui est public.
 
+## Installation depuis le navigateur
+
+Sur iPhone, « Partager » puis « Sur l'écran d'accueil » installe le site : il a son icône, s'ouvre en plein écran et marche sans connexion. Les étapes sont dans les Réglages.
+
+- **Nom, icônes et première page :** `app/[langue]/manifest.webmanifest/route.site.ts`, `public/icones/` et `app/apple-icon.png`.
+- **Hors connexion :** `lib/hors-connexion.js`, servi à l'adresse `/sw.js`. Il ne s'active que si le site est ouvert depuis l'écran d'accueil, et garde alors toutes les pages (environ 2,5 Mo). Un nouveau jeu ou un nouveau fichier de `public/` est pris en compte tout seul.
+- **Nouvelle version :** avec du réseau, les pages viennent toujours du site. La copie du téléphone se met à jour derrière.
+- L'app installée ne partage pas les records de Safari : iOS sépare les deux.
+
+L'application Android n'utilise rien de tout cela.
+
 ## Langues
 
 Le site existe en français, anglais, allemand, espagnol, italien et chinois simplifié. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.

@@ -4,17 +4,22 @@ import "@fontsource-variable/nunito/wght.css";
 import "../globals.css";
 import "../ecrans.css";
 import "../animations.css";
+import { HorsConnexion } from "@/components/Installation";
 import { FournisseurLangue } from "@/components/Langue";
 import { RetourAndroid } from "@/components/RetourAndroid";
-import { CODES } from "@/lib/langues";
+import { adresse, CODES } from "@/lib/langues";
 import { langueDeLaPage } from "@/lib/pages";
 import { SCRIPT_INITIAL } from "@/lib/script-initial";
-import { SITE } from "@/lib/site";
+import { APPLI, SITE } from "@/lib/site";
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title: { default: SITE.nom, template: `%s | ${SITE.nom}` },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    metadataBase: new URL(SITE.url),
+    title: { default: SITE.nom, template: `%s | ${SITE.nom}` },
+    // Pour l'ajout à l'écran d'accueil. L'application mobile est déjà installée.
+    ...(!APPLI && { manifest: adresse(await langueDeLaPage(), "/manifest.webmanifest"), appleWebApp: { title: SITE.nom } }),
+  };
+}
 
 export const viewport: Viewport = { themeColor: "#14305f" };
 
@@ -29,7 +34,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       </head>
       <body>
         <FournisseurLangue langue={langue}>{children}</FournisseurLangue>
-        {process.env.NEXT_PUBLIC_APPLI && <RetourAndroid />}
+        {process.env.NEXT_PUBLIC_APPLI ? <RetourAndroid /> : <HorsConnexion />}
       </body>
     </html>
   );
