@@ -72,7 +72,18 @@ if (await lire(`document.querySelector('a[href*="/don"]')`) !== null) soucis.pus
 await verifierImages("catalogue");
 
 const { JEUX } = await import("../lib/jeux.ts");
-const jeux = JEUX.filter((j) => j.lien).map((j) => j.lien);
+const { estSorti } = await import("../lib/sortie.ts");
+const jeux = JEUX.filter((j) => j.lien && estSorti(j)).map((j) => j.lien);
+const aVenir = JEUX.filter((j) => j.lien && !estSorti(j)).map((j) => j.lien);
+
+// Avant sa sortie, un jeu n'a pas de bouton dans le catalogue, et sa page annonce la date.
+for (const lien of aVenir) {
+  const nom = lien.split("/").pop();
+  await aller(`/fr${lien}/`);
+  await attendre(`location.pathname.startsWith("/fr${lien}") && document.querySelector("main")?.innerText.includes("Disponible")`, `date de sortie de ${nom}`);
+  await capture(`a-venir-${nom}`);
+}
+
 for (const lien of jeux) {
   const adresse = `/fr${lien}`;
   const nom = lien.split("/").pop();
@@ -112,6 +123,6 @@ for (const langue of ["en", "de", "es", "it", "zh"]) {
 }
 await aller("/fr/");
 
-console.log(`\n${jeux.length} jeux ouverts, ${soucis.length} souci(s)`);
+console.log(`\n${jeux.length} jeux ouverts, ${aVenir.length} à venir, ${soucis.length} souci(s)`);
 soucis.forEach((s) => console.log("-", s));
 process.exit(soucis.length ? 1 : 0);
