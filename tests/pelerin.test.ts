@@ -1,81 +1,108 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  avancer, calculerPoints, commencer, type Commandes, type Parcours, type Partie, PARCOURS, placeAppui, REGLES, relever, scoreMaximum,
+  avancer, calculerPoints, commencer, type Partie, PARCOURS, REGLES, relever, scoreMaximum,
 } from "../lib/pelerin.ts";
 import type { Niveau } from "../lib/quiz.ts";
 import { chaqueLangue, lireContenu, VERSET } from "./langues.ts";
 
 const parcours = PARCOURS.bourbier!;
-const RIEN: Commandes = { gauche: false, droite: false, saut: false };
-const DROITE = { ...RIEN, droite: true };
 
 const copier = (p: Partie): Partie => ({
   ...p, enfonces: [...p.enfonces], abri: { ...p.abri }, lumieres: [...p.lumieres], rouleaux: [...p.rouleaux], dissipes: [...p.dissipes], rencontres: [...p.rencontres],
 });
 
-const GESTES: Commandes[] = [DROITE, { ...DROITE, saut: true }, RIEN, { ...RIEN, saut: true }, { ...RIEN, gauche: true }, { ...RIEN, gauche: true, saut: true }];
-const PAS_PAR_GESTE = 8;
+/** Un choix tous les dixièmes de seconde pour tout le parcours, deux fois plus souvent pour un seul obstacle. */
+const PAS_PAR_CHOIX = 6;
 
 /**
- * Explore tous les gestes possibles, un huitième de seconde à la fois, sans jamais perdre un cœur ni toucher la boue.
- * Rend ce qui a pu être atteint : cela prouve que le parcours est faisable.
+ * Joue toutes les façons de sauter, sans jamais perdre un cœur ni toucher la boue. Le pèlerin avance toujours :
+ * à chaque instant, on ne garde que la meilleure récolte pour une même place. `null` si l'arrivée est hors d'atteinte.
  */
-function explorer(monde: Parcours, niveau: Niveau) {
-  const lumieres = new Set<number>();
-  const rouleaux = new Set<number>();
-  let arrivee: Partie | null = null;
-  const vus = new Set<string>();
-  // Par tranches de distance : on explore d'abord les états les plus avancés, puis tous les autres.
-  const tranches: Partie[][] = [];
-  const ranger = (p: Partie) => (tranches[Math.floor(p.x / 40)] ??= []).push(p);
-  ranger(commencer(monde, niveau));
-  for (let tranche = tranches.length - 1; tranche >= 0; tranche = tranches.findLastIndex((t) => t?.length > 0)) {
-    // Le plus ancien d'abord : les détours les plus courts passent avant les longs.
-    const depart = tranches[tranche].shift()!;
-    for (const geste of GESTES) {
-      const p = copier(depart);
-      let sur = true;
-      for (let i = 0; i < PAS_PAR_GESTE && sur && !p.finie; i++) {
-        avancer(p, monde, niveau, geste);
-        sur = !p.dansBoue && p.coeurs === REGLES[niveau].coeurs;
+function meilleurePartie(depart: Partie, niveau: Niveau) {
+  let etats = [depart];
+  while (etats.length > 0) {
+    const suivants = new Map<string, Partie>();
+    let arrivee: Partie | null = null;
+    for (const etat of etats) {
+      for (const saute of etat.auSol ? [false, true] : [false]) {
+        const p = copier(etat);
+        let sur = true;
+        for (let i = 0; i < PAS_PAR_CHOIX && sur && !p.finie; i++) {
+          avancer(p, parcours, niveau, saute && i === 0);
+          sur = !p.dansBoue && p.coeurs === etat.coeurs;
+        }
+        if (!sur || p.temps - depart.temps > 90) continue;
+        if (p.finie) {
+          if (!arrivee || calculerPoints(p) > calculerPoints(arrivee)) arrivee = p;
+          continue;
+        }
+        const cle = [Math.round(p.x / 4), Math.round(p.y / 6), Math.round(p.vy / 80), p.dissipes].join();
+        const rival = suivants.get(cle);
+        if (!rival || calculerPoints(p) > calculerPoints(rival)) suivants.set(cle, p);
       }
-      if (!sur) continue;
-      p.lumieres.forEach((prise, i) => { if (prise) lumieres.add(i); });
-      p.rouleaux.forEach((pris, i) => { if (pris) rouleaux.add(i); });
-      if (p.finie) { arrivee ??= p; continue; }
-      const cle = [Math.round(p.x / 10), Math.round(p.y / 10), Math.round(p.vy / 160), Math.round(p.vx / 150), Math.floor(p.temps % 6), p.sautAvant].join();
-      if (p.temps > 150 || vus.has(cle)) continue;
-      vus.add(cle);
-      ranger(p);
     }
-    if (arrivee && lumieres.size === monde.lumieres.length && rouleaux.size === monde.rouleaux.length) break;
+    if (arrivee) return arrivee;
+    etats = [...suivants.values()];
   }
-  return { arrivee, lumieres, rouleaux };
+  return null;
+}
+
+/** Peut-on rejoindre `but` depuis cet état ? Essaie de sauter le plus tard possible, puis de plus en plus tôt. */
+function peutRejoindre(depart: Partie, niveau: Niveau, but: number) {
+  const vus = new Set<string>();
+  const pile = [depart];
+  for (let etat = pile.pop(); etat; etat = pile.pop()) {
+    for (const saute of etat.auSol ? [true, false] : [false]) {
+      const p = copier(etat);
+      for (let i = 0; i < PAS_PAR_CHOIX / 2 && !p.finie; i++) avancer(p, parcours, niveau, saute && i === 0);
+      if (p.dansBoue || p.coeurs < etat.coeurs || p.temps - depart.temps > 20) continue;
+      if (p.finie || (p.x > but && p.auSol)) return true;
+      const cle = [Math.round(p.x), Math.round(p.y), Math.round(p.temps * 20)].join();
+      if (vus.has(cle)) continue;
+      vus.add(cle);
+      pile.push(p);
+    }
+  }
+  return false;
 }
 
 for (const niveau of [0, 1, 2] as const) {
-  test(`le bourbier peut être traversé sans perdre un cœur, et tout peut être ramassé (niveau ${niveau})`, () => {
-    const { arrivee, lumieres, rouleaux } = explorer(parcours, niveau);
-    assert.ok(arrivee, "la porte est hors d'atteinte");
-    assert.deepEqual(parcours.lumieres.filter((_, i) => !lumieres.has(i)), []);
-    assert.deepEqual(parcours.rouleaux.filter((_, i) => !rouleaux.has(i)), []);
+  test(`le bourbier peut être traversé sans perdre un cœur, avec presque tout (niveau ${niveau})`, () => {
+    const partie = meilleurePartie(commencer(parcours, niveau), niveau);
+    assert.ok(partie, "la porte est hors d'atteinte");
+    assert.deepEqual(partie.rouleaux, [true, true, true]);
+    const part = calculerPoints(partie) / scoreMaximum(parcours, niveau);
+    assert.ok(part > 0.93, `seulement ${Math.round(part * 100)} % des points`);
+  });
+
+  test(`Secourable ramène toujours à un endroit d'où l'on peut repartir (niveau ${niveau})`, () => {
+    const bords = [...parcours.sols, ...parcours.appuis.filter((a) => a.genre === "pierre")].map((a) => ({ x: a.x + a.largeur - 11, y: a.y }));
+    for (const abri of bords.filter(({ x }) => x < parcours.arrivee)) {
+      // Les troncs et les doutes peuvent être n'importe où dans leur trajet.
+      for (let temps = 0; temps < 12; temps += 0.7) {
+        const p = Object.assign(commencer(parcours, niveau), { ...abri, abri, attend: true, temps });
+        avancer(p, parcours, niveau, false);
+        avancer(p, parcours, niveau, true);
+        assert.ok(peutRejoindre(p, niveau, abri.x + 260), `bloqué en ${abri.x}, à ${temps.toFixed(1)} s`);
+      }
+    }
   });
 }
 
-test("avec le fardeau, le saut est bas, et un appui bref donne un saut plus petit", () => {
+test("le pèlerin avance seul, et chaque saut est le même, bas à cause du fardeau", () => {
   const sommet = (tenu: number) => {
     const p = commencer(parcours, 0);
     let haut = p.y;
     for (let i = 0; i < 60; i++) {
-      avancer(p, parcours, 0, { ...RIEN, saut: i < tenu });
+      avancer(p, parcours, 0, i < tenu);
       haut = Math.min(haut, p.y);
     }
-    assert.ok(p.auSol);
+    assert.ok(p.auSol && p.x > parcours.depart + 100);
     return 300 - haut;
   };
   assert.ok(sommet(60) > 60 && sommet(60) < 80);
-  assert.ok(sommet(4) < sommet(60) * 0.6);
+  assert.equal(sommet(1), sommet(60));
 });
 
 test("la boue avale peu à peu : un saut rapide en sort, sinon Secourable ramène à l'abri", () => {
@@ -83,26 +110,32 @@ test("la boue avale peu à peu : un saut rapide en sort, sinon Secourable ramèn
     const p = commencer(parcours, 1);
     // Au bord de la première flaque, entre 760 et 825.
     Object.assign(p, { x: 790, y: 300 });
-    while (!p.dansBoue) avancer(p, parcours, 1, RIEN);
+    while (!p.dansBoue) avancer(p, parcours, 1, false);
     return p;
   };
   const vif = tomber();
-  assert.ok(avancer(vif, parcours, 1, { ...RIEN, saut: true }).some((e) => e.genre === "saut"));
-  for (let i = 0; i < 90; i++) avancer(vif, parcours, 1, { ...DROITE, saut: true });
+  assert.ok(avancer(vif, parcours, 1, true).some((e) => e.genre === "saut"));
+  for (let i = 0; i < 90; i++) avancer(vif, parcours, 1, false);
   assert.equal(vif.coeurs, REGLES[1].coeurs);
   assert.ok(vif.auSol && vif.x > 825);
 
   const lent = tomber();
-  const evenements = Array.from({ length: 120 }, () => avancer(lent, parcours, 1, RIEN)).flat();
+  const evenements = Array.from({ length: 120 }, () => avancer(lent, parcours, 1, false)).flat();
   assert.ok(evenements.some((e) => e.genre === "secours"));
   assert.equal(lent.coeurs, REGLES[1].coeurs - 1);
   assert.ok(lent.auSol);
+  // Il attend le joueur pour repartir.
+  const { x } = lent;
+  for (let i = 0; i < 60; i++) avancer(lent, parcours, 1, false);
+  assert.equal(lent.x, x);
+  for (let i = 0; i < 60; i++) avancer(lent, parcours, 1, i === 0);
+  assert.ok(lent.x > x + 50 && lent.auSol);
 });
 
 test("un doute coûte un cœur, mais la lumière d'un verset le dissipe", () => {
   const rencontrer = (lampe: number) => {
-    const p = Object.assign(commencer(parcours, 0), { x: 1180, lampe });
-    const evenements = Array.from({ length: 600 }, () => avancer(p, parcours, 0, RIEN)).flat().map((e) => e.genre);
+    const p = Object.assign(commencer(parcours, 0), { x: 1020, lampe });
+    const evenements = Array.from({ length: 110 }, () => avancer(p, parcours, 0, false)).flat().map((e) => e.genre);
     return { p, evenements };
   };
   const seul = rencontrer(0);
@@ -114,22 +147,13 @@ test("un doute coûte un cœur, mais la lumière d'un verset le dissipe", () => 
 });
 
 test("sans cœur, la partie s'arrête", () => {
-  const p = Object.assign(commencer(parcours, 0), { x: 1180, coeurs: 1 });
-  for (let i = 0; i < 600; i++) avancer(p, parcours, 0, RIEN);
+  const p = Object.assign(commencer(parcours, 0), { x: 1020, coeurs: 1 });
+  for (let i = 0; i < 600; i++) avancer(p, parcours, 0, false);
   assert.equal(p.finie, "perdu");
-  assert.deepEqual(avancer(p, parcours, 0, DROITE), []);
+  assert.deepEqual(avancer(p, parcours, 0, true), []);
   relever(p, 0);
   assert.equal(p.coeurs, REGLES[0].coeurs);
   assert.equal(p.finie, null);
-});
-
-test("un tronc emporte le pèlerin", () => {
-  const rang = parcours.appuis.findIndex((a) => a.dx);
-  const tronc = parcours.appuis[rang];
-  const p = Object.assign(commencer(parcours, 0), { x: tronc.x + 38, y: tronc.y, appui: rang });
-  for (let i = 0; i < 80; i++) avancer(p, parcours, 0, RIEN);
-  assert.equal(p.appui, rang);
-  assert.ok(Math.abs(p.x - placeAppui(tronc, 0, p.temps, 0).x - 38) < 1);
 });
 
 test("les cœurs restants ne comptent qu'à l'arrivée, et le maximum est atteignable", () => {

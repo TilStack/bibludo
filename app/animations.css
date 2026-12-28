@@ -165,6 +165,7 @@
   /* Son animation gênerait le plein écran des téléphones couchés */
   .contenu > .pelerin { animation: none; }
   .pelerin-parole p { animation: surgit-doux .3s ease-out; }
+  .pelerin-repartir { animation: appel 1.6s ease-in-out infinite; }
 
   /* Résultat */
   .resultat { position: relative; overflow: hidden; }

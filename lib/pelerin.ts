@@ -2,6 +2,7 @@ import type { Niveau } from "./quiz.ts";
 
 /**
  * Les règles du « Voyage du pèlerin », sans écran ni horloge : `avancer` fait passer un court instant.
+ * Chrétien avance toujours, à la même vitesse : le joueur ne fait que sauter.
  * Les distances sont en unités du monde. L'axe `y` descend, comme à l'écran, et une position donne les pieds du pèlerin.
  */
 
@@ -16,7 +17,6 @@ export const BOUE = 324;
 export const PAS = 1 / 60;
 
 export const TAILLE = { largeur: 22, hauteur: 42 };
-const VITESSE = 150;
 const VITESSE_BOUE = 45;
 const ACCELERATION = 1000;
 const GRAVITE = 1500;
@@ -25,8 +25,6 @@ const CHUTE_MAXIMUM = 560;
 const SAUT = 470;
 /** Pour sortir de la boue, tant qu'on n'est pas trop enfoncé. */
 const SAUT_BOUE = 350;
-/** Relâcher tôt donne un petit saut. */
-const SAUT_COUPE = 0.45;
 /** Tolérances : sauter juste après le bord, ou appuyer juste avant de toucher le sol. */
 const SURSIS = 0.1;
 const MEMOIRE_SAUT = 0.13;
@@ -39,11 +37,13 @@ export const POINTS = { lumiere: 5, rouleau: 25, coeur: 20 };
 
 export interface Regles {
   coeurs: number;
+  /** Vitesse de la marche. */
+  vitesse: number;
   /** Vitesse à laquelle la boue avale le pèlerin, puis les touffes d'herbe qui le portent. */
   boue: number;
   touffe: number;
   doute: number;
-  /** Rythme des troncs qui flottent. */
+  /** Rythme des troncs, qui montent et descendent. */
   tronc: number;
   /** Secondes de lumière données par un rouleau. */
   lampe: number;
@@ -54,9 +54,9 @@ export interface Regles {
 }
 
 export const REGLES: Record<Niveau, Regles> = {
-  0: { coeurs: 5, boue: 26, touffe: 26, doute: 34, tronc: 1, lampe: 11, relever: true, brume: 0.35 },
-  1: { coeurs: 4, boue: 34, touffe: 42, doute: 48, tronc: 1.15, lampe: 9, relever: true, brume: 0.65 },
-  2: { coeurs: 3, boue: 44, touffe: 62, doute: 64, tronc: 1.3, lampe: 7, relever: false, brume: 0.85 },
+  0: { coeurs: 5, vitesse: 130, boue: 26, touffe: 26, doute: 34, tronc: 1, lampe: 11, relever: true, brume: 0.35 },
+  1: { coeurs: 4, vitesse: 150, boue: 34, touffe: 42, doute: 48, tronc: 1.15, lampe: 9, relever: true, brume: 0.65 },
+  2: { coeurs: 3, vitesse: 170, boue: 44, touffe: 62, doute: 64, tronc: 1.3, lampe: 7, relever: false, brume: 0.85 },
 };
 
 export interface Sol { x: number; y: number; largeur: number }
@@ -64,8 +64,7 @@ export interface Sol { x: number; y: number; largeur: number }
 /** Un appui au-dessus de la boue. On le traverse en sautant d'en bas. */
 export interface Appui extends Sol {
   genre: "pierre" | "touffe" | "tronc";
-  /** Trajet d'un tronc, autour de sa place. */
-  dx?: number;
+  /** Un tronc monte et descend de cette hauteur, autour de sa place. Jamais de côté : le pèlerin ne peut pas l'attendre. */
   dy?: number;
   periode?: number;
 }
@@ -130,34 +129,35 @@ export const PARCOURS: Partial<Record<Etape, Parcours>> = {
       { genre: "touffe", x: 2045, y: 298, largeur: 60 },
       { genre: "touffe", x: 2168, y: 298, largeur: 60 },
       { genre: "pierre", x: 2292, y: 292, largeur: 80 },
-      { genre: "tronc", x: 2530, y: 300, largeur: 76, dx: 88, periode: 6 },
-      { genre: "pierre", x: 2760, y: 290, largeur: 70 },
-      { genre: "pierre", x: 2838, y: 238, largeur: 60 },
-      { genre: "pierre", x: 2926, y: 190, largeur: 56 },
+      { genre: "tronc", x: 2432, y: 296, largeur: 78, dy: 10, periode: 3 },
+      { genre: "tronc", x: 2570, y: 290, largeur: 78, dy: 14, periode: 3.8 },
+      { genre: "pierre", x: 2708, y: 290, largeur: 76 },
+      { genre: "pierre", x: 2824, y: 238, largeur: 60 },
+      { genre: "pierre", x: 2912, y: 190, largeur: 58 },
       { genre: "pierre", x: 3420, y: 296, largeur: 56 },
       { genre: "touffe", x: 3538, y: 298, largeur: 54 },
       { genre: "touffe", x: 3654, y: 292, largeur: 54 },
-      { genre: "tronc", x: 3772, y: 266, largeur: 62, dy: 34, periode: 4.4 },
+      { genre: "tronc", x: 3772, y: 272, largeur: 64, dy: 14, periode: 3.4 },
       { genre: "pierre", x: 3896, y: 238, largeur: 60 },
       { genre: "pierre", x: 4022, y: 262, largeur: 60 },
       { genre: "touffe", x: 4146, y: 296, largeur: 54 },
-      { genre: "tronc", x: 4342, y: 300, largeur: 74, dx: 76, periode: 5.4 },
-      { genre: "pierre", x: 4560, y: 294, largeur: 66 },
+      { genre: "tronc", x: 4262, y: 294, largeur: 76, dy: 12, periode: 3.2 },
+      { genre: "tronc", x: 4400, y: 292, largeur: 76, dy: 14, periode: 2.8 },
+      { genre: "pierre", x: 4538, y: 294, largeur: 90 },
     ],
     lumieres: [
       ...ligne(250, 272, 4), ...arc(625, 220), ...arc(792, 236), ...ligne(1090, 272, 4), ...arc(1337, 236), ...ligne(1450, 272, 3),
-      ...arc(1630, 236), ...arc(1757, 232), ...arc(1882, 226), ...arc(2010, 228), ...arc(2136, 232), ...arc(2260, 230), ...ligne(2470, 252, 4, 60),
-      ...arc(2868, 192, 1), ...ligne(3120, 272, 4), ...arc(3390, 236), ...arc(3508, 232), ...arc(3623, 228), ...arc(3803, 178, 1), ...arc(3989, 184),
-      ...arc(4115, 214), ...ligne(4290, 252, 4, 52), ...arc(4658, 236), ...ligne(4740, 272, 4), ...arc(5005, 220), ...ligne(5080, 196, 3),
+      ...arc(1630, 236), ...arc(1757, 232), ...arc(1882, 226), ...arc(2010, 228), ...arc(2136, 232), ...arc(2260, 230), ...arc(2402, 232), ...arc(2540, 226), ...arc(2678, 226),
+      ...arc(2854, 192, 1), ...ligne(3120, 272, 4), ...arc(3390, 236), ...arc(3508, 232), ...arc(3623, 228), ...arc(3803, 188, 1), ...arc(3989, 184),
+      ...arc(4115, 214), ...arc(4231, 230), ...arc(4369, 228), ...arc(4507, 228), ...arc(4658, 236), ...ligne(4740, 272, 4), ...arc(5005, 220), ...ligne(5080, 196, 3),
     ],
     rouleaux: [
       { id: "lampe", x: 993, y: 206 },
-      { id: "boue", x: 2954, y: 156 },
+      { id: "boue", x: 2940, y: 156 },
       { id: "promesse", x: 3926, y: 178 },
     ],
     doutes: [
       { de: 1080, a: 1270, y: 300 },
-      { de: 1440, a: 1570, y: 300, niveau: 2 },
       { de: 3190, a: 3330, y: 300 },
       { de: 4740, a: 4930, y: 300 },
       { de: 5070, a: 5150, y: 224, niveau: 1 },
@@ -175,15 +175,12 @@ export const PARCOURS: Partial<Record<Etape, Parcours>> = {
   },
 };
 
-export interface Commandes { gauche: boolean; droite: boolean; saut: boolean }
-
 export interface Partie {
   temps: number;
   x: number;
   y: number;
   vx: number;
   vy: number;
-  sens: 1 | -1;
   auSol: boolean;
   dansBoue: boolean;
   /** Rang de l'appui sous les pieds, ou -1. */
@@ -196,9 +193,11 @@ export interface Partie {
   invincible: number;
   /** Secondes de lumière restantes. */
   lampe: number;
-  /** Le dernier endroit sûr, où Secourable ramène le pèlerin. */
+  /** Le dernier endroit sûr, au bord du prochain saut, où Secourable ramène le pèlerin. */
   abri: { x: number; y: number };
   secours: number;
+  /** Ramené à l'abri, le pèlerin attend le prochain saut pour repartir. */
+  attend: boolean;
   coeurs: number;
   /** Combien de fois le pèlerin s'est relevé après avoir perdu tous ses cœurs. */
   releves: number;
@@ -215,9 +214,9 @@ export type Evenement =
 
 export function commencer(parcours: Parcours, niveau: Niveau): Partie {
   return {
-    temps: 0, x: parcours.depart, y: 300, vx: 0, vy: 0, sens: 1, auSol: true, dansBoue: false, appui: -1,
+    temps: 0, x: parcours.depart, y: 300, vx: 0, vy: 0, auSol: true, dansBoue: false, appui: -1,
     enfonces: parcours.appuis.map(() => 0), sursis: 0, memoireSaut: 0, sautAvant: false, invincible: 0, lampe: 0,
-    abri: { x: parcours.depart, y: 300 }, secours: 0, coeurs: REGLES[niveau].coeurs, releves: 0,
+    abri: { x: parcours.depart, y: 300 }, secours: 0, attend: false, coeurs: REGLES[niveau].coeurs, releves: 0,
     lumieres: parcours.lumieres.map(() => false), rouleaux: parcours.rouleaux.map(() => false),
     dissipes: parcours.doutes.map(() => false), rencontres: parcours.rencontres.map(() => false), finie: null,
   };
@@ -226,7 +225,7 @@ export function commencer(parcours: Parcours, niveau: Niveau): Partie {
 /** Repart du dernier abri, avec tous ses cœurs. */
 export function relever(partie: Partie, niveau: Niveau) {
   Object.assign(partie, {
-    ...partie.abri, vx: 0, vy: 0, auSol: true, dansBoue: false, appui: -1, secours: 0, invincible: 2 * INVINCIBLE,
+    ...partie.abri, vx: 0, vy: 0, auSol: true, dansBoue: false, appui: -1, secours: 0, attend: true, invincible: INVINCIBLE,
     coeurs: REGLES[niveau].coeurs, releves: partie.releves + 1, finie: null,
   });
 }
@@ -235,7 +234,7 @@ export function relever(partie: Partie, niveau: Niveau) {
 export function placeAppui(appui: Appui, enfonce: number, temps: number, niveau: Niveau) {
   if (appui.genre !== "tronc") return { x: appui.x, y: appui.y + enfonce };
   const phase = Math.sin((temps * REGLES[niveau].tronc * 2 * Math.PI) / (appui.periode ?? 5));
-  return { x: appui.x + (appui.dx ?? 0) * phase, y: appui.y + (appui.dy ?? 0) * phase };
+  return { x: appui.x, y: appui.y + (appui.dy ?? 0) * phase };
 }
 
 export function placeDoute(doute: Doute, temps: number, niveau: Niveau) {
@@ -248,8 +247,8 @@ export const doutePresent = (doute: Doute, niveau: Niveau) => niveau >= (doute.n
 
 const approcher = (valeur: number, but: number, pas: number) => (valeur < but ? Math.min(but, valeur + pas) : Math.max(but, valeur - pas));
 
-/** Fait passer un pas de temps. Modifie la partie et rend ce qui vient d'arriver. */
-export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, commandes: Commandes): Evenement[] {
+/** Fait passer un pas de temps ; `saut` dit si le joueur appuie. Modifie la partie et rend ce qui vient d'arriver. */
+export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, saut: boolean): Evenement[] {
   const evenements: Evenement[] = [];
   if (partie.finie) return evenements;
   const p = partie;
@@ -268,18 +267,19 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
   // Secourable tend la main : rien d'autre ne bouge pour le pèlerin.
   if (p.secours > 0) {
     p.secours = Math.max(0, p.secours - PAS);
-    p.sautAvant = commandes.saut;
+    p.sautAvant = saut;
     return evenements;
   }
 
   // Marche
-  const direction = Number(commandes.droite) - Number(commandes.gauche);
-  if (direction !== 0) p.sens = direction > 0 ? 1 : -1;
-  p.vx = approcher(p.vx, direction * (p.dansBoue ? VITESSE_BOUE : VITESSE), ACCELERATION * PAS);
+  const appuie = saut && !p.sautAvant;
+  if (appuie) p.attend = false;
+  if (p.attend) p.invincible = INVINCIBLE;
+  p.vx = approcher(p.vx, p.attend ? 0 : p.dansBoue ? VITESSE_BOUE : regles.vitesse, ACCELERATION * PAS);
 
   // Saut
   p.sursis = p.auSol || p.dansBoue ? SURSIS : Math.max(0, p.sursis - PAS);
-  p.memoireSaut = commandes.saut && !p.sautAvant ? MEMOIRE_SAUT : Math.max(0, p.memoireSaut - PAS);
+  p.memoireSaut = appuie ? MEMOIRE_SAUT : Math.max(0, p.memoireSaut - PAS);
   if (p.memoireSaut > 0 && p.sursis > 0) {
     p.vy = -(p.dansBoue ? SAUT_BOUE : SAUT);
     p.memoireSaut = 0;
@@ -288,22 +288,17 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
     p.dansBoue = false;
     p.appui = -1;
     evenements.push({ genre: "saut" });
-  } else if (!commandes.saut && p.sautAvant && p.vy < 0) p.vy *= SAUT_COUPE;
-  p.sautAvant = commandes.saut;
+  }
+  p.sautAvant = saut;
 
   // Le tronc emporte celui qu'il porte.
-  if (p.appui >= 0) {
-    const appui = parcours.appuis[p.appui];
-    const ici = placeAppui(appui, p.enfonces[p.appui], p.temps, niveau);
-    p.x += ici.x - placeAppui(appui, p.enfonces[p.appui], avant, niveau).x;
-    p.y = ici.y;
-  }
+  if (p.appui >= 0) p.y = placeAppui(parcours.appuis[p.appui], p.enfonces[p.appui], p.temps, niveau).y;
 
-  // Déplacement de côté, arrêté par les marches du sol
-  p.x = Math.max(demi, Math.min(parcours.fin - demi, p.x + p.vx * PAS));
+  // Marche, arrêtée par les marches du sol jusqu'au prochain saut
+  p.x += p.vx * PAS;
   for (const sol of parcours.sols) {
     if (p.y <= sol.y + 1 || !surUnAppui(sol.largeur, sol.x)) continue;
-    p.x = p.x < sol.x + sol.largeur / 2 ? sol.x - demi : sol.x + sol.largeur + demi;
+    p.x = sol.x - demi;
     p.vx = 0;
   }
 
@@ -324,7 +319,7 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
         p.y = sol.y;
         p.vy = 0;
         p.auSol = true;
-        p.abri = { x: Math.max(sol.x + 24, Math.min(sol.x + sol.largeur - 24, p.x)), y: sol.y };
+        p.abri = { x: Math.max(sol.x + demi, Math.min(sol.x + sol.largeur - demi, p.x)), y: sol.y };
       }
     }
     if (!p.auSol) {
@@ -338,7 +333,7 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
         p.vy = 0;
         p.auSol = true;
         p.appui = i;
-        if (appui.genre === "pierre") p.abri = { x: ici.x + appui.largeur / 2, y: ici.y };
+        if (appui.genre === "pierre") p.abri = { x: ici.x + appui.largeur - demi, y: ici.y };
       });
     }
     if (!p.auSol && p.y >= BOUE) {
@@ -359,7 +354,7 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
   };
 
   if (p.dansBoue && p.y > BOUE + NOYADE) {
-    Object.assign(p, { ...p.abri, vx: 0, vy: 0, dansBoue: false, auSol: true, appui: -1, secours: DUREE_SECOURS });
+    Object.assign(p, { ...p.abri, vx: 0, vy: 0, dansBoue: false, auSol: true, appui: -1, secours: DUREE_SECOURS, attend: true });
     evenements.push({ genre: "secours" });
     perdreCoeur();
     return evenements;
@@ -391,8 +386,9 @@ export function avancer(partie: Partie, parcours: Parcours, niveau: Niveau, comm
       p.dissipes[i] = true;
       evenements.push({ genre: "dissipe" });
     } else if (p.invincible === 0 && proche(x, doute.y - 13, 9)) {
-      p.vx = p.x < x ? -220 : 220;
-      p.vy = -230;
+      // Le choc l'arrête un instant, sans le jeter dans la boue.
+      p.vx = 0;
+      p.vy = -170;
       p.auSol = false;
       p.appui = -1;
       evenements.push({ genre: "touche" });

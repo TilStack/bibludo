@@ -272,7 +272,6 @@ function chretien(c: Contexte, { partie: p, x, y, temps }: Vue) {
   const rebond = marche ? Math.abs(Math.cos(x / 9)) * 2 : p.auSol ? Math.sin(temps * 2.4) * 0.6 : 0;
   c.save();
   c.translate(x, y);
-  c.scale(p.sens, 1);
   // Jambes
   trait(c, [-2, -13, -2 - pas * 7, -2], 6, "#5b3a22");
   trait(c, [3, -13, 3 + pas * 7, -2], 6, "#74492a");
@@ -327,8 +326,8 @@ function dessinerEffet(c: Contexte, effet: Effet, temps: number) {
   c.globalAlpha = 1;
 }
 
-/** Bord gauche de l'image : le pèlerin est un peu à gauche, pour voir venir. */
-export const cadrer = (x: number, largeur: number, fin: number) => Math.max(0, Math.min(fin - largeur, x - largeur * 0.36));
+/** Bord gauche de l'image : le pèlerin est à gauche, pour voir venir. */
+export const cadrer = (x: number, largeur: number, fin: number) => Math.max(0, Math.min(fin - largeur, x - largeur * 0.27));
 
 export function dessiner(c: Contexte, vue: Vue) {
   const { parcours, partie, niveau, x, y, largeur, calme } = vue;

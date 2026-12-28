@@ -1,8 +1,8 @@
 "use client";
 
-import { type PointerEvent, useEffect, useEffectEvent, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
-  avancer, calculerPoints, type Commandes, commencer, ETAPES, type Evenement, HAUTEUR_MONDE, PARCOURS, PAS, type Partie as UnePartie, REGLES,
+  avancer, calculerPoints, commencer, ETAPES, type Evenement, HAUTEUR_MONDE, PARCOURS, PAS, type Partie as UnePartie, REGLES,
   relever, scoreMaximum,
 } from "@/lib/pelerin";
 import type { Niveau } from "@/lib/quiz";
@@ -32,9 +32,7 @@ const DENSITE_MAXIMUM = 2;
 /** Le temps de lire une phrase, en secondes. */
 const lecture = (texte: string) => Math.min(9, 3 + texte.length * (/\p{Script=Han}/u.test(texte) ? 0.12 : 0.045));
 
-const TOUCHES: Record<string, keyof Commandes> = {
-  ArrowLeft: "gauche", KeyA: "gauche", ArrowRight: "droite", KeyD: "droite", ArrowUp: "saut", KeyW: "saut", Space: "saut",
-};
+const TOUCHES_SAUT = ["Space", "ArrowUp", "KeyW"];
 
 export interface Verset { id: string; texte: string; reference: string }
 type Phase = "pret" | "jeu" | "pause" | "perdu" | "arrivee";
@@ -56,6 +54,7 @@ const mesurer = (partie: UnePartie) => ({
   lumieres: partie.lumieres.filter(Boolean).length,
   rouleaux: parcours.rouleaux.filter((_, i) => partie.rouleaux[i]).map((r) => r.id),
   points: calculerPoints(partie),
+  attend: partie.attend,
 });
 
 function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niveau: Niveau; premiere: boolean; rejouer: () => void }) {
@@ -68,7 +67,8 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
   const [releve, setReleve] = useState(false);
 
   const partie = useRef<UnePartie | null>(null);
-  const commandes = useRef<Commandes>({ gauche: false, droite: false, saut: false });
+  /** Vrai depuis que le joueur a touché l'écran, jusqu'au pas de calcul qui en tient compte. */
+  const saut = useRef(false);
   const effets = useRef<Effet[]>([]);
   const finBulle = useRef(0);
   /** Une phrase qui attend la fin du verset affiché. */
@@ -152,9 +152,10 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
 
   const passer = useEffectEvent(() => {
     const p = (partie.current ??= commencer(parcours, niveau));
-    const evenements = avancer(p, parcours, niveau, commandes.current);
+    const evenements = avancer(p, parcours, niveau, saut.current);
+    saut.current = false;
     evenements.forEach((evenement) => reagir(evenement, p));
-    if (evenements.length > 0) setMesures(mesurer(p));
+    if (evenements.length > 0 || p.attend !== mesures.attend) setMesures(mesurer(p));
     if (bulle && p.temps > finBulle.current) {
       if (suivante.current) dire(suivante.current);
       else setBulle(null);
@@ -214,49 +215,32 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     };
   }, [enJeu, phase, niveau]);
 
-  const lacher = () => { commandes.current = { gauche: false, droite: false, saut: false }; };
-
+  // Toucher n'importe où fait sauter, sauf sur un bouton ou un lien.
   useEffect(() => {
     if (phase !== "jeu") return;
-    const arreter = () => {
-      lacher();
-      setPhase("pause");
-    };
+    const surBouton = (e: Event) => e.target instanceof Element && e.target.closest("button, a") !== null;
+    const arreter = () => setPhase("pause");
+    const toucher = (e: PointerEvent) => { if (e.button === 0 && !surBouton(e)) saut.current = true; };
     const appuyer = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.code === "KeyP" || e.code === "Escape") return arreter();
-      const commande = TOUCHES[e.code];
-      // Espace garde son rôle sur un bouton choisi au clavier.
-      if (!commande || (e.code === "Space" && e.target instanceof HTMLElement && e.target.closest("button, a"))) return;
+      if (!TOUCHES_SAUT.includes(e.code) || (e.code === "Space" && surBouton(e))) return;
       e.preventDefault();
-      commandes.current[commande] = true;
-    };
-    const relacher = (e: KeyboardEvent) => {
-      const commande = TOUCHES[e.code];
-      if (commande) commandes.current[commande] = false;
+      if (!e.repeat) saut.current = true;
     };
     const surOnglet = () => { if (document.hidden) arreter(); };
+    addEventListener("pointerdown", toucher);
     addEventListener("keydown", appuyer);
-    addEventListener("keyup", relacher);
     addEventListener("blur", arreter);
     document.addEventListener("visibilitychange", surOnglet);
     return () => {
+      removeEventListener("pointerdown", toucher);
       removeEventListener("keydown", appuyer);
-      removeEventListener("keyup", relacher);
       removeEventListener("blur", arreter);
       document.removeEventListener("visibilitychange", surOnglet);
-      lacher();
+      saut.current = false;
     };
   }, [phase]);
-
-  /** Le pouce peut glisser d'une flèche à l'autre sans se lever. */
-  const marcher = (e: PointerEvent<HTMLDivElement>) => {
-    const cadre = e.currentTarget.getBoundingClientRect();
-    const versLaDroite = e.clientX > cadre.left + cadre.width / 2;
-    commandes.current = { ...commandes.current, gauche: !versLaDroite, droite: versLaDroite };
-  };
-  const arreterMarche = () => { commandes.current = { ...commandes.current, gauche: false, droite: false }; };
-  const sauter = (saut: boolean) => { commandes.current = { ...commandes.current, saut }; };
 
   function reprendre() {
     if (phase === "perdu") {
@@ -302,7 +286,7 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
     );
   }
 
-  const { coeurs, lumieres, rouleaux, points } = mesures;
+  const { coeurs, lumieres, rouleaux, points, attend } = mesures;
   if (phase === "arrivee") {
     const trouves = [...versets.filter((v) => v.id === "repos" || v.id === "porte"), ...rouleaux.map(verset)];
     return (
@@ -352,6 +336,7 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
               </p>
             )}
           </div>
+          {attend && phase === "jeu" && <p className="pelerin-repartir">{t.repartir}</p>}
           {phase !== "jeu" && (
             <div className="pelerin-arret">
               <section>
@@ -366,33 +351,6 @@ function Partie({ versets, niveau, premiere, rejouer }: { versets: Verset[]; niv
               </section>
             </div>
           )}
-        </div>
-        <div className="pelerin-touches" onContextMenu={(e) => e.preventDefault()}>
-          <div
-            className="pelerin-fleches"
-            onPointerDown={(e) => {
-              e.currentTarget.setPointerCapture(e.pointerId);
-              marcher(e);
-            }}
-            onPointerMove={(e) => { if (e.currentTarget.hasPointerCapture(e.pointerId)) marcher(e); }}
-            onPointerUp={arreterMarche} onPointerCancel={arreterMarche}
-          >
-            {([["gauche", "M26 8L12 20l14 12"], ["droite", "M14 8l14 12-14 12"]] as const).map(([sens, trace]) => (
-              <button key={sens} type="button" tabIndex={-1} aria-label={t[sens]}>
-                <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d={trace} /></svg>
-              </button>
-            ))}
-          </div>
-          <button
-            type="button" tabIndex={-1} className="pelerin-saut"
-            onPointerDown={(e) => {
-              e.currentTarget.setPointerCapture(e.pointerId);
-              sauter(true);
-            }}
-            onPointerUp={() => sauter(false)} onPointerCancel={() => sauter(false)}
-          >
-            {t.sauter}
-          </button>
         </div>
       </div>
     </PageJeu>
