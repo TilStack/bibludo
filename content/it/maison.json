@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "Idolatria", "objet": "Vitello d'oro", "reference": "1 Giovanni 5:21", "verset": "Figliuoletti, guardatevi dagl'idoli."},
+  {"id": "ivresse", "nom": "Ubriachezza", "objet": "Bottiglia di vino", "reference": "Efesini 5:18", "verset": "E non v'inebriate di vino; esso porta alla dissolutezza; ma siate ripieni dello Spirito…"},
+  {"id": "orgueil", "nom": "Superbia", "objet": "Pavone", "reference": "Proverbi 16:18", "verset": "La superbia precede la rovina, e l'alterezza dello spirito precede la caduta."},
+  {"id": "avarice", "nom": "Amore del denaro", "objet": "Sacco di denaro", "reference": "Ebrei 13:5", "verset": "Non siate amanti del danaro, siate contenti delle cose che avete…"},
+  {"id": "colere", "nom": "Ira", "objet": "Fiamma", "reference": "Efesini 4:31", "verset": "Sia tolta via da voi ogni amarezza, ogni cruccio ed ira e clamore e parola offensiva con ogni sorta di malignità."},
+  {"id": "mensonge", "nom": "Menzogna", "objet": "Maschera", "reference": "Efesini 4:25", "verset": "Perciò, bandita la menzogna, ognuno dica la verità al suo prossimo…"},
+  {"id": "divination", "nom": "Divinazione", "objet": "Sfera di cristallo", "reference": "Deuteronomio 18:10", "verset": "Non si trovi in mezzo a te […] chi eserciti la divinazione, né pronosticatore, né augure, né mago…"},
+  {"id": "regard", "nom": "Immagini cattive", "objet": "Telefono dall'occhio rosso", "reference": "Salmo 101:3", "verset": "Non mi proporrò cosa alcuna scellerata…"},
+  {"id": "vol", "nom": "Furto", "objet": "Forziere rubato", "reference": "Efesini 4:28", "verset": "Chi rubava non rubi più, ma s'affatichi piuttosto a lavorare onestamente…"},
+  {"id": "paresse", "nom": "Pigrizia", "objet": "Ragnatela", "reference": "Ecclesiaste 10:18", "verset": "Per la pigrizia sprofonda il soffitto; per la rilassatezza delle mani piove in casa."},
+  {"id": "rancune", "nom": "Rancore", "objet": "Cuore di pietra", "reference": "Colossesi 3:13", "verset": "Come il Signore vi ha perdonati, così fate anche voi."},
+  {"id": "tentation", "nom": "Tentazione", "objet": "Serpente", "reference": "Giacomo 4:7", "verset": "Sottomettetevi dunque a Dio; ma resistete al diavolo, ed egli fuggirà da voi."},
+  {"id": "bible", "nom": "Parola di Dio", "objet": "Bibbia", "reference": "Salmo 119:105", "verset": "La tua parola è una lampada al mio piè ed una luce sul mio sentiero."},
+  {"id": "lampe", "nom": "Luce", "objet": "Lanterna", "reference": "Matteo 5:15", "verset": "… anzi la si mette sul candeliere ed ella fa lume a tutti quelli che sono in casa."},
+  {"id": "pain", "nom": "Pane quotidiano", "objet": "Cesto di pane", "reference": "Matteo 6:11", "verset": "Dacci oggi il nostro pane cotidiano…"},
+  {"id": "croix", "nom": "Salvezza", "objet": "Croce", "reference": "1 Corinzi 1:18", "verset": "… per noi che siam sulla via della salvazione, è la potenza di Dio…"},
+  {"id": "colombe", "nom": "Pace dello Spirito", "objet": "Colomba", "reference": "Matteo 3:16", "verset": "… egli vide lo Spirito di Dio scendere come una colomba e venir sopra lui."},
+  {"id": "harpe", "nom": "Lode", "objet": "Arpa", "reference": "Salmo 33:2", "verset": "Celebrate l'Eterno con la cetra…"},
+  {"id": "cruche", "nom": "Acqua viva", "objet": "Brocca d'acqua", "reference": "Giovanni 4:14", "verset": "… ma chi beve dell'acqua che io gli darò, non avrà mai più sete…"},
+  {"id": "amour", "nom": "Amore per gli altri", "objet": "Cuore rosso", "reference": "Giovanni 13:35", "verset": "Da questo conosceranno tutti che siete miei discepoli, se avete amore gli uni per gli altri."}
+]

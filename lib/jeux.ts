@@ -36,6 +36,7 @@ export const JEUX: Jeu[] = [
   { id: "voyages-paul", type: "Réflexion", teinte: "#e2f3f0", lien: "/jeux/voyages-paul" },
   { id: "mot-du-jour", type: "Mots", teinte: "#dfeaff", lien: "/jeux/mot-du-jour" },
   { id: "arche", type: "Réflexion", teinte: "#d3eef0", lien: "/jeux/arche" },
+  { id: "maison", type: "Réflexion", teinte: "#e9e2f7", lien: "/jeux/maison" },
   { id: "jericho", type: "Mémoire", teinte: "#fbe6c4", lien: "/jeux/jericho" },
   { id: "visee", type: "Adresse", teinte: "#e6f3d8", lien: "/jeux/visee" },
   { id: "peche", type: "Adresse", teinte: "#d6eef6", lien: "/jeux/peche" },

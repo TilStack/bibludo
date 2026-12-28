@@ -119,6 +119,11 @@ export const fr = {
       texte: "Chaque animal a sa forme. Fais-les tous entrer.",
       description: "Un casse-tête\u00a0: tourne et range les animaux dans l'arche de Noé, sans laisser une seule place vide.",
     },
+    "maison": {
+      nom: "La maison sainte",
+      texte: "Tourne la maison, trouve ce qui n'y a pas sa place, et retire-le.",
+      description: "Une maison en 3D à tourner dans tous les sens\u00a0: trouve les péchés cachés, touche-les pour les retirer, et garde ta maison sainte.",
+    },
   },
 
   site: {
@@ -721,6 +726,50 @@ export const fr = {
     fin: (n: number, total: number) => `${pluriel(n, "bon ballon éclaté", "bons ballons éclatés")} sur ${total}`,
     recit: "«\u00a0Nous renversons les raisonnements et toute hauteur qui s'élève contre la connaissance de Dieu.\u00a0»",
     reference: "2 Corinthiens 10.5",
+  },
+  maison: {
+    attente: "On ouvre les volets…",
+    titre: "Garde ta maison sainte",
+    consigne: "Cette maison, c'est ta vie. Retire ce qui la salit, garde ce qui est à Dieu.",
+    /** Une règle par niveau. */
+    depart: [
+      "Fais tourner la maison avec le doigt et touche ce qu'il faut retirer. La liste t'aide à chercher.",
+      "Plus d'objets, et pas de liste. Regarde derrière, dessus, et même sous le jardin.",
+      "Douze objets très bien cachés. Trouve-les tous avant la nuit.",
+    ],
+    commencer: "Entrer",
+    sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",
+    aide: "Glisse pour tourner, écarte deux doigts pour t'approcher, touche pour retirer.",
+    scene: "La maison en 3D. Flèches\u00a0: tourner. Plus et moins\u00a0: s'approcher ou reculer. Espace\u00a0: passer d'un objet visible à l'autre. Entrée\u00a0: retirer l'objet.",
+    commandes: "Tourner la maison",
+    gestes: {
+      gauche: "Tourner à gauche",
+      droite: "Tourner à droite",
+      haut: "Basculer vers le haut",
+      bas: "Basculer vers le bas",
+      plus: "S'approcher",
+      moins: "Reculer",
+      droit: "Remettre la maison droite",
+    },
+    liste: "Ce qu'il faut retirer",
+    compte: (n: number, total: number) => `${pluriel(n, "objet retiré", "objets retirés")} sur ${total}`,
+    vies: (n: number, total: number) => `${pluriel(n, "vie", "vies")} sur ${total}`,
+    nuit: (temps: string) => `Avant la nuit\u00a0: ${temps}`,
+    retire: (nom: string) => `${nom}\u00a0: dehors\u00a0!`,
+    /** `vie` : faux si l'objet avait déjà été touché. */
+    garder: (objet: string, vie: boolean) => `${objet}\u00a0: à garder\u00a0!${vie ? " Une vie de moins." : ""}`,
+    vise: (objet: string) => `${objet}. Entrée pour retirer.`,
+    rienEnVue: "Aucun objet visible de ce côté. Tourne la maison.",
+    lampe: (points: number) => `Éclairer (-\u00a0${points} points)`,
+    lampeAllumee: "La lampe éclaire un objet à retirer. Touche-le\u00a0!",
+    propre: "Ta maison est propre\u00a0!",
+    plusDeVies: "Plus de vies",
+    tombee: "La nuit est tombée",
+    reste: "Il restait dans la maison\u00a0:",
+    remplir: "Jésus parle d'une maison «\u00a0vide, balayée et ornée\u00a0», où le mal revient s'installer (Matthieu 12.44-45). Ne laisse pas la tienne vide\u00a0: remplis-la de la Parole de Dieu.",
+    fin: (n: number, total: number) => `${pluriel(n, "objet retiré", "objets retirés")} sur ${total}`,
+    recit: "«\u00a0Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous…\u00a0?\u00a0»",
+    reference: "1 Corinthiens 6.19",
   },
 
   jericho: {

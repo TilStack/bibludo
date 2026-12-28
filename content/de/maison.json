@@ -1,0 +1,22 @@
+[
+  {"id": "idole", "nom": "Götzendienst", "objet": "Goldenes Kalb", "reference": "1. Johannes 5,21", "verset": "Kindlein, hütet euch vor den Abgöttern!"},
+  {"id": "ivresse", "nom": "Trunkenheit", "objet": "Weinflasche", "reference": "Epheser 5,18", "verset": "Und saufet euch nicht voll Wein, daraus ein unordentlich Wesen folgt, sondern werdet voll Geistes…"},
+  {"id": "orgueil", "nom": "Hochmut", "objet": "Pfau", "reference": "Sprüche 16,18", "verset": "… und Hochmut kommt vor dem Fall."},
+  {"id": "avarice", "nom": "Geldgier", "objet": "Geldsack", "reference": "Hebräer 13,5", "verset": "Der Wandel sei ohne Geiz; und laßt euch genügen an dem, was da ist."},
+  {"id": "colere", "nom": "Zorn", "objet": "Flamme", "reference": "Epheser 4,31", "verset": "Alle Bitterkeit und Grimm und Zorn und Geschrei und Lästerung sei ferne von euch samt aller Bosheit."},
+  {"id": "mensonge", "nom": "Lüge", "objet": "Maske", "reference": "Epheser 4,25", "verset": "Darum leget die Lüge ab und redet die Wahrheit, ein jeglicher mit seinem Nächsten…"},
+  {"id": "divination", "nom": "Wahrsagerei", "objet": "Kristallkugel", "reference": "5. Mose 18,10", "verset": "… daß nicht jemand unter dir gefunden werde, […] ein Weissager oder Tagewähler […] oder ein Zauberer…"},
+  {"id": "regard", "nom": "Böse Bilder", "objet": "Handy mit rotem Auge", "reference": "Psalm 101,3", "verset": "Ich nehme mir keine böse Sache vor…"},
+  {"id": "vol", "nom": "Diebstahl", "objet": "Gestohlene Truhe", "reference": "Epheser 4,28", "verset": "Wer gestohlen hat der stehle nicht mehr, sondern arbeite…"},
+  {"id": "paresse", "nom": "Faulheit", "objet": "Spinnennetz", "reference": "Prediger 10,18", "verset": "Denn durch Faulheit sinken die Balken, und durch lässige Hände wird das Haus triefend."},
+  {"id": "rancune", "nom": "Groll", "objet": "Herz aus Stein", "reference": "Kolosser 3,13", "verset": "… gleichwie Christus euch vergeben hat, also auch ihr."},
+  {"id": "tentation", "nom": "Versuchung", "objet": "Schlange", "reference": "Jakobus 4,7", "verset": "So seid nun Gott untertänig. Widerstehet dem Teufel, so flieht er von euch…"},
+  {"id": "bible", "nom": "Gottes Wort", "objet": "Bibel", "reference": "Psalm 119,105", "verset": "Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege."},
+  {"id": "lampe", "nom": "Licht", "objet": "Laterne", "reference": "Matthäus 5,15", "verset": "… sondern auf einen Leuchter; so leuchtet es denn allen, die im Hause sind."},
+  {"id": "pain", "nom": "Tägliches Brot", "objet": "Brotkorb", "reference": "Matthäus 6,11", "verset": "Unser täglich Brot gib uns heute."},
+  {"id": "croix", "nom": "Rettung", "objet": "Kreuz", "reference": "1. Korinther 1,18", "verset": "… uns aber, die wir selig werden, ist's eine Gotteskraft."},
+  {"id": "colombe", "nom": "Friede des Geistes", "objet": "Taube", "reference": "Matthäus 3,16", "verset": "Und er sah den Geist Gottes gleich als eine Taube herabfahren…"},
+  {"id": "harpe", "nom": "Lobpreis", "objet": "Harfe", "reference": "Psalm 33,2", "verset": "Danket dem HERRN mit Harfen…"},
+  {"id": "cruche", "nom": "Lebendiges Wasser", "objet": "Wasserkrug", "reference": "Johannes 4,14", "verset": "… wer aber von dem Wasser trinken wird, das ich ihm gebe, den wird ewiglich nicht dürsten…"},
+  {"id": "amour", "nom": "Nächstenliebe", "objet": "Rotes Herz", "reference": "Johannes 13,35", "verset": "Dabei wird jedermann erkennen, daß ihr meine Jünger seid, so ihr Liebe untereinander habt."}
+]

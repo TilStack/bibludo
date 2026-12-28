@@ -941,6 +941,55 @@ h1:focus { outline: none; }
   .peche-bas .bouton, .jericho-bas .bouton { flex: 1; }
 }
 
+/* La maison sainte : le bilan est celui de la pêche, les cœurs ceux des ballons */
+.page-maison { --fond: #e9e2f7; --vague1: #bfe0b4; --vague2: #8cc67f; }
+[data-theme="sombre"] .page-maison { --fond: #1d1f4a; --vague1: #24504f; --vague2: #2a6550; }
+.maison-cadre { position: relative; height: clamp(420px, 100svh - 390px, 680px); border-radius: 28px; overflow: hidden; background: radial-gradient(circle at 50% 40%, #fdf6ff, #cfc3ea); color: var(--nuit); }
+[data-theme="sombre"] .maison-cadre { background: radial-gradient(circle at 50% 40%, #6f72ad, #34386f); }
+.maison-scene { position: absolute; inset: 0; cursor: grab; }
+.maison-scene:active { cursor: grabbing; }
+.maison-scene:focus-visible { outline-offset: -4px; border-radius: 28px; }
+.maison-scene canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.maison-cadre .confettis { pointer-events: none; }
+.maison-consigne { position: absolute; left: 50%; bottom: 20px; translate: -50% 0; width: min(560px, 92%); padding: 20px 24px; border-radius: 26px; background: var(--pan); color: var(--encre); display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.maison-consigne strong { font: var(--gras) 25px/1.15 var(--titre); text-wrap: balance; }
+.maison-commandes { position: absolute; right: 12px; bottom: 12px; display: grid; gap: 6px; grid-template-areas: "moins haut plus" "gauche droit droite" ". bas ."; }
+.maison-commandes button { width: 46px; height: 46px; padding: 0; border-radius: 15px; background: rgb(255 255 255 / .82); color: var(--nuit); display: grid; place-items: center; touch-action: manipulation; }
+.maison-commandes button:active { background: var(--jaune); }
+.maison-commandes [data-geste="gauche"] { grid-area: gauche; }
+.maison-commandes [data-geste="droite"] { grid-area: droite; }
+.maison-commandes [data-geste="haut"] { grid-area: haut; }
+.maison-commandes [data-geste="bas"] { grid-area: bas; }
+.maison-commandes [data-geste="plus"] { grid-area: plus; }
+.maison-commandes [data-geste="moins"] { grid-area: moins; }
+.maison-commandes [data-geste="droit"] { grid-area: droit; }
+.maison-heure[data-presse] { color: var(--rouge); }
+[data-theme="sombre"] .maison-heure[data-presse] { color: var(--jaune); }
+.maison-bas { display: flex; align-items: stretch; gap: 14px; }
+.maison-bas .avis { flex: 1; }
+.maison-bas .avis cite { font-style: normal; white-space: nowrap; }
+.maison-liste { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.maison-liste li { min-width: 40px; padding: 6px 14px; border-radius: 14px; background: var(--pan); font-size: 16px; font-weight: 800; text-align: center; }
+.maison-liste li[data-trouve] { background: var(--vert); color: #fff; }
+.page-maison .peche-bilan { align-items: flex-start; }
+/* Sur téléphone, la liste est longue : le bouton passe avant elle. */
+.page-maison .peche-bilan ul { width: 100%; order: 1; margin-top: 12px; }
+@media (max-width: 700px) {
+  .page-maison .contenu { gap: 12px; padding-top: 12px; }
+  .maison-etat .titre-jeu { font-size: 25px; }
+  .maison-etat .progression { margin-top: 6px; font-size: 16px; }
+  .maison-cadre { height: clamp(330px, 100svh - 405px, 520px); margin: 0 -8px; border-radius: 22px; }
+  .maison-consigne { bottom: 10px; padding: 14px 16px; gap: 8px; font-size: 16px; }
+  .maison-consigne strong { font-size: 20px; }
+  .maison-commandes { grid-template-areas: "moins droit plus"; right: 8px; bottom: 8px; }
+  /* Le doigt fait déjà tourner la maison : les flèches prendraient la place des cachettes. */
+  .maison-commandes button:is([data-geste="gauche"], [data-geste="droite"], [data-geste="haut"], [data-geste="bas"]) { display: none; }
+  .maison-bas { flex-direction: column; gap: 10px; }
+  .maison-bas .avis { font-size: 16px; padding: 10px 14px; }
+  .maison-liste { gap: 6px; }
+  .maison-liste li { padding: 4px 10px; font-size: 15px; }
+}
+
 /* Éclate les ballons : le bilan et la barre du bas sont ceux de la pêche */
 .page-ballons { --fond: #d9efff; --vague1: #b5dfc0; --vague2: #7cc294; }
 [data-theme="sombre"] .page-ballons { --fond: #12224d; --vague1: #1c4a5a; --vague2: #1f5f58; }
