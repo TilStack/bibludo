@@ -4,6 +4,7 @@ import NextLink from "next/link";
 import { adresse, CODES, LANGUES } from "@/lib/langues";
 import type { Niveau } from "@/lib/quiz";
 import { changerReglages, decorActif, type Theme, useMonte, useReglages } from "@/lib/reglages";
+import { APPLI } from "@/lib/site";
 import { sonJuste } from "@/lib/son";
 import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
@@ -73,10 +74,12 @@ export function PageReglages() {
               onClick={() => { changerReglages({ son: !reglages.son }); sonJuste(); }}
             />
           </section>
-          <section>
-            <h2><Icone nom="mobile" taille={26} />{t.mobile}</h2>
-            <p>{t.mobileBientot}</p>
-          </section>
+          {!APPLI && (
+            <section>
+              <h2><Icone nom="mobile" taille={26} />{t.mobile}</h2>
+              <p>{t.mobileBientot}</p>
+            </section>
+          )}
           <section>
             <h2><Icone nom="bulle" taille={26} />{t.contacter}</h2>
             <div className="actions">

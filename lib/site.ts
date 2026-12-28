@@ -21,6 +21,12 @@ export const SITE = {
   },
 };
 
+/** Vrai dans l'application mobile, faux sur le site. */
+export const APPLI = Boolean(process.env.NEXT_PUBLIC_APPLI);
+
+/** Google Play et l'App Store refusent souvent les dons hors de leur paiement : ils restent sur le site. */
+export const DON = !APPLI;
+
 export const COMPTES_DON = [
   {
     id: "orange",

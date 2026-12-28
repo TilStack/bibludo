@@ -6,11 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "appli": "NEXT_PUBLIC_APPLI=1 next build && node scripts/preparer-appli.ts && cap sync android",
     "lint": "eslint",
     "test": "node --test tests/*.test.ts",
     "types": "tsc --noEmit"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/preferences": "^9.0.3",
     "@fontsource-variable/nunito": "^6.0.0",
     "@fontsource/lilita-one": "^6.0.0",
     "next": "16.5.3",
@@ -19,6 +24,7 @@
     "three": "^0.188.0"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

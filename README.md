@@ -18,6 +18,14 @@ npm run dev      # http://localhost:3000
 | `npm run types` | Vérification TypeScript |
 | `npm run lint` | ESLint |
 | `npm run build` | Version de production, entièrement statique |
+| `npm run appli` | Copie du site dans l'application Android |
+
+## Application mobile
+
+Le dossier `android/` contient l'application, faite avec Capacitor : elle embarque tout le site et fonctionne sans Internet. `npm run appli` la remet à jour après un changement du site (Node.js 24). À chaque envoi sur `main`, GitHub fabrique l'APK d'essai et l'essaie sur un téléphone virtuel (`.github/workflows/android.yml`).
+
+- **Numéro de version :** `versionCode` et `versionName`, dans `android/app/build.gradle`. `versionCode` doit augmenter à chaque envoi au Play Store.
+- **Clé de signature :** ne jamais la mettre dans le dépôt, qui est public.
 
 ## Langues
 
@@ -80,3 +88,7 @@ Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction e
 ## Données des joueurs
 
 Réglages, records, questions, grilles, personnages, affirmations, événements, paroles, versets, mots croisés, voyages, cartes, filets, ballons et airs déjà vus, ainsi que le mot du jour commencé et les jours réussis de suite, restent dans le `localStorage` du navigateur. Le site n'envoie rien : la page Contact et le partage du mot du jour ouvrent WhatsApp ou la messagerie du visiteur.
+
+Tout passe par `lib/stockage.ts`, avec des clés en `bibludo.` : ne pas utiliser `localStorage` ailleurs. Dans l'application mobile, chaque écriture est aussi copiée dans la mémoire native du téléphone, puis relue à l'ouverture.
+
+Pour les futurs comptes, `toutLire`, `toutRemplacer` et `fusionner` (`lib/fusion.ts`) sont prêts mais pas encore utilisés : à la connexion, on réunit les données de l'appareil et celles du compte (meilleurs records, série la plus avancée) ; à la déconnexion, on vide l'appareil. Une nouvelle sorte de clé doit avoir sa règle dans `fusionner`.

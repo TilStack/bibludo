@@ -1,5 +1,6 @@
 "use client";
 
+import { DON } from "@/lib/site";
 import { Icone, Logo } from "./Icones";
 import { Lien, useTextes } from "./Langue";
 import { Retour } from "./Retour";
@@ -23,7 +24,7 @@ export function EnTete({ titre = "Bibludo", retour, cafe = true, children }: Pro
         <span>{titre}</span>
       </Lien>
       {children}
-      {cafe && (
+      {DON && cafe && (
         <Lien href="/don" className={children ? "cafe cafe-court" : "cafe"} aria-label={t.cafe}>
           <Icone nom="tasse" taille={22} />
           <span>{t.cafe}</span>

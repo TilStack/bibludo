@@ -1,4 +1,4 @@
-import { adresse, CODES, LANGUE_PAR_DEFAUT } from "./langues";
+import { adresse, CODES, LANGUE_PAR_DEFAUT } from "./langues.ts";
 
 export const CLE_REGLAGES = "bibludo.reglages";
 
