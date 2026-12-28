@@ -39,6 +39,25 @@ test("les textes d'interface ont autant d'éléments dans chaque liste", () => {
   for (const langue of autres) assert.deepEqual(longueurs(TEXTES[langue]), longueurs(TEXTES[LANGUE_PAR_DEFAUT]), langue);
 });
 
+test("aucun indice ni aucune explication n'est resté dans la langue d'à côté", () => {
+  // Une phrase courte peut s'écrire pareil en espagnol et en italien.
+  const champs = ["indice", "explication", "contexte"];
+  const phrases = (valeur: unknown): string[] =>
+    Array.isArray(valeur) ? valeur.flatMap(phrases)
+    : typeof valeur === "object" && valeur !== null
+      ? Object.entries(valeur).flatMap(([cle, v]) => (typeof v === "string" ? (champs.includes(cle) && v.length > 40 ? [v] : []) : phrases(v)))
+    : [];
+  for (const nom of fichiers) {
+    const vues = new Map<string, string>();
+    for (const langue of CODES) {
+      for (const phrase of new Set(phrases(lireContenu(langue, nom)))) {
+        assert.ok(!vues.has(phrase), `${nom}, ${vues.get(phrase)} et ${langue} : ${phrase}`);
+        vues.set(phrase, langue);
+      }
+    }
+  }
+});
+
 test("le clavier des mots croisés a les vingt-six lettres", () => {
   // Le chinois n'en a pas : son clavier se compose avec les caractères de chaque grille.
   for (const langue of CODES.filter((code) => code !== "zh")) assert.equal([...TEXTES[langue].motsCroises.clavier].sort().join(""), "ABCDEFGHIJKLMNOPQRSTUVWXYZ", langue);

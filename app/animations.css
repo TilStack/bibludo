@@ -155,6 +155,7 @@
   .ballons-ciel li { animation: envol .7s calc(var(--rang) * .08s) ease-out backwards; }
   @keyframes envol { from { translate: 0 260px; } }
   .ballons-nuages { animation: derive 6s ease-in-out infinite alternate; }
+  .page-pierres [data-dernier] { animation: surgit .35s ease-out; }
   @keyframes derive { from { translate: -14px 0; } to { translate: 14px 0; } }
   .jericho-pierre { transition: translate .8s ease-in, rotate .8s ease-in, scale .8s ease-in; }
   .jericho-cors button { transition: translate .08s, background-color .1s; }

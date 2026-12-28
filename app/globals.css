@@ -577,6 +577,82 @@ h1:focus { outline: none; }
   .mots-libres button { min-height: 48px; padding: 0 16px; font-size: 18px; }
 }
 
+/* Pierres vivantes */
+.page-pierres { --fond: #f3e6d3; --vague1: #e2cba4; --vague2: #c9ab78; --cadre: #7b5a35; --case: #eadcc3; }
+[data-theme="sombre"] .page-pierres { --fond: #2a2440; --vague1: #44364d; --vague2: #5d4a52; --cadre: #17122b; --case: #cbb998; }
+.pierres-depart { display: flex; flex-direction: column; gap: 22px; max-width: 760px; }
+.pierres-depart div > p { margin-top: 10px; }
+.page-pierres cite { font-style: normal; font-weight: 800; white-space: nowrap; }
+.pierres-depart ul { margin: 0; padding: 20px 24px 20px 44px; border-radius: 24px; background: var(--pan); display: flex; flex-direction: column; gap: 10px; }
+.pierres-depart .actions { align-items: center; }
+.pierres-grand { min-height: 60px; }
+.pierres-duo { display: grid; grid-template-columns: minmax(0, 580px) minmax(0, 1fr); gap: 32px; align-items: start; }
+.pierres-plateau { scroll-margin-top: 110px; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px; padding: 12px; border-radius: 24px; background: var(--cadre); touch-action: manipulation; }
+.pierres-plateau button { position: relative; aspect-ratio: 1; padding: 0; border-radius: 8px; background: var(--case); color: var(--nuit); font: 800 13px/1 "Nunito Variable", sans-serif; display: grid; place-items: center; }
+.pierres-plateau button:focus-visible { outline: 3px solid #fff; outline-offset: 0; z-index: 1; }
+.pierres-plateau [data-prime="L2"] { background: #bfe0ee; }
+.pierres-plateau [data-prime="L3"] { background: #1f6a96; color: #fff; }
+.pierres-plateau [data-prime="M2"] { background: #f9c3ae; }
+.pierres-plateau [data-prime="M3"] { background: var(--rouge); color: #fff; }
+.pierres-plateau [data-prime="angulaire"] { background: var(--jaune); }
+.pierres-plateau [data-prime="angulaire"] svg { width: 80%; fill: var(--rouge); }
+.pierres-plateau [aria-current] { background: var(--jaune); color: var(--nuit); box-shadow: inset 0 0 0 3px var(--rouge); }
+.pierres-plateau [data-sens]::after { content: ""; border: 7px solid transparent; border-left: 10px solid var(--rouge); border-right: 0; }
+.pierres-plateau [data-sens="bas"]::after { rotate: 90deg; }
+.page-pierres [data-pierre] { position: relative; border-radius: 9px; background: #fffaf0; color: var(--nuit); box-shadow: inset 0 -4px 0 #d8c39a; font: var(--gras) 25px/1 var(--titre); display: grid; place-items: center; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.page-pierres [data-pierre] small { position: absolute; right: 4px; bottom: 6px; font: 800 11px/1 "Nunito Variable", sans-serif; }
+.page-pierres [data-pierre="posee"] { background: #fff0b8; box-shadow: inset 0 -4px 0 #e0b63c; touch-action: none; }
+.page-pierres [data-dernier] { background: #c9edd6; box-shadow: inset 0 -4px 0 #7fc79c; }
+.page-pierres [data-blanche] { background: #fff; box-shadow: inset 0 0 0 2px #9fb4cc, inset 0 -4px 0 #9fb4cc; }
+.pierres-cote { display: flex; flex-direction: column; gap: 16px; }
+.pierres-scores { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; }
+.pierres-scores > div { position: relative; min-height: 70px; padding: 10px 16px; border-radius: 18px; background: var(--pan); display: flex; flex-direction: column; justify-content: center; font-size: 16px; line-height: 1.2; }
+.pierres-scores strong { font: var(--gras) 28px/1.1 var(--titre); }
+.pierres-scores [data-tour] { background: var(--jaune); color: var(--nuit); }
+.pierres-scores .mascotte { position: absolute; right: 8px; bottom: 4px; width: auto; height: 62px; }
+.pierres-avis { min-height: 74px; padding: 12px 18px; border-radius: 18px; background: var(--pan); font-size: 17px; line-height: 1.3; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.pierres-avis[data-etat="juste"] { box-shadow: inset 6px 0 0 var(--vert); }
+.pierres-avis[data-etat="faux"] { box-shadow: inset 6px 0 0 var(--rouge); }
+.pierres-tresor { padding: 8px 12px; border-radius: 12px; background: var(--jaune); color: var(--nuit); font-size: 16px; }
+.pierres-tresor strong { display: block; }
+.pierres-main { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding: 10px; border-radius: 18px; background: var(--cadre); }
+.pierres-main button { aspect-ratio: 1; padding: 0; touch-action: none; }
+.pierres-main [data-pierre]:disabled { background: #0003; box-shadow: none; }
+.pierres-main [data-glisse] { opacity: .35; }
+.pierres-main [aria-pressed="true"] { translate: 0 -8px; background: var(--jaune); }
+.pierres-main button:focus-visible { outline-color: #fff; outline-offset: 0; }
+.pierres-cote .actions .bouton { flex: 1 1 auto; }
+.pierres-cote .bouton:disabled { opacity: .5; }
+.pierres-passer { padding: 22px; border-radius: 22px; background: var(--pan); display: flex; flex-direction: column; gap: 16px; text-align: center; }
+.pierres-passer strong { font: var(--gras) 24px/1.15 var(--titre); }
+.pierres-lettres { position: fixed; inset: 0; z-index: 5; padding: 16px; background: #0a1838b3; display: grid; place-items: center; overflow: auto; }
+.pierres-lettres > div { width: min(520px, 100%); padding: 22px; border-radius: 26px; background: var(--pan); display: flex; flex-direction: column; gap: 14px; }
+.pierres-lettres strong { font: var(--gras) 24px/1.15 var(--titre); }
+.pierres-lettres p { font-size: 16px; }
+.pierres-alphabet { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
+.pierres-alphabet button { height: 48px; padding: 0; border-radius: 12px; background: var(--creux); font-weight: 800; font-size: 20px; }
+.page-pierres .pierres-glisse { position: fixed; left: var(--x); top: var(--y); z-index: 6; width: 54px; height: 54px; translate: -50% -80%; pointer-events: none; box-shadow: inset 0 -4px 0 #d8c39a, 0 10px 18px #0005; }
+@media (max-width: 900px) {
+  .page-pierres .contenu { gap: 12px; padding: 10px 12px 28px; }
+  .pierres-duo { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .pierres-plateau { scroll-margin-top: 6px; width: 100%; max-width: 560px; margin: 0 auto; gap: 2px; padding: 6px; border-radius: 16px; }
+  .pierres-plateau button { border-radius: 5px; font-size: 11px; }
+  .page-pierres .pierres-plateau [data-pierre] { border-radius: 5px; font-size: clamp(17px, 5.2vw, 25px); box-shadow: inset 0 -3px 0 #d8c39a; }
+  .page-pierres .pierres-plateau [data-pierre="posee"] { box-shadow: inset 0 -3px 0 #e0b63c; }
+  .page-pierres .pierres-plateau [data-pierre] small { right: 2px; bottom: 4px; font-size: 9px; }
+  .pierres-cote { gap: 10px; }
+  .pierres-scores { gap: 6px; }
+  .pierres-scores > div { min-height: 48px; padding: 4px 12px; border-radius: 14px; font-size: 14px; }
+  .pierres-scores strong { font-size: 21px; }
+  .pierres-scores .mascotte { height: 44px; right: 6px; bottom: 2px; }
+  .pierres-avis { min-height: 52px; padding: 8px 14px; font-size: 15px; border-radius: 14px; }
+  .pierres-tresor { font-size: 15px; padding: 6px 10px; }
+  .pierres-main { gap: 5px; padding: 7px; border-radius: 14px; }
+  .pierres-cote .actions { gap: 8px; }
+  .pierres-cote .actions .bouton { min-height: 48px; padding: 6px 12px; font-size: 16px; }
+  .pierres-cote .actions .bouton-rouge { font-size: 20px; flex-basis: 100%; }
+}
+
 /* Mots croisés */
 .page-croises { --fond: #dbe6fb; --vague1: #b3c8f3; --vague2: #7f9fe0; --cadre: #24407c; --case: #fff; --case-mot: #fff0c2; --case-sure: #e3eafa; --case-trouvee: #bfe8cf; }
 [data-theme="sombre"] .page-croises { --fond: #132650; --vague1: #223f7c; --vague2: #2f5199; --cadre: #0a1838; }
