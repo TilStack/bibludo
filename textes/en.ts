@@ -12,13 +12,14 @@ export const en: Textes = {
   ponctuation: { virgule: ", ", point: ". " },
 
   pages: {
-    accueil: { titre: "Bibludo, free Bible games", description: "Free Bible games in English and five other languages, for young people and families." },
-    jeux: { titre: "All games", description: "All the Bible games on Bibludo: quizzes, words, puzzles, memory, skill and games with friends." },
+    accueil: { titre: "Bibludo, free Bible games", description: "Bible quiz, word search, crossword, memory and many more: free online Christian games, no sign-up, for young people and families." },
+    jeux: { titre: "Free online Bible games", description: "All the Bible games on Bibludo: quizzes, words, puzzles, memory, skill and games with friends." },
     reglages: { titre: "Settings", description: "Language, level, appearance and sound on Bibludo." },
     contact: { titre: "Contact the developer", description: "Suggest a game or write to the creator of Bibludo." },
     don: { titre: "Buy me a coffee", description: "Support the creator of Bibludo with Orange Money or MTN MoMo." },
     confidentialite: { titre: "Privacy policy", description: "What Bibludo keeps on your device, and what never leaves it." },
   },
+  titreJeu: { biblique: "free Bible game", simple: "free online game" },
   jeux: {
     "pelerin": {
       nom: "The Pilgrim's Progress",

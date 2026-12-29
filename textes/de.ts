@@ -12,13 +12,14 @@ export const de: Textes = {
   ponctuation: { virgule: ", ", point: ". " },
 
   pages: {
-    accueil: { titre: "Bibludo, kostenlose Bibelspiele", description: "Kostenlose Bibelspiele auf Deutsch und in fünf weiteren Sprachen, für junge Leute und Familien." },
-    jeux: { titre: "Alle Spiele", description: "Alle Bibelspiele von Bibludo: Quiz, Wörter, Knobeln, Gedächtnis, Geschick und Spiele zusammen." },
+    accueil: { titre: "Bibludo, kostenlose Bibelspiele", description: "Bibelquiz, Wortsuche, Kreuzworträtsel, Memory und vieles mehr: kostenlose christliche Spiele online, ohne Anmeldung, für junge Leute und Familien." },
+    jeux: { titre: "Kostenlose Bibelspiele online", description: "Alle Bibelspiele von Bibludo: Quiz, Wörter, Knobeln, Gedächtnis, Geschick und Spiele zusammen." },
     reglages: { titre: "Einstellungen", description: "Sprache, Stufe, Aussehen und Ton von Bibludo." },
     contact: { titre: "Dem Entwickler schreiben", description: "Schlage ein Spiel vor oder schreibe dem Macher von Bibludo." },
     don: { titre: "Spendier mir einen Kaffee", description: "Unterstütze den Macher von Bibludo mit Orange Money oder MTN MoMo." },
     confidentialite: { titre: "Datenschutz\u00aderklärung", description: "Was Bibludo auf deinem Gerät speichert und was es nie verlässt." },
   },
+  titreJeu: { biblique: "kostenloses Bibelspiel", simple: "kostenloses Online-Spiel" },
   jeux: {
     "pelerin": {
       nom: "Die Pilgerreise",

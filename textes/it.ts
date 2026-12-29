@@ -12,13 +12,14 @@ export const it: Textes = {
   ponctuation: { virgule: ", ", point: ". " },
 
   pages: {
-    accueil: { titre: "Bibludo, giochi biblici gratuiti", description: "Giochi biblici gratuiti in italiano e in altre cinque lingue, per ragazzi e famiglie." },
-    jeux: { titre: "Tutti i giochi", description: "Tutti i giochi biblici di Bibludo: quiz, parole, logica, memoria, abilità e giochi in gruppo." },
+    accueil: { titre: "Bibludo, giochi biblici gratuiti", description: "Quiz biblico, cerca parole, parole crociate, memory e tanto altro: giochi cristiani gratis online, senza registrazione, per giovani e famiglie." },
+    jeux: { titre: "Giochi biblici gratis online", description: "Tutti i giochi biblici di Bibludo: quiz, parole, logica, memoria, abilità e giochi in gruppo." },
     reglages: { titre: "Impostazioni", description: "Lingua, livello, aspetto e audio di Bibludo." },
     contact: { titre: "Scrivi allo sviluppatore", description: "Proponi un gioco o scrivi al creatore di Bibludo." },
     don: { titre: "Offrimi un caffè", description: "Sostieni il creatore di Bibludo con Orange Money o MTN MoMo." },
     confidentialite: { titre: "Informativa sulla privacy", description: "Che cosa Bibludo conserva sul tuo dispositivo e che cosa non ne esce mai." },
   },
+  titreJeu: { biblique: "gioco biblico gratis", simple: "gioco gratis online" },
   jeux: {
     "pelerin": {
       nom: "Il pellegrinaggio del cristiano",

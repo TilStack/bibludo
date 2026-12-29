@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { SITE } from "./lib/site.ts";
 import { CODES, LANGUE_PAR_DEFAUT } from "./lib/langues.ts";
 
 /** Adresses déjà complètes. Le français en fait partie, sinon `/` deviendrait `/fr`, puis `/fr/fr`. */
@@ -25,6 +26,8 @@ const site: NextConfig = {
   experimental: { globalNotFound: true },
   // La langue par défaut garde ses adresses sans préfixe : /jeux affiche /fr/jeux.
   redirects: () => [
+    // L'ancienne adresse, que Google affichait sous le nom « Vercel », mène à la vraie.
+    { source: "/:chemin*", has: [{ type: "host", value: "bibludo.vercel.app" }], destination: `${SITE.url}/:chemin*`, permanent: true },
     { source: `/${LANGUE_PAR_DEFAUT}`, destination: "/", permanent: false },
     // « David et Goliath » est devenu une scène de « Vise juste ! ».
     { source: "/jeux/david", destination: "/jeux/visee", permanent: true },

@@ -78,6 +78,7 @@ export function Accueil() {
 
   return (
     <div className={`accueil accueil-${jeu.id}`}>
+      <h1 className="invisible">{t.pages.accueil.titre}</h1>
       <div className="scene">
         {jeu.id === "pelerin" && <Image src={decorDe("pelerin", langue)} alt={t.decors.pelerin} width={1440} height={810} unoptimized loading="eager" />}
         {jeu.id === "quiz" && (
@@ -138,7 +139,7 @@ export function Accueil() {
         <section className="detail" aria-live="polite">
           <div key={jeu.id}>
             {jeu.nouveau && <span className="etiquette" data-attente={annonceSortie === null || undefined}>{etiquette}</span>}
-            <h1>{nom}</h1>
+            <h2>{nom}</h2>
             <p>{texte}</p>
           </div>
           <Choix

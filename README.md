@@ -29,6 +29,13 @@ Le dossier `android/` contient l'application, faite avec Capacitor : elle embarq
 - **Signature automatique :** ajouter aux secrets GitHub du dépôt `CLE_ENVOI` (le fichier `.jks` en base64) et `CLE_ENVOI_MOT_DE_PASSE`. Chaque exécution sur `main` donne alors `bibludo-signe.aab`, à envoyer à la Play Console. Sans ces secrets, l'AAB n'est pas signé.
 - **Confidentialité :** `/confidentialite`, dont le texte est dans `content/<langue>/confidentialite.json` et la date dans `lib/site.ts`. À mettre à jour dès que l'application enregistre ou envoie une donnée de plus.
 
+## Google
+
+- **Adresse :** `SITE.url`, dans `lib/site.ts`. `bibludo.vercel.app` y renvoie (`next.config.ts`).
+- **Plan du site :** `/sitemap.xml` (`app/sitemap.xml/route.site.ts`), à déclarer dans Google Search Console. Un nouveau jeu y entre tout seul grâce à son `lien`.
+- **Titres et descriptions :** `pages`, `titreJeu` et `jeux`, dans `textes/<langue>.ts`.
+- **Image des liens partagés :** `public/partage.png`.
+
 ## Installation depuis le navigateur
 
 Sur iPhone, « Partager » puis « Sur l'écran d'accueil » installe le site : il a son icône, s'ouvre en plein écran et marche sans connexion. Les étapes sont dans les Réglages.

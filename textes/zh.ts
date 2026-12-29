@@ -11,13 +11,14 @@ export const zh: Textes = {
   ponctuation: { virgule: "，", point: "。" },
 
   pages: {
-    accueil: { titre: "Bibludo，免费圣经游戏", description: "适合年轻人和家庭的免费圣经游戏，有中文和其他五种语言。" },
-    jeux: { titre: "全部游戏", description: "Bibludo 的全部圣经游戏：问答、文字、思考、记忆、技巧和多人游戏。" },
+    accueil: { titre: "Bibludo，免费圣经游戏", description: "圣经问答、找词游戏、填字游戏、翻牌记忆等等：免费的在线基督教游戏，无需注册，适合年轻人和家庭。" },
+    jeux: { titre: "免费在线圣经游戏", description: "Bibludo 的全部圣经游戏：问答、文字、思考、记忆、技巧和多人游戏。" },
     reglages: { titre: "设置", description: "Bibludo 的语言、级别、外观和声音。" },
     contact: { titre: "联系开发者", description: "推荐一个游戏，或者写信给 Bibludo 的作者。" },
     don: { titre: "请我喝杯咖啡", description: "用 Orange Money 或 MTN MoMo 支持 Bibludo 的作者。" },
     confidentialite: { titre: "隐私政策", description: "Bibludo 在你的设备上保存什么，以及什么永远不会离开设备。" },
   },
+  titreJeu: { biblique: "免费圣经游戏", simple: "免费在线游戏" },
   jeux: {
     "pelerin": {
       nom: "天路历程",

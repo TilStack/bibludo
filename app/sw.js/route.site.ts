@@ -20,7 +20,7 @@ function pages() {
 /** Les fichiers de `public/`. L'empreinte évite de télécharger à nouveau ceux qui n'ont pas changé. */
 const publics = () =>
   fichiers("public")
-    .filter((f) => !f.endsWith(".md"))
+    .filter((f) => !f.endsWith(".md") && f !== "/partage.png")
     .map((f) => `${f}?v=${createHash("sha256").update(readFileSync(racine(`public${f}`))).digest("hex").slice(0, 10)}`);
 
 /**
