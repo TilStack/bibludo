@@ -149,6 +149,12 @@ export const zh: Textes = {
     langue: "语言",
     changerLangue: "语言：简体中文。更换语言",
     signature: { avant: "用", coeur: "爱", apres: "在喀麦隆制作" },
+    presentation: {
+      par: "作者",
+      texte: "我制作 Bibludo，是为了让大家在游戏中认识圣经。",
+      portfolio: "查看我的作品集",
+      realisations: "我的其他作品",
+    },
     introuvable: {
       titre: "找不到这个页面",
       texte: "地址可能不完整，或者页面已经搬走了。",
