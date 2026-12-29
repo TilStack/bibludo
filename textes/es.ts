@@ -12,13 +12,14 @@ export const es: Textes = {
   ponctuation: { virgule: ", ", point: ". " },
 
   pages: {
-    accueil: { titre: "Bibludo, juegos bíblicos gratis", description: "Juegos bíblicos gratis en español y en otros cinco idiomas, para jóvenes y familias." },
-    jeux: { titre: "Todos los juegos", description: "Todos los juegos bíblicos de Bibludo: preguntas, palabras, ingenio, memoria, habilidad y juegos en grupo." },
+    accueil: { titre: "Bibludo, juegos bíblicos gratis", description: "Preguntas bíblicas, sopa de letras, crucigrama, memoria y mucho más: juegos cristianos gratis en línea, sin registro, para jóvenes y familias." },
+    jeux: { titre: "Juegos bíblicos gratis en línea", description: "Todos los juegos bíblicos de Bibludo: preguntas, palabras, ingenio, memoria, habilidad y juegos en grupo." },
     reglages: { titre: "Ajustes", description: "Idioma, nivel, aspecto y sonido de Bibludo." },
     contact: { titre: "Escribir al desarrollador", description: "Propón un juego o escribe al creador de Bibludo." },
     don: { titre: "Invítame a un café", description: "Apoya al creador de Bibludo con Orange Money o MTN MoMo." },
     confidentialite: { titre: "Política de privacidad", description: "Lo que Bibludo guarda en tu dispositivo y lo que nunca sale de él." },
   },
+  titreJeu: { biblique: "juego bíblico gratis", simple: "juego gratis en línea" },
   jeux: {
     "pelerin": {
       nom: "El progreso del peregrino",

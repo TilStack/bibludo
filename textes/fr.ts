@@ -12,13 +12,15 @@ export const fr = {
 
   /** Titre d'onglet et description de chaque page, pour les moteurs de recherche. */
   pages: {
-    accueil: { titre: "Bibludo, jeux bibliques gratuits", description: "Des jeux bibliques gratuits, en français et en cinq autres langues, pour les jeunes et les familles." },
-    jeux: { titre: "Tous les jeux", description: "Le catalogue des jeux bibliques de Bibludo\u00a0: quiz, mots, réflexion, mémoire, adresse et jeux à plusieurs." },
+    accueil: { titre: "Bibludo, jeux bibliques gratuits", description: "Quiz biblique, mots mêlés, mots croisés, memory et bien d'autres\u00a0: des jeux chrétiens gratuits en ligne, sans inscription, pour les jeunes et les familles." },
+    jeux: { titre: "Jeux bibliques gratuits en ligne", description: "Le catalogue des jeux bibliques de Bibludo\u00a0: quiz, mots, réflexion, mémoire, adresse et jeux à plusieurs." },
     reglages: { titre: "Réglages", description: "Langue, niveau, apparence et son de Bibludo." },
     contact: { titre: "Contacter le développeur", description: "Propose un jeu ou écris au créateur de Bibludo." },
     don: { titre: "Offre-moi un café", description: "Encourage le créateur de Bibludo par Orange Money ou MTN MoMo." },
     confidentialite: { titre: "Politique de confidentialité", description: "Ce que Bibludo garde sur ton appareil, et ce qui n'en sort jamais." },
   },
+  /** Ajouté au nom de chaque jeu dans Google. Le second évite de répéter « Bible » quand le nom la cite déjà. */
+  titreJeu: { biblique: "jeu biblique gratuit", simple: "jeu gratuit en ligne" },
   jeux: {
     "pelerin": {
       nom: "Le voyage du pèlerin",

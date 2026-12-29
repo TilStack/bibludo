@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { type CSSProperties, useRef, useState } from "react";
+import { type CSSProperties, type MouseEvent, useRef, useState } from "react";
 import { chercherJeux, decorDe, type Jeu, JEUX, TYPES, type TypeJeu } from "@/lib/jeux";
 import { useSorti } from "@/lib/sortie";
 import { sansCesures } from "@/lib/texte";
@@ -34,7 +34,10 @@ export function Catalogue() {
   const jeux = chercherJeux(JEUX, (jeu) => sansCesures(nom(jeu)), texte, type);
   const rangs = TYPES.map((genre) => ({ type: genre, jeux: jeux.filter((jeu) => jeu.type === genre) })).filter((r) => r.jeux.length > 0);
 
-  function choisir(jeu: Jeu) {
+  /** Les vignettes sont de vrais liens, pour que Google trouve chaque jeu. Un simple clic, lui, montre le jeu en grand. */
+  function choisir(jeu: Jeu, clic: MouseEvent) {
+    if (clic.ctrlKey || clic.metaKey || clic.shiftKey) return;
+    clic.preventDefault();
     setChoisi(jeu);
     // Sans cela, un choix fait en bas de page changerait une affiche déjà sortie de l'écran.
     const cadre = affiche.current?.getBoundingClientRect();
@@ -80,13 +83,13 @@ export function Catalogue() {
               <h2>{t.types[rang.type]}</h2>
               <div className="vignettes">
                 {rang.jeux.map((jeu) => (
-                  <button key={jeu.id} type="button" className="vignette" aria-pressed={jeu.id === choisi.id} onClick={() => choisir(jeu)}>
+                  <Lien key={jeu.id} href={jeu.lien ?? "/jeux"} prefetch={false} className="vignette" aria-current={jeu.id === choisi.id} onClick={(clic) => choisir(jeu, clic)}>
                     <span className="vignette-image">
                       <Decor jeu={jeu} />
                       <Etiquette jeu={jeu} />
                     </span>
                     <span>{nom(jeu)}</span>
-                  </button>
+                  </Lien>
                 ))}
               </div>
             </section>

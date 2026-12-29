@@ -40,7 +40,7 @@
   .liste > :nth-child(3) { animation-delay: .14s; }
   .liste > :nth-child(4) { animation-delay: .21s; }
   .jeu[aria-pressed="true"] svg { animation: surgit .4s ease-out; }
-  .detail h1 { animation: monte .4s ease-out; }
+  .detail h2 { animation: monte .4s ease-out; }
   .detail p { animation: monte .4s .08s ease-out backwards; }
   .jouer, .affiche-jouer { animation: appel 5s 1.5s ease-in-out infinite; }
   .scene :is(.flotte, .vole, .astre, .soleil, .mouton, .palme) { transform-box: fill-box; transform-origin: 50% 100%; }
@@ -86,7 +86,7 @@
   .vignette:nth-child(3) { animation-delay: .12s; }
   .vignette:nth-child(n + 4) { animation-delay: .18s; }
   .vignette-image img { transition: scale .3s; }
-  .vignette[aria-pressed="true"] .vignette-image { animation: bravo .4s ease-out; }
+  .vignette[aria-current="true"] .vignette-image { animation: bravo .4s ease-out; }
 
   /* Jeux */
   .barres div { transition: background-color .3s; }

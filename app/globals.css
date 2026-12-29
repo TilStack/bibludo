@@ -124,7 +124,7 @@ h1:focus { outline: none; }
 .scene > img:not(.mascotte) { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 100% 100%; }
 [data-theme="sombre"] .scene > img:not(.mascotte) { filter: brightness(.35) saturate(.8); }
 .detail { display: flex; flex-direction: column; gap: 24px; }
-.detail h1 { font-size: 64px; line-height: 1; }
+.detail h2 { font-size: 64px; line-height: 1; }
 .detail p { margin-top: 10px; font-size: 20px; }
 .jouer { min-height: 80px; border-radius: 24px; font: var(--gras) 36px/1 var(--titre); display: flex; align-items: center; justify-content: center; gap: 14px; }
 .jouer { background: var(--rouge); box-shadow: 0 7px 0 #8f2313; color: #fff; }
@@ -170,9 +170,9 @@ h1:focus { outline: none; }
   .jeu.tous { grid-column: span 3; flex-direction: row; min-height: 52px; }
   .jeu:has(.etiquette) { grid-column: span 3; flex-direction: row; justify-content: flex-start; gap: 12px; min-height: 56px; padding: 8px 14px; font-size: 19px; text-align: left; }
   .detail .etiquette { display: none; }
-  .accueil-pelerin .detail h1 { font-size: min(35px, 9.6vw); }
+  .accueil-pelerin .detail h2 { font-size: min(35px, 9.6vw); }
   .detail { flex: 1; gap: 16px; }
-  .detail h1 { font-size: 44px; }
+  .detail h2 { font-size: 44px; }
   .accueil-pied { order: 3; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
 }
 /* À côté d'un score ou d'un autre bouton, il ne reste que la tasse */
@@ -227,7 +227,7 @@ h1:focus { outline: none; }
   .accueil-pelerin .mascotte-accueil { height: max(100px, 15svh); }
   .accueil-pelerin .scene > .bulle-accueil { left: calc(416px + max(100px, 15svh) * .845); right: auto; bottom: 62px; }
   .accueil-pelerin .bulle-accueil::after { left: -9px; right: auto; border: 10px solid transparent; border-left: 0; border-right-color: #fff; }
-  .accueil-pelerin .detail h1 { font-size: 52px; }
+  .accueil-pelerin .detail h2 { font-size: 52px; }
   .jeu:has(.etiquette) { gap: 10px; font-size: 20px; }
 }
 /* La signature prend la place de sa bulle */
@@ -290,7 +290,7 @@ h1:focus { outline: none; }
 .vignette { width: 140px; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 10px; font-weight: 800; font-size: 16px; line-height: 1.2; }
 .vignette-image { position: relative; width: 100%; aspect-ratio: 1; border-radius: 22px; overflow: hidden; }
 .vignette-image img { object-fit: cover; object-position: 100% 50%; }
-.vignette[aria-pressed="true"] .vignette-image { box-shadow: 0 0 0 4px var(--fond), 0 0 0 9px var(--rouge); }
+.vignette[aria-current="true"] .vignette-image { box-shadow: 0 0 0 4px var(--fond), 0 0 0 9px var(--rouge); }
 /* La couleur de l'étiquette passe avant celle de « Bientôt » */
 .vignette small.etiquette { background: var(--rouge); color: #fff; }
 .vignette small { position: absolute; left: 8px; bottom: 8px; padding: 3px 9px; border-radius: 10px; background: #fff; color: var(--nuit); font-weight: 800; font-size: 14px; }
