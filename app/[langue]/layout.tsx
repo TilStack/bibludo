@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource/lilita-one/latin-400.css";
 import "@fontsource-variable/nunito/wght.css";
 import "../globals.css";
+import "../lancement.css";
 import "../ecrans.css";
 import "../animations.css";
 import { HorsConnexion } from "@/components/Installation";

@@ -29,6 +29,10 @@ Le dossier `android/` contient l'application, faite avec Capacitor : elle embarq
 - **Signature automatique :** ajouter aux secrets GitHub du dépôt `CLE_ENVOI` (le fichier `.jks` en base64) et `CLE_ENVOI_MOT_DE_PASSE`. Chaque exécution sur `main` donne alors `bibludo-signe.aab`, à envoyer à la Play Console. Sans ces secrets, l'AAB n'est pas signé.
 - **Confidentialité :** `/confidentialite`, dont le texte est dans `content/<langue>/confidentialite.json` et la date dans `lib/site.ts`. À mettre à jour dès que l'application enregistre ou envoie une donnée de plus.
 
+## Écran de chargement
+
+`components/Lancement.tsx` et `app/lancement.css`. Il s'affiche une fois par visite, à l'accueil seulement : un lien direct vers un jeu ouvre le jeu tout de suite. Sa musique est écrite en notes dans `lib/son.ts` (`MONTEE` et `OUVERTURE`) et suit le réglage du son. Les navigateurs refusent souvent le son avant un premier geste : l'écran propose alors « Touche l'écran », puis s'ouvre seul après trois secondes.
+
 ## Google
 
 - **Adresse :** `SITE.url`, dans `lib/site.ts`. `bibludo.vercel.app` y renvoie (`next.config.ts`).

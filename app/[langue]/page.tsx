@@ -1,4 +1,5 @@
 import { Accueil } from "@/components/Accueil";
+import { Lancement } from "@/components/Lancement";
 import { metadonneesPage } from "@/lib/pages";
 import { SITE } from "@/lib/site";
 
@@ -18,6 +19,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: NOM_DU_SITE }} />
       <Accueil />
+      <Lancement />
     </>
   );
 }

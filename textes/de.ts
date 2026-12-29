@@ -164,6 +164,7 @@ export const de: Textes = {
   },
 
   accueil: {
+    toucher: "Tippe auf den Bildschirm",
     couperSon: "Ton ausschalten",
     activerSon: "Ton einschalten",
     modeClair: "Helles Design einschalten",

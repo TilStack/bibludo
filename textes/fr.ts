@@ -165,6 +165,7 @@ export const fr = {
   },
 
   accueil: {
+    toucher: "Touche l'écran",
     couperSon: "Couper le son",
     activerSon: "Activer le son",
     modeClair: "Passer en mode clair",
