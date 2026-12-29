@@ -110,6 +110,11 @@ export const zh: Textes = {
       texte: "抓住对的鱼，放走不对的鱼。",
       description: "圣经词语从湖里游过：在它们溜走之前，抓住属于同一类的词。",
     },
+    "berger": {
+      nom: "小牧人大卫",
+      texte: "赶在狼找到羊以前，把羊带回家。",
+      description: "和少年大卫一起的3D冒险：找回迷失的羊，用机弦赶走狼、熊和狮子，再回到羊圈。",
+    },
     "couronne": {
       nom: "奔向冠冕",
       texte: "城门关上以前，驾车把小羊送进城。",
@@ -819,6 +824,29 @@ export const zh: Textes = {
     quitter: "退出",
     recommencer: "重新开始",
     trouves: "你找到的经文",
+  },
+
+  berger: {
+    attente: "大卫正在捡石子……",
+    zones: ["青草地", "可安歇的水边", "死荫的幽谷"],
+    reperes: ["找回三只羊", "用机弦赶走野兽", "回到羊圈"],
+    tactile: "滑动手指来行走。",
+    clavier: "方向键行走，空格键甩石。",
+    partir: "出发",
+    pause: "暂停",
+    reprendre: "继续",
+    recommencer: "重新开始",
+    suivant: "继续",
+    fronde: "机弦",
+    scene: "从高处看大卫牧羊的地方。",
+    perdu: "你输了",
+    blesse: "歇一口气，再从这一关出发。",
+    sauvees: "羊都回家了！",
+    coeurs: (n: number, total: number) => `${total}颗心中剩${n}颗`,
+    pierres: (n: number, total: number) => `${total}颗石子中剩${n}颗`,
+    brebis: (n: number, total: number) => `${total}只羊中有${n}只回到羊圈`,
+    fin: (brebis: number, betes: number) => `带回${brebis}只羊，赶走${betes}只野兽`,
+    sans3d: "这个游戏需要3D，你的设备无法显示。请换一个浏览器或另一部手机试试。",
   },
 
   couronne: {

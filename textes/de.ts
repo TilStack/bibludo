@@ -111,6 +111,11 @@ export const de: Textes = {
       texte: "Fang die richtigen Fische und lass die anderen ziehen.",
       description: "Bibelwörter schwimmen durch den See: Fang alle, die zusammengehören, bevor sie entwischen.",
     },
+    "berger": {
+      nom: "David, der kleine Hirte",
+      texte: "Bring deine Schafe heim, bevor der Wolf sie findet.",
+      description: "Ein 3D-Abenteuer mit dem jungen David: Finde deine verlorenen Schafe, vertreib Wolf, Bär und Löwe mit der Schleuder und kehr zum Stall zurück.",
+    },
     "couronne": {
       nom: "Lauf zur Krone",
       texte: "Bring das Lamm in die Stadt, bevor sich das Tor schließt.",
@@ -824,6 +829,29 @@ export const de: Textes = {
     quitter: "Verlassen",
     recommencer: "Neu beginnen",
     trouves: "Deine Verse",
+  },
+
+  berger: {
+    attente: "David sammelt seine Steine…",
+    zones: ["Die grüne Aue", "Das frische Wasser", "Das finstere Tal"],
+    reperes: ["Finde deine drei Schafe", "Vertreib die Tiere mit der Schleuder", "Kehr zum Stall zurück"],
+    tactile: "Zieh den Finger, um zu gehen.",
+    clavier: "Pfeile zum Gehen, Leertaste für die Schleuder.",
+    partir: "Los",
+    pause: "Pause",
+    reprendre: "Weiter",
+    recommencer: "Neu beginnen",
+    suivant: "Weiter",
+    fronde: "Schleuder",
+    scene: "Davids Land, von oben gesehen.",
+    perdu: "Du hast verloren",
+    blesse: "Hol Luft und versuch dieses Gebiet noch einmal.",
+    sauvees: "Alle deine Schafe sind daheim!",
+    coeurs: (n: number, total: number) => `${plural(n, "Herz", "Herzen")} von ${total}`,
+    pierres: (n: number, total: number) => `${plural(n, "Stein", "Steine")} von ${total}`,
+    brebis: (n: number, total: number) => `${plural(n, "Schaf", "Schafe")} von ${total} im Stall`,
+    fin: (brebis: number, betes: number) => `${plural(brebis, "Schaf", "Schafe")} heimgebracht, ${plural(betes, "wildes Tier", "wilde Tiere")} vertrieben`,
+    sans3d: "Dieses Spiel braucht 3D, und dein Gerät kann es nicht anzeigen. Versuch es mit einem anderen Browser oder einem anderen Telefon.",
   },
 
   couronne: {

@@ -111,6 +111,11 @@ export const en: Textes = {
       texte: "Catch the right fish and let the others go.",
       description: "Bible words swim across the lake: catch the ones that belong together before they get away.",
     },
+    "berger": {
+      nom: "David the shepherd boy",
+      texte: "Bring your sheep home before the wolf finds them.",
+      description: "A 3D adventure with young David: find your lost sheep, drive off the wolf, the bear and the lion with your sling, and get back to the fold.",
+    },
     "couronne": {
       nom: "Race for the crown",
       texte: "Drive the lamb to the city before the gate closes.",
@@ -824,6 +829,29 @@ export const en: Textes = {
     quitter: "Leave",
     recommencer: "Start again",
     trouves: "Your verses",
+  },
+
+  berger: {
+    attente: "David is gathering his stones…",
+    zones: ["The green pastures", "The still waters", "The valley of the shadow"],
+    reperes: ["Find your three sheep", "Drive beasts off with the sling", "Return to the fold"],
+    tactile: "Slide your finger to walk.",
+    clavier: "Arrows to walk, Space for the sling.",
+    partir: "Go",
+    pause: "Pause",
+    reprendre: "Resume",
+    recommencer: "Start again",
+    suivant: "Continue",
+    fronde: "Sling",
+    scene: "David's country, seen from above.",
+    perdu: "You lost",
+    blesse: "Catch your breath, then try this area again.",
+    sauvees: "All your sheep are home!",
+    coeurs: (n: number, total: number) => `${plural(n, "heart", "hearts")} out of ${total}`,
+    pierres: (n: number, total: number) => `${plural(n, "stone", "stones")} out of ${total}`,
+    brebis: (n: number, total: number) => `${n} sheep home out of ${total}`,
+    fin: (brebis: number, betes: number) => `${brebis} sheep brought home, ${plural(betes, "beast", "beasts")} driven off`,
+    sans3d: "This game needs 3D, and your device cannot display it. Try another browser or another phone.",
   },
 
   couronne: {

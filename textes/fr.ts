@@ -112,6 +112,11 @@ export const fr = {
       texte: "Attrape les bons poissons, laisse filer les intrus.",
       description: "Des mots de la Bible traversent le lac\u00a0: attrape ceux de la bonne famille avant qu'ils ne s'échappent.",
     },
+    "berger": {
+      nom: "David, le petit berger",
+      texte: "Ramène tes brebis avant que le loup les trouve.",
+      description: "Une aventure en 3D avec le jeune David\u00a0: retrouve tes brebis perdues, chasse le loup, l'ours et le lion avec ta fronde et rentre à la bergerie.",
+    },
     "couronne": {
       nom: "Vers la couronne",
       texte: "Conduis l'agneau jusqu'à la ville avant que la porte se ferme.",
@@ -838,6 +843,30 @@ export const fr = {
     quitter: "Quitter",
     recommencer: "Recommencer",
     trouves: "Tes versets",
+  },
+
+  berger: {
+    attente: "David rassemble ses pierres…",
+    zones: ["Les verts pâturages", "Les eaux paisibles", "La vallée de l'ombre"],
+    /** Sous les trois dessins, avant le départ. */
+    reperes: ["Retrouve tes trois brebis", "Chasse les bêtes à la fronde", "Rentre à la bergerie"],
+    tactile: "Glisse le doigt pour marcher.",
+    clavier: "Flèches pour marcher, Espace pour la fronde.",
+    partir: "Partir",
+    pause: "Pause",
+    reprendre: "Reprendre",
+    recommencer: "Recommencer",
+    suivant: "Continuer",
+    fronde: "Fronde",
+    scene: "Le pays de David, vu d'en haut.",
+    perdu: "Tu as perdu",
+    blesse: "Reprends ton souffle, puis repars dans cette zone.",
+    sauvees: "Toutes tes brebis sont rentrées\u00a0!",
+    coeurs: (n: number, total: number) => `${pluriel(n, "cœur", "cœurs")} sur ${total}`,
+    pierres: (n: number, total: number) => `${pluriel(n, "pierre", "pierres")} sur ${total}`,
+    brebis: (n: number, total: number) => `${pluriel(n, "brebis rentrée", "brebis rentrées")} sur ${total}`,
+    fin: (brebis: number, betes: number) => `${pluriel(brebis, "brebis ramenée", "brebis ramenées")}, ${pluriel(betes, "bête chassée", "bêtes chassées")}`,
+    sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",
   },
 
   couronne: {

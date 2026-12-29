@@ -1,0 +1,22 @@
+[
+  {
+    "id": "paturages",
+    "texte": "The Lord is my shepherd; I shall not want.",
+    "reference": "Psalm 23:1"
+  },
+  {
+    "id": "eaux",
+    "texte": "He leadeth me beside the still waters.",
+    "reference": "Psalm 23:2"
+  },
+  {
+    "id": "vallee",
+    "texte": "Though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me.",
+    "reference": "Psalm 23:4"
+  },
+  {
+    "id": "berger",
+    "texte": "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+    "reference": "John 10:11"
+  }
+]

@@ -111,6 +111,11 @@ export const es: Textes = {
       texte: "Atrapa los peces buenos y deja pasar a los intrusos.",
       description: "Unas palabras de la Biblia cruzan el lago: atrapa las que van juntas antes de que se escapen.",
     },
+    "berger": {
+      nom: "David, el pastorcito",
+      texte: "Lleva tus ovejas a casa antes de que las encuentre el lobo.",
+      description: "Una aventura en 3D con el joven David: encuentra tus ovejas perdidas, ahuyenta al lobo, al oso y al león con tu honda y vuelve al redil.",
+    },
     "couronne": {
       nom: "Hacia la corona",
       texte: "Lleva al cordero a la ciudad antes de que se cierre la puerta.",
@@ -824,6 +829,29 @@ export const es: Textes = {
     quitter: "Salir",
     recommencer: "Volver a empezar",
     trouves: "Tus versículos",
+  },
+
+  berger: {
+    attente: "David junta sus piedras…",
+    zones: ["Los verdes pastos", "Las aguas de reposo", "El valle de sombra"],
+    reperes: ["Encuentra tus tres ovejas", "Ahuyenta a las fieras con la honda", "Vuelve al redil"],
+    tactile: "Desliza el dedo para caminar.",
+    clavier: "Flechas para caminar, Espacio para la honda.",
+    partir: "Salir",
+    pause: "Pausa",
+    reprendre: "Seguir",
+    recommencer: "Volver a empezar",
+    suivant: "Continuar",
+    fronde: "Honda",
+    scene: "La tierra de David, vista desde arriba.",
+    perdu: "Has perdido",
+    blesse: "Recobra el aliento y vuelve a intentar esta zona.",
+    sauvees: "¡Todas tus ovejas están en casa!",
+    coeurs: (n: number, total: number) => `${plural(n, "corazón", "corazones")} de ${total}`,
+    pierres: (n: number, total: number) => `${plural(n, "piedra", "piedras")} de ${total}`,
+    brebis: (n: number, total: number) => `${plural(n, "oveja", "ovejas")} de ${total} en el redil`,
+    fin: (brebis: number, betes: number) => `${plural(brebis, "oveja recuperada", "ovejas recuperadas")}, ${plural(betes, "fiera ahuyentada", "fieras ahuyentadas")}`,
+    sans3d: "Este juego necesita 3D y tu dispositivo no puede mostrarlo. Prueba con otro navegador u otro teléfono.",
   },
 
   couronne: {

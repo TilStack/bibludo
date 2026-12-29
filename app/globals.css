@@ -1199,6 +1199,64 @@ html:has(.presentation[open]) { overflow: hidden; }
   .couronne-depart li svg { width: 40px; height: 40px; flex: none; }
 }
 
+/* David, le petit berger : les repères du départ sont ceux de la course, la pause celle du pèlerin */
+.page-berger { --fond: #e4f3cf; --vague1: #bfe39a; --vague2: #8ccb6c; }
+[data-theme="sombre"] .page-berger { --fond: #1b2850; --vague1: #24504f; --vague2: #2a6550; }
+.berger { display: flex; flex-direction: column; gap: 12px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.berger-etat { display: flex; align-items: center; gap: 18px; }
+.berger-etat .rond { margin-left: auto; }
+.berger-troupeau { display: flex; gap: 6px; }
+.berger-troupeau svg { transition: opacity .3s, scale .3s; }
+.berger-troupeau [data-etat="perdue"] { opacity: .32; }
+.berger-troupeau [data-etat="suit"] { opacity: .72; }
+.berger-troupeau [data-etat="rentree"] { scale: 1.12; filter: drop-shadow(0 0 5px #ffc629); }
+.berger-scene { position: relative; height: clamp(360px, 100svh - 230px, 640px); border-radius: 28px; overflow: hidden; background: #cdeefb; color: var(--nuit); touch-action: none; }
+.berger-scene[data-zone="vallee"] { background: #1c1a45; }
+.berger-scene:focus { outline: none; }
+.berger-hote { position: absolute; inset: 0; }
+.berger-hote canvas { display: block; width: 100%; height: 100%; }
+.berger-lieu { position: absolute; left: 50%; top: 14px; translate: -50% 0; width: max-content; max-width: calc(100% - 28px); padding: 8px 20px; border-radius: 18px; background: #fffffff2; font: var(--gras) 21px/1.2 var(--titre); text-align: center; pointer-events: none; opacity: 0; animation: berger-lieu 3.2s ease-in-out; }
+@keyframes berger-lieu { 0% { opacity: 0; } 12%, 80% { opacity: 1; } 100% { opacity: 0; } }
+.berger-manche { position: absolute; width: 108px; height: 108px; margin: -54px 0 0 -54px; border-radius: 50%; border: 4px solid #ffffffb3; background: #ffffff40; pointer-events: none; }
+.berger-manche i { position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; background: #fffffff2; translate: calc(var(--x, 0) * 46px) calc(var(--y, 0) * 46px); }
+.berger-fronde { position: absolute; right: 18px; bottom: 18px; width: 104px; height: 104px; padding: 0; border-radius: 50%; border: 5px solid #fff; background: #ffd04a; color: var(--nuit); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; touch-action: none; }
+.berger-fronde:active { background: #ffbd1a; scale: .95; }
+.berger-fronde[data-vide] { background: #d9d4e2; }
+.berger-fronde > span { display: flex; gap: 3px; }
+.berger-fronde > span i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--nuit); }
+.berger-fronde > span [data-pleine] { background: var(--nuit); }
+.berger-scene .pelerin-arret { z-index: 3; }
+.berger-verset { font-size: 19px; line-height: 1.35; text-wrap: balance; }
+.berger-verset cite { font-style: normal; font-weight: 800; white-space: nowrap; }
+.page-berger:has(.berger) .contenu { padding-bottom: 20px; }
+@media (max-width: 760px) {
+  .page-berger .contenu { padding-top: 10px; gap: 14px; }
+  .berger-scene { height: calc(100svh - 160px); min-height: 330px; margin: 0 -10px; border-radius: 22px; }
+  .berger-etat { gap: 14px; }
+  .berger-etat .ballons-vies { gap: 3px; }
+  .berger-etat .ballons-vies svg { width: 24px; height: 24px; }
+  .berger-troupeau { gap: 3px; }
+  .berger-troupeau svg { width: 32px; height: 27px; }
+}
+@media (max-width: 359px) {
+  .berger-etat { gap: 8px; }
+  .berger-etat .ballons-vies svg { width: 19px; height: 19px; }
+  .berger-troupeau svg { width: 27px; height: 23px; }
+}
+/* Téléphone couché : le pays prend tout l'écran */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 560px) {
+  .berger { position: fixed; inset: 0; z-index: 20; background: #cdeefb; }
+  .berger-scene { height: 100%; min-height: 0; margin: 0; border-radius: 0; }
+  .berger-etat { position: absolute; z-index: 2; left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); top: 8px; pointer-events: none; }
+  .berger-etat > * { pointer-events: auto; }
+  .berger-etat > span { padding: 4px 10px; border-radius: 14px; background: #ffffffd9; color: var(--nuit); }
+  .berger-lieu { top: 12px; font-size: 18px; }
+  .berger-fronde { right: max(18px, env(safe-area-inset-right)); }
+  .berger .couronne-depart { bottom: 8px; padding: 10px 14px; gap: 8px; }
+  .berger .couronne-depart li { flex-direction: row; text-align: left; }
+  .berger .couronne-depart li svg { width: 40px; height: 40px; flex: none; }
+}
+
 /* Les murs de Jéricho */
 .page-jericho { --fond: #fbe6c4; --vague1: #f0cd97; --vague2: #dda962; --perdue: #d9bf97; }
 [data-theme="sombre"] .page-jericho { --fond: #2b2140; --vague1: #46324a; --vague2: #5f4044; --perdue: #5a4a78; }

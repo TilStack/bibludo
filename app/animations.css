@@ -169,7 +169,7 @@
   .charge-cale [data-possible]::after { animation: goutte 1.2s ease-in-out infinite alternate; }
 
   /* Son animation gênerait le plein écran des téléphones couchés */
-  .contenu > .pelerin, .contenu > .couronne { animation: none; }
+  .contenu > .pelerin, .contenu > .couronne, .contenu > .berger { animation: none; }
   .pelerin-parole p { animation: surgit-doux .3s ease-out; }
   .couronne-compte { animation: surgit .35s ease-out; }
   .couronne-etat strong[data-presse] { animation: appel 1s ease-in-out infinite; }

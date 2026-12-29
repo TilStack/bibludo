@@ -1,0 +1,22 @@
+[
+  {
+    "id": "paturages",
+    "texte": "L'Eterno è il mio pastore, nulla mi mancherà.",
+    "reference": "Salmo 23:1"
+  },
+  {
+    "id": "eaux",
+    "texte": "Mi guida lungo le acque chete.",
+    "reference": "Salmo 23:2"
+  },
+  {
+    "id": "vallee",
+    "texte": "Quand'anche camminassi nella valle dell'ombra della morte, io non temerei male alcuno, perché tu sei meco.",
+    "reference": "Salmo 23:4"
+  },
+  {
+    "id": "berger",
+    "texte": "Io sono il buon pastore; il buon pastore mette la sua vita per le pecore.",
+    "reference": "Giovanni 10:11"
+  }
+]
