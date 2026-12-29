@@ -35,6 +35,9 @@ if (dossier === "--page") {
   process.exit();
 }
 mkdirSync(dossier, { recursive: true });
+// Avant tout geste simulé : l'écran de chargement joue sa musique seulement si le téléphone le permet.
+const son = await envoyer("Runtime.evaluate", { expression: `(async () => { const c = new AudioContext(); await new Promise((r) => setTimeout(r, 800)); return c.state; })()`, returnByValue: true, awaitPromise: true });
+console.log("Son sans geste :", son.result?.result?.value);
 const origine = await lire("location.origin");
 await envoyer("Runtime.enable");
 await envoyer("Network.enable");
@@ -59,6 +62,7 @@ const verifierImages = async (page) => {
   if (cassees) soucis.push(`images cassées sur ${page} : ${cassees}`);
 };
 
+await attendre(`document.documentElement.dataset.lancement === undefined`, "fin de l'écran de chargement");
 await aller("/");
 await attendre(`document.querySelector("h1, .accueil") && location.pathname !== "/"`, "accueil");
 await pause(1000);
@@ -92,7 +96,7 @@ for (const lien of jeux) {
   await attendre(`location.pathname.startsWith("/fr/jeux/") && document.querySelector(".page-catalogue") && Object.keys(document.querySelector(".page-catalogue")).some((c) => c.startsWith("__react"))`, "catalogue prêt");
   // Le catalogue ne montre que le bouton du jeu choisi : on choisit la vignette, puis on joue.
   await lire(`(() => { window.sansRechargement = true; })()`);
-  const clic = `(() => { const a = [...document.querySelectorAll("a")].find((x) => new URL(x.href).pathname.replace(/\\/$/, "") === ${JSON.stringify(adresse)}); if (a) a.click(); return Boolean(a); })()`;
+  const clic = `(() => { const a = [...document.querySelectorAll("a:not(.vignette)")].find((x) => new URL(x.href).pathname.replace(/\\/$/, "") === ${JSON.stringify(adresse)}); if (a) a.click(); return Boolean(a); })()`;
   let ouvert = await lire(clic);
   if (!ouvert) {
     for (let i = 0; !ouvert && i < 60; i++) {

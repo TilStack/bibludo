@@ -34,7 +34,7 @@ echo "::notice::Moteur : $(curl -s localhost:9222/json/version | tr -d '\n')"
 
 code=0
 node scripts/essai-appli.mjs http://localhost:9222 captures | tee essai.log || code=1
-while read -r ligne; do echo "::notice::$ligne"; done < <(grep -E "^SOUCI|^- |jeux ouverts" essai.log | head -8)
+while read -r ligne; do echo "::notice::$ligne"; done < <(grep -E "^SOUCI|^- |jeux ouverts|^Son " essai.log | head -8)
 
 # Des parties complètes, filmées une par une (Android limite un film à trois minutes).
 for jeu in quiz vrai-faux qui-a-dit memory ballons peche visee; do
