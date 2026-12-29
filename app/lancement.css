@@ -1,0 +1,67 @@
+/*
+ * L'écran de chargement (`components/Lancement.tsx`). `--avance` va de 0 à .92 toute seule, dès le premier
+ * affichage, avant même que le JavaScript soit prêt ; `--fini` ajoute le reste quand la page est chargée.
+ */
+@property --avance { syntax: "<number>"; inherits: true; initial-value: .92; }
+@property --fini { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+.lancement { display: none; }
+[data-lancement] .lancement {
+  --p: calc(var(--avance) + var(--fini) * .08);
+  position: fixed; inset: 0; z-index: 50; overflow: hidden; display: flex; flex-direction: column; align-items: center;
+  background: linear-gradient(#0d2148, #14305f 45%, #3c5f92); color: #fff; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: manipulation;
+  transition: opacity .4s ease-in;
+  /* Si le JavaScript ne démarre pas, l'écran s'efface seul. */
+  animation: lancement-secours 0s 12s forwards;
+}
+@keyframes lancement-secours { to { visibility: hidden; } }
+.lancement:is([data-etape="pret"], [data-etape="geste"], [data-etape="ferme"]) { --fini: 1; }
+[data-lancement] .lancement[data-etape="ferme"] { opacity: 0; }
+.lancement-jour, .lancement-pluie { position: absolute; inset: 0; }
+.lancement-jour { background: linear-gradient(#58b9e0, #a9e0ee 45%, #fdf0cf 78%); opacity: calc(var(--p) * var(--p)); }
+[data-theme="sombre"] .lancement-jour { opacity: calc(var(--p) * var(--p) * .4); }
+.lancement-pluie { inset: -120px 0 0; background: repeating-linear-gradient(100deg, transparent 0 34px, #cfe6f5 34px 36px); opacity: calc((1 - var(--p)) * .5); -webkit-mask: repeating-linear-gradient(#000 0 26px, transparent 26px 60px); mask: repeating-linear-gradient(#000 0 26px, transparent 26px 60px); }
+
+.lancement-marque { position: relative; flex: 1; display: flex; align-items: center; gap: 16px; padding-top: 16px; font: var(--gras) clamp(52px, 9vmin, 92px)/1 var(--titre); text-shadow: 0 4px 0 #14305f; }
+.lancement-marque .logo { width: 1.25em; height: 1.25em; border-radius: 28%; box-shadow: 0 0 0 4px #fff, 0 9px 0 #0d2148; }
+.lancement-scene { position: relative; flex: none; width: 100%; height: min(48svh, 66vw); overflow: visible; }
+.lancement-arc path { stroke-dasharray: 1 2; stroke-dashoffset: calc(1 - var(--p)); }
+.lancement-nuages { opacity: calc(.25 + var(--p) * .7); }
+.lancement-arche { transform-box: fill-box; transform-origin: 50% 90%; }
+.lancement-agneau { transform-box: fill-box; transform-origin: 50% 100%; }
+
+.lancement-mer { position: relative; flex: none; width: 100%; height: clamp(104px, 23svh, 210px); margin-top: min(-26px, -4.5svh); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: linear-gradient(#2fa9b8, #14748f); }
+.lancement-mer svg { position: absolute; bottom: calc(100% - 1px); left: 0; width: 100%; height: 24px; }
+.lancement-barre { width: min(max(440px, 26vw), 76vw); height: 26px; padding: 4px; border-radius: 13px; background: #14305f; box-shadow: 0 0 0 3px #fff; }
+.lancement-barre span { display: block; min-width: 18px; width: calc(var(--p) * 100%); height: 100%; border-radius: 9px; background: linear-gradient(#ffe59a, #ffd04a 45%, #f7a928); }
+.lancement-mer p { min-height: 1.2em; font: var(--gras) clamp(24px, 1.5vw, 40px)/1.2 var(--titre); opacity: 0; transition: opacity .25s; }
+.lancement[data-etape="geste"] p { opacity: 1; }
+
+@media (max-height: 460px) {
+  .lancement-marque { font-size: 42px; }
+  .lancement-mer { height: 92px; gap: 7px; }
+  .lancement-mer p { font-size: 19px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-lancement] .lancement { transition: opacity .4s ease-in, --fini .3s ease-out; animation: lancement-avance 1.9s cubic-bezier(.3, .3, .5, 1) backwards, lancement-secours 0s 12s forwards; }
+  @keyframes lancement-avance { from { --avance: 0; } }
+  [data-lancement] .lancement[data-etape="ferme"] { scale: 1.06; transition: opacity .4s ease-in, scale .4s ease-in; }
+  .lancement-pluie { animation: lancement-pluie .5s linear infinite; }
+  @keyframes lancement-pluie { to { translate: -21px 120px; } }
+  .lancement-marque { animation: surgit .5s ease-out; }
+  .lancement-arche { animation: lancement-tangue 1.7s ease-in-out infinite alternate; }
+  @keyframes lancement-tangue { from { rotate: -3deg; translate: 0 4px; } to { rotate: 3deg; translate: 0 -7px; } }
+  .lancement-nuages { animation: lancement-nuages 5s ease-out; }
+  @keyframes lancement-nuages { from { translate: 70px 0; } }
+  .lancement-mer svg { left: -8%; width: 116%; animation: lancement-vague 2.2s ease-in-out infinite alternate; }
+  @keyframes lancement-vague { from { translate: -3% 0; } to { translate: 3% 3px; } }
+  .lancement:is([data-etape="pret"], [data-etape="geste"], [data-etape="ferme"]) .lancement-agneau { animation: lancement-saut .5s ease-in-out infinite; }
+  @keyframes lancement-saut { 45% { translate: 0 -34px; } }
+  .lancement[data-etape="geste"] p { animation: appel 1.2s ease-in-out infinite; }
+}
+
+/* Téléphone debout : l'arche en grand, les pieds de l'arc-en-ciel sortent de l'écran. */
+@media (max-aspect-ratio: 3/4) {
+  .lancement-scene { width: 128%; height: min(48svh, 68vw); }
+}

@@ -163,6 +163,7 @@ export const zh: Textes = {
   },
 
   accueil: {
+    toucher: "点击屏幕",
     couperSon: "关闭声音",
     activerSon: "打开声音",
     modeClair: "切换到浅色模式",
