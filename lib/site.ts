@@ -4,7 +4,7 @@ export const SITE = {
   url: "https://bibludo.tilstack.me",
   createur: {
     nom: "TilStack",
-    vraiNom: "Tientcheu Israel",
+    vraiNom: "Tientcheu Israël",
     portfolio: "https://tilstack.me",
     realisations: "https://tilstack.me/projects",
   },
