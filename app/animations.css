@@ -32,6 +32,11 @@
   .coeur { animation: coeur 1.6s ease-in-out infinite; }
   @keyframes coeur { 0%, 40%, 100% { scale: 1; } 15%, 30% { scale: 1.22; } 22% { scale: 1.05; } }
 
+  .presentation { animation: monte .3s ease-out; }
+  .presentation::backdrop { animation: fondu .3s ease-out; }
+  .presentation-etoile { transform-box: fill-box; transform-origin: center; animation: astre-presentation 2.4s ease-in-out infinite alternate; }
+  @keyframes astre-presentation { from { scale: .92; rotate: -8deg; } to { scale: 1.16; rotate: 8deg; } }
+
   /* Accueil */
   .scene svg, .scene > img:not(.mascotte) { animation: fondu .6s ease-out; }
   .etiquette { animation: appel 4s 1s ease-in-out infinite; }

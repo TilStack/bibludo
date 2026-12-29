@@ -151,6 +151,12 @@ export const fr = {
     langue: "Langue",
     changerLangue: "Langue\u00a0: français. Changer de langue",
     signature: { avant: "Fait avec", coeur: "amour", apres: "au Cameroun" },
+    presentation: {
+      par: "Créé par",
+      texte: "J'ai créé Bibludo pour découvrir la Bible en s'amusant.",
+      portfolio: "Voir mon portfolio",
+      realisations: "Mes autres réalisations",
+    },
     introuvable: {
       titre: "Cette page est introuvable",
       texte: "L'adresse est peut-être incomplète, ou la page a changé de place.",

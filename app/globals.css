@@ -137,10 +137,26 @@ h1:focus { outline: none; }
 .communaute img { object-fit: contain; }
 .signature { padding: 6px 6px 6px 16px; border-radius: 18px; font-size: 15px; white-space: nowrap; }
 .signature a:not(.createur) { min-height: 44px; padding: 0 14px; border-radius: 14px; background: var(--jaune); font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 8px; }
-.createur { min-height: 44px; display: flex; flex-direction: column; justify-content: center; font-size: 14px; line-height: 1.3; }
+.createur { min-height: 44px; padding: 0; background: none; text-align: inherit; display: flex; flex-direction: column; justify-content: center; font-size: 14px; line-height: 1.3; }
 .createur strong { font-size: 15px; }
 .createur:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: 3px; }
 .coeur { fill: #e0301e; vertical-align: -2px; }
+
+/* Présentation du créateur */
+html:has(.presentation[open]) { overflow: hidden; }
+.presentation { width: min(560px, 100% - 32px); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 28px; background: var(--pan); color: var(--encre); overflow: auto; overscroll-behavior: contain; }
+.presentation::backdrop { background: #0a1838c7; }
+.presentation-decor { position: relative; height: 190px; overflow: hidden; background: #14305f; border-top: 7px solid; border-image: linear-gradient(90deg, #1f9a5c 33.3%, #d23a22 33.3% 66.6%, #ffd04a 66.6%) 1; }
+.presentation-decor > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.presentation-marque { position: absolute; left: 26px; top: 20px; display: flex; align-items: center; gap: 10px; color: #fff; font: var(--gras) 28px/1 var(--titre); }
+.presentation-marque .logo { border-radius: 12px; box-shadow: 0 0 0 2px #ffffff40; }
+.presentation-decor .mascotte { position: absolute; right: 26px; bottom: 4px; height: 158px; }
+.presentation-texte { padding: 22px 26px 26px; display: flex; flex-direction: column; gap: 18px; }
+.presentation h2 { font-size: 52px; line-height: 1.05; }
+.presentation-vrai-nom { font-weight: 800; font-size: 22px; line-height: 1.3; }
+.presentation-actions { display: grid; grid-template-columns: 1fr auto; gap: 16px 12px; }
+.presentation-actions .bouton { gap: 10px; text-align: center; }
+.presentation-actions .bouton-rouge { grid-column: 1 / -1; }
 
 @media (max-width: 1000px) {
   .accueil { padding: 56px 32px 28px; }

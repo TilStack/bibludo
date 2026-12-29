@@ -150,6 +150,12 @@ export const es: Textes = {
     langue: "Idioma",
     changerLangue: "Idioma: español. Cambiar de idioma",
     signature: { avant: "Hecho con", coeur: "amor", apres: "en Camerún" },
+    presentation: {
+      par: "Creado por",
+      texte: "Creé Bibludo para descubrir la Biblia jugando.",
+      portfolio: "Ver mi portafolio",
+      realisations: "Mis otros proyectos",
+    },
     introuvable: {
       titre: "No encontramos esta página",
       texte: "Quizá la dirección está incompleta o la página ha cambiado de lugar.",
