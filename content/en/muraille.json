@@ -1,0 +1,47 @@
+[
+  {
+    "id": "nouvelle",
+    "texte": "The wall of Jerusalem also is broken down, and the gates thereof are burnt with fire.",
+    "reference": "Nehemiah 1:3"
+  },
+  {
+    "id": "priere",
+    "texte": "Let thine ear now be attentive, and thine eyes open, that thou mayest hear the prayer of thy servant, which I pray before thee now, day and night.",
+    "reference": "Nehemiah 1:6"
+  },
+  {
+    "id": "promesse",
+    "texte": "If ye turn unto me, yet will I gather them from thence, and will bring them unto the place that I have chosen.",
+    "reference": "Nehemiah 1:9"
+  },
+  {
+    "id": "roi",
+    "texte": "Why is thy countenance sad, seeing thou art not sick? this is nothing else but sorrow of heart.",
+    "reference": "Nehemiah 2:2"
+  },
+  {
+    "id": "demande",
+    "texte": "If it please the king, that thou wouldest send me unto Judah, unto the city of my fathers' sepulchres, that I may build it.",
+    "reference": "Nehemiah 2:5"
+  },
+  {
+    "id": "appel",
+    "texte": "Come, and let us build up the wall of Jerusalem, that we be no more a reproach.",
+    "reference": "Nehemiah 2:17"
+  },
+  {
+    "id": "reponse",
+    "texte": "Let us rise up and build.",
+    "reference": "Nehemiah 2:18"
+  },
+  {
+    "id": "moquerie",
+    "texte": "Even that which they build, if a fox go up, he shall even break down their stone wall.",
+    "reference": "Nehemiah 4:3"
+  },
+  {
+    "id": "fin",
+    "texte": "So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.",
+    "reference": "Nehemiah 6:15"
+  }
+]

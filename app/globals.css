@@ -1262,6 +1262,114 @@ html:has(.presentation[open]) { overflow: hidden; }
   .berger .couronne-depart li svg { width: 40px; height: 40px; flex: none; }
 }
 
+/* Bâtis la muraille : la carrière, puis la grue. La pause est celle du pèlerin */
+.page-muraille { --fond: #fdebc8; --vague1: #f3d49a; --vague2: #e2b46f; }
+[data-theme="sombre"] .page-muraille { --fond: #2a2348; --vague1: #46365a; --vague2: #64485a; }
+.muraille { display: flex; flex-direction: column; gap: 12px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.muraille-etat { display: flex; align-items: center; gap: 8px 16px; min-height: 44px; }
+.muraille-porte { font: var(--gras) 24px/1.1 var(--titre); }
+.muraille-porte small { font-size: .75em; opacity: .7; white-space: nowrap; }
+.muraille-jour { margin-inline-start: auto; font-size: 17px; font-weight: 800; white-space: nowrap; }
+.muraille-scene { position: relative; height: clamp(360px, 100svh - 230px, 720px); border-radius: 28px; overflow: hidden; background: #a9def6; color: var(--nuit); touch-action: none; }
+.muraille-scene:focus { outline: none; }
+.muraille-hote { position: absolute; inset: 0; }
+.muraille-hote canvas { display: block; width: 100%; height: 100%; }
+.muraille-scene .pelerin-arret { z-index: 3; }
+.muraille-bulle { position: absolute; left: 50%; bottom: 0; translate: -50% 0; width: min(760px, 100%); padding: 0 14px 14px; }
+.muraille-bulle > div:first-child { min-height: 118px; padding: 26px 24px 34px; border-radius: 26px; background: var(--pan); color: var(--encre); }
+.muraille-bulle h2 { position: absolute; top: -16px; inset-inline-start: 34px; padding: 5px 18px; border-radius: 16px; background: #2f6fc0; color: #fff; font-size: 20px; line-height: 1.2; }
+.muraille-bulle[data-qui="dieu"] h2 { background: #ffc629; color: var(--nuit); }
+.muraille-bulle[data-qui="roi"] h2 { background: #7a3fa0; }
+.muraille-bulle[data-qui="tobija"] h2 { background: #4d5a3c; }
+.muraille-bulle[data-qui="agneau"] h2, .muraille-bulle[data-qui="peuple"] h2 { background: #b93422; }
+.muraille-bulle[data-qui="hanani"] h2 { background: #8a4f24; }
+.muraille-bulle p { font-size: 20px; line-height: 1.35; text-wrap: pretty; }
+.muraille-bulle cite { font-size: 16px; font-style: normal; font-weight: 800; white-space: nowrap; opacity: .75; }
+.muraille-bulle .actions { justify-content: flex-end; gap: 10px; margin-top: -26px; padding-inline-end: 16px; }
+.muraille-bulle .actions .bouton { min-height: 48px; padding: 8px 22px; }
+.muraille-pile { position: absolute; inset-inline-start: 14px; top: 14px; display: flex; align-items: flex-end; gap: 10px; padding: 10px 14px; border-radius: 18px; background: #fffffff2; pointer-events: none; }
+.muraille-pile > span { display: flex; flex-direction: column-reverse; gap: 3px; }
+.muraille-pile i { width: 34px; height: 11px; border-radius: 4px; border: 2px dashed #b39a6a; }
+.muraille-pile [data-pleine] { border: 2px solid #b39a6a; background: #ecd9ae; }
+.muraille-pile b { min-width: 1.2em; font: var(--gras) 34px/1 var(--titre); text-align: center; }
+.muraille-vent { position: absolute; right: 14px; top: 14px; padding: 8px 12px; border-radius: 18px; background: #fffffff2; color: #2f6fc0; pointer-events: none; }
+.muraille-vent svg { display: block; }
+.muraille-vent[data-cote="gauche"] svg { scale: -1 1; }
+.muraille-aide { position: absolute; left: 50%; bottom: 18px; translate: -50% 0; width: max-content; max-width: calc(100% - 28px); padding: 10px 22px; border-radius: 18px; background: #fffffff2; font: var(--gras) 21px/1.2 var(--titre); text-align: center; pointer-events: none; }
+
+/* La carrière : la grille prend le plus grand carré possible */
+.carriere { position: absolute; inset: 0; padding: 12px; background: #d9a968; display: flex; flex-direction: column; align-items: center; gap: 10px; container-type: size; }
+.carriere > :not(.carriere-fond, .carriere-consigne) { position: relative; }
+.carriere-fond { position: absolute; inset: 0; width: 100%; height: 100%; }
+.carriere-tete { width: 100%; max-width: 620px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.carriere-pile { display: grid; grid-template-columns: auto auto; align-items: center; column-gap: 8px; padding: 6px 14px 6px 10px; border-radius: 18px; background: #fffffff2; }
+.carriere-pile[data-assez] { background: #dff5d8; }
+.carriere-pile svg { width: 42px; height: 42px; grid-row: 1 / 3; }
+.carriere-pile b { font: var(--gras) 26px/1 var(--titre); }
+.carriere-pile small { font-size: .7em; opacity: .7; }
+.carriere-pile span { display: flex; gap: 4px; }
+.carriere-pile i { width: 12px; height: 8px; border-radius: 3px; border: 2px solid #b39a6a; }
+.carriere-pile [data-pleine] { background: #b39a6a; }
+.carriere-coups { padding: 8px 16px; border-radius: 16px; background: #fffffff2; font: var(--gras) 20px/1.1 var(--titre); text-align: center; }
+.carriere-tete .bouton { min-height: 52px; padding: 8px 22px; }
+.carriere-grille { --case: calc(min(100cqw - 32px, 100cqh - 100px) / 7); position: relative; flex: none; width: calc(var(--case) * 7); height: calc(var(--case) * 7); margin: auto; box-shadow: 0 0 0 7px #7d5228; border-radius: 14px; background: #8f6033; direction: ltr; overflow: hidden; touch-action: none; }
+.carriere-tuile, .carriere-grille button { position: absolute; left: calc(var(--c) * var(--case)); top: calc(var(--r) * var(--case)); width: var(--case); height: var(--case); }
+.carriere-tuile { padding: 2px; transition: scale .2s, opacity .2s; }
+.carriere-tuile svg { display: block; width: 100%; height: 100%; padding: 6%; border-radius: 22%; background: #ffffff2e; }
+.carriere-tuile svg[data-pouvoir] { background: #fff6cf; box-shadow: inset 0 0 0 3px #ffc629; }
+.carriere-tuile[data-choisie] svg { background: #ffffffb8; }
+.carriere-tuile[data-cassee] { scale: .1; opacity: 0; }
+.carriere-grille[data-fini] .carriere-tuile { opacity: .45; }
+.carriere-grille button { left: calc(var(--c) * var(--case)); padding: 0; border: 0; border-radius: 22%; background: none; touch-action: none; }
+.carriere-grille button:focus-visible { outline: 4px solid #fff; outline-offset: -4px; }
+.carriere-consigne { position: absolute; z-index: 1; left: 50%; bottom: 8px; translate: -50% 0; width: max-content; max-width: calc(100% - 16px); padding: 8px 20px; border-radius: 16px; background: #fffffff2; font: var(--gras) 20px/1.2 var(--titre); text-align: center; pointer-events: none; }
+@container (min-width: 560px) and (max-height: 330px) {
+  .carriere-grille { --case: calc((100cqh - 26px) / 7); margin: auto; }
+}
+.page-muraille:has(.muraille) .contenu { padding-bottom: 20px; }
+@media (max-width: 760px) {
+  .page-muraille .contenu { padding-top: 10px; gap: 14px; }
+  .muraille { gap: 8px; }
+  .muraille-porte { font-size: 20px; }
+  .muraille-jour { font-size: 15px; }
+  .muraille-scene { height: calc(100svh - 160px); min-height: 330px; margin: 0 -10px; border-radius: 22px; }
+  .muraille-bulle { padding: 0 8px 10px; }
+  .muraille-bulle > div:first-child { min-height: 104px; padding: 22px 18px 32px; }
+  .muraille-bulle p { font-size: 18px; }
+  .muraille-bulle h2 { font-size: 18px; inset-inline-start: 24px; }
+  .muraille-pile b { font-size: 28px; }
+  .carriere { padding: 10px 8px; }
+  .carriere-tete { gap: 8px; }
+  .carriere-coups { padding: 8px 10px; font-size: 17px; }
+  .carriere-tete .bouton { padding: 8px 16px; }
+  .carriere-grille { --case: calc(min(100cqw - 14px, 100cqh - 100px) / 7); }
+}
+@media (max-width: 359px) {
+  .muraille-porte { font-size: 17px; }
+  .muraille-jour { font-size: 13px; }
+  .carriere-pile { padding: 5px 8px; column-gap: 5px; }
+  .carriere-pile svg { width: 30px; height: 30px; }
+  .carriere-pile b { font-size: 21px; }
+  .carriere-coups { font-size: 15px; }
+  .carriere-tete .bouton { padding: 6px 12px; font-size: 18px; }
+}
+/* Téléphone couché : le chantier prend tout l'écran, la grille passe à côté de ses commandes */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 560px) {
+  .muraille { position: fixed; inset: 0; z-index: 20; background: #a9def6; }
+  .muraille-scene { height: 100%; min-height: 0; margin: 0; border-radius: 0; }
+  .muraille-etat { position: absolute; z-index: 2; inset-inline-end: max(12px, env(safe-area-inset-right)); top: 8px; pointer-events: none; }
+  .muraille-etat > * { pointer-events: auto; }
+  .muraille-etat > span { padding: 6px 12px; border-radius: 14px; background: #ffffffd9; color: var(--nuit); font-size: 16px; margin: 0; }
+  .muraille-pile { top: 8px; inset-inline-start: max(12px, env(safe-area-inset-left)); }
+  .muraille-vent { top: auto; bottom: 12px; }
+  .muraille-bulle p { font-size: 17px; }
+  .muraille-bulle > div:first-child { min-height: 84px; padding: 20px 20px 26px; }
+  .muraille[data-phase="carriere"] .muraille-etat { flex-direction: column; align-items: flex-end; }
+  .carriere { flex-direction: row; justify-content: center; padding: 10px max(12px, env(safe-area-inset-left)); }
+  .carriere-tete { width: auto; flex-direction: column; justify-content: center; }
+  .carriere-grille { --case: calc((100cqh - 14px) / 7); margin: 0 170px 0 24px; }
+}
+
 /* Les murs de Jéricho */
 .page-jericho { --fond: #fbe6c4; --vague1: #f0cd97; --vague2: #dda962; --perdue: #d9bf97; }
 [data-theme="sombre"] .page-jericho { --fond: #2b2140; --vague1: #46324a; --vague2: #5f4044; --perdue: #5a4a78; }

@@ -117,6 +117,11 @@ export const fr = {
       texte: "Ramène tes brebis avant que le loup les trouve.",
       description: "Une aventure en 3D avec le jeune David\u00a0: retrouve tes brebis perdues, chasse le loup, l'ours et le lion avec ta fronde et rentre à la bergerie.",
     },
+    "muraille": {
+      nom: "Bâtis la muraille",
+      texte: "Aligne les pierres, puis pose-les à la grue.",
+      description: "Un jeu de construction en 3D avec Néhémie\u00a0: aligne trois pierres dans la carrière pour en récolter, puis empile-les à la grue pour relever les dix portes de Jérusalem.",
+    },
     "couronne": {
       nom: "Vers la couronne",
       texte: "Conduis l'agneau jusqu'à la ville avant que la porte se ferme.",
@@ -866,6 +871,38 @@ export const fr = {
     pierres: (n: number, total: number) => `${pluriel(n, "pierre", "pierres")} sur ${total}`,
     brebis: (n: number, total: number) => `${pluriel(n, "brebis rentrée", "brebis rentrées")} sur ${total}`,
     fin: (brebis: number, betes: number) => `${pluriel(brebis, "brebis ramenée", "brebis ramenées")}, ${pluriel(betes, "bête chassée", "bêtes chassées")}`,
+    sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",
+  },
+
+  muraille: {
+    attente: "Néhémie prépare la grue…",
+    /** Néhémie 3, dans l'ordre de `PORTES`. */
+    portes: ["Porte des Brebis", "Porte des Poissons", "Vieille Porte", "Porte de la Vallée", "Porte du Fumier", "Porte de la Source", "Porte des Eaux", "Porte des Chevaux", "Porte de l'Orient", "Porte de Miphkad"],
+    noms: { agneau: "L'agneau", nehemie: "Néhémie", hanani: "Hanani", dieu: "Dieu", roi: "Le roi", peuple: "Le peuple", tobija: "Tobija" },
+    /** L'agneau raconte. Les autres répliques sont des versets de `muraille.json`. */
+    phrases: ["À Suse, loin de son pays, Néhémie reçoit une triste nouvelle.", "Trouve les pierres, et bâtissons ensemble\u00a0!"],
+    suite: "Suite",
+    passer: "Passer",
+    consigne: "Aligne trois pierres",
+    carriere: "La carrière",
+    /** Dans l'ordre de `GENRES`, dans `lib/carriere.ts`. */
+    tuiles: ["Pierre", "Bois", "Jarre", "Truelle", "Lampe", "Corde"],
+    pouvoirs: ["Marteau", "Cor"],
+    coups: (n: number) => `${pluriel(n, "coup", "coups")}`,
+    recolte: (n: number, besoin: number) => `${pluriel(n, "pierre", "pierres")}, il en faut ${besoin}`,
+    batir: "Bâtir",
+    encore: "Encore",
+    jour: (n: number, total: number) => `Jour ${n} sur ${total}`,
+    pause: "Pause",
+    reprendre: "Reprendre",
+    recommencer: "Recommencer",
+    suivante: "Porte suivante",
+    debout: "La porte est debout\u00a0!",
+    reserve: (n: number, reste: number) => `${pluriel(n, "pierre", "pierres")} en réserve, encore ${reste} à poser`,
+    vent: ["Le vent souffle vers la gauche", "Le vent souffle vers la droite"],
+    aide: "Touche pour lâcher la pierre",
+    scene: "Le chantier de la muraille.",
+    fin: (portes: number, jours: number) => `${pluriel(portes, "porte relevée", "portes relevées")} en ${pluriel(jours, "jour", "jours")}`,
     sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",
   },
 
