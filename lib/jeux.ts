@@ -30,6 +30,7 @@ export const NOUVEL_AN = Date.UTC(2026, 11, 31, 23);
 export const JEUX: Jeu[] = [
   { id: "pelerin", type: "Aventure", teinte: "#ffe6b3", lien: "/jeux/pelerin", nouveau: true, sortie: NOUVEL_AN },
   { id: "berger", type: "Aventure", teinte: "#e4f3cf", lien: "/jeux/berger" },
+  { id: "muraille", type: "Aventure", teinte: "#fdebc8", lien: "/jeux/muraille" },
   { id: "quiz", type: "Quiz", teinte: "#dff3f3", lien: "/jeux/quiz" },
   { id: "mots-meles", type: "Mots", teinte: "#ffe9b8", lien: "/jeux/mots-meles" },
   { id: "qui-suis-je", type: "Quiz", teinte: "#fbdccb", lien: "/jeux/qui-suis-je" },

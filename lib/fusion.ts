@@ -30,6 +30,13 @@ function plusAvance(ici: unknown, ailleurs: unknown) {
   return ecart > 0 ? ailleurs : ici;
 }
 
+/** Chantiers de la muraille : à chaque niveau, celui qui a le plus de portes, puis le plus de points. */
+function chantiers(ici: unknown, ailleurs: unknown) {
+  const [a, b] = [ici, ailleurs].map((valeur) => (estObjet(valeur) ? valeur : {}));
+  const avance = (chantier: unknown) => (estObjet(chantier) ? nombre(chantier.portes) * 1e4 + nombre(chantier.points) : -1);
+  return Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map((niveau) => [niveau, avance(b[niveau]) > avance(a[niveau]) ? b[niveau] : a[niveau]]));
+}
+
 /** Les réglages (`bibludo.reglages`) restent ceux de cet appareil. */
 export function fusionner(ici: Donnees, ailleurs: Donnees): Donnees {
   return Object.fromEntries(
@@ -38,6 +45,7 @@ export function fusionner(ici: Donnees, ailleurs: Donnees): Donnees {
       if (a === undefined || b === undefined) return [cle, a ?? b];
       if (cle.endsWith(".records")) return [cle, records(a, b)];
       if (cle.endsWith(".vues")) return [cle, vues(a, b)];
+      if (cle.endsWith(".chantier")) return [cle, chantiers(a, b)];
       if (cle.startsWith("bibludo.mot-du-jour.")) return [cle, plusAvance(a, b)];
       return [cle, a];
     }),

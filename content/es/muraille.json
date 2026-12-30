@@ -1,0 +1,47 @@
+[
+  {
+    "id": "nouvelle",
+    "texte": "El muro de Jerusalem derribado, y sus puertas quemadas á fuego.",
+    "reference": "Nehemías 1:3"
+  },
+  {
+    "id": "priere",
+    "texte": "Esté ahora atento tu oído, y tus ojos abiertos, para oir la oración de tu siervo, que yo hago ahora delante de ti día y noche.",
+    "reference": "Nehemías 1:6"
+  },
+  {
+    "id": "promesse",
+    "texte": "Mas os volveréis á mí, de allí os juntaré; y traerlos he al lugar que escogí.",
+    "reference": "Nehemías 1:9"
+  },
+  {
+    "id": "roi",
+    "texte": "¿Por qué está triste tu rostro, pues no estás enfermo? No es esto sino quebranto de corazón.",
+    "reference": "Nehemías 2:2"
+  },
+  {
+    "id": "demande",
+    "texte": "Si al rey place, que me envíes á Judá, á la ciudad de los sepulcros de mis padres, y la reedificaré.",
+    "reference": "Nehemías 2:5"
+  },
+  {
+    "id": "appel",
+    "texte": "Venid, y edifiquemos el muro de Jerusalem, y no seamos más en oprobio.",
+    "reference": "Nehemías 2:17"
+  },
+  {
+    "id": "reponse",
+    "texte": "Levantémonos, y edifiquemos.",
+    "reference": "Nehemías 2:18"
+  },
+  {
+    "id": "moquerie",
+    "texte": "Aun lo que ellos edifican, si subiere una zorra derribará su muro de piedra.",
+    "reference": "Nehemías 4:3"
+  },
+  {
+    "id": "fin",
+    "texte": "Acabóse pues el muro el veinticinco del mes de Elul, en cincuenta y dos días.",
+    "reference": "Nehemías 6:15"
+  }
+]

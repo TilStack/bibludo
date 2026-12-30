@@ -53,6 +53,11 @@ describe("fusion de deux appareils", () => {
     assert.equal(fusion("bibludo.mot-du-jour.fr", suite, debut), suite);
   });
 
+  it("garde le chantier de la muraille le plus avancé de chaque niveau, dans les deux sens", () => {
+    const [court, long] = [{ portes: 2, points: 90, reserve: 0 }, { portes: 3, points: 60, reserve: 4 }];
+    assert.deepEqual(fusion("bibludo.muraille.chantier", { 0: court, 1: long }, { 0: long, 1: court, 2: court }), { 0: long, 1: long, 2: court });
+  });
+
   it("garde les réglages de cet appareil et ce qui n'existe que d'un côté", () => {
     assert.deepEqual(fusionner({ "bibludo.reglages": { niveau: 2 } }, { "bibludo.reglages": { niveau: 0 }, "bibludo.arche.records": { 0: 5 } }), {
       "bibludo.reglages": { niveau: 2 }, "bibludo.arche.records": { 0: 5 },

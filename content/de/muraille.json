@@ -1,0 +1,47 @@
+[
+  {
+    "id": "nouvelle",
+    "texte": "Die Mauern Jerusalems sind zerbrochen und seine Tore mit Feuer verbrannt.",
+    "reference": "Nehemia 1,3"
+  },
+  {
+    "id": "priere",
+    "texte": "Laß doch deine Ohren aufmerken und deine Augen offen sein, daß du hörst das Gebet deines Knechtes, das ich nun vor dir bete Tag und Nacht.",
+    "reference": "Nehemia 1,6"
+  },
+  {
+    "id": "promesse",
+    "texte": "Wo ihr euch aber bekehrt zu mir, so will ich euch doch von da versammeln und will euch bringen an den Ort, den ich erwählt habe.",
+    "reference": "Nehemia 1,9"
+  },
+  {
+    "id": "roi",
+    "texte": "Warum siehst du so übel? Du bist ja nicht krank? Das ist's nicht, sondern du bist schwermütig.",
+    "reference": "Nehemia 2,2"
+  },
+  {
+    "id": "demande",
+    "texte": "Gefällt es dem König, so wollest du mich senden nach Juda zu der Stadt des Begräbnisses meiner Väter, daß ich sie baue.",
+    "reference": "Nehemia 2,5"
+  },
+  {
+    "id": "appel",
+    "texte": "Kommt, laßt uns die Mauern Jerusalems bauen, daß wir nicht mehr eine Schmach seien!",
+    "reference": "Nehemia 2,17"
+  },
+  {
+    "id": "reponse",
+    "texte": "So laßt uns auf sein und bauen!",
+    "reference": "Nehemia 2,18"
+  },
+  {
+    "id": "moquerie",
+    "texte": "Laß sie nur bauen; wenn Füchse hinaufzögen, die zerrissen wohl ihre steinerne Mauer.",
+    "reference": "Nehemia 3,35"
+  },
+  {
+    "id": "fin",
+    "texte": "Und die Mauer ward fertig am fünfundzwanzigsten Tage des Monats Elul in zweiundfünfzig Tagen.",
+    "reference": "Nehemia 6,15"
+  }
+]

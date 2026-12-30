@@ -169,7 +169,14 @@
   .charge-cale [data-possible]::after { animation: goutte 1.2s ease-in-out infinite alternate; }
 
   /* Son animation gênerait le plein écran des téléphones couchés */
-  .contenu > .pelerin, .contenu > .couronne, .contenu > .berger { animation: none; }
+  .contenu > .pelerin, .contenu > .couronne, .contenu > .berger, .contenu > .muraille { animation: none; }
+  .carriere-tuile { transition: left .16s, top .28s cubic-bezier(.3, 1.35, .6, 1), scale .2s, opacity .2s; animation: carriere-tombe .28s ease-out backwards; }
+  @keyframes carriere-tombe { from { translate: 0 -120%; opacity: 0; } }
+  .carriere-tuile[data-aide] svg { animation: carriere-aide .5s ease-in-out infinite alternate; }
+  @keyframes carriere-aide { to { scale: 1.12; background: #ffffffa6; } }
+  .carriere-pile b { animation: surgit .35s ease-out; }
+  .muraille-aide { animation: appel 1.4s ease-in-out infinite; }
+  .muraille-bulle > div:first-child p { animation: surgit-doux .3s ease-out; }
   .pelerin-parole p { animation: surgit-doux .3s ease-out; }
   .couronne-compte { animation: surgit .35s ease-out; }
   .couronne-etat strong[data-presse] { animation: appel 1s ease-in-out infinite; }
