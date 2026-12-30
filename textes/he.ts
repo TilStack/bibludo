@@ -178,7 +178,6 @@ export const he: Textes = {
   },
 
   accueil: {
-    toucher: "געו במסך",
     couperSon: "כיבוי הצליל",
     activerSon: "הפעלת הצליל",
     modeClair: "מראה בהיר",

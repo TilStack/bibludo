@@ -182,7 +182,6 @@ export const ru: Textes = {
   },
 
   accueil: {
-    toucher: "Нажми на экран",
     couperSon: "Выключить звук",
     activerSon: "Включить звук",
     modeClair: "Светлое оформление",

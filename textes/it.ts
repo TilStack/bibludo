@@ -174,7 +174,6 @@ export const it: Textes = {
   },
 
   accueil: {
-    toucher: "Tocca lo schermo",
     couperSon: "Disattiva l'audio",
     activerSon: "Attiva l'audio",
     modeClair: "Passa alla modalità chiara",

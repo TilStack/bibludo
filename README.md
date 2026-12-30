@@ -31,7 +31,7 @@ Le dossier `android/` contient l'application, faite avec Capacitor : elle embarq
 
 ## Écran de chargement
 
-`components/Lancement.tsx` et `app/lancement.css`. Il s'affiche une fois par visite, à l'accueil seulement : un lien direct vers un jeu ouvre le jeu tout de suite. Sa musique est écrite en notes dans `lib/son.ts` (`MONTEE` et `OUVERTURE`) et suit le réglage du son. Les navigateurs refusent souvent le son avant un premier geste : l'écran propose alors « Touche l'écran », puis s'ouvre seul après trois secondes.
+`components/Lancement.tsx` et `app/lancement.css`. Il s'affiche une fois par visite, à l'accueil seulement : un lien direct vers un jeu ouvre le jeu tout de suite. Sa musique est écrite en notes dans `lib/son.ts` (`MONTEE` et `OUVERTURE`) et suit le réglage du son. Les navigateurs refusent souvent le son avant un premier geste : l'écran s'ouvre alors en silence, sans faire attendre le joueur. Toucher l'écran lance la fanfare et ouvre l'accueil. L'écran dure un peu plus d'une seconde sur le site, deux dans l'application.
 
 ## Google
 
@@ -56,7 +56,7 @@ L'application Android n'utilise rien de tout cela.
 Le site existe en français, anglais, allemand, espagnol, italien, chinois simplifié, russe, arabe et hébreu. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
 
 - **Langues du site :** `lib/langues.ts`.
-- **Textes de l'interface :** `textes/<langue>.ts`. `textes/fr.ts` sert de modèle : TypeScript signale tout texte oublié dans une autre langue.
+- **Textes de l'interface :** `textes/<langue>.ts`. `textes/fr.ts` sert de modèle : TypeScript signale tout texte oublié dans une autre langue. Le joueur ne télécharge que sa langue (`components/Langue.tsx`) : ne pas importer `TEXTES` dans un composant.
 - **Contenu des jeux :** `content/<langue>/`. Mêmes fichiers, mêmes `id` et même ordre dans chaque langue, ce que `npm test` vérifie. Seuls les versets à trous peuvent choisir d'autres versets.
 
 Bibles citées, toutes du domaine public : Louis Segond 1910 (`fr`), King James (`en`), Luther 1912 (`de`), Reina-Valera 1909 (`es`), Riveduta 1927 (`it`), Chinese Union Version en caractères simplifiés, 和合本 (`zh`), Bible synodale 1876 (`ru`), Smith et Van Dyck 1865 (`ar`), texte massorétique et Nouveau Testament de Delitzsch (`he`). Les Psaumes russes suivent la numérotation de la Bible synodale.

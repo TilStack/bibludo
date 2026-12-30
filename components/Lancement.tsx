@@ -1,27 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { SITE } from "@/lib/site";
+import { type CSSProperties, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { APPLI, SITE } from "@/lib/site";
 import { lireReglages } from "@/lib/reglages";
 import { sonMontee, sonOuverture, sonPermis } from "@/lib/son";
 import { Logo } from "./Icones";
-import { useTextes } from "./Langue";
 
-/** Le temps de voir l'arc-en-ciel se lever, compté depuis l'ouverture de la page. */
-const MINIMUM = 2000;
-/** Sur un réseau trop lent, on entre quand même. */
-const MAXIMUM = 6000;
-/** Si le navigateur attend un geste pour jouer un son, on l'attend un peu, jamais longtemps. */
-const ATTENTE_GESTE = 3000;
+/** Le temps de voir l'arc-en-ciel se lever, compté depuis l'ouverture de la page. L'application, elle, a déjà ses fichiers et joue toujours sa musique. */
+const MINIMUM = APPLI ? 2000 : 1200;
 const REMPLISSAGE = 320;
 const FERMETURE = 420;
 
 const pause = (ms: number) => new Promise<void>((fini) => setTimeout(fini, ms));
-const pageChargee = () =>
-  new Promise<void>((fini) => {
-    if (document.readyState === "complete") fini();
-    else addEventListener("load", () => fini(), { once: true });
-  });
 
 const abonnes = new Set<() => void>();
 const abonner = (prevenir: () => void) => {
@@ -48,8 +38,7 @@ export function Lancement() {
 }
 
 function Ecran() {
-  const t = useTextes().accueil;
-  const [etape, setEtape] = useState<"charge" | "pret" | "geste" | "ferme">("charge");
+  const [etape, setEtape] = useState<"charge" | "pret" | "ferme">("charge");
   const toucher = useRef(() => {});
 
   useEffect(() => {
@@ -70,20 +59,15 @@ function Ecran() {
         if (oui && !parti) sonMontee();
         return oui;
       });
-      const charge = Promise.all([permis, pageChargee(), pause(MINIMUM - performance.now())]);
-      // Un geste abrège l'attente.
-      let touche = await Promise.race([geste, charge.then(() => false), pause(MAXIMUM).then(() => false)]);
+      // Le JavaScript est là, donc l'accueil répond déjà : inutile d'attendre les images. Un geste abrège l'attente.
+      const touche = await Promise.race([geste, pause(MINIMUM - performance.now()).then(() => false)]);
       if (parti) return;
       setEtape("pret");
       await pause(REMPLISSAGE);
-      const muet = !lireReglages().son || touche || (await permis);
+      // Sans geste, le navigateur refuse souvent le son : on ouvre alors en silence, sans attendre.
+      const sonore = touche || (await permis);
       if (parti) return;
-      if (!muet) {
-        setEtape("geste");
-        touche = await Promise.race([geste, pause(ATTENTE_GESTE).then(() => false)]);
-        if (parti) return;
-      }
-      if (touche || (await permis)) sonOuverture();
+      if (sonore) sonOuverture();
       setEtape("ferme");
       await pause(FERMETURE);
       if (!parti) terminer();
@@ -96,7 +80,7 @@ function Ecran() {
   }, []);
 
   return (
-    <div className="lancement" data-etape={etape} aria-hidden="true" onClick={() => toucher.current()}>
+    <div className="lancement" data-etape={etape} style={{ "--duree": `${MINIMUM - 100}ms` } as CSSProperties} aria-hidden="true" onClick={() => toucher.current()}>
       <div className="lancement-jour" />
       <div className="lancement-pluie" />
       <div className="lancement-marque"><Logo taille={72} /><span>{SITE.nom}</span></div>
@@ -129,7 +113,6 @@ function Ecran() {
       <div className="lancement-mer">
         <svg viewBox="0 0 1440 40" preserveAspectRatio="none"><path d="M-90 26 Q-45 2 0 26 T90 26 T180 26 T270 26 T360 26 T450 26 T540 26 T630 26 T720 26 T810 26 T900 26 T990 26 T1080 26 T1170 26 T1260 26 T1350 26 T1440 26 T1530 26 V41 H-90Z" fill="#2fa9b8" /></svg>
         <div className="lancement-barre"><span /></div>
-        <p>{t.toucher}</p>
       </div>
     </div>
   );
