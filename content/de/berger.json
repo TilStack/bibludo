@@ -1,0 +1,22 @@
+[
+  {
+    "id": "paturages",
+    "texte": "Der HERR ist mein Hirte; mir wird nichts mangeln.",
+    "reference": "Psalm 23,1"
+  },
+  {
+    "id": "eaux",
+    "texte": "Er weidet mich auf grüner Aue und führet mich zum frischen Wasser.",
+    "reference": "Psalm 23,2"
+  },
+  {
+    "id": "vallee",
+    "texte": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir.",
+    "reference": "Psalm 23,4"
+  },
+  {
+    "id": "berger",
+    "texte": "Ich bin der gute Hirte. Der gute Hirte läßt sein Leben für seine Schafe.",
+    "reference": "Johannes 10,12"
+  }
+]

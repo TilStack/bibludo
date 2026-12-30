@@ -111,6 +111,11 @@ export const it: Textes = {
       texte: "Prendi i pesci giusti e lascia passare gli intrusi.",
       description: "Alcune parole della Bibbia attraversano il lago: prendi quelle della stessa famiglia prima che scappino.",
     },
+    "berger": {
+      nom: "Davide, il pastorello",
+      texte: "Riporta a casa le pecore prima che le trovi il lupo.",
+      description: "Un'avventura in 3D con il giovane Davide: ritrova le pecore perdute, scaccia il lupo, l'orso e il leone con la fionda e torna all'ovile.",
+    },
     "couronne": {
       nom: "Verso la corona",
       texte: "Porta l'agnello in città prima che la porta si chiuda.",
@@ -824,6 +829,29 @@ export const it: Textes = {
     quitter: "Esci",
     recommencer: "Ricomincia",
     trouves: "I tuoi versetti",
+  },
+
+  berger: {
+    attente: "Davide raccoglie le sue pietre…",
+    zones: ["I verdeggianti pascoli", "Le acque chete", "La valle dell'ombra"],
+    reperes: ["Ritrova le tue tre pecore", "Scaccia le belve con la fionda", "Torna all'ovile"],
+    tactile: "Fai scorrere il dito per camminare.",
+    clavier: "Frecce per camminare, Spazio per la fionda.",
+    partir: "Via",
+    pause: "Pausa",
+    reprendre: "Riprendi",
+    recommencer: "Ricomincia",
+    suivant: "Continua",
+    fronde: "Fionda",
+    scene: "La terra di Davide, vista dall'alto.",
+    perdu: "Hai perso",
+    blesse: "Riprendi fiato, poi riprova questa zona.",
+    sauvees: "Tutte le tue pecore sono a casa!",
+    coeurs: (n: number, total: number) => `${plural(n, "cuore", "cuori")} su ${total}`,
+    pierres: (n: number, total: number) => `${plural(n, "pietra", "pietre")} su ${total}`,
+    brebis: (n: number, total: number) => `${plural(n, "pecora", "pecore")} su ${total} nell'ovile`,
+    fin: (brebis: number, betes: number) => `${plural(brebis, "pecora ritrovata", "pecore ritrovate")}, ${plural(betes, "belva scacciata", "belve scacciate")}`,
+    sans3d: "Questo gioco ha bisogno del 3D e il tuo dispositivo non può mostrarlo. Prova con un altro browser o un altro telefono.",
   },
 
   couronne: {

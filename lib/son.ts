@@ -33,6 +33,12 @@ export const sonEclat = (serie: number) => jouer([150, 440 * 2 ** (Math.min(seri
 export const sonSaut = () => jouer([330, 440], "triangle", 0.1, 0.07);
 export const sonLumiere = () => jouer([988, 1319], "triangle", 0.14, 0.09);
 export const sonBoue = () => jouer([150, 110], "sine", 0.18, 0.2);
+/** Une brebis bêle : une voix qui tremble. */
+export const sonBele = () => jouer([466, 440, 466, 440, 415], "sawtooth", 0.13, 0.045);
+/** Une bête a vu le joueur. */
+export const sonGronde = () => jouer([98, 87, 78], "sawtooth", 0.24, 0.09);
+/** Une pierre part de la fronde. */
+export const sonFronde = () => jouer([587, 392], "triangle", 0.09, 0.09);
 /** Le fardeau tombe. */
 export const sonLibre = () => jouer([392, 523, 659, 784, 1047, 1319], "triangle", 0.5, 0.13);
 export const sonFaux = () => jouer([262, 208], "sine");
