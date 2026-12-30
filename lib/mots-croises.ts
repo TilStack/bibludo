@@ -1,6 +1,6 @@
 import { enLettres } from "./mots-meles.ts";
 import { melanger, type Niveau, type Palier } from "./quiz.ts";
-import { CHINOIS } from "./texte.ts";
+import { motsCites } from "./texte.ts";
 
 export interface MotACroiser {
   mot: string;
@@ -123,10 +123,7 @@ interface Candidat {
 }
 
 function preparer(mot: MotACroiser): Candidat {
-  const indice = enLettres(mot.indice);
-  const cites = new Set(indice.split(/[^A-Z]+/));
-  // Le chinois n'a pas d'espaces entre les mots.
-  return { mot, lettres: enLettres(mot.mot), cite: (lettres) => cites.has(lettres) || (CHINOIS.test(lettres) && indice.includes(lettres)) };
+  return { mot, lettres: enLettres(mot.mot), cite: motsCites(enLettres(mot.indice)) };
 }
 
 function essayer(candidats: Candidat[], dosage: readonly number[], hasard: Hasard) {

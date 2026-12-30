@@ -1,6 +1,6 @@
 import type { Textes } from "../textes/index.ts";
 import type { Langue } from "./langues.ts";
-import { sansAccents } from "./texte.ts";
+import { enLettres } from "./texte.ts";
 
 export const TYPES = ["Aventure", "Quiz", "Mots", "Réflexion", "Mémoire", "Adresse", "À plusieurs"] as const;
 export type TypeJeu = (typeof TYPES)[number];
@@ -57,10 +57,15 @@ export const JEUX: Jeu[] = [
 /** Décors où des mots sont dessinés : ils ont un fichier par langue, `<id>.<langue>.svg`. */
 const DECORS_TRADUITS: readonly IdJeu[] = ["mots-meles", "mots-croises"];
 
-export const decorDe = (id: IdJeu, langue: Langue) =>
-  DECORS_TRADUITS.includes(id) ? `/decors/${id}.${langue}.svg` : `/decors/${id}.svg`;
+/** De droite à gauche, les décors sont retournés : ceux-ci ont un signe dessiné à l'envers, pour rester lisible. */
+const DECORS_RETOURNES: Partial<Record<Langue, readonly IdJeu[]>> = { ar: ["vrai-faux"], he: ["vrai-faux", "qui-suis-je"] };
 
-const simplifier = (texte: string) => sansAccents(texte).toLowerCase().trim();
+export const decorDe = (id: IdJeu, langue: Langue) =>
+  DECORS_TRADUITS.includes(id) ? `/decors/${id}.${langue}.svg`
+  : DECORS_RETOURNES[langue]?.includes(id) ? `/decors/${id}.rtl.svg`
+  : `/decors/${id}.svg`;
+
+const simplifier = (texte: string) => enLettres(texte).trim();
 
 /** `nom` donne le nom d'un jeu dans la langue du joueur. */
 export function chercherJeux(jeux: Jeu[], nom: (jeu: Jeu) => string, texte: string, type: TypeJeu | null) {

@@ -1,0 +1,401 @@
+[
+  {
+    "id": "creation",
+    "niveau": 1,
+    "nom": "בריאת העולם",
+    "reference": "בראשית 1",
+    "icone": "monde"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "nom": "קין והבל",
+    "reference": "בראשית 4",
+    "icone": "feu"
+  },
+  {
+    "id": "deluge",
+    "niveau": 1,
+    "nom": "המבול",
+    "reference": "בראשית 7",
+    "icone": "bateau"
+  },
+  {
+    "id": "babel",
+    "niveau": 1,
+    "nom": "מגדל בבל",
+    "reference": "בראשית 11",
+    "icone": "tour"
+  },
+  {
+    "id": "appel-abraham",
+    "niveau": 2,
+    "nom": "קריאת אברהם",
+    "reference": "בראשית 12",
+    "icone": "chemin"
+  },
+  {
+    "id": "naissance-isaac",
+    "niveau": 2,
+    "nom": "הולדת יצחק",
+    "reference": "בראשית 21",
+    "icone": "berceau"
+  },
+  {
+    "id": "mont-morija",
+    "niveau": 3,
+    "nom": "אברהם ויצחק בהר המוריה",
+    "reference": "בראשית 22",
+    "icone": "montagne"
+  },
+  {
+    "id": "echelle-jacob",
+    "niveau": 2,
+    "nom": "סולם יעקב",
+    "reference": "בראשית 28",
+    "icone": "echelle"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "nom": "יוסף נמכר בידי אחיו",
+    "reference": "בראשית 37",
+    "icone": "tunique"
+  },
+  {
+    "id": "jacob-egypte",
+    "niveau": 3,
+    "nom": "יעקב מתיישב במצרים",
+    "reference": "בראשית 46",
+    "icone": "pyramide"
+  },
+  {
+    "id": "moise-eaux",
+    "niveau": 1,
+    "nom": "משה נמשה מן המים",
+    "reference": "שמות 2",
+    "icone": "berceau"
+  },
+  {
+    "id": "buisson-ardent",
+    "niveau": 2,
+    "nom": "הסנה הבוער",
+    "reference": "שמות 3",
+    "icone": "feu"
+  },
+  {
+    "id": "mer-rouge",
+    "niveau": 1,
+    "nom": "קריעת ים סוף",
+    "reference": "שמות 14",
+    "icone": "vagues"
+  },
+  {
+    "id": "dix-commandements",
+    "niveau": 1,
+    "nom": "עשרת הדיברות",
+    "reference": "שמות 20",
+    "icone": "tables"
+  },
+  {
+    "id": "veau-or",
+    "niveau": 2,
+    "nom": "עגל הזהב",
+    "reference": "שמות 32",
+    "icone": "veau"
+  },
+  {
+    "id": "douze-espions",
+    "niveau": 3,
+    "nom": "שנים־עשר המרגלים בכנען",
+    "reference": "במדבר 13",
+    "icone": "chemin"
+  },
+  {
+    "id": "serpent-bronze",
+    "niveau": 3,
+    "nom": "נחש הנחושת",
+    "reference": "במדבר 21",
+    "icone": "serpent"
+  },
+  {
+    "id": "mort-moise",
+    "niveau": 2,
+    "nom": "מות משה",
+    "reference": "דברים 34",
+    "icone": "montagne"
+  },
+  {
+    "id": "jericho",
+    "niveau": 1,
+    "nom": "נפילת יריחו",
+    "reference": "יהושע 6",
+    "icone": "murs"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "ניצחון דבורה",
+    "reference": "שופטים 4",
+    "icone": "epee"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 2,
+    "nom": "גדעון ושלוש מאות אנשיו",
+    "reference": "שופטים 7",
+    "icone": "epee"
+  },
+  {
+    "id": "samson",
+    "niveau": 2,
+    "nom": "שמשון ודלילה",
+    "reference": "שופטים 16",
+    "icone": "ciseaux"
+  },
+  {
+    "id": "saul-roi",
+    "niveau": 3,
+    "nom": "שאול נעשה מלך",
+    "reference": "שמואל א׳ 10",
+    "icone": "couronne"
+  },
+  {
+    "id": "goliath",
+    "niveau": 1,
+    "nom": "דוד וגלית",
+    "reference": "שמואל א׳ 17",
+    "icone": "fronde"
+  },
+  {
+    "id": "david-roi",
+    "niveau": 3,
+    "nom": "דוד מלך על כל ישראל",
+    "reference": "שמואל ב׳ 5",
+    "icone": "couronne"
+  },
+  {
+    "id": "temple-salomon",
+    "niveau": 1,
+    "nom": "מקדש שלמה",
+    "reference": "מלכים א׳ 6",
+    "icone": "temple"
+  },
+  {
+    "id": "royaume-divise",
+    "niveau": 3,
+    "nom": "הממלכה מתחלקת",
+    "reference": "מלכים א׳ 12",
+    "icone": "couronne"
+  },
+  {
+    "id": "elie-carmel",
+    "niveau": 2,
+    "nom": "אליהו בהר הכרמל",
+    "reference": "מלכים א׳ 18",
+    "icone": "feu"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "nom": "ריפוי נעמן",
+    "reference": "מלכים ב׳ 5",
+    "icone": "vagues"
+  },
+  {
+    "id": "jonas",
+    "niveau": 2,
+    "nom": "יונה בנינוה",
+    "reference": "יונה 3",
+    "icone": "poisson"
+  },
+  {
+    "id": "samarie",
+    "niveau": 3,
+    "nom": "נפילת שומרון",
+    "reference": "מלכים ב׳ 17",
+    "icone": "murs"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "nom": "ספר התורה נמצא בימי יאשיהו",
+    "reference": "מלכים ב׳ 22",
+    "icone": "livre"
+  },
+  {
+    "id": "jerusalem-detruite",
+    "niveau": 2,
+    "nom": "בבל מחריבה את ירושלים",
+    "reference": "מלכים ב׳ 25",
+    "icone": "murs"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "nom": "דניאל בגוב האריות",
+    "reference": "דניאל 6",
+    "icone": "lion"
+  },
+  {
+    "id": "second-temple",
+    "niveau": 3,
+    "nom": "בית המקדש השני הושלם",
+    "reference": "עזרא 6",
+    "icone": "temple"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "nom": "אסתר מצילה את עמה",
+    "reference": "אסתר 8",
+    "icone": "couronne"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 2,
+    "nom": "נחמיה בונה מחדש את החומה",
+    "reference": "נחמיה 6",
+    "icone": "murs"
+  },
+  {
+    "id": "annonce-marie",
+    "niveau": 2,
+    "nom": "המלאך מבשר למרים",
+    "reference": "לוקס 1",
+    "icone": "colombe"
+  },
+  {
+    "id": "naissance-jesus",
+    "niveau": 1,
+    "nom": "הולדת ישוע",
+    "reference": "לוקס 2",
+    "icone": "etoile"
+  },
+  {
+    "id": "fuite-egypte",
+    "niveau": 3,
+    "nom": "הבריחה למצרים",
+    "reference": "מתי 2",
+    "icone": "pyramide"
+  },
+  {
+    "id": "jesus-douze-ans",
+    "niveau": 2,
+    "nom": "ישוע במקדש בגיל שתים־עשרה",
+    "reference": "לוקס 2",
+    "icone": "temple"
+  },
+  {
+    "id": "bapteme-jesus",
+    "niveau": 1,
+    "nom": "טבילת ישוע",
+    "reference": "מתי 3",
+    "icone": "colombe"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "nom": "החתונה בקנה",
+    "reference": "יוחנן 2",
+    "icone": "cruche"
+  },
+  {
+    "id": "pains",
+    "niveau": 2,
+    "nom": "ריבוי הלחם",
+    "reference": "מתי 14",
+    "icone": "pain"
+  },
+  {
+    "id": "lazare",
+    "niveau": 3,
+    "nom": "הקמת אלעזר לחיים",
+    "reference": "יוחנן 11",
+    "icone": "tombeau"
+  },
+  {
+    "id": "rameaux",
+    "niveau": 2,
+    "nom": "הכניסה לירושלים",
+    "reference": "מתי 21",
+    "icone": "chemin"
+  },
+  {
+    "id": "dernier-repas",
+    "niveau": 1,
+    "nom": "הסעודה האחרונה",
+    "reference": "מתי 26",
+    "icone": "pain"
+  },
+  {
+    "id": "croix",
+    "niveau": 1,
+    "nom": "מות ישוע על הצלב",
+    "reference": "לוקס 23",
+    "icone": "croix"
+  },
+  {
+    "id": "resurrection",
+    "niveau": 1,
+    "nom": "תחיית ישוע",
+    "reference": "לוקס 24",
+    "icone": "tombeau"
+  },
+  {
+    "id": "ascension",
+    "niveau": 2,
+    "nom": "עליית ישוע השמימה",
+    "reference": "מעשי השליחים 1",
+    "icone": "montagne"
+  },
+  {
+    "id": "pentecote",
+    "niveau": 1,
+    "nom": "חג השבועות ורוח הקודש",
+    "reference": "מעשי השליחים 2",
+    "icone": "feu"
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "מות סטפנוס",
+    "reference": "מעשי השליחים 7",
+    "icone": "pierres"
+  },
+  {
+    "id": "conversion-paul",
+    "niveau": 2,
+    "nom": "פולוס פוגש את ישוע",
+    "reference": "מעשי השליחים 9",
+    "icone": "chemin"
+  },
+  {
+    "id": "corneille",
+    "niveau": 3,
+    "nom": "פטרוס אצל קורנליוס",
+    "reference": "מעשי השליחים 10",
+    "icone": "maison"
+  },
+  {
+    "id": "premier-voyage",
+    "niveau": 3,
+    "nom": "מסעו הראשון של פולוס",
+    "reference": "מעשי השליחים 13",
+    "icone": "bateau"
+  },
+  {
+    "id": "paul-rome",
+    "niveau": 2,
+    "nom": "פולוס מגיע לרומא",
+    "reference": "מעשי השליחים 28",
+    "icone": "temple"
+  },
+  {
+    "id": "patmos",
+    "niveau": 2,
+    "nom": "חזון יוחנן בפטמוס",
+    "reference": "התגלות 1",
+    "icone": "livre"
+  }
+]

@@ -9,11 +9,17 @@ export const LANGUES = {
   es: { nom: "Español", region: "es_ES" },
   it: { nom: "Italiano", region: "it_IT" },
   zh: { nom: "简体中文", region: "zh_CN" },
+  ru: { nom: "Русский", region: "ru_RU" },
+  ar: { nom: "العربية", region: "ar_AR", deDroiteAGauche: true },
+  he: { nom: "עברית", region: "he_IL", deDroiteAGauche: true },
 } as const;
 
 export type Langue = keyof typeof LANGUES;
 
 export const CODES = Object.keys(LANGUES) as Langue[];
+/** L'arabe et l'hébreu se lisent de droite à gauche : la page et les grilles de lettres sont inversées. */
+export const deDroiteAGauche = (langue: Langue) => "deDroiteAGauche" in LANGUES[langue];
+
 /** Cette langue garde des adresses sans préfixe : `/jeux`, et non `/fr/jeux`. */
 export const LANGUE_PAR_DEFAUT: Langue = "fr";
 

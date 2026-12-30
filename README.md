@@ -53,15 +53,23 @@ L'application Android n'utilise rien de tout cela.
 
 ## Langues
 
-Le site existe en français, anglais, allemand, espagnol, italien et chinois simplifié. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
+Le site existe en français, anglais, allemand, espagnol, italien, chinois simplifié, russe, arabe et hébreu. Le français garde ses adresses (`/jeux/quiz`), les autres langues ont un préfixe (`/en/jeux/quiz`). Le choix se fait dans les Réglages et le navigateur le retient.
 
 - **Langues du site :** `lib/langues.ts`.
 - **Textes de l'interface :** `textes/<langue>.ts`. `textes/fr.ts` sert de modèle : TypeScript signale tout texte oublié dans une autre langue.
 - **Contenu des jeux :** `content/<langue>/`. Mêmes fichiers, mêmes `id` et même ordre dans chaque langue, ce que `npm test` vérifie. Seuls les versets à trous peuvent choisir d'autres versets.
 
-Bibles citées, toutes du domaine public : Louis Segond 1910 (`fr`), King James (`en`), Luther 1912 (`de`), Reina-Valera 1909 (`es`), Riveduta 1927 (`it`) et Chinese Union Version en caractères simplifiés, 和合本 (`zh`).
+Bibles citées, toutes du domaine public : Louis Segond 1910 (`fr`), King James (`en`), Luther 1912 (`de`), Reina-Valera 1909 (`es`), Riveduta 1927 (`it`), Chinese Union Version en caractères simplifiés, 和合本 (`zh`), Bible synodale 1876 (`ru`), Smith et Van Dyck 1865 (`ar`), texte massorétique et Nouveau Testament de Delitzsch (`he`). Les Psaumes russes suivent la numérotation de la Bible synodale.
 
 Le chinois n'a ni alphabet ni espaces : ses mots de grille ont de 2 à 9 caractères, le clavier des mots croisés se compose avec les caractères de la grille (`clavier` est vide dans `textes/zh.ts`), et les versets se découpent autour des trous.
+
+L'arabe et l'hébreu se lisent de droite à gauche :
+
+- `deDroiteAGauche`, dans `lib/langues.ts`, inverse la page, les grilles de lettres et les flèches du clavier.
+- En CSS, un côté s'écrit `inline-start` ou `inline-end`, jamais `left` ou `right`, sauf dans les décors de jeu où l'on marche ou vise vraiment à gauche ou à droite.
+- Les grands décors sont retournés. Un dessin qui contient des lettres ou un signe demande sa version (`DECORS_RETOURNES`, dans `lib/jeux.ts`).
+- Les mots de grille ont de 3 à 9 lettres, sans voyelles. `enLettres`, dans `lib/texte.ts`, remplace les lettres finales de l'hébreu et les formes de l'alif.
+- Un nombre avec un signe, comme « +10 », passe par `signe` dans `textes/ar.ts` et `textes/he.ts`.
 
 Pour ajouter une langue :
 
@@ -76,7 +84,7 @@ Pour ajouter une langue :
 Les fichiers `.json` ci-dessous sont dans `content/<langue>/` : une correction en français se fait dans `content/fr/`.
 
 - **Questions du quiz :** `quiz.json`. `niveau` vaut 1 (facile), 2 (moyen) ou 3 (difficile). Les tests vérifient qu'il y a quatre réponses distinctes et une référence.
-- **Grilles de mots mêlés :** `mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres. Aucun mot ne doit en contenir un autre.
+- **Grilles de mots mêlés :** `mots-meles.json`. Dix mots par thème, du plus facile au plus difficile à deviner, de 4 à 9 lettres (moins en chinois, en arabe et en hébreu). Aucun mot ne doit en contenir un autre.
 - **Personnages de « Qui suis-je ? » :** `personnages.json`. Cinq indices, du plus vague au plus clair, et sept autres noms.
 - **Affirmations de « Vrai ou faux » :** `vrai-faux.json`. `vrai` vaut `true` ou `false`, avec une explication et une référence. Garder autant de vraies que de fausses à chaque niveau.
 - **Livres de la Bible :** `livres.json`, par section et dans l'ordre de la Bible.

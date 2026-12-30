@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource/lilita-one/latin-400.css";
 import "@fontsource-variable/nunito/wght.css";
+import "@fontsource-variable/rubik/wght.css";
 import "../globals.css";
 import "../lancement.css";
 import "../ecrans.css";
@@ -8,7 +9,7 @@ import "../animations.css";
 import { HorsConnexion } from "@/components/Installation";
 import { FournisseurLangue } from "@/components/Langue";
 import { RetourAndroid } from "@/components/RetourAndroid";
-import { adresse, CODES } from "@/lib/langues";
+import { adresse, CODES, deDroiteAGauche } from "@/lib/langues";
 import { langueDeLaPage } from "@/lib/pages";
 import { SCRIPT_INITIAL } from "@/lib/script-initial";
 import { APPLI, SITE } from "@/lib/site";
@@ -29,7 +30,7 @@ export const generateStaticParams = () => CODES.map((langue) => ({ langue }));
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const langue = await langueDeLaPage();
   return (
-    <html lang={langue} suppressHydrationWarning>
+    <html lang={langue} dir={deDroiteAGauche(langue) ? "rtl" : undefined} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_INITIAL }} />
       </head>

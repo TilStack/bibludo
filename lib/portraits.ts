@@ -133,6 +133,38 @@ export const NOMS_TRADUITS: Record<Exclude<Langue, "fr">, Record<string, string>
     约拿单: "Jonathan", 约瑟: "Joseph", 耶利米: "Jérémie", 西面: "Siméon", 该隐: "Caïn", 路得: "Ruth", 迦勒: "Caleb", 迦玛列: "Gamaliel",
     雅各: "Jacob", 马利亚: "Marie", 马大: "Marthe",
   },
+  ru: {
+    Авраам: "Abraham", Агарь: "Agar", Агриппа: "Agrippa", Адам: "Adam", Анна: "Anne", Гамалиил: "Gamaliel", Гедеон: "Gédéon",
+    Голиаф: "Goliath", Давид: "David", Далида: "Dalila", Даниил: "Daniel", Девора: "Débora", Ева: "Ève", Елисавета: "Élisabeth",
+    Елисей: "Élisée", Есфирь: "Esther", Закхей: "Zachée", Иаков: "Jacob", Иеремия: "Jérémie", "Иисус Навин": "Josué",
+    Илия: "Élie", "Иоанн Креститель": "Jean-Baptiste", Иов: "Job", Иона: "Jonas", Ионафан: "Jonathan", Иосиф: "Joseph",
+    Исаак: "Isaac", Исав: "Ésaü", Исаия: "Ésaïe", Каин: "Caïn", Мардохей: "Mardochée", Мария: "Marie", Марфа: "Marthe",
+    Моисей: "Moïse", Навуходоносор: "Nebucadnetsar", Нафан: "Nathan", Нафанаил: "Nathanaël", Нееман: "Naaman", Неемия: "Néhémie",
+    Никодим: "Nicodème", Ноеминь: "Naomi", Павел: "Paul", Пилат: "Pilate", Пётр: "Pierre", Раав: "Rahab", Руфь: "Ruth",
+    Самсон: "Samson", Самуил: "Samuel", Сарра: "Sara", Саул: "Saül", Симеон: "Siméon", Соломон: "Salomon", Стефан: "Étienne",
+    Фараон: "Pharaon", Фома: "Thomas", Халев: "Caleb",
+  },
+  ar: {
+    آدم: "Adam", أستير: "Esther", أغريباس: "Agrippa", أليشع: "Élisée", أليصابات: "Élisabeth", أيوب: "Job", إبراهيم: "Abraham",
+    إرميا: "Jérémie", إسحاق: "Isaac", إشعياء: "Ésaïe", إيليا: "Élie", استفانوس: "Étienne", بطرس: "Pierre", بولس: "Paul",
+    بيلاطس: "Pilate", توما: "Thomas", جدعون: "Gédéon", جليات: "Goliath", حنة: "Anne", حواء: "Ève", دانيال: "Daniel",
+    داود: "David", دبورة: "Débora", دليلة: "Dalila", راحاب: "Rahab", راعوث: "Ruth", زكا: "Zachée", سارة: "Sara",
+    سليمان: "Salomon", سمعان: "Siméon", شاول: "Saül", شمشون: "Samson", صموئيل: "Samuel", عيسو: "Ésaü", غمالائيل: "Gamaliel",
+    فرعون: "Pharaon", قايين: "Caïn", كالب: "Caleb", مرثا: "Marthe", مردخاي: "Mardochée", مريم: "Marie", موسى: "Moïse",
+    ناثان: "Nathan", نبوخذناصر: "Nebucadnetsar", نثنائيل: "Nathanaël", نحميا: "Néhémie", نعمان: "Naaman", نعمي: "Naomi",
+    نيقوديموس: "Nicodème", هاجر: "Agar", يشوع: "Josué", يعقوب: "Jacob", "يوحنا المعمدان": "Jean-Baptiste", يوسف: "Joseph",
+    يوناثان: "Jonathan", يونان: "Jonas",
+  },
+  he: {
+    אברהם: "Abraham", אגריפס: "Agrippa", אדם: "Adam", איוב: "Job", אליהו: "Élie", אלישבע: "Élisabeth", אלישע: "Élisée",
+    אסתר: "Esther", גדעון: "Gédéon", גלית: "Goliath", גמליאל: "Gamaliel", דבורה: "Débora", דוד: "David", דלילה: "Dalila",
+    דניאל: "Daniel", הגר: "Agar", זכי: "Zachée", חוה: "Ève", חנה: "Anne", יהונתן: "Jonathan", יהושע: "Josué",
+    "יוחנן המטביל": "Jean-Baptiste", יונה: "Jonas", יוסף: "Joseph", יעקב: "Jacob", יצחק: "Isaac", ירמיהו: "Jérémie",
+    ישעיהו: "Ésaïe", כלב: "Caleb", מרדכי: "Mardochée", מרים: "Marie", מרתא: "Marthe", משה: "Moïse", נבוכדנאצר: "Nebucadnetsar",
+    נחמיה: "Néhémie", נעמי: "Naomi", נעמן: "Naaman", נקדימון: "Nicodème", נתן: "Nathan", נתנאל: "Nathanaël", סטפנוס: "Étienne",
+    עשו: "Ésaü", פולוס: "Paul", פטרוס: "Pierre", פילטוס: "Pilate", פרעה: "Pharaon", קין: "Caïn", רות: "Ruth", רחב: "Rahab",
+    שאול: "Saül", שלמה: "Salomon", שמואל: "Samuel", שמעון: "Siméon", שמשון: "Samson", שרה: "Sara", תומא: "Thomas",
+  },
 };
 
 /** Nom sous lequel trouver le portrait d'un personnage, écrit dans la langue donnée. */

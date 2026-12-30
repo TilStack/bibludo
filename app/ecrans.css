@@ -23,7 +23,7 @@
 @media (max-width: 359px) {
   .entete { padding: 16px 14px 0; gap: 6px; }
   .entete-lien { font-size: 18px; gap: 4px; overflow-wrap: anywhere; }
-  .retour { width: 40px; margin: 0 0 0 -10px; }
+  .retour { width: 40px; margin-inline: -10px 0; }
   .points { padding: 9px 8px; font-size: 17px; }
   .page:not(.page-catalogue) .cafe, .affiche .cafe { width: 44px; padding: 0; }
   .page:not(.page-catalogue) .cafe span, .affiche .cafe span { display: none; }
@@ -65,7 +65,7 @@
 /* --- Tablette debout : « Nouveau » se pose sur le coin et laisse sa place au nom du jeu --- */
 @media (min-width: 761px) and (max-width: 1000px) {
   .liste .jeu { position: relative; }
-  .liste .jeu .etiquette { position: absolute; right: 10px; top: -11px; padding: 2px 10px; font-size: 13px; }
+  .liste .jeu .etiquette { position: absolute; inset-inline-end: 10px; top: -11px; padding: 2px 10px; font-size: 13px; }
   .pelerin-voyage ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -99,7 +99,7 @@
   .mots-cote h1 { font-size: 26px; }
   .croises-grille { padding: 8px; gap: 2px; border-radius: 18px; }
   .croises-grille button { border-radius: 5px; font-size: clamp(15px, 5svh, 22px); }
-  .croises-grille small { left: 2px; top: 1px; font-size: 10px; }
+  .croises-grille small { inset-inline-start: 2px; top: 1px; font-size: 10px; }
   .clavier { gap: 4px; }
   .clavier button { height: 40px; }
   .laby-cote { gap: 10px; }
@@ -203,7 +203,7 @@
   .pierres-scores .mascotte { display: none; }
   .pierres-main { gap: 3px; padding: 5px; }
   .pierres-main [data-pierre] { font-size: 20px; }
-  .pierres-main [data-pierre] small { right: 2px; bottom: 4px; font-size: 9px; }
+  .pierres-main [data-pierre] small { inset-inline-end: 2px; bottom: 4px; font-size: 9px; }
 }
 /* L'accueil d'un téléphone couché : « Jouer » se voit sans défiler */
 @media (min-width: 761px) and (max-height: 480px) {
@@ -230,7 +230,7 @@
 @media (min-width: 2200px) and (min-height: 1200px) {
   .entete, .contenu, .affiche-texte, .accueil-tete, .accueil-corps, .accueil-pied, .mascotte-accueil, .scene > .bulle-accueil { zoom: var(--grand); }
   .accueil-pelerin .mascotte-accueil { height: 130px; }
-  .accueil-pelerin .scene > .bulle-accueil { left: 526px; }
+  .accueil-pelerin .scene > .bulle-accueil { inset-inline-start: 526px; }
   .affiche { height: calc(500px * var(--grand)); }
   /* Ces jeux lisent la place du doigt ou de la souris : d'anciens Safari s'y trompent avec `zoom` */
   :is(.page-mots, .page-visee, .page-pierres, .page-maison) .contenu { zoom: 1; }
@@ -258,8 +258,8 @@
 /* --- Présentation du créateur --- */
 @media (max-width: 480px) {
   .presentation-decor { height: 160px; }
-  .presentation-marque { left: 18px; top: 16px; font-size: 24px; }
-  .presentation-decor .mascotte { right: 14px; height: 124px; }
+  .presentation-marque { inset-inline-start: 18px; top: 16px; font-size: 24px; }
+  .presentation-decor .mascotte { inset-inline-end: 14px; height: 124px; }
   .presentation-chemin, .presentation-etoile { transform: translateX(-34px); }
   .presentation-texte { padding: 18px 18px 22px; gap: 14px; }
   .presentation h2 { font-size: 44px; }

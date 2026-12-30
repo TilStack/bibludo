@@ -3,6 +3,7 @@ import { existsSync, readdirSync } from "node:fs";
 import test from "node:test";
 import { decorDe, JEUX } from "../lib/jeux.ts";
 import { adresse, CODES, LANGUE_PAR_DEFAUT, langueDe } from "../lib/langues.ts";
+import { ALPHABETS } from "../lib/mots-meles.ts";
 import { TEXTES } from "../textes/index.ts";
 import { lireContenu } from "./langues.ts";
 
@@ -58,9 +59,9 @@ test("aucun indice ni aucune explication n'est resté dans la langue d'à côté
   }
 });
 
-test("le clavier des mots croisés a les vingt-six lettres", () => {
+test("le clavier des mots croisés a toutes les lettres de la langue", () => {
   // Le chinois n'en a pas : son clavier se compose avec les caractères de chaque grille.
-  for (const langue of CODES.filter((code) => code !== "zh")) assert.equal([...TEXTES[langue].motsCroises.clavier].sort().join(""), "ABCDEFGHIJKLMNOPQRSTUVWXYZ", langue);
+  for (const langue of CODES) assert.equal([...TEXTES[langue].motsCroises.clavier].sort().join(""), [...ALPHABETS[langue]].sort().join(""), langue);
 });
 
 test("chaque jeu a son décor dans chaque langue", () => {

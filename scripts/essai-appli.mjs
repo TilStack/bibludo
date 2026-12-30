@@ -120,7 +120,7 @@ for (const lien of jeux) {
   console.log(soucis.length === avant ? "ok   " : "SOUCI", nom, `(${boutons} boutons)`, soucis.slice(avant).join(" | "));
 }
 
-for (const langue of ["en", "de", "es", "it", "zh"]) {
+for (const langue of ["en", "de", "es", "it", "zh", "ru", "ar", "he"]) {
   await aller(`/${langue}/jeux/quiz/`);
   await attendre(`document.documentElement.lang === "${langue}" && document.querySelector("main button")`, `quiz ${langue}`);
   await capture(`quiz-${langue}`);

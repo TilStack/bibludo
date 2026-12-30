@@ -1,6 +1,8 @@
 import type { Langue } from "./langues.ts";
 import { melanger, type Niveau } from "./quiz.ts";
-import { sansAccents } from "./texte.ts";
+import { enLettres } from "./texte.ts";
+
+export { enLettres };
 
 export interface MotCache {
   mot: string;
@@ -38,7 +40,20 @@ export const REGLES: Record<Niveau, { lignes: number; mots: number; parmi: numbe
   2: { lignes: 11, mots: 10, parmi: 10, directions: [...DROITES, ...DIAGONALES, ...A_LENVERS] },
 };
 
-export const enLettres = (mot: string) => sansAccents(mot).toUpperCase();
+/** Les lettres de chaque langue, telles que les grilles les écrivent. Le chinois n'a pas d'alphabet. */
+const LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+export const ALPHABETS: Record<Langue, string> = {
+  fr: LATIN, en: LATIN, de: LATIN, es: LATIN, it: LATIN, zh: "",
+  ru: "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
+  ar: "ءؤئابةتثجحخدذرزسشصضطظعغفقكلمنهوىي",
+  he: "אבגדהוזחטיכלמנסעפצקרשת",
+};
+
+/** La lettre d'une touche du clavier, ou `null` si ce n'en est pas une dans cette langue. */
+export function lettreTapee(touche: string, langue: Langue) {
+  const lettre = enLettres(touche);
+  return lettre.length === 1 && ALPHABETS[langue].includes(lettre) ? lettre : null;
+}
 
 /** Lettres de remplissage, à peu près dans les proportions de chaque langue. */
 const REMPLISSAGE: Record<Langue, string> = {
@@ -48,6 +63,9 @@ const REMPLISSAGE: Record<Langue, string> = {
   es: "EEEEEEAAAAAAOOOOSSSNNNRRRIIILLLDDDUUTTTCCMMPPBGVYQHFZJ",
   it: "EEEEEEAAAAAAIIIIIOOOOONNNLLLRRRTTTSSSCCDDUUPPMMVGHFBQZ",
   zh: "山水光天地月星云风雨花草树木石火田路门城海河江泉果麦羊牛马鱼鸟船灯书言心手目耳",
+  ru: "ОООООООЕЕЕЕЕЕААААААИИИИИННННТТТТССССРРРВВВЛЛЛККММДДППУУЯЫЬГЗБЧЙХЖШЮЦЩЭФ",
+  ar: "اااااااالللللييييممممنننررروووتتتببعععددهههسسفففقققككححجخصشضطةذثغزظىءئ",
+  he: "יייייייווווווהההההלללללאאאאמממממררררתתתתבבבשששננכככעעחחדדפקצגסטז",
 };
 
 /** Mots que le remplissage ne doit pas former par accident sur un site familial, toutes langues réunies. */
@@ -59,6 +77,9 @@ const MOTS_EXCLUS = [
   "ARSCH", "FICK", "FOTZE", "HURE", "KACK", "NUTTE", "SCHEIS", "TITTE",
   "CABRON", "CACA", "COJON", "CONO", "MIERDA", "PEDO", "POLLA", "PUTA", "PUTO", "TETA", "VERGA",
   "CAZZO", "FIGA", "MERDA", "STRONZ", "TETTE", "TROIA",
+  "БЛЯ", "ГЕЙ", "ГОВНО", "ЖИД", "ЖОПА", "ЕБАТ", "МУДАК", "ПИЗД", "СЕКС", "СУКА", "ХУЙ", "ХУЕ", "ХУЯ", "ШЛЮХ",
+  "خرا", "زب", "شرموط", "طيز", "عاهر", "قحب", "كس", "نيك", "عرص",
+  "זונה", "חרא", "כוס", "זינ", "שרמוט", "מניאק", "סקס",
 ];
 
 const DIRECTIONS = [...DROITES, ...DIAGONALES, ...A_LENVERS];

@@ -1,7 +1,8 @@
 "use client";
 
 import { type CSSProperties, type ComponentProps, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
-import { enLettres } from "@/lib/mots-meles";
+import { deDroiteAGauche } from "@/lib/langues";
+import { lettreTapee } from "@/lib/mots-meles";
 import {
   ANGULAIRE, conseil, COTE, coupAgneau, creerPartie, type Dictionnaire, echanger, evaluer, indexerTresors, type Joueur, lettresPossibles,
   lireDictionnaire, type MotPose, type Partie, type Pierre, PLATEAU, pointsPierre, poser, POINTS_MAISON, POINTS_TRESOR, type Pose, PRIX_CONSEIL,
@@ -282,13 +283,13 @@ function Table({ depart, dico, tresors, rejouer }: { depart: Sauvegarde; dico: D
 
   const surTouche = useEffectEvent((e: KeyboardEvent) => {
     if (!aMoi || aRendre || e.ctrlKey || e.metaKey || e.altKey) return;
+    const lettre = lettreTapee(e.key, langue);
     if (sansLettre) {
-      if (/^[A-Z]$/.test(enLettres(e.key))) choisirLettre(enLettres(e.key));
+      if (lettre) choisirLettre(lettre);
       else if (e.key === "Escape") reprendre(sansLettre.pierre.id);
       return;
     }
-    const lettre = enLettres(e.key);
-    if (/^[A-Z]$/.test(lettre) && curseur) {
+    if (lettre && curseur) {
       const pierre = enMain.find((p) => p.lettre === lettre);
       const blanche = enMain.find((p) => p.blanche);
       if (pierre) placer(pierre, curseur.case, true);
@@ -309,7 +310,7 @@ function Table({ depart, dico, tresors, rejouer }: { depart: Sauvegarde; dico: D
     if (!fleche) return;
     e.preventDefault();
     const depuis = curseur?.case ?? ANGULAIRE;
-    const x = (depuis % COTE) + fleche[0];
+    const x = (depuis % COTE) + (deDroiteAGauche(langue) ? -fleche[0] : fleche[0]);
     const y = Math.floor(depuis / COTE) + fleche[1];
     if (x >= 0 && y >= 0 && x < COTE && y < COTE) setCurseur({ case: y * COTE + x, vertical: fleche[1] !== 0 });
   });
