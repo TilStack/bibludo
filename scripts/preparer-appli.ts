@@ -32,7 +32,7 @@ for (const langue of CODES) rmSync(`out/${langue}/don`, { recursive: true });
 
 writeFileSync("out/index.html", `<!doctype html>
 <html lang="${LANGUE_PAR_DEFAUT}">
-<head><meta charset="utf-8"><title>Bibludo</title><style>html{background:#14305f}</style><script>${aiguillage}</script></head>
+<head><meta charset="utf-8"><title>Bibludo</title><link rel="icon" href="/icon.svg"><style>html{background:#14305f}</style><script>${aiguillage}</script></head>
 <body></body>
 </html>
 `);
