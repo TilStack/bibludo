@@ -174,7 +174,6 @@ export const en: Textes = {
   },
 
   accueil: {
-    toucher: "Tap the screen",
     couperSon: "Turn sound off",
     activerSon: "Turn sound on",
     modeClair: "Switch to light mode",

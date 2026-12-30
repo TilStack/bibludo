@@ -174,7 +174,6 @@ export const es: Textes = {
   },
 
   accueil: {
-    toucher: "Toca la pantalla",
     couperSon: "Quitar el sonido",
     activerSon: "Activar el sonido",
     modeClair: "Pasar al modo claro",

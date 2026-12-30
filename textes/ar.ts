@@ -183,7 +183,6 @@ export const ar: Textes = {
   },
 
   accueil: {
-    toucher: "المس الشاشة",
     couperSon: "أوقف الصوت",
     activerSon: "شغل الصوت",
     modeClair: "المظهر الفاتح",
