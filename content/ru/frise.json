@@ -1,0 +1,401 @@
+[
+  {
+    "id": "creation",
+    "niveau": 1,
+    "nom": "Сотворение мира",
+    "reference": "Бытие 1",
+    "icone": "monde"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "nom": "Каин и Авель",
+    "reference": "Бытие 4",
+    "icone": "feu"
+  },
+  {
+    "id": "deluge",
+    "niveau": 1,
+    "nom": "Потоп",
+    "reference": "Бытие 7",
+    "icone": "bateau"
+  },
+  {
+    "id": "babel",
+    "niveau": 1,
+    "nom": "Вавилонская башня",
+    "reference": "Бытие 11",
+    "icone": "tour"
+  },
+  {
+    "id": "appel-abraham",
+    "niveau": 2,
+    "nom": "Призвание Авраама",
+    "reference": "Бытие 12",
+    "icone": "chemin"
+  },
+  {
+    "id": "naissance-isaac",
+    "niveau": 2,
+    "nom": "Рождение Исаака",
+    "reference": "Бытие 21",
+    "icone": "berceau"
+  },
+  {
+    "id": "mont-morija",
+    "niveau": 3,
+    "nom": "Авраам и Исаак на горе Мориа",
+    "reference": "Бытие 22",
+    "icone": "montagne"
+  },
+  {
+    "id": "echelle-jacob",
+    "niveau": 2,
+    "nom": "Лестница Иакова",
+    "reference": "Бытие 28",
+    "icone": "echelle"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "nom": "Братья продают Иосифа",
+    "reference": "Бытие 37",
+    "icone": "tunique"
+  },
+  {
+    "id": "jacob-egypte",
+    "niveau": 3,
+    "nom": "Иаков поселяется в Египте",
+    "reference": "Бытие 46",
+    "icone": "pyramide"
+  },
+  {
+    "id": "moise-eaux",
+    "niveau": 1,
+    "nom": "Моисея спасают из воды",
+    "reference": "Исход 2",
+    "icone": "berceau"
+  },
+  {
+    "id": "buisson-ardent",
+    "niveau": 2,
+    "nom": "Горящий куст",
+    "reference": "Исход 3",
+    "icone": "feu"
+  },
+  {
+    "id": "mer-rouge",
+    "niveau": 1,
+    "nom": "Переход через Красное море",
+    "reference": "Исход 14",
+    "icone": "vagues"
+  },
+  {
+    "id": "dix-commandements",
+    "niveau": 1,
+    "nom": "Десять заповедей",
+    "reference": "Исход 20",
+    "icone": "tables"
+  },
+  {
+    "id": "veau-or",
+    "niveau": 2,
+    "nom": "Золотой телец",
+    "reference": "Исход 32",
+    "icone": "veau"
+  },
+  {
+    "id": "douze-espions",
+    "niveau": 3,
+    "nom": "Двенадцать соглядатаев в Ханаане",
+    "reference": "Числа 13",
+    "icone": "chemin"
+  },
+  {
+    "id": "serpent-bronze",
+    "niveau": 3,
+    "nom": "Медный змей",
+    "reference": "Числа 21",
+    "icone": "serpent"
+  },
+  {
+    "id": "mort-moise",
+    "niveau": 2,
+    "nom": "Смерть Моисея",
+    "reference": "Второзаконие 34",
+    "icone": "montagne"
+  },
+  {
+    "id": "jericho",
+    "niveau": 1,
+    "nom": "Падение Иерихона",
+    "reference": "Иисус Навин 6",
+    "icone": "murs"
+  },
+  {
+    "id": "debora",
+    "niveau": 3,
+    "nom": "Победа Деворы",
+    "reference": "Судьи 4",
+    "icone": "epee"
+  },
+  {
+    "id": "gedeon",
+    "niveau": 2,
+    "nom": "Гедеон и его 300 воинов",
+    "reference": "Судьи 7",
+    "icone": "epee"
+  },
+  {
+    "id": "samson",
+    "niveau": 2,
+    "nom": "Самсон и Далида",
+    "reference": "Судьи 16",
+    "icone": "ciseaux"
+  },
+  {
+    "id": "saul-roi",
+    "niveau": 3,
+    "nom": "Саул становится царём",
+    "reference": "1 Царств 10",
+    "icone": "couronne"
+  },
+  {
+    "id": "goliath",
+    "niveau": 1,
+    "nom": "Давид и Голиаф",
+    "reference": "1 Царств 17",
+    "icone": "fronde"
+  },
+  {
+    "id": "david-roi",
+    "niveau": 3,
+    "nom": "Давид, царь всего Израиля",
+    "reference": "2 Царств 5",
+    "icone": "couronne"
+  },
+  {
+    "id": "temple-salomon",
+    "niveau": 1,
+    "nom": "Храм Соломона",
+    "reference": "3 Царств 6",
+    "icone": "temple"
+  },
+  {
+    "id": "royaume-divise",
+    "niveau": 3,
+    "nom": "Царство разделяется",
+    "reference": "3 Царств 12",
+    "icone": "couronne"
+  },
+  {
+    "id": "elie-carmel",
+    "niveau": 2,
+    "nom": "Илия на горе Кармил",
+    "reference": "3 Царств 18",
+    "icone": "feu"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "nom": "Исцеление Неемана",
+    "reference": "4 Царств 5",
+    "icone": "vagues"
+  },
+  {
+    "id": "jonas",
+    "niveau": 2,
+    "nom": "Иона в Ниневии",
+    "reference": "Иона 3",
+    "icone": "poisson"
+  },
+  {
+    "id": "samarie",
+    "niveau": 3,
+    "nom": "Падение Самарии",
+    "reference": "4 Царств 17",
+    "icone": "murs"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "nom": "Книга закона найдена при Иосии",
+    "reference": "4 Царств 22",
+    "icone": "livre"
+  },
+  {
+    "id": "jerusalem-detruite",
+    "niveau": 2,
+    "nom": "Вавилон разрушает Иерусалим",
+    "reference": "4 Царств 25",
+    "icone": "murs"
+  },
+  {
+    "id": "daniel-lions",
+    "niveau": 1,
+    "nom": "Даниил в львином рву",
+    "reference": "Даниил 6",
+    "icone": "lion"
+  },
+  {
+    "id": "second-temple",
+    "niveau": 3,
+    "nom": "Второй храм построен",
+    "reference": "Ездра 6",
+    "icone": "temple"
+  },
+  {
+    "id": "esther",
+    "niveau": 2,
+    "nom": "Есфирь спасает свой народ",
+    "reference": "Есфирь 8",
+    "icone": "couronne"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 2,
+    "nom": "Неемия восстанавливает стены",
+    "reference": "Неемия 6",
+    "icone": "murs"
+  },
+  {
+    "id": "annonce-marie",
+    "niveau": 2,
+    "nom": "Ангел приносит весть Марии",
+    "reference": "От Луки 1",
+    "icone": "colombe"
+  },
+  {
+    "id": "naissance-jesus",
+    "niveau": 1,
+    "nom": "Рождение Иисуса",
+    "reference": "От Луки 2",
+    "icone": "etoile"
+  },
+  {
+    "id": "fuite-egypte",
+    "niveau": 3,
+    "nom": "Бегство в Египет",
+    "reference": "От Матфея 2",
+    "icone": "pyramide"
+  },
+  {
+    "id": "jesus-douze-ans",
+    "niveau": 2,
+    "nom": "Иисус в храме в двенадцать лет",
+    "reference": "От Луки 2",
+    "icone": "temple"
+  },
+  {
+    "id": "bapteme-jesus",
+    "niveau": 1,
+    "nom": "Крещение Иисуса",
+    "reference": "От Матфея 3",
+    "icone": "colombe"
+  },
+  {
+    "id": "cana",
+    "niveau": 2,
+    "nom": "Брак в Кане",
+    "reference": "От Иоанна 2",
+    "icone": "cruche"
+  },
+  {
+    "id": "pains",
+    "niveau": 2,
+    "nom": "Умножение хлебов",
+    "reference": "От Матфея 14",
+    "icone": "pain"
+  },
+  {
+    "id": "lazare",
+    "niveau": 3,
+    "nom": "Воскрешение Лазаря",
+    "reference": "От Иоанна 11",
+    "icone": "tombeau"
+  },
+  {
+    "id": "rameaux",
+    "niveau": 2,
+    "nom": "Вход в Иерусалим",
+    "reference": "От Матфея 21",
+    "icone": "chemin"
+  },
+  {
+    "id": "dernier-repas",
+    "niveau": 1,
+    "nom": "Тайная вечеря",
+    "reference": "От Матфея 26",
+    "icone": "pain"
+  },
+  {
+    "id": "croix",
+    "niveau": 1,
+    "nom": "Смерть Иисуса на кресте",
+    "reference": "От Луки 23",
+    "icone": "croix"
+  },
+  {
+    "id": "resurrection",
+    "niveau": 1,
+    "nom": "Воскресение Иисуса",
+    "reference": "От Луки 24",
+    "icone": "tombeau"
+  },
+  {
+    "id": "ascension",
+    "niveau": 2,
+    "nom": "Вознесение Иисуса",
+    "reference": "Деяния 1",
+    "icone": "montagne"
+  },
+  {
+    "id": "pentecote",
+    "niveau": 1,
+    "nom": "Пятидесятница",
+    "reference": "Деяния 2",
+    "icone": "feu"
+  },
+  {
+    "id": "etienne",
+    "niveau": 3,
+    "nom": "Смерть Стефана",
+    "reference": "Деяния 7",
+    "icone": "pierres"
+  },
+  {
+    "id": "conversion-paul",
+    "niveau": 2,
+    "nom": "Обращение Павла",
+    "reference": "Деяния 9",
+    "icone": "chemin"
+  },
+  {
+    "id": "corneille",
+    "niveau": 3,
+    "nom": "Пётр идёт к Корнилию",
+    "reference": "Деяния 10",
+    "icone": "maison"
+  },
+  {
+    "id": "premier-voyage",
+    "niveau": 3,
+    "nom": "Первое путешествие Павла",
+    "reference": "Деяния 13",
+    "icone": "bateau"
+  },
+  {
+    "id": "paul-rome",
+    "niveau": 2,
+    "nom": "Павел прибывает в Рим",
+    "reference": "Деяния 28",
+    "icone": "temple"
+  },
+  {
+    "id": "patmos",
+    "niveau": 2,
+    "nom": "Видение Иоанна на Патмосе",
+    "reference": "Откровение 1",
+    "icone": "livre"
+  }
+]

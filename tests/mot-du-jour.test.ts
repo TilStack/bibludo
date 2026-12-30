@@ -5,7 +5,7 @@ import {
   clavierDuMot, grilleAPartager, lettresConnues, type MotADeviner, motDuJour, motsPossibles, noter, numeroDuJour, pointsMot, prolonger, SCORE_MAXIMUM,
 } from "../lib/mot-du-jour.ts";
 import { enLettres, type Theme } from "../lib/mots-meles.ts";
-import { chaqueLangue, cite, lireContenu, VERSET } from "./langues.ts";
+import { chaqueLangue, cite, motEcrit, lireContenu, VERSET } from "./langues.ts";
 
 const motsDe = (langue: Langue) =>
   motsPossibles([...lireContenu<MotADeviner[]>(langue, "mots-croises"), ...lireContenu<Theme[]>(langue, "mots-meles").flatMap((t) => t.mots)], langue);
@@ -57,7 +57,7 @@ chaqueLangue((langue) => {
   test("assez de mots pour deux mois, avec un indice qui ne donne pas la réponse", () => {
     assert.ok(mots.length >= 60, String(mots.length));
     for (const { mot, indice, reference } of mots) {
-      assert.match(enLettres(mot), langue === "zh" ? /^\p{Script=Han}{3,5}$/u : /^[A-Z]{4,7}$/, mot);
+      assert.match(enLettres(mot), langue === "zh" ? motEcrit(langue, 3, 5) : motEcrit(langue, 4, 7), mot);
       assert.ok(!cite(indice, mot, langue), mot);
       assert.match(reference, VERSET, mot);
     }

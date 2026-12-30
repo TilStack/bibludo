@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { adresse } from "@/lib/langues";
+import { adresse, deDroiteAGauche } from "@/lib/langues";
 import {
   clavierDuMot, grilleAPartager, hasardFixe, lettresConnues, type MotADeviner, motDuJour, noter, numeroDuJour, type PartieDuJour,
   pointsMot, PRIX_INDICE, prolonger, REGLES, SCORE_MAXIMUM, type Serie,
 } from "@/lib/mot-du-jour";
-import { enLettres } from "@/lib/mots-meles";
+import { enLettres, lettreTapee } from "@/lib/mots-meles";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { enregistrerScore } from "@/lib/scores";
@@ -138,8 +138,8 @@ function Partie({ choisi, mots, jour, niveau, rejouer }: Props) {
 
   const surTouche = useEffectEvent((e: KeyboardEvent) => {
     if (termine || e.ctrlKey || e.metaKey || e.altKey) return;
-    const lettre = enLettres(e.key);
-    if (/^[A-Z]$/.test(lettre) && motsCroises.clavier) taper(lettre);
+    const lettre = lettreTapee(e.key, langue);
+    if (lettre) taper(lettre);
     else if (e.key === "Backspace") effacer();
     else if (e.key === "Enter" && !document.activeElement?.closest("a, .motjour-actions")) valider();
     else return;
@@ -156,7 +156,7 @@ function Partie({ choisi, mots, jour, niveau, rejouer }: Props) {
   if (fini) {
     const message = [
       `${SITE.nom}${ponctuation.virgule}${jeux["mot-du-jour"].nom} ${gagne ? essais.length : "X"}/${regles.essais}`,
-      grilleAPartager(essais, mot), SITE.url + adresse(langue, "/jeux/mot-du-jour"),
+      deDroiteAGauche(langue) ? grilleAPartager(essais, mot).replace(/^/gm, "\u200f") : grilleAPartager(essais, mot), SITE.url + adresse(langue, "/jeux/mot-du-jour"),
     ].join("\n\n");
     return (
       <PageJeu {...PAGE} points={points}>

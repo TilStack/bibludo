@@ -7,7 +7,7 @@ import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
-import { useTextes } from "./Langue";
+import { useLangue, useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
@@ -29,6 +29,7 @@ export function QuiSuisJe({ personnages }: { personnages: Personnage[] }) {
 }
 
 function Partie({ personnages, niveau, rejouer }: { personnages: Personnage[]; niveau: Niveau; rejouer: () => void }) {
+  const langue = useLangue();
   const { quiSuisJe: t, partie: commun, niveaux, auNiveau, ponctuation } = useTextes();
   const [partie] = useState(() => tirerPersonnages(personnages, niveau, dejaVus("qui-suis-je")));
   const [index, setIndex] = useState(0);
@@ -117,7 +118,7 @@ function Partie({ personnages, niveau, rejouer }: { personnages: Personnage[]; n
           <circle cx="130" cy="150" r="128" fill="#ffd25e" />
           <path d="M40 268Q48 172 130 170Q212 172 220 268Q180 288 130 288Q80 288 40 268Z" fill="#3a2358" />
           <path d="M72 196Q60 52 130 50Q200 52 188 196Q160 214 130 214Q100 214 72 196Z" fill="#3a2358" />
-          <text x="130" y="176" textAnchor="middle" fontFamily="var(--titre)" fontSize="120" fill="#ffd25e">?</text>
+          <text x="130" y="176" textAnchor="middle" fontFamily="var(--titre)" fontSize="120" fill="#ffd25e">{langue === "ar" ? "؟" : "?"}</text>
         </svg>
         <ol key={personnage.id} className="qui-indices" aria-live="polite">
           {personnage.indices.map((indice, i) => (

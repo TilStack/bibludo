@@ -4,13 +4,14 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
   clavierDe, creerCroises, type MotACroiser, motTrouve, pointsCroises, POINTS_MOT, premieresLettresOffertes, PRIX_LETTRE, SCORE_MAXIMUM,
 } from "@/lib/mots-croises";
-import { enLettres } from "@/lib/mots-meles";
+import { deDroiteAGauche } from "@/lib/langues";
+import { lettreTapee } from "@/lib/mots-meles";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
 import { sonFaux, sonFin, sonJuste } from "@/lib/son";
 import { typo } from "@/lib/texte";
-import { useTextes } from "./Langue";
+import { useLangue, useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Resultat } from "./Resultat";
 
@@ -33,6 +34,7 @@ export function MotsCroises({ mots }: { mots: MotACroiser[] }) {
 
 function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau; rejouer: () => void }) {
   const { motsCroises: t, partie: commun, auNiveau, ponctuation } = useTextes();
+  const langue = useLangue();
   const [{ grille, offertes, clavier }] = useState(() => {
     const creee = creerCroises(mots, niveau, dejaVus("mots-croises"));
     return {
@@ -159,8 +161,8 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
 
   const surTouche = useEffectEvent((e: KeyboardEvent) => {
     if (termine || e.ctrlKey || e.metaKey || e.altKey) return;
-    const lettre = enLettres(e.key);
-    if (/^[A-Z]$/.test(lettre)) return ecrire(lettre);
+    const lettre = lettreTapee(e.key, langue);
+    if (lettre) return ecrire(lettre);
     if (e.key === "Backspace") {
       e.preventDefault();
       return effacer();
@@ -168,7 +170,7 @@ function Partie({ mots, niveau, rejouer }: { mots: MotACroiser[]; niveau: Niveau
     const fleche = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowDown: [0, 1], ArrowUp: [0, -1] }[e.key];
     if (!fleche || (document.activeElement !== document.body && !grilleRef.current?.contains(document.activeElement))) return;
     e.preventDefault();
-    deplacer(fleche[0], fleche[1]);
+    deplacer(deDroiteAGauche(langue) ? -fleche[0] : fleche[0], fleche[1]);
   });
   // On peut écrire tout de suite, sans devoir cliquer d'abord dans la grille.
   useEffect(() => {

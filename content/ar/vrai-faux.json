@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "في سفر التكوين، الثمرة الممنوعة هي تفاحة.",
+    "vrai": false,
+    "explication": "يتكلم النص عن ثمر الشجرة فقط. أما التفاحة فجاءت من التقليد.",
+    "reference": "التكوين 3:3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "أدخل موسى الشعب إلى أرض الموعد.",
+    "vrai": false,
+    "explication": "رآها من بعيد فقط. يشوع هو الذي أدخل الشعب إليها.",
+    "reference": "التثنية 34:4-5؛ يشوع 1:1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "يقول العهد الجديد إن يونان بقي في جوف الحوت أسبوعا كاملا.",
+    "vrai": false,
+    "explication": "يذكر يسوع ثلاثة أيام وثلاث ليال. وسفر يونان يسميه حوتا عظيما.",
+    "reference": "متى 12:40"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "كان داود أكبر إخوته.",
+    "vrai": false,
+    "explication": "كان أصغر أبناء يسى، وكان يرعى الغنم حين جاء صموئيل.",
+    "reference": "1 صموئيل 16:11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "استراح الله في اليوم السادس من الخلق.",
+    "vrai": false,
+    "explication": "في اليوم السادس خلق الإنسان، واستراح في اليوم السابع.",
+    "reference": "التكوين 1:27-31؛ 2:2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "هابيل قتل أخاه قايين.",
+    "vrai": false,
+    "explication": "بل العكس: قام قايين على هابيل بسبب الغيرة.",
+    "reference": "التكوين 4:8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "حول يسوع الماء إلى خمر في عرس في أورشليم.",
+    "vrai": false,
+    "explication": "كان العرس في قانا، في الجليل.",
+    "reference": "يوحنا 2:1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "أول أسفار الكتاب المقدس هو سفر الخروج.",
+    "vrai": false,
+    "explication": "إنه سفر التكوين، ويأتي الخروج بعده مباشرة.",
+    "reference": "التكوين 1:1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "احترقت العليقة التي رآها موسى حتى صارت رمادا.",
+    "vrai": false,
+    "explication": "كانت تتوقد بالنار ولم تكن تحترق، وهذا ما جعل موسى يقترب.",
+    "reference": "الخروج 3:2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "في المثل، يترك الراعي الخروف الضال ليحرس بقية الخراف.",
+    "vrai": false,
+    "explication": "يترك التسعة والتسعين ويبحث عن المئة حتى يجده.",
+    "reference": "لوقا 15:4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "واجه داود جليات بدون سلاح شاول ودرعه.",
+    "vrai": true,
+    "explication": "جرب درع شاول ثم نزعه، لأنه لم يكن معتادا عليه.",
+    "reference": "1 صموئيل 17:38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "نشأ يسوع في الناصرة.",
+    "vrai": true,
+    "explication": "ولد في بيت لحم، ثم سكنت العائلة في الناصرة.",
+    "reference": "لوقا 2:39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "نزل مطر الطوفان أربعين يوما وأربعين ليلة.",
+    "vrai": true,
+    "explication": "أما نقصان المياه بعد ذلك فاستغرق وقتا أطول بكثير.",
+    "reference": "التكوين 7:12، 24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "باع يوسف إخوته أنفسهم.",
+    "vrai": true,
+    "explication": "ذكرهم بذلك في مصر، ثم سامحهم.",
+    "reference": "التكوين 45:4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "قضى دانيال ليلة كاملة في جب الأسود.",
+    "vrai": true,
+    "explication": "أسرع الملك، الذي لم ينم، إلى الجب عند الفجر ووجده حيا.",
+    "reference": "دانيال 6:16-23"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "أنكر بطرس يسوع ثلاث مرات.",
+    "vrai": true,
+    "explication": "ثم صاح الديك كما قال يسوع، وبكى بطرس بكاء مرا.",
+    "reference": "متى 26:69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "مشى بطرس على الماء.",
+    "vrai": true,
+    "explication": "ذهب نحو يسوع، ثم خاف من الريح وبدأ يغرق.",
+    "reference": "متى 14:28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "كان يهوذا الإسخريوطي واحدا من الرسل الاثني عشر.",
+    "vrai": true,
+    "explication": "اسمه في قائمة الاثني عشر، في آخرها.",
+    "reference": "متى 10:2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "قام يسوع من الأموات في اليوم الثالث.",
+    "vrai": true,
+    "explication": "يذكر بولس المسيحيين في كورنثوس بهذا، فهو قلب الإنجيل.",
+    "reference": "1 كورنثوس 15:3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "صعد زكا إلى شجرة لأنه كان قصير القامة.",
+    "vrai": true,
+    "explication": "كان الجمع يحجب عنه الرؤية، فصعد إلى جميزة.",
+    "reference": "لوقا 19:3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "بحسب متى، كان المجوس ثلاثة.",
+    "vrai": false,
+    "explication": "يذكر متى ثلاث هدايا، لكنه لا يقول كم كان عدد المجوس.",
+    "reference": "متى 2:1، 11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "يقول الكتاب المقدس إن شاول سقط عن حصانه في طريق دمشق.",
+    "vrai": false,
+    "explication": "سقط على الأرض، لكن النص لا يذكر حصانا. أضافه الرسامون في ما بعد.",
+    "reference": "أعمال الرسل 9:3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "«اسع يا عبدي وأنا أسعى معك» آية من الكتاب المقدس.",
+    "vrai": false,
+    "explication": "إنه مثل شعبي معروف، لكنه ليس في الكتاب المقدس. يقول المزمور إن المعونة تأتي من عند الرب.",
+    "reference": "مزمور 121:2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "كتب بولس أن المال أصل لكل الشرور.",
+    "vrai": false,
+    "explication": "كتب أن محبة المال هي أصل كل الشرور. وهذا يغير كل شيء.",
+    "reference": "1 تيموثاوس 6:10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "قطع سليمان طفلا إلى نصفين.",
+    "vrai": false,
+    "explication": "أعطى الأمر ليعرف الأم الحقيقية، ثم أعطاها الولد حيا.",
+    "reference": "1 ملوك 3:24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "نوح هو الذي أغلق باب الفلك.",
+    "vrai": false,
+    "explication": "يقول النص إن الرب هو الذي أغلق عليه.",
+    "reference": "التكوين 7:16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "ولدت راعوث في شعب إسرائيل.",
+    "vrai": false,
+    "explication": "هي موآبية، وقد اختارت شعب نعمي وإله نعمي.",
+    "reference": "راعوث 1:4، 16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "في فيلبي، هرب بولس وسيلا حالما انفتحت أبواب السجن.",
+    "vrai": false,
+    "explication": "بقيا في مكانهما، وآمن حافظ السجن.",
+    "reference": "أعمال الرسل 16:26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "يذكر إنجيل لوقا ثورا وحمارا بجانب المذود.",
+    "vrai": false,
+    "explication": "لا يذكر أي حيوان بقرب يسوع. الثور والحمار جاءا من التقليد.",
+    "reference": "لوقا 2:7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "قاد نجم الرعاة إلى يسوع.",
+    "vrai": false,
+    "explication": "بشرهم ملاك. أما النجم فقاد المجوس.",
+    "reference": "لوقا 2:8-16؛ متى 2:9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "أخذ نوح إلى الفلك من البهائم الطاهرة أكثر من غير الطاهرة.",
+    "vrai": true,
+    "explication": "أخذ من الطاهرة سبعة سبعة، ومن غيرها اثنين اثنين.",
+    "reference": "التكوين 7:2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "عاش متوشالح 969 سنة.",
+    "vrai": true,
+    "explication": "إنه أطول عمر يذكره الكتاب المقدس.",
+    "reference": "التكوين 5:27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "حين وجد المجوس يسوع، كان في بيت.",
+    "vrai": true,
+    "explication": "يتكلم متى عن بيت. أما المذود ففي قصة الرعاة.",
+    "reference": "متى 2:11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "ظنت مريم المجدلية أن يسوع القائم هو البستاني.",
+    "vrai": true,
+    "explication": "عرفته حين ناداها باسمها.",
+    "reference": "يوحنا 20:14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "قال موسى لله إنه ليس صاحب كلام.",
+    "vrai": true,
+    "explication": "سيكلم أخوه هارون الشعب عنه.",
+    "reference": "الخروج 4:10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "كان يوحنا المعمدان يأكل الجراد.",
+    "vrai": true,
+    "explication": "كان الجراد والعسل البري طعامه في البرية.",
+    "reference": "متى 3:4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "هارون، أخو موسى، هو الذي صنع العجل الذهبي.",
+    "vrai": true,
+    "explication": "نفد صبر الشعب، فأذاب هارون أقراط الذهب.",
+    "reference": "الخروج 32:1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "كان الرسول بطرس متزوجا.",
+    "vrai": true,
+    "explication": "شفى يسوع حماته، وكانت مطروحة ومحمومة.",
+    "reference": "متى 8:14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "كان لعازر في القبر منذ أربعة أيام حين وصل يسوع.",
+    "vrai": true,
+    "explication": "خافت مرثا من الرائحة عندما حان وقت فتح القبر.",
+    "reference": "يوحنا 11:17، 39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "كانت الملكة أستير يتيمة.",
+    "vrai": true,
+    "explication": "اتخذها ابن عمها مردخاي ابنة له بعد موت أبيها وأمها.",
+    "reference": "أستير 2:7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "صعد إيليا إلى السماء جالسا في مركبة من نار.",
+    "vrai": false,
+    "explication": "فصلت المركبة بينه وبين أليشع، لكنه صعد في العاصفة.",
+    "reference": "2 ملوك 2:11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "بحسب إنجيل يوحنا، كان يسوع نفسه يعمد الناس.",
+    "vrai": false,
+    "explication": "يوضح يوحنا أن تلاميذه هم الذين كانوا يعمدون.",
+    "reference": "يوحنا 4:1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "غير يسوع اسم شاول إلى بولس في طريق دمشق.",
+    "vrai": false,
+    "explication": "ناداه يسوع: شاول. وبعد ذلك بوقت طويل يقول سفر الأعمال: شاول «الذي هو بولس أيضا».",
+    "reference": "أعمال الرسل 9:4؛ 13:9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "أبناء يعقوب الاثنا عشر من أم واحدة.",
+    "vrai": false,
+    "explication": "لهم أربع أمهات: ليئة وراحيل وبلهة وزلفة.",
+    "reference": "التكوين 35:22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "يروي الكتاب المقدس موت أخنوخ، أبي متوشالح.",
+    "vrai": false,
+    "explication": "سار مع الله ثم أخذه الله. وتقول الرسالة إلى العبرانيين إنه لم ير الموت.",
+    "reference": "التكوين 5:24؛ العبرانيين 11:5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "كان مرقس ولوقا من الرسل الاثني عشر.",
+    "vrai": false,
+    "explication": "لا يوجد اسم أي منهما في القائمة. أما متى ويوحنا فهما فيها.",
+    "reference": "لوقا 6:13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "شفي نعمان بعد أن غطس ثلاث مرات في الأردن.",
+    "vrai": false,
+    "explication": "قال له أليشع أن يغتسل سبع مرات.",
+    "reference": "2 ملوك 5:10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "موسى أكبر من أخيه هارون.",
+    "vrai": false,
+    "explication": "حين وقفا أمام فرعون، كان موسى ابن ثمانين سنة وهارون ابن ثلاث وثمانين.",
+    "reference": "الخروج 7:7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "كتب بولس الرسالة إلى رومية كلها بيده.",
+    "vrai": false,
+    "explication": "أملاها إملاء. وترتيوس الذي كتبها أضاف سلامه هو أيضا.",
+    "reference": "رومية 16:22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "إسحاق هو الابن الوحيد لإبراهيم.",
+    "vrai": false,
+    "explication": "هناك أيضا إسماعيل ابن هاجر، وستة أبناء ولدتهم قطورة.",
+    "reference": "التكوين 16:15؛ 25:1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "لا يذكر سفر أستير اسم الله أبدا في النص العبري.",
+    "vrai": true,
+    "explication": "يتكلم مردخاي فقط عن نجاة تأتي «من مكان آخر».",
+    "reference": "أستير 4:14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "أعاد نحميا والشعب بناء سور أورشليم في أقل من شهرين.",
+    "vrai": true,
+    "explication": "اكتمل العمل في اثنين وخمسين يوما، على الرغم من التهديدات.",
+    "reference": "نحميا 6:15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "أطول أصحاح في الكتاب المقدس مزمور.",
+    "vrai": true,
+    "explication": "إنه المزمور 119، وفيه 176 آية.",
+    "reference": "مزمور 119:1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "في الكتاب المقدس، تكلمت أتان مع صاحبها.",
+    "vrai": true,
+    "explication": "سألت الأتان بلعام لماذا ضربها ثلاث مرات.",
+    "reference": "العدد 22:28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "برنابا لقب، واسمه الحقيقي يوسف.",
+    "vrai": true,
+    "explication": "أطلق الرسل هذا اللقب على لاوي من قبرس.",
+    "reference": "أعمال الرسل 4:36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "اشترى إرميا حقلا بينما كان العدو يحاصر أورشليم.",
+    "vrai": true,
+    "explication": "بهذا العمل أعلن الله أن الشعب سيعود ويسكن في الأرض.",
+    "reference": "إرميا 32:2، 9، 15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "في سن الخامسة والثمانين، قال كالب إنه ما زال مستعدا للحرب.",
+    "vrai": true,
+    "explication": "طلب من يشوع الجبل الذي وعده به الرب.",
+    "reference": "يشوع 14:10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "صار يوشيا ملكا وعمره ثماني سنوات.",
+    "vrai": true,
+    "explication": "ملك إحدى وثلاثين سنة في أورشليم.",
+    "reference": "2 ملوك 22:1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "يذكر سفر الأعمال قولا ليسوع لا نجده في الأناجيل.",
+    "vrai": true,
+    "explication": "«مغبوط هو العطاء أكثر من الأخذ»: بولس هو الذي نقله.",
+    "reference": "أعمال الرسل 20:35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "كان أبو تيموثاوس يونانيا.",
+    "vrai": true,
+    "explication": "وكانت أمه يهودية آمنت بالمسيح.",
+    "reference": "أعمال الرسل 16:1"
+  }
+]

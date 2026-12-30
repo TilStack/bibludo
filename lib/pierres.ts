@@ -1,5 +1,5 @@
 import type { Langue } from "./langues.ts";
-import { enLettres } from "./mots-meles.ts";
+import { ALPHABETS, enLettres } from "./mots-meles.ts";
 import { melanger, type Niveau } from "./quiz.ts";
 
 /** Une pierre à poser. La pierre blanche n'a pas de lettre tant qu'on ne lui en a pas donné une. */
@@ -97,6 +97,9 @@ export const SACS: Record<Langue, Record<number, string>> = {
   es: { 1: "AAAAAAAAAEEEEEEEOOOOOORRRRRSSSS", 2: "IIIINNNNDDDLLL", 3: "CCTTTUU", 4: "MMPB", 6: "VGH", 8: "JFZ", 9: "YQ" },
   it: { 1: "AAAAAAAAEEEEEEEIIIIIIOOOOOO", 2: "RRRRRTTTTSSSSNNNN", 3: "CCCLLDDPP", 4: "MUUVG", 6: "FB", 8: "ZH", 9: "Q" },
   zh: { 1: "人人人人上上上上下下下来来来出出出不不不前前", 2: "所所得面面过先可可行行为以以地地水水大大心心中有", 3: "分用日天天子主生亚亚利利拉撒", 4: "约伯马拿沙圣光神" },
+  ru: { 1: "ОООООООЕЕЕЕЕЕАААААИИИИИ", 2: "ТТТТССССЛЛЛВВВРРРННН", 3: "ДДДМММУУППКК", 4: "ГБЬЯЫЗ", 6: "ЖЙШЧХ", 8: "ЮЦ", 9: "ЩФЭ" },
+  ar: { 1: "ااااااااااالللللليييييمممم", 2: "ووووننننبببرررععهه", 3: "سسككتتددفق", 4: "ةجحخش", 6: "ذصطثئء", 8: "ضزىغظ" },
+  he: { 1: "ייייייייוווווווממממממההההה", 2: "אאאאאבבבבללללששששררר", 3: "נננתתתעעכככדד", 4: "חחפפק", 6: "צסג", 8: "זט" },
 };
 
 const POINTS_LETTRES = Object.fromEntries(Object.entries(SACS).map(([langue, sac]) => [
@@ -105,9 +108,8 @@ const POINTS_LETTRES = Object.fromEntries(Object.entries(SACS).map(([langue, sac
 
 export const pointsPierre = (langue: Langue, { lettre, blanche }: Pierre) => (blanche ? 0 : POINTS_LETTRES[langue].get(lettre) ?? 0);
 
-const ALPHABET = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 /** Les lettres que la pierre blanche peut prendre. */
-export const lettresPossibles = (langue: Langue) => (langue === "zh" ? [...POINTS_LETTRES.zh.keys()] : ALPHABET);
+export const lettresPossibles = (langue: Langue) => (langue === "zh" ? [...POINTS_LETTRES.zh.keys()] : [...ALPHABETS[langue]]);
 
 /* Dictionnaire */
 
@@ -115,7 +117,7 @@ export const lettresPossibles = (langue: Langue) => (langue === "zh" ? [...POINT
 export function lireDictionnaire(texte: string, tresors: Iterable<string>): Dictionnaire {
   const mots = new Map<string, Frequence>();
   let avant = "";
-  for (const [, signe, fin] of texte.matchAll(/([0-9a-v])([A-Z\p{Script=Han}]+)/gu)) {
+  for (const [, signe, fin] of texte.matchAll(/([0-9a-v])([^0-9a-v]+)/g)) {
     const code = parseInt(signe, 32);
     avant = avant.slice(0, code % 8) + fin;
     mots.set(avant, Math.floor(code / 8) as Frequence);

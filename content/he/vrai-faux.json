@@ -1,0 +1,482 @@
+[
+  {
+    "id": "fruit-defendu",
+    "niveau": 1,
+    "affirmation": "בספר בראשית הפרי האסור הוא תפוח.",
+    "vrai": false,
+    "explication": "הכתוב מדבר רק על פרי העץ. התפוח בא מן המסורת.",
+    "reference": "בראשית 3:3-6"
+  },
+  {
+    "id": "moise-terre",
+    "niveau": 1,
+    "affirmation": "משה הכניס את העם אל הארץ המובטחת.",
+    "vrai": false,
+    "explication": "הוא ראה אותה רק מרחוק. יהושע הוא שהכניס את העם.",
+    "reference": "דברים 34:4-5; יהושע 1:1-2"
+  },
+  {
+    "id": "jonas-baleine",
+    "niveau": 1,
+    "affirmation": "ספר יונה אומר שלווייתן בלע את יונה.",
+    "vrai": false,
+    "explication": "הוא מדבר על דג גדול, בלי לומר מאיזה מין.",
+    "reference": "יונה 1:17"
+  },
+  {
+    "id": "david-aine",
+    "niveau": 1,
+    "affirmation": "דוד היה הבכור שבאחיו.",
+    "vrai": false,
+    "explication": "הוא היה הצעיר בבני ישי, ורעה את הצאן כשבא שמואל.",
+    "reference": "שמואל א׳ 16:11"
+  },
+  {
+    "id": "repos-sixieme",
+    "niveau": 1,
+    "affirmation": "אלוהים נח ביום השישי לבריאה.",
+    "vrai": false,
+    "explication": "ביום השישי הוא ברא את האדם. הוא שבת ביום השביעי.",
+    "reference": "בראשית 1:27-31; 2:2"
+  },
+  {
+    "id": "cain-abel",
+    "niveau": 1,
+    "affirmation": "הבל הרג את קין אחיו.",
+    "vrai": false,
+    "explication": "להפך: קין קינא וקם על הבל.",
+    "reference": "בראשית 4:8"
+  },
+  {
+    "id": "noces-jerusalem",
+    "niveau": 1,
+    "affirmation": "ישוע הופך מים ליין בחתונה בירושלים.",
+    "vrai": false,
+    "explication": "החתונה הייתה בקנה, בגליל.",
+    "reference": "יוחנן 2:1-11"
+  },
+  {
+    "id": "premier-livre",
+    "niveau": 1,
+    "affirmation": "הספר הראשון במקרא הוא שמות.",
+    "vrai": false,
+    "explication": "זה ספר בראשית. ספר שמות בא מיד אחריו.",
+    "reference": "בראשית 1:1"
+  },
+  {
+    "id": "buisson",
+    "niveau": 1,
+    "affirmation": "הסנה שראה משה נשרף עד שנעשה אפר.",
+    "vrai": false,
+    "explication": "הוא בוער באש ואיננו אוכל, ולכן משה מתקרב.",
+    "reference": "שמות 3:2-3"
+  },
+  {
+    "id": "brebis-perdue",
+    "niveau": 1,
+    "affirmation": "במשל מוותר הרועה על הכבשה האובדת כדי לשמור על האחרות.",
+    "vrai": false,
+    "explication": "הוא עוזב את התשעים ותשע ומחפש את המאה עד שהוא מוצא אותה.",
+    "reference": "לוקס 15:4-6"
+  },
+  {
+    "id": "david-armure",
+    "niveau": 1,
+    "affirmation": "דוד עומד מול גלית בלי שריון.",
+    "vrai": true,
+    "explication": "הוא מדד את השריון של שאול ופשט אותו, כי לא היה רגיל בו.",
+    "reference": "שמואל א׳ 17:38-40"
+  },
+  {
+    "id": "nazareth",
+    "niveau": 1,
+    "affirmation": "ישוע גדל בנצרת.",
+    "vrai": true,
+    "explication": "הוא נולד בבית לחם, ואחר כך גרה משפחתו בנצרת.",
+    "reference": "לוקס 2:39-40"
+  },
+  {
+    "id": "pluie-deluge",
+    "niveau": 1,
+    "affirmation": "גשם המבול יורד ארבעים יום וארבעים לילה.",
+    "vrai": true,
+    "explication": "אחר כך לוקח למים הרבה יותר זמן לרדת.",
+    "reference": "בראשית 7:12, 24"
+  },
+  {
+    "id": "joseph-vendu",
+    "niveau": 1,
+    "affirmation": "את יוסף מכרו אחיו שלו.",
+    "vrai": true,
+    "explication": "במצרים הוא מזכיר להם זאת, ואז סולח להם.",
+    "reference": "בראשית 45:4-5"
+  },
+  {
+    "id": "daniel-nuit",
+    "niveau": 1,
+    "affirmation": "דניאל נמצא לילה שלם בגוב האריות.",
+    "vrai": true,
+    "explication": "המלך, שלא ישן, ממהר לשם עם שחר ומוצא אותו חי.",
+    "reference": "דניאל 6:17-24"
+  },
+  {
+    "id": "pierre-renie",
+    "niveau": 1,
+    "affirmation": "פטרוס התכחש לישוע שלוש פעמים.",
+    "vrai": true,
+    "explication": "אז קרא התרנגול, כפי שאמר ישוע, ופטרוס בכה במר נפש.",
+    "reference": "מתי 26:69-75"
+  },
+  {
+    "id": "pierre-eau",
+    "niveau": 1,
+    "affirmation": "פטרוס הלך על המים.",
+    "vrai": true,
+    "explication": "הוא הולך אל ישוע, ואז נבהל מן הרוח ומתחיל לשקוע.",
+    "reference": "מתי 14:28-31"
+  },
+  {
+    "id": "judas-douze",
+    "niveau": 1,
+    "affirmation": "יהודה איש קריות היה אחד משנים־עשר השליחים.",
+    "vrai": true,
+    "explication": "הוא ברשימת השנים־עשר, במקום האחרון.",
+    "reference": "מתי 10:2-4"
+  },
+  {
+    "id": "troisieme-jour",
+    "niveau": 1,
+    "affirmation": "ישוע קם מן המתים ביום השלישי.",
+    "vrai": true,
+    "explication": "פולוס מזכיר זאת לקהילה בקורינתוס כלב הבשורה.",
+    "reference": "קורינתים א׳ 15:3-4"
+  },
+  {
+    "id": "zachee-taille",
+    "niveau": 1,
+    "affirmation": "זכי מטפס על עץ מפני שהוא נמוך קומה.",
+    "vrai": true,
+    "explication": "ההמון הסתיר לו, ולכן עלה על שקמה.",
+    "reference": "לוקס 19:3-4"
+  },
+  {
+    "id": "trois-mages",
+    "niveau": 2,
+    "affirmation": "לפי מתי, המגושים היו שלושה.",
+    "vrai": false,
+    "explication": "הוא מזכיר שלוש מתנות, אבל לא אומר כמה מגושים באו.",
+    "reference": "מתי 2:1, 11"
+  },
+  {
+    "id": "paul-cheval",
+    "niveau": 2,
+    "affirmation": "הכתוב אומר ששאול נפל מסוס בדרך לדמשק.",
+    "vrai": false,
+    "explication": "הוא נפל ארצה, אבל סוס לא נזכר. ציירים הוסיפו אותו מאוחר יותר.",
+    "reference": "מעשי השליחים 9:3-4"
+  },
+  {
+    "id": "aide-toi",
+    "niveau": 2,
+    "affirmation": "״אלוהים עוזר למי שעוזר לעצמו״ הוא פסוק במקרא.",
+    "vrai": false,
+    "explication": "זה פתגם ידוע, אבל הוא לא במקרא. המזמור אומר שהעזרה באה מעם ה׳.",
+    "reference": "תהילים 121:2"
+  },
+  {
+    "id": "argent-racine",
+    "niveau": 2,
+    "affirmation": "פולוס כותב שהכסף הוא שורש כל הרעות.",
+    "vrai": false,
+    "explication": "הוא כותב שאהבת הכסף היא שורש כל הרעות. זה משנה הכול.",
+    "reference": "טימותיוס א׳ 6:10"
+  },
+  {
+    "id": "salomon-enfant",
+    "niveau": 2,
+    "affirmation": "שלמה חתך ילד לשניים.",
+    "vrai": false,
+    "explication": "הוא נתן את הפקודה כדי לגלות מי האם, והחזיר לה את הילד חי.",
+    "reference": "מלכים א׳ 3:24-27"
+  },
+  {
+    "id": "porte-arche",
+    "niveau": 2,
+    "affirmation": "נח הוא שסגר את דלת התיבה.",
+    "vrai": false,
+    "explication": "הכתוב אומר שה׳ סגר בעדו.",
+    "reference": "בראשית 7:16"
+  },
+  {
+    "id": "ruth-origine",
+    "niveau": 2,
+    "affirmation": "רות נולדה בעם ישראל.",
+    "vrai": false,
+    "explication": "היא מואבייה. היא בוחרת בעמה של נעמי ובאלוהיה.",
+    "reference": "רות 1:4, 16"
+  },
+  {
+    "id": "paul-silas",
+    "niveau": 2,
+    "affirmation": "בפיליפי בורחים פולוס וסילא מיד כשנפתחות דלתות הכלא.",
+    "vrai": false,
+    "explication": "הם נשארים במקומם, ושומר הכלא מאמין.",
+    "reference": "מעשי השליחים 16:26-34"
+  },
+  {
+    "id": "boeuf-ane",
+    "niveau": 2,
+    "affirmation": "הבשורה לפי לוקס מזכירה שור וחמור ליד האבוס.",
+    "vrai": false,
+    "explication": "היא לא מזכירה שום בעל חיים ליד ישוע. השור והחמור באו מן המסורת.",
+    "reference": "לוקס 2:7-16"
+  },
+  {
+    "id": "bergers-etoile",
+    "niveau": 2,
+    "affirmation": "כוכב מוביל את הרועים אל ישוע.",
+    "vrai": false,
+    "explication": "מלאך מבשר להם. הכוכב מוביל את המגושים.",
+    "reference": "לוקס 2:8-16; מתי 2:9"
+  },
+  {
+    "id": "sept-couples",
+    "niveau": 2,
+    "affirmation": "נח לוקח לתיבה יותר בהמות טהורות מטמאות.",
+    "vrai": true,
+    "explication": "מן הטהורות לקח שבעה שבעה, ומן האחרות שניים שניים.",
+    "reference": "בראשית 7:2"
+  },
+  {
+    "id": "mathusalem",
+    "niveau": 2,
+    "affirmation": "מתושלח חי 969 שנה.",
+    "vrai": true,
+    "explication": "אלה החיים הארוכים ביותר שנזכרים במקרא.",
+    "reference": "בראשית 5:27"
+  },
+  {
+    "id": "mages-maison",
+    "niveau": 2,
+    "affirmation": "כשהמגושים מוצאים את ישוע, הוא נמצא בבית.",
+    "vrai": true,
+    "explication": "מתי מדבר על בית. האבוס נמצא בסיפור על הרועים.",
+    "reference": "מתי 2:11"
+  },
+  {
+    "id": "jardinier",
+    "niveau": 2,
+    "affirmation": "מרים המגדלית חושבת שישוע שקם לתחייה הוא הגנן.",
+    "vrai": true,
+    "explication": "היא מכירה אותו כשהוא קורא בשמה.",
+    "reference": "יוחנן 20:14-16"
+  },
+  {
+    "id": "moise-parole",
+    "niveau": 2,
+    "affirmation": "משה אומר לאלוהים שהוא לא איש דברים.",
+    "vrai": true,
+    "explication": "אהרן אחיו ידבר אל העם במקומו.",
+    "reference": "שמות 4:10-16"
+  },
+  {
+    "id": "sauterelles",
+    "niveau": 2,
+    "affirmation": "יוחנן המטביל אכל חגבים.",
+    "vrai": true,
+    "explication": "חגבים ודבש יער היו מאכלו במדבר.",
+    "reference": "מתי 3:4"
+  },
+  {
+    "id": "aaron-veau",
+    "niveau": 2,
+    "affirmation": "אהרן, אחי משה, הוא שעשה את עגל הזהב.",
+    "vrai": true,
+    "explication": "העם איבד סבלנות, ואהרן התיך את נזמי הזהב.",
+    "reference": "שמות 32:1-4"
+  },
+  {
+    "id": "pierre-marie",
+    "niveau": 2,
+    "affirmation": "השליח פטרוס היה נשוי.",
+    "vrai": true,
+    "explication": "ישוע מרפא את חותנתו, ששכבה בקדחת.",
+    "reference": "מתי 8:14-15"
+  },
+  {
+    "id": "lazare-jours",
+    "niveau": 2,
+    "affirmation": "אלעזר כבר ארבעה ימים בקבר כשישוע מגיע.",
+    "vrai": true,
+    "explication": "מרתא אפילו חוששת מן הריח כשמגיע הזמן לפתוח את הקבר.",
+    "reference": "יוחנן 11:17, 39"
+  },
+  {
+    "id": "esther-orpheline",
+    "niveau": 2,
+    "affirmation": "המלכה אסתר הייתה יתומה.",
+    "vrai": true,
+    "explication": "מרדכי דודנה לקח אותה לו לבת במות אביה ואמה.",
+    "reference": "אסתר 2:7"
+  },
+  {
+    "id": "elie-char",
+    "niveau": 3,
+    "affirmation": "אליהו עולה השמימה כשהוא יושב ברכב אש.",
+    "vrai": false,
+    "explication": "הרכב מפריד בינו ובין אלישע, אבל הוא עולה בסערה.",
+    "reference": "מלכים ב׳ 2:11"
+  },
+  {
+    "id": "jesus-baptise",
+    "niveau": 3,
+    "affirmation": "לפי הבשורה של יוחנן, ישוע עצמו הטביל אנשים.",
+    "vrai": false,
+    "explication": "יוחנן מבהיר שתלמידיו הם שהטבילו.",
+    "reference": "יוחנן 4:1-2"
+  },
+  {
+    "id": "saul-paul",
+    "niveau": 3,
+    "affirmation": "ישוע משנה את שמו של שאול לפולוס בדרך לדמשק.",
+    "vrai": false,
+    "explication": "ישוע קורא לו שאול. רק הרבה אחר כך מספר ספר מעשי השליחים ששאול נקרא גם פולוס.",
+    "reference": "מעשי השליחים 9:4; 13:9"
+  },
+  {
+    "id": "fils-jacob",
+    "niveau": 3,
+    "affirmation": "לשנים־עשר בני יעקב הייתה אותה אם.",
+    "vrai": false,
+    "explication": "היו להם ארבע אימהות: לאה, רחל, בלהה וזלפה.",
+    "reference": "בראשית 35:22-26"
+  },
+  {
+    "id": "henoc-mort",
+    "niveau": 3,
+    "affirmation": "המקרא מספר על מותו של חנוך, אבי מתושלח.",
+    "vrai": false,
+    "explication": "הוא התהלך עם אלוהים, ואלוהים לקח אותו. האיגרת אל העברים אומרת שלא ראה מוות.",
+    "reference": "בראשית 5:24; עברים 11:5"
+  },
+  {
+    "id": "marc-luc",
+    "niveau": 3,
+    "affirmation": "מרקוס ולוקס היו בין שנים־עשר השליחים.",
+    "vrai": false,
+    "explication": "שניהם לא ברשימה. מתי ויוחנן כן.",
+    "reference": "לוקס 6:13-16"
+  },
+  {
+    "id": "naaman",
+    "niveau": 3,
+    "affirmation": "נעמן נרפא אחרי שטבל שלוש פעמים בירדן.",
+    "vrai": false,
+    "explication": "אלישע אמר לו לרחוץ שם שבע פעמים.",
+    "reference": "מלכים ב׳ 5:10-14"
+  },
+  {
+    "id": "moise-aaron",
+    "niveau": 3,
+    "affirmation": "משה גדול מאהרן אחיו.",
+    "vrai": false,
+    "explication": "כשעמדו לפני פרעה היה משה בן שמונים ואהרן בן שמונים ושלוש.",
+    "reference": "שמות 7:7"
+  },
+  {
+    "id": "romains",
+    "niveau": 3,
+    "affirmation": "פולוס כתב בעצם ידו את כל האיגרת אל הרומים.",
+    "vrai": false,
+    "explication": "הוא הכתיב אותה. טרטיוס הכותב אפילו הוסיף דרישת שלום משלו.",
+    "reference": "רומים 16:22"
+  },
+  {
+    "id": "fils-abraham",
+    "niveau": 3,
+    "affirmation": "יצחק הוא בנו היחיד של אברהם.",
+    "vrai": false,
+    "explication": "היו לו גם ישמעאל בן הגר ושישה בנים מקטורה.",
+    "reference": "בראשית 16:15; 25:1-2"
+  },
+  {
+    "id": "esther-dieu",
+    "niveau": 3,
+    "affirmation": "מגילת אסתר לא מזכירה את שם אלוהים אף פעם.",
+    "vrai": true,
+    "explication": "מרדכי מדבר רק על הצלה שתבוא ״ממקום אחר״.",
+    "reference": "אסתר 4:14"
+  },
+  {
+    "id": "nehemie",
+    "niveau": 3,
+    "affirmation": "נחמיה והעם בונים מחדש את חומת ירושלים בפחות מחודשיים.",
+    "vrai": true,
+    "explication": "המלאכה נגמרת בחמישים ושניים יום, למרות האיומים.",
+    "reference": "נחמיה 6:15"
+  },
+  {
+    "id": "psaume-119",
+    "niveau": 3,
+    "affirmation": "הפרק הארוך ביותר במקרא הוא מזמור.",
+    "vrai": true,
+    "explication": "זה מזמור קי״ט בתהילים, ובו 176 פסוקים.",
+    "reference": "תהילים 119:1-176"
+  },
+  {
+    "id": "anesse",
+    "niveau": 3,
+    "affirmation": "במקרא אתון מדברת אל בעליה.",
+    "vrai": true,
+    "explication": "האתון של בלעם שואלת למה הכה אותה שלוש פעמים.",
+    "reference": "במדבר 22:28"
+  },
+  {
+    "id": "barnabas",
+    "niveau": 3,
+    "affirmation": "ברנבא הוא כינוי: שמו האמיתי היה יוסף.",
+    "vrai": true,
+    "explication": "השליחים נתנו את הכינוי הזה ללוי מקפריסין.",
+    "reference": "מעשי השליחים 4:36"
+  },
+  {
+    "id": "jeremie-champ",
+    "niveau": 3,
+    "affirmation": "ירמיהו קונה שדה בזמן שהאויב צר על ירושלים.",
+    "vrai": true,
+    "explication": "במעשה הזה אלוהים מודיע שהעם יחזור לגור בארץ.",
+    "reference": "ירמיהו 32:2, 9, 15"
+  },
+  {
+    "id": "caleb",
+    "niveau": 3,
+    "affirmation": "בגיל שמונים וחמש אומר כלב שהוא עדיין מוכן להילחם.",
+    "vrai": true,
+    "explication": "הוא מבקש מיהושע את ההר שה׳ הבטיח לו.",
+    "reference": "יהושע 14:10-12"
+  },
+  {
+    "id": "josias",
+    "niveau": 3,
+    "affirmation": "יאשיהו נעשה מלך בגיל שמונה.",
+    "vrai": true,
+    "explication": "הוא מלך בירושלים שלושים ואחת שנה.",
+    "reference": "מלכים ב׳ 22:1"
+  },
+  {
+    "id": "plus-de-bonheur",
+    "niveau": 3,
+    "affirmation": "במעשי השליחים יש דבר של ישוע שלא נמצא בבשורות.",
+    "vrai": true,
+    "explication": "״טוב אשר תתן משתקח״: פולוס הוא שמסר אותו.",
+    "reference": "מעשי השליחים 20:35"
+  },
+  {
+    "id": "timothee",
+    "niveau": 3,
+    "affirmation": "אביו של טימותיוס היה יווני.",
+    "vrai": true,
+    "explication": "אמו הייתה יהודייה שהאמינה במשיח.",
+    "reference": "מעשי השליחים 16:1"
+  }
+]

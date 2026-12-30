@@ -5,6 +5,7 @@ import {
   choisirTheme, COLONNES, creerGrille, enLettres, ligneEntre, motSelectionne,
   PENALITE, POINTS_MOT, pointsMots, REGLES, type Theme,
 } from "@/lib/mots-meles";
+import { deDroiteAGauche } from "@/lib/langues";
 import type { Niveau } from "@/lib/quiz";
 import { useMonte, useReglages } from "@/lib/reglages";
 import { dejaVus, enregistrerScore, marquerVu } from "@/lib/scores";
@@ -40,6 +41,7 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
   const { motsMeles: t, partie: commun, auNiveau, ponctuation } = useTextes();
   const { lignes } = REGLES[niveau];
   const langue = useLangue();
+  const inverse = deDroiteAGauche(langue);
   const [{ theme, grille }] = useState(() => {
     const choisi = choisirTheme(themes, dejaVus("mots-meles"));
     return { theme: choisi, grille: creerGrille(choisi, niveau, langue) };
@@ -105,7 +107,8 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
 
   function caseSous(e: React.PointerEvent) {
     const cadre = grilleRef.current!.getBoundingClientRect();
-    const x = borner(Math.floor(((e.clientX - cadre.left) / cadre.width) * COLONNES), COLONNES - 1);
+    const ecart = inverse ? cadre.right - e.clientX : e.clientX - cadre.left;
+    const x = borner(Math.floor((ecart / cadre.width) * COLONNES), COLONNES - 1);
     const y = borner(Math.floor(((e.clientY - cadre.top) / cadre.height) * lignes), lignes - 1);
     return y * COLONNES + x;
   }
@@ -142,7 +145,7 @@ function Partie({ themes, niveau, rejouer }: { themes: Theme[]; niveau: Niveau; 
     const fleche = FLECHES[e.key];
     if (!fleche) return;
     e.preventDefault();
-    const x = borner((curseur % COLONNES) + fleche[0], COLONNES - 1);
+    const x = borner((curseur % COLONNES) + (inverse ? -fleche[0] : fleche[0]), COLONNES - 1);
     const y = borner(Math.floor(curseur / COLONNES) + fleche[1], lignes - 1);
     setCurseur(y * COLONNES + x);
     (grilleRef.current?.children[y * COLONNES + x] as HTMLElement).focus();

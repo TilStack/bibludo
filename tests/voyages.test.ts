@@ -18,7 +18,7 @@ chaqueLangue((langue) => {
       for (const e of voyage.etapes) {
         const nom = villes.find((v) => v.id === e.ville)!.nom;
         for (const id of [voyage.depart, ...(e.ambigues ?? [])]) assert.ok(villes.some((v) => v.id === id), id);
-        assert.match(e.reference, /^(Actes|Acts|Apostelgeschichte|Hechos|Atti|使徒行传) \d+[.,:]\d+/);
+        assert.match(e.reference, /^(Actes|Acts|Apostelgeschichte|Hechos|Atti|使徒行传|Деяния|أعمال الرسل|מעשי השליחים) \d+[.,:]\d+/);
         assert.notEqual(e.facile, e.difficile);
         for (const indice of [e.facile, e.difficile]) assert.ok(!sansAccents(indice).includes(sansAccents(nom)), indice);
       }

@@ -22,7 +22,7 @@ const PARTAGE = { url: "/partage.png", width: 1024, height: 500, alt: SITE.nom }
 
 /** « Mots croisés - jeu biblique gratuit » : le nom seul ne dit pas à Google qu'il s'agit de la Bible. */
 function titreJeu({ titreJeu: t }: Textes, nom: string) {
-  return `${nom} - ${/bib[el]|bíbl|圣经/i.test(nom) ? t.simple : t.biblique}`;
+  return `${nom} - ${/bib[el]|bíbl|圣经|библ|الكتاب المقدس|מקרא/i.test(nom) ? t.simple : t.biblique}`;
 }
 
 function metadonnees(chemin: string, lire: (textes: Textes) => { titre: string; description: string }) {
