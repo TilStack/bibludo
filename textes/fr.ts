@@ -951,8 +951,14 @@ export const fr = {
     rejouer: "Rejouer",
     soirs: "Les soirs",
     demain: "Demain soir",
-    nouveautes: { lance: "Saül lèvera sa lance.", corde: "La harpe aura une corde de plus.", ensemble: "Deux lumières à la fois.", souffle: "Un souffle plus agité.", longue: "Une mélodie plus longue." },
-    fin: "Ta harpe a ses dix cordes\u00a0!",
+    /** Ce qui change quand l'épreuve revient, la deuxième puis la troisième fois. */
+    variantes: {
+      accord: ["La corde se relâche toute seule. Garde-la sur la bonne note.", "La bonne note se promène. Suis-la avec la corde."],
+      melodie: ["Rejoue la mélodie à l'envers, en partant de la dernière note.", "Tu n'entends que la note ajoutée. Retiens les autres."],
+      lumieres: ["Deux lumières arrivent parfois ensemble.", "Les lumières s'éteignent avant d'arriver. Garde le rythme."],
+      souffle: ["Le roi est agité\u00a0: son souffle change de vitesse.", "La lumière se cache par moments. Continue au même rythme."],
+    },
+    fin: "Ta harpe a toutes ses cordes\u00a0!",
     scene: "David joue de la harpe devant le roi Saül.",
     harpe: "La harpe. Au clavier\u00a0: les chiffres, ou les flèches.",
     sans3d: "Ce jeu a besoin de la 3D, et ton appareil ne peut pas l'afficher. Essaie avec un autre navigateur ou un autre téléphone.",

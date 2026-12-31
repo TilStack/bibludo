@@ -36,16 +36,26 @@
   },
   {
     "id": "soir8",
+    "texte": "I will also praise thee with the psaltery, even thy truth, O my God: unto thee will I sing with the harp, O thou Holy One of Israel.",
+    "reference": "Psalm 71:22"
+  },
+  {
+    "id": "soir9",
+    "texte": "Then will I go unto the altar of God, unto God my exceeding joy: yea, upon the harp will I praise thee, O God my God.",
+    "reference": "Psalm 43:4"
+  },
+  {
+    "id": "soir10",
     "texte": "The Lord will give strength unto his people; the Lord will bless his people with peace.",
     "reference": "Psalm 29:11"
   },
   {
-    "id": "soir9",
+    "id": "soir11",
     "texte": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
     "reference": "John 14:27"
   },
   {
-    "id": "soir10",
+    "id": "soir12",
     "texte": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
     "reference": "Philippians 4:7"
   }

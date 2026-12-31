@@ -64,7 +64,7 @@ function salle() {
 }
 
 /** Le ciel aux fenêtres : du couchant à la nuit, puis l'aube du dernier soir. */
-const CIELS = ["#ff9d6b", "#f0786a", "#a85a9a", "#5a4a9c", "#2f3a86", "#25306f", "#25306f", "#3d4a96", "#9a7ac0", "#ffd29a"];
+const CIELS = ["#ff9d6b", "#f0786a", "#a85a9a", "#5a4a9c", "#2f3a86", "#25306f", "#1d2660", "#25306f", "#3d4a96", "#6a5fae", "#b98bc4", "#ffd29a"];
 
 /** Lève une erreur si l'appareil n'affiche pas la 3D. */
 export function afficherHarpe(hote: HTMLElement, calme: boolean): RenduHarpe {
