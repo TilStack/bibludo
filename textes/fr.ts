@@ -915,7 +915,6 @@ export const fr = {
     soir: (n: number, t: number) => `Soir ${n} sur ${t}`,
     ferme: "fermé",
     paix: "Paix du roi",
-    niveau: "Niveau",
     jouer: "Jouer",
     /** La mélodie qui grandit jusqu'à l'erreur, hors des soirs. */
     chant: "Le chant sans fin",

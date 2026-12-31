@@ -897,7 +897,6 @@ export const he: Textes = {
     soir: (n, t) => `ערב ${n} מתוך ${t}`,
     ferme: "נעול",
     paix: "שלוות המלך",
-    niveau: "רמה",
     jouer: "לשחק",
     chant: "השיר שלא נגמר",
     chantAide: "נגנו שוב את המנגינה. היא מתארכת בכל סיבוב.",

@@ -892,7 +892,6 @@ export const zh: Textes = {
     soir: (n, t) => `第 ${n} 晚，共 ${t} 晚`,
     ferme: "未开启",
     paix: "王的平安",
-    niveau: "难度",
     jouer: "开始",
     chant: "不停的歌",
     chantAide: "照着弹出旋律，每一轮都更长。",

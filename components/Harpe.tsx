@@ -8,12 +8,11 @@ import {
 import { COULEURS, type Instrument, monterHarpe } from "@/lib/harpe-corde";
 import type { RenduHarpe, Zone } from "@/lib/harpe-rendu";
 import type { Niveau } from "@/lib/quiz";
-import { changerReglages, useMonte, useReglages } from "@/lib/reglages";
+import { useMonte, useReglages } from "@/lib/reglages";
 import { enregistrerScore } from "@/lib/scores";
 import { sonAccord, sonCorde, sonFaux, sonLance } from "@/lib/son";
 import { ecrire, lire } from "@/lib/stockage";
 import { typo } from "@/lib/texte";
-import { Choix } from "./Choix";
 import { useTextes } from "./Langue";
 import { PageJeu } from "./PageJeu";
 import { Confettis } from "./Resultat";
@@ -69,7 +68,7 @@ const Etoiles = ({ nombre, nom }: { nombre: number; nom?: string }) => (
 );
 
 function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau }) {
-  const { harpe: t, partie: commun, niveaux, jeux } = useTextes();
+  const { harpe: t, partie: commun, jeux } = useTextes();
   const [soirees, setSoirees] = useState(() => lire<Soirees>(cleSoirees(niveau), {}));
   const [recordChant, setRecordChant] = useState(() => lire<Soirees>("bibludo.harpe.chant.records", {})[niveau] ?? 0);
   const [phase, setPhase] = useState<Phase>("soirs");
@@ -456,7 +455,6 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
             )}
             {phase === "soirs" && (
               <section className="harpe-carte harpe-soirs">
-                <Choix nom={t.niveau} valeur={niveau} options={([0, 1, 2] as const).map((valeur) => ({ valeur, texte: niveaux[valeur] }))} onChange={(valeur) => changerReglages({ niveau: valeur })} />
                 <ol>
                   {Array.from({ length: SOIRS }, (_, i) => {
                     const n = etoilesDe(soirees[i] ?? 0);

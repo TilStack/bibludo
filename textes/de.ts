@@ -897,7 +897,6 @@ export const de: Textes = {
     soir: (n, t) => `Abend ${n} von ${t}`,
     ferme: "gesperrt",
     paix: "Friede des Königs",
-    niveau: "Stufe",
     jouer: "Spielen",
     chant: "Das endlose Lied",
     chantAide: "Spiel die Melodie nach. Sie wächst jede Runde.",

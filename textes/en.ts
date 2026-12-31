@@ -897,7 +897,6 @@ export const en: Textes = {
     soir: (n, t) => `Evening ${n} of ${t}`,
     ferme: "locked",
     paix: "The king's peace",
-    niveau: "Level",
     jouer: "Play",
     chant: "The endless song",
     chantAide: "Play the melody back. It grows every round.",

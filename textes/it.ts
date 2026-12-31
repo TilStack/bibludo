@@ -897,7 +897,6 @@ export const it: Textes = {
     soir: (n, t) => `Sera ${n} di ${t}`,
     ferme: "chiusa",
     paix: "Pace del re",
-    niveau: "Livello",
     jouer: "Gioca",
     chant: "Il canto senza fine",
     chantAide: "Ripeti la melodia. Cresce a ogni giro.",

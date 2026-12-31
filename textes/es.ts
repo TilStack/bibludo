@@ -897,7 +897,6 @@ export const es: Textes = {
     soir: (n, t) => `Noche ${n} de ${t}`,
     ferme: "cerrada",
     paix: "Paz del rey",
-    niveau: "Nivel",
     jouer: "Jugar",
     chant: "El canto sin fin",
     chantAide: "Repite la melodía. Crece en cada vuelta.",

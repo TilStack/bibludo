@@ -902,7 +902,6 @@ export const ar: Textes = {
     soir: (n, t) => `الليلة ${n} من ${t}`,
     ferme: "مغلقة",
     paix: "سلام الملك",
-    niveau: "المستوى",
     jouer: "العب",
     chant: "النشيد الذي لا ينتهي",
     chantAide: "أعد عزف اللحن، فهو يطول في كل دورة.",
