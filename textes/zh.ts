@@ -257,6 +257,7 @@ export const zh: Textes = {
   },
 
   contact: {
+    exemples: { titre: "大家的点子", par: "推荐人：", harpe: "大卫的琴" },
     titre: "有游戏点子吗？写信给我",
     intro: "Bibludo 靠你的点子成长。每封信我都会读，最好的建议会加进网站。",
     createur: "TilStack，Bibludo 的作者",
@@ -293,6 +294,13 @@ export const zh: Textes = {
     transfert: "选择转账，然后输入号码。",
     envoyer: ["发送", "，确认之前请核对户名。"],
     montantLibre: "你想给的金额",
+    carte: {
+      bouton: "银行卡",
+      ouvrir: "打开 WorldRemit",
+      etapes: ["在 WorldRemit 上选择喀麦隆，再选择 Mobile Money。", "输入这里显示的号码和户名。"],
+      payer: ["发送", "，然后用银行卡付款。"],
+      note: "适合认识我并住在国外的人。WorldRemit 要求只给认识的人汇款，并可能收取手续费。",
+    },
     note: "这份礼物是给网站作者的，不是给教会的奉献或十一奉献。",
   },
 

@@ -258,6 +258,7 @@ export const de: Textes = {
   },
 
   contact: {
+    exemples: { titre: "Eure Ideen", par: "Vorgeschlagen von", harpe: "Davids Harfe" },
     titre: "Hast du eine Spielidee? Schreib mir",
     intro: "Bibludo wächst mit deinen Ideen. Ich lese jede Nachricht, und die besten Vorschläge kommen auf die Seite.",
     createur: "TilStack, Macher von Bibludo",
@@ -294,6 +295,13 @@ export const de: Textes = {
     transfert: "Wähle die Geldüberweisung und gib die Nummer ein.",
     envoyer: ["Sende ", " und prüfe den Namen, bevor du bestätigst."],
     montantLibre: "einen Betrag deiner Wahl",
+    carte: {
+      bouton: "Bankkarte",
+      ouvrir: "WorldRemit öffnen",
+      etapes: ["Wähle bei WorldRemit Kamerun, dann Mobile Money.", "Gib die Nummer und den Namen von hier ein."],
+      payer: ["Sende ", " und bezahle mit deiner Karte."],
+      note: "Wenn du mich kennst und im Ausland lebst. Bei WorldRemit soll man nur Menschen Geld senden, die man kennt. Gebühren sind möglich.",
+    },
     note: "Dieses Geschenk geht an den Macher der Seite. Es ist weder eine Kollekte noch ein Zehnter für die Gemeinde.",
   },
 

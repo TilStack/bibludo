@@ -262,6 +262,8 @@ export const fr = {
   },
 
   contact: {
+    /** Des jeux proposés par des joueurs, en exemple. Un jeu sorti prend son nom dans `jeux`. */
+    exemples: { titre: "Vos idées", par: "Proposé par", harpe: "La harpe de David" },
     titre: "Une idée de jeu\u00a0? Écris-moi",
     intro: "Bibludo grandit avec vos idées. Je lis chaque message, et les meilleures propositions rejoindront le catalogue.",
     createur: "TilStack, créateur de Bibludo",
@@ -300,6 +302,13 @@ export const fr = {
     transfert: "Choisis le transfert d'argent et entre le numéro.",
     envoyer: ["Envoie ", " et vérifie le nom avant de valider."],
     montantLibre: "le montant de ton choix",
+    carte: {
+      bouton: "Carte bancaire",
+      ouvrir: "Ouvrir WorldRemit",
+      etapes: ["Sur WorldRemit, choisis le Cameroun, puis Mobile Money.", "Entre le numéro et le nom affichés ici."],
+      payer: ["Envoie ", " et paie avec ta carte."],
+      note: "Si tu me connais et que tu vis à l'étranger. WorldRemit demande de n'envoyer de l'argent qu'à une personne que l'on connaît, et peut ajouter des frais.",
+    },
     note: "Ce don va au créateur du site. Ce n'est ni une offrande ni une dîme pour l'église.",
   },
 
