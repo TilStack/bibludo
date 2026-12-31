@@ -122,6 +122,13 @@ test("la mélodie à l'envers, puis celle dont on n'entend que la note ajoutée"
   assert.ok(envers.genre === "melodie");
   entendre(envers);
   assert.equal(attendue(envers), envers.notes[longueur(envers) - 1]);
+  // La corde attendue s'allume au premier tour, puis seulement après une erreur.
+  assert.ok(envers.aide);
+  for (let i = longueur(envers); i > 0; i--) rejouer(envers, attendue(envers));
+  assert.ok(!envers.aide);
+  entendre(envers);
+  rejouer(envers, (attendue(envers) + 1) % envers.cordes);
+  assert.ok(envers.aide);
   const p = commencer(9, 0);
   assert.ok(p.genre === "melodie");
   const tour = () => { for (let i = longueur(p); i > 0; i--) rejouer(p, attendue(p)); };

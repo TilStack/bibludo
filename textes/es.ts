@@ -920,6 +920,7 @@ export const es: Textes = {
     commencer: "Empezar",
     ecoute: "Escucha…",
     aToi: "¡Te toca!",
+    envers: "¡Al revés!",
     reecouter: "Oír otra vez",
     saute: "¡Salta aquí!",
     esquive: "¡Bien esquivado!",

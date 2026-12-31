@@ -920,6 +920,7 @@ export const en: Textes = {
     commencer: "Start",
     ecoute: "Listen…",
     aToi: "Your turn!",
+    envers: "Backwards!",
     reecouter: "Listen again",
     saute: "Jump here!",
     esquive: "Well dodged!",

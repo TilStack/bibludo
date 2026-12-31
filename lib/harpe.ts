@@ -215,6 +215,8 @@ export interface Melodie {
   envers: boolean; nouvelle: boolean;
   /** Après une erreur, ou quand le joueur le demande, on réentend tout. */
   tout: boolean;
+  /** À l'envers : la corde attendue s'allume, le temps de comprendre. */
+  aide: boolean;
   notes: number[];
   tour: number; vies: number; erreurs: number; reecoutes: number;
   phase: "ecoute" | "joue";
@@ -227,13 +229,13 @@ export interface Melodie {
 export const VIES = 3;
 
 export function commencerMelodie(r: Regles, air: readonly Note[]): Melodie {
-  return { genre: "melodie", cordes: r.cordes, debut: r.debut, ajout: r.ajout, tempo: r.tempo, tours: r.tours, envers: r.envers, nouvelle: r.nouvelle, tout: true, notes: air.map(({ corde }) => corde), tour: 0, vies: VIES, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard: Math.random };
+  return { genre: "melodie", cordes: r.cordes, debut: r.debut, ajout: r.ajout, tempo: r.tempo, tours: r.tours, envers: r.envers, nouvelle: r.nouvelle, tout: true, aide: r.envers, notes: air.map(({ corde }) => corde), tour: 0, vies: VIES, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard: Math.random };
 }
 
 /** Le chant sans fin : une note de plus à chaque tour. Une seule erreur l'arrête, deux au niveau facile. */
 export function commencerChant(niveau: Niveau, hasard: Hasard = Math.random): Melodie {
   const r = regles(niveau === 0 ? 0 : 4, niveau);
-  return { genre: "melodie", cordes: r.cordes, debut: 2, ajout: 1, tempo: r.tempo, tours: Infinity, envers: false, nouvelle: false, tout: true, notes: [2], tour: 0, vies: niveau === 0 ? 2 : 1, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard };
+  return { genre: "melodie", cordes: r.cordes, debut: 2, ajout: 1, tempo: r.tempo, tours: Infinity, envers: false, nouvelle: false, tout: true, aide: false, notes: [2], tour: 0, vies: niveau === 0 ? 2 : 1, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard };
 }
 
 export function longueur(p: Melodie, tour = p.tour) {
@@ -261,12 +263,14 @@ export function rejouer(p: Melodie, corde: number): EvenementHarpe[] {
     p.erreurs++;
     p.vies--;
     p.fini = p.vies === 0;
+    p.aide = p.envers;
     ecouter(p, 1.3, true);
     return [{ genre: "ratee" }];
   }
   const sorties: EvenementHarpe[] = [{ genre: "touchee", corde, parfaite: true }];
   if (++p.rang < longueur(p)) return sorties;
   p.tour++;
+  p.aide = false;
   ecouter(p, 1.3, false);
   p.fini = p.tour >= p.tours;
   return [...sorties, { genre: "tour" }];

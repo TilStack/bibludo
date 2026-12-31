@@ -1287,8 +1287,11 @@ html:has(.presentation[open]) { overflow: hidden; }
 .harpe-mot { position: absolute; left: 50%; top: 13%; translate: -50% 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 12px; width: max-content; max-width: 80%; padding: 7px 16px; border-radius: 16px; background: #fffffff2; color: var(--nuit); font: var(--gras) 22px/1.1 var(--titre); text-align: center; pointer-events: none; }
 .harpe-mot:empty { display: none; }
 .harpe-mot strong { font-weight: var(--gras); }
-.harpe-notes { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; direction: ltr; }
+.harpe-notes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px; direction: ltr; }
 .harpe-notes i { width: 13px; height: 13px; border-radius: 50%; border: 2px solid #8f7fb5; }
+.harpe-notes [data-entendue] { background: #8f7fb5; }
+.harpe-notes [data-ici] { border-color: #d98a00; background: #ffc629; scale: 1.35; }
+.harpe-notes svg { width: 20px; height: 20px; fill: none; stroke: var(--rouge); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 .harpe-notes [data-faite] { border-color: #1f7a4d; background: #1f7a4d; }
 .harpe-vies { display: flex; gap: 3px; }
 .harpe-vies svg { width: 20px; height: 20px; fill: var(--rouge); }

@@ -52,6 +52,7 @@ function mesurer(p: Epreuve | null) {
     paix: p ? paixDe(p) : 0,
     ecoute: p?.genre === "melodie" && p.phase === "ecoute",
     rang: p?.genre === "melodie" && p.phase === "joue" ? p.rang : 0,
+    entendues: p?.genre === "melodie" && p.phase === "ecoute" ? p.rang : 0,
     envers: p?.genre === "melodie" && p.envers,
     longueur: p?.genre === "melodie" ? longueur(p) : 0,
     vies: p?.genre === "melodie" ? p.vies : 0,
@@ -384,8 +385,14 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
               <div className="harpe-mot" aria-live="polite">
                 {genre === "melodie" && (
                   <>
-                    <strong>{mesures.ecoute ? t.ecoute : t.aToi}</strong>
-                    <span className="harpe-notes" aria-hidden="true">{Array.from({ length: mesures.longueur }, (_, i) => <i key={i} data-faite={(mesures.envers ? mesures.longueur - 1 - i : i) < mesures.rang || undefined} />)}</span>
+                    <strong>{mesures.ecoute ? t.ecoute : mesures.envers ? t.envers : t.aToi}</strong>
+                    <span className="harpe-notes" aria-hidden="true">
+                      {Array.from({ length: mesures.longueur }, (_, i) => {
+                        const ordre = mesures.envers ? mesures.longueur - 1 - i : i;
+                        return <i key={i} data-entendue={i < mesures.entendues || undefined} data-faite={ordre < mesures.rang || undefined} data-ici={(!mesures.ecoute && ordre === mesures.rang) || undefined} />;
+                      })}
+                      {mesures.envers && !mesures.ecoute && <svg viewBox="0 0 24 24"><path d="M21 12H4M11 5l-7 7 7 7" /></svg>}
+                    </span>
                     {mesures.vies < VIES && !sansFin && <span className="harpe-vies" role="img" aria-label={`${mesures.vies}/${VIES}`}>{Array.from({ length: VIES }, (_, i) => <svg key={i} viewBox="0 0 24 24" data-perdue={i >= mesures.vies || undefined}><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 8-10 13Z" /></svg>)}</span>}
                   </>
                 )}

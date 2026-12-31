@@ -915,6 +915,7 @@ export const zh: Textes = {
     commencer: "开始",
     ecoute: "请听…",
     aToi: "轮到你了！",
+    envers: "倒着弹！",
     reecouter: "再听一遍",
     saute: "跳到这里！",
     esquive: "躲得好！",
