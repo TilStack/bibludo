@@ -257,6 +257,8 @@ export const fr = {
   },
 
   contact: {
+    /** Des jeux proposés par des joueurs, en exemple. Un jeu sorti prend son nom dans `jeux`. */
+    exemples: { titre: "Vos idées", par: "Proposé par", harpe: "La harpe de David" },
     titre: "Une idée de jeu\u00a0? Écris-moi",
     intro: "Bibludo grandit avec vos idées. Je lis chaque message, et les meilleures propositions rejoindront le catalogue.",
     createur: "TilStack, créateur de Bibludo",

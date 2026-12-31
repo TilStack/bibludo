@@ -252,6 +252,7 @@ export const zh: Textes = {
   },
 
   contact: {
+    exemples: { titre: "大家的点子", par: "推荐人：", harpe: "大卫的琴" },
     titre: "有游戏点子吗？写信给我",
     intro: "Bibludo 靠你的点子成长。每封信我都会读，最好的建议会加进网站。",
     createur: "TilStack，Bibludo 的作者",

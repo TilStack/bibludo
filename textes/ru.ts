@@ -261,6 +261,7 @@ export const ru: Textes = {
   },
 
   contact: {
+    exemples: { titre: "Ваши идеи", par: "Автор идеи:", harpe: "Арфа Давида" },
     titre: "Есть идея для игры? Напиши мне",
     intro: "Bibludo растёт благодаря твоим идеям. Я читаю каждое сообщение, и лучшие предложения появятся на сайте.",
     createur: "TilStack, создатель Bibludo",

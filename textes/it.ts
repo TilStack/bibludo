@@ -253,6 +253,7 @@ export const it: Textes = {
   },
 
   contact: {
+    exemples: { titre: "Le vostre idee", par: "Proposto da", harpe: "L'arpa di Davide" },
     titre: "Hai un'idea per un gioco? Scrivimi",
     intro: "Bibludo cresce con le tue idee. Leggo ogni messaggio, e le proposte migliori entreranno nel sito.",
     createur: "TilStack, creatore di Bibludo",

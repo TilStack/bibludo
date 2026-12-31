@@ -262,6 +262,7 @@ export const ar: Textes = {
   },
 
   contact: {
+    exemples: { titre: "أفكاركم", par: "اقتراح:", harpe: "قيثارة داود" },
     titre: "عندك فكرة لعبة؟ اكتب إلي",
     intro: "ينمو Bibludo بأفكارك. أقرأ كل رسالة، وأفضل الاقتراحات ستدخل الموقع.",
     createur: "TilStack، صانع Bibludo",

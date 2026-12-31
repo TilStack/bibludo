@@ -257,6 +257,7 @@ export const he: Textes = {
   },
 
   contact: {
+    exemples: { titre: "הרעיונות שלכם", par: "הציע/ה:", harpe: "הנבל של דוד" },
     titre: "יש לכם רעיון למשחק? כתבו לי",
     intro: "Bibludo גדל בזכות הרעיונות שלכם. אני קורא כל הודעה, וההצעות הטובות ייכנסו לאתר.",
     createur: "TilStack, היוצר של Bibludo",
