@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { composerMessage, lienEmail, lienWhatsapp, type Sujet } from "@/lib/contact";
-import { decorDe } from "@/lib/jeux";
+import { decorDe, JEUX } from "@/lib/jeux";
 import { SITE } from "@/lib/site";
 import { Choix } from "./Choix";
 import { EnTete } from "./EnTete";
@@ -13,7 +13,24 @@ import { Mascotte } from "./Mascotte";
 
 const SUJETS: Sujet[] = ["jeu", "message"];
 
-/** Deux idées de joueurs, pour donner envie d'en proposer d'autres. */
+/** `harpe` peut manquer au catalogue : son nom vient alors de `contact.exemples`. */
+const IDEES = [
+  { id: "harpe", personne: "Tientcheu Jabiol" },
+  { id: "muraille", personne: "Safira" },
+];
+
+function Harpe() {
+  return (
+    <svg viewBox="0 0 60 60" aria-hidden="true">
+      <rect width="60" height="60" fill="#5b4a94" />
+      <circle cx="47" cy="13" r="5" fill="#ffd04a" />
+      <path d="M21 17v27M27 18v28M33 21v24M39 25v16" stroke="#fff3cf" strokeWidth="1.800" />
+      <path d="M15 11v31q0 8 9 8 15 0 22-19M15 13q8-5 14 2t17 7v9" fill="none" stroke="#f0a92e" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Deux idées de joueurs, pour donner envie d'en proposer d'autres. Elles mènent au jeu dès qu'il est dans le catalogue. */
 function Exemples() {
   const { contact: { exemples: t }, jeux, catalogue } = useTextes();
   const langue = useLangue();
@@ -21,25 +38,26 @@ function Exemples() {
     <section className="exemples">
       <h2>{t.titre}</h2>
       <ul>
-        <li>
-          {/* À remplacer par un lien, comme pour la muraille, quand le jeu sera sorti. */}
-          <div className="exemple">
-            <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect width="60" height="60" fill="#5b4a94" />
-              <circle cx="47" cy="13" r="5" fill="#ffd04a" />
-              <path d="M21 17v27M27 18v28M33 21v24M39 25v16" stroke="#fff3cf" strokeWidth="1.800" />
-              <path d="M15 11v31q0 8 9 8 15 0 22-19M15 13q8-5 14 2t17 7v9" fill="none" stroke="#f0a92e" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            <span><strong>{t.harpe}</strong>{t.par} <bdi>Tientcheu Jabiol</bdi></span>
-            <small>{catalogue.bientot}</small>
-          </div>
-        </li>
-        <li>
-          <Lien className="exemple" href="/jeux/muraille">
-            <Image src={decorDe("muraille", langue)} alt="" width={60} height={60} unoptimized />
-            <span><strong>{jeux.muraille.nom}</strong>{t.par} <bdi>Safira</bdi></span>
-          </Lien>
-        </li>
+        {IDEES.map(({ id, personne }) => {
+          const jeu = JEUX.find((j) => j.id === id && j.lien);
+          const auteur = <>{t.par} <bdi>{personne}</bdi></>;
+          return (
+            <li key={id}>
+              {jeu ? (
+                <Lien className="exemple" href={jeu.lien!}>
+                  {id === "harpe" ? <Harpe /> : <Image src={decorDe(jeu.id, langue)} alt="" width={60} height={60} unoptimized />}
+                  <span><strong>{jeux[jeu.id].nom}</strong>{auteur}</span>
+                </Lien>
+              ) : (
+                <div className="exemple">
+                  <Harpe />
+                  <span><strong>{t.harpe}</strong>{auteur}</span>
+                  <small>{catalogue.bientot}</small>
+                </div>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </section>
   );
