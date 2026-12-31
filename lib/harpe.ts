@@ -1,13 +1,16 @@
 import type { Niveau } from "./quiz.ts";
 
 /**
- * « La harpe de David » (1 Samuel 16.14-23) : dix soirs au palais, une corde à gagner par soir.
- * Chaque soir enchaîne quatre épreuves, qui font monter la paix du roi. Tout ce qui se règle est dans `regles`.
+ * « La harpe de David » (1 Samuel 16.14-23) : douze soirs au palais, une corde à gagner par soir.
+ * Un soir, une épreuve. Les quatre épreuves se suivent, puis reviennent sous une autre forme. Tout ce qui se règle est dans `regles`.
  */
 
-export const SOIRS = 10;
+export const SOIRS = 12;
 export const EPREUVES = ["accord", "melodie", "lumieres", "souffle"] as const;
 export type NomEpreuve = (typeof EPREUVES)[number];
+export const epreuveDuSoir = (soir: number) => EPREUVES[soir % EPREUVES.length];
+/** 0 la première fois, puis 1 et 2 : à chaque retour, l'épreuve se joue autrement. */
+export const formeDuSoir = (soir: number) => Math.floor(soir / EPREUVES.length);
 
 /** Paix qu'il faut atteindre, sur 100, pour une, deux et trois étoiles. La première ouvre le soir suivant. */
 export const SEUILS = [50, 75, 92] as const;
@@ -37,59 +40,62 @@ export interface Regles {
   cordes: number;
   /** Cordes à accorder, justesse demandée en centièmes de demi-ton, flèche d'aide. */
   accorder: number; tolerance: number; fleche: boolean;
+  /** Accord, autres formes : centièmes par seconde. La corde se relâche, ou la bonne note se promène. */
+  relache: number; promenade: number;
   /** Mélodie : notes au premier tour, notes de plus par tour, secondes par note. */
-  debut: number; ajout: number; tempo: number;
+  debut: number; ajout: number; tempo: number; tours: number;
+  /** Mélodie, autres formes : à rejouer de la fin au début, ou à retenir en n'entendant que la note ajoutée. */
+  envers: boolean; nouvelle: boolean;
   /** Lumières : phrases de seize temps, secondes par temps, secondes de chute, écart permis, deux notes à la fois. */
   phrases: number; temps: number; chute: number; fenetre: number; ensemble: boolean;
+  /** Les lumières s'éteignent avant d'arriver. */
+  eteintes: boolean;
   /** Lances jetées dans le soir, et secondes pour sauter. */
   lances: number; reflexe: number;
-  /** Souffle : largeur permise autour de la lumière, secondes par demi-souffle au départ, souffle irrégulier. */
+  /** Souffle : largeur permise autour de la lumière, secondes par demi-souffle au départ, souffle qui change de vitesse. */
   bande: number; demi: number; irregulier: boolean;
+  /** La lumière du souffle se cache par moments. */
+  cachee: boolean;
 }
 
-const BASES: Record<Niveau, Regles> = {
-  0: { cordes: 4, accorder: 1, tolerance: 20, fleche: true, debut: 2, ajout: 1, tempo: 0.64, phrases: 2, temps: 0.82, chute: 2.9, fenetre: 0.32, ensemble: false, lances: 1, reflexe: 3.4, bande: 0.18, demi: 2.4, irregulier: false },
-  1: { cordes: 5, accorder: 2, tolerance: 13, fleche: false, debut: 3, ajout: 1, tempo: 0.54, phrases: 2, temps: 0.72, chute: 2.4, fenetre: 0.25, ensemble: false, lances: 2, reflexe: 2.4, bande: 0.14, demi: 2.1, irregulier: false },
-  2: { cordes: 6, accorder: 3, tolerance: 8, fleche: false, debut: 4, ajout: 2, tempo: 0.44, phrases: 3, temps: 0.64, chute: 1.95, fenetre: 0.19, ensemble: true, lances: 2, reflexe: 1.7, bande: 0.11, demi: 1.8, irregulier: true },
+type Base = Pick<Regles, "cordes" | "accorder" | "tolerance" | "fleche" | "debut" | "tempo" | "phrases" | "temps" | "chute" | "fenetre" | "lances" | "reflexe" | "bande" | "demi">;
+const BASES: Record<Niveau, Base> = {
+  0: { cordes: 4, accorder: 3, tolerance: 20, fleche: true, debut: 2, tempo: 0.64, phrases: 2, temps: 0.82, chute: 2.9, fenetre: 0.32, lances: 1, reflexe: 3.4, bande: 0.18, demi: 2.4 },
+  1: { cordes: 5, accorder: 4, tolerance: 13, fleche: false, debut: 3, tempo: 0.54, phrases: 3, temps: 0.72, chute: 2.4, fenetre: 0.25, lances: 2, reflexe: 2.4, bande: 0.14, demi: 2.1 },
+  2: { cordes: 6, accorder: 5, tolerance: 8, fleche: false, debut: 4, tempo: 0.44, phrases: 3, temps: 0.64, chute: 1.95, fenetre: 0.19, lances: 2, reflexe: 1.7, bande: 0.11, demi: 1.8 },
 };
 
-/** Les règles d'un soir, de 0 à 9 : le jeu se corse un peu chaque soir. */
+/** Les règles d'un soir, à partir de 0 : le jeu se corse un peu chaque soir, et change de forme tous les quatre soirs. */
 export function regles(soir: number, niveau: Niveau): Regles {
   const b = BASES[niveau];
   const part = soir / (SOIRS - 1);
+  const forme = formeDuSoir(soir);
+  const tolerance = b.tolerance * (1 - 0.2 * part);
   return {
     ...b,
-    cordes: b.cordes + (soir >= 4 ? 1 : 0),
-    accorder: b.accorder + Math.floor(soir / 4),
-    tolerance: b.tolerance * (1 - 0.2 * part),
-    debut: b.debut + Math.floor(soir / 3),
+    cordes: b.cordes + (forme > 0 ? 1 : 0),
+    tolerance,
+    relache: forme === 1 ? tolerance * 1.5 : 0,
+    promenade: forme === 2 ? tolerance * 1.8 : 0,
+    ajout: 1,
+    // À l'envers, c'est bien plus dur : un tour de moins.
+    tours: forme === 1 ? 4 : 5,
     tempo: b.tempo * (1 - 0.2 * part),
-    phrases: b.phrases + (soir >= 7 ? 1 : 0),
+    envers: forme === 1,
+    nouvelle: forme === 2,
     temps: b.temps * (1 - 0.15 * part),
     chute: b.chute * (1 - 0.2 * part),
     fenetre: b.fenetre * (1 - 0.12 * part),
-    ensemble: b.ensemble || soir >= 5,
-    // Le premier soir, on découvre ; ensuite Saül lève sa lance, deux fois au plus (1 Samuel 18.11).
-    lances: soir === 0 && niveau === 0 ? 0 : soir >= 6 ? 2 : b.lances,
+    ensemble: forme === 1,
+    eteintes: forme === 2,
+    // Saül lève sa lance deux fois au plus (1 Samuel 18.11).
+    lances: forme > 0 ? 2 : b.lances,
     reflexe: b.reflexe * (1 - 0.15 * part),
     bande: b.bande * (1 - 0.15 * part),
     demi: b.demi * (1 - 0.12 * part),
-    irregulier: b.irregulier || soir >= 8,
+    irregulier: forme === 1,
+    cachee: forme === 2,
   };
-}
-
-export const NOUVEAUTES = ["lance", "corde", "ensemble", "souffle", "longue"] as const;
-export type Nouveaute = (typeof NOUVEAUTES)[number];
-/** Ce qui change ce soir, pour l'annoncer la veille. */
-export function nouveaute(soir: number, niveau: Niveau): Nouveaute | null {
-  if (soir === 0) return null;
-  const [avant, apres] = [regles(soir - 1, niveau), regles(soir, niveau)];
-  if (apres.lances > avant.lances) return "lance";
-  if (apres.cordes > avant.cordes) return "corde";
-  if (apres.ensemble && !avant.ensemble) return "ensemble";
-  if (apres.irregulier && !avant.irregulier) return "souffle";
-  if (apres.debut > avant.debut) return "longue";
-  return null;
 }
 
 /* --- La mélodie du soir --- */
@@ -145,18 +151,23 @@ export interface Accord {
   /** Les cordes à accorder, dans l'ordre, et l'écart de chacune. */
   aFaire: number[]; ecarts: number[];
   rang: number; juste: number; temps: number; rappel: number; sonne: number;
+  /** Secondes depuis le début, pour la note qui se promène. */
+  horloge: number;
   qualites: number[]; fini: boolean;
 }
 export const ECART_MAXIMUM = 260;
 /** Secondes de justesse avant que la corde soit gardée. */
 const TENIR = 0.4;
+/** La même durée quand la corde ou la note bouge : il faut l'accompagner. */
+const TENIR_MOUVANTE = 1.6;
+export const aTenir = ({ r }: Accord) => (r.relache || r.promenade ? TENIR_MOUVANTE : TENIR);
 /** Secondes par corde sans perdre de paix. */
 const TRANQUILLE = 9;
 
 export function commencerAccord(r: Regles, hasard: Hasard = Math.random): Accord {
   const libres = Array.from({ length: r.cordes }, (_, i) => i);
   const aFaire = Array.from({ length: Math.min(r.accorder, r.cordes) }, () => libres.splice(Math.floor(hasard() * libres.length), 1)[0]).sort((a, b) => a - b);
-  return { genre: "accord", r, aFaire, ecarts: aFaire.map(() => (80 + hasard() * 150) * (hasard() < 0.5 ? -1 : 1)), rang: 0, juste: 0, temps: 0, rappel: 0.5, sonne: 0, qualites: [], fini: false };
+  return { genre: "accord", r, aFaire, ecarts: aFaire.map(() => (80 + hasard() * 150) * (hasard() < 0.5 ? -1 : 1)), rang: 0, juste: 0, temps: 0, rappel: 0.5, sonne: 0, horloge: 0, qualites: [], fini: false };
 }
 
 /** Tend (plus) ou détend (moins) la corde. */
@@ -179,10 +190,14 @@ function avancerAccord(p: Accord, dt: number): EvenementHarpe[] {
     p.rappel = 2.8;
     sorties.push({ genre: "corde", corde, guide: true }, { genre: "corde", corde, ecart: p.ecarts[p.rang], retard: 0.8 });
   }
-  p.juste = Math.abs(p.ecarts[p.rang]) <= p.r.tolerance ? p.juste + dt : 0;
-  if (p.juste < TENIR) return sorties;
+  p.horloge += dt;
+  p.ecarts[p.rang] = Math.max(-ECART_MAXIMUM, Math.min(ECART_MAXIMUM, p.ecarts[p.rang] - (p.r.relache + p.r.promenade * Math.cos(p.horloge * 1.6)) * dt));
+  const mouvante = aTenir(p) === TENIR_MOUVANTE;
+  // Une corde qui bouge ne fait pas tout perdre quand elle s'échappe un instant.
+  p.juste = Math.abs(p.ecarts[p.rang]) <= p.r.tolerance ? p.juste + dt : mouvante ? Math.max(0, p.juste - dt) : 0;
+  if (p.juste < aTenir(p)) return sorties;
   p.ecarts[p.rang] = 0;
-  p.qualites.push(Math.max(0.4, Math.min(1, 1 - (p.temps - TRANQUILLE) / 25)));
+  p.qualites.push(Math.max(0.4, Math.min(1, 1 - (p.temps - TRANQUILLE - (mouvante ? 4 : 0)) / 25)));
   p.rang++;
   p.juste = p.temps = 0;
   p.rappel = 1.1;
@@ -197,6 +212,9 @@ export interface Melodie {
   cordes: number; debut: number; ajout: number; tempo: number;
   /** Nombre de tours. `Infinity` : le chant sans fin. */
   tours: number;
+  envers: boolean; nouvelle: boolean;
+  /** Après une erreur, ou quand le joueur le demande, on réentend tout. */
+  tout: boolean;
   notes: number[];
   tour: number; vies: number; erreurs: number; reecoutes: number;
   phase: "ecoute" | "joue";
@@ -206,17 +224,16 @@ export interface Melodie {
   fini: boolean;
   hasard: Hasard;
 }
-export const TOURS = 3;
 export const VIES = 3;
 
 export function commencerMelodie(r: Regles, air: readonly Note[]): Melodie {
-  return { genre: "melodie", cordes: r.cordes, debut: r.debut, ajout: r.ajout, tempo: r.tempo, tours: TOURS, notes: air.map(({ corde }) => corde), tour: 0, vies: VIES, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard: Math.random };
+  return { genre: "melodie", cordes: r.cordes, debut: r.debut, ajout: r.ajout, tempo: r.tempo, tours: r.tours, envers: r.envers, nouvelle: r.nouvelle, tout: true, notes: air.map(({ corde }) => corde), tour: 0, vies: VIES, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard: Math.random };
 }
 
 /** Le chant sans fin : une note de plus à chaque tour. Une seule erreur l'arrête, deux au niveau facile. */
 export function commencerChant(niveau: Niveau, hasard: Hasard = Math.random): Melodie {
   const r = regles(niveau === 0 ? 0 : 4, niveau);
-  return { genre: "melodie", cordes: r.cordes, debut: 2, ajout: 1, tempo: r.tempo, tours: Infinity, notes: [2], tour: 0, vies: niveau === 0 ? 2 : 1, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard };
+  return { genre: "melodie", cordes: r.cordes, debut: 2, ajout: 1, tempo: r.tempo, tours: Infinity, envers: false, nouvelle: false, tout: true, notes: [2], tour: 0, vies: niveau === 0 ? 2 : 1, erreurs: 0, reecoutes: 0, phase: "ecoute", rang: 0, attente: 0.8, fini: false, hasard };
 }
 
 export function longueur(p: Melodie, tour = p.tour) {
@@ -227,23 +244,30 @@ export function longueur(p: Melodie, tour = p.tour) {
 /** La plus longue mélodie rejouée en entier. */
 export const plusLongue = (p: Melodie) => (p.tour === 0 ? 0 : p.debut + (p.tour - 1) * p.ajout);
 
+/** La corde à toucher maintenant. */
+export const attendue = (p: Melodie) => p.notes[p.envers ? longueur(p) - 1 - p.rang : p.rang];
+
+/** Reprend l'écoute, depuis le début ou à la note ajoutée. */
+function ecouter(p: Melodie, attente: number, tout: boolean) {
+  p.phase = "ecoute";
+  p.tout = tout;
+  p.rang = p.nouvelle && !tout && p.tour > 0 ? longueur(p, p.tour - 1) : 0;
+  p.attente = attente;
+}
+
 export function rejouer(p: Melodie, corde: number): EvenementHarpe[] {
   if (p.fini || p.phase !== "joue") return [];
-  if (corde !== p.notes[p.rang]) {
+  if (corde !== attendue(p)) {
     p.erreurs++;
     p.vies--;
     p.fini = p.vies === 0;
-    p.phase = "ecoute";
-    p.rang = 0;
-    p.attente = 1.3;
+    ecouter(p, 1.3, true);
     return [{ genre: "ratee" }];
   }
   const sorties: EvenementHarpe[] = [{ genre: "touchee", corde, parfaite: true }];
   if (++p.rang < longueur(p)) return sorties;
   p.tour++;
-  p.rang = 0;
-  p.phase = "ecoute";
-  p.attente = 1.3;
+  ecouter(p, 1.3, false);
   p.fini = p.tour >= p.tours;
   return [...sorties, { genre: "tour" }];
 }
@@ -251,9 +275,7 @@ export function rejouer(p: Melodie, corde: number): EvenementHarpe[] {
 export function reecouter(p: Melodie) {
   if (p.fini || p.phase !== "joue") return;
   p.reecoutes++;
-  p.phase = "ecoute";
-  p.rang = 0;
-  p.attente = 0.4;
+  ecouter(p, 0.4, true);
 }
 
 function avancerMelodie(p: Melodie, dt: number): EvenementHarpe[] {
@@ -378,13 +400,15 @@ export interface Souffle {
   tenu: boolean; tenues: number; duree: number; fini: boolean;
 }
 export const CORDES_SOUFFLE = 9;
-export const DEMI_SOUFFLES = 8;
+export const DEMI_SOUFFLES = 12;
 /** Suivre la lumière neuf dixièmes du temps suffit pour toute la paix. */
 const PRESQUE = 0.9;
 
 export const commencerSouffle = (r: Regles): Souffle => ({ genre: "souffle", r, phase: 0, main: null, tenu: false, tenues: 0, duree: 0, fini: false });
 /** Où est la lumière, de 0 à 1 : à droite quand le roi a inspiré. */
 export const lueur = (p: Souffle) => (1 - Math.cos(p.phase * Math.PI)) / 2;
+/** La lumière se cache un demi-souffle sur trois : une fois à l'aller, une fois au retour. */
+export const cachee = (p: Souffle) => p.r.cachee && Math.floor(p.phase) % 3 === 2;
 export const inspire = (p: Souffle) => Math.floor(p.phase) % 2 === 0;
 /** Le souffle ralentit à mesure que le roi s'apaise. */
 const dureeDemi = (p: Souffle) => p.r.demi * (1 + (0.6 * p.phase) / DEMI_SOUFFLES) * (p.r.irregulier ? [1, 0.75, 1.25, 0.85][Math.floor(p.phase) % 4] : 1);
@@ -417,9 +441,9 @@ export const noteDuSouffle = (corde: number, demi: number) => SOUFFLES[demi % 4]
 
 export type Epreuve = Accord | Melodie | Lumieres | Souffle;
 
-export function commencer(nom: NomEpreuve, soir: number, niveau: Niveau, hasard: Hasard = Math.random): Epreuve {
+export function commencer(soir: number, niveau: Niveau, hasard: Hasard = Math.random): Epreuve {
   const r = regles(soir, niveau);
-  switch (nom) {
+  switch (epreuveDuSoir(soir)) {
     case "accord": return commencerAccord(r, hasard);
     case "melodie": return commencerMelodie(r, airDuSoir(soir, niveau));
     case "lumieres": return commencerLumieres(r, airDuSoir(soir, niveau), hasard);
@@ -437,7 +461,7 @@ export function avancer(p: Epreuve, dt: number): EvenementHarpe[] {
   }
 }
 
-/** Part de la paix gagnée dans cette épreuve, de 0 à 1. */
+/** Part de la paix gagnée, de 0 à 1. */
 export function reussite(p: Epreuve): number {
   const borner = (part: number) => Math.max(0, Math.min(1, part));
   switch (p.genre) {
@@ -457,8 +481,8 @@ export function reussite(p: Epreuve): number {
   }
 }
 
-/** La paix du roi, de 0 à 100, avec les épreuves finies et celle en cours. */
-export const paixDe = (reussites: readonly number[]) => Math.round((reussites.reduce((somme, r) => somme + r, 0) / EPREUVES.length) * 100);
+/** La paix du roi, de 0 à 100. */
+export const paixDe = (p: Epreuve) => Math.round(reussite(p) * 100);
 
 /* --- Ce qu'on garde --- */
 

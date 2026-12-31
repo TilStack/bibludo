@@ -36,16 +36,26 @@
   },
   {
     "id": "soir8",
+    "texte": "So danke ich auch dir mit Psalterspiel für deine Treue, mein Gott; ich lobsinge dir auf der Harfe, du Heiliger in Israel.",
+    "reference": "Psalm 71,22"
+  },
+  {
+    "id": "soir9",
+    "texte": "… daß ich hineingehe zum Altar Gottes, zu dem Gott, der meine Freude und Wonne ist, und dir, Gott, auf der Harfe danke, mein Gott.",
+    "reference": "Psalm 43,4"
+  },
+  {
+    "id": "soir10",
     "texte": "Der HERR wird seinem Volk Kraft geben; der HERR wird sein Volk segnen mit Frieden.",
     "reference": "Psalm 29,11"
   },
   {
-    "id": "soir9",
+    "id": "soir11",
     "texte": "Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht.",
     "reference": "Johannes 14,27"
   },
   {
-    "id": "soir10",
+    "id": "soir12",
     "texte": "Und der Friede Gottes, welcher höher ist denn alle Vernunft, bewahre eure Herzen und Sinne in Christo Jesu!",
     "reference": "Philipper 4,7"
   }

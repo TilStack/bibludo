@@ -36,16 +36,26 @@
   },
   {
     "id": "soir8",
+    "texte": "Et je te louerai au son du luth, je chanterai ta fidélité, mon Dieu, je te célébrerai avec la harpe, Saint d'Israël !",
+    "reference": "Psaume 71.22"
+  },
+  {
+    "id": "soir9",
+    "texte": "J'irai vers l'autel de Dieu, de Dieu, ma joie et mon allégresse, et je te célébrerai sur la harpe, ô Dieu, mon Dieu !",
+    "reference": "Psaume 43.4"
+  },
+  {
+    "id": "soir10",
     "texte": "L'Éternel donne la force à son peuple ; l'Éternel bénit son peuple et le rend heureux.",
     "reference": "Psaume 29.11"
   },
   {
-    "id": "soir9",
+    "id": "soir11",
     "texte": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point.",
     "reference": "Jean 14.27"
   },
   {
-    "id": "soir10",
+    "id": "soir12",
     "texte": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos cœurs et vos pensées en Jésus-Christ.",
     "reference": "Philippiens 4.7"
   }

@@ -36,16 +36,26 @@
   },
   {
     "id": "soir8",
+    "texte": "Asimismo yo te alabaré con instrumento de salterio, oh Dios mío: tu verdad cantaré yo a ti en el arpa, oh Santo de Israel.",
+    "reference": "Salmo 71:22"
+  },
+  {
+    "id": "soir9",
+    "texte": "Y entraré al altar de Dios, al Dios alegría de mi gozo; y alabaréte con arpa, oh Dios, Dios mío.",
+    "reference": "Salmo 43:4"
+  },
+  {
+    "id": "soir10",
     "texte": "Jehová dará fortaleza a su pueblo: Jehová bendecirá a su pueblo en paz.",
     "reference": "Salmo 29:11"
   },
   {
-    "id": "soir9",
+    "id": "soir11",
     "texte": "La paz os dejo, mi paz os doy: no como el mundo la da, yo os la doy. No se turbe vuestro corazón, ni tenga miedo.",
     "reference": "Juan 14:27"
   },
   {
-    "id": "soir10",
+    "id": "soir12",
     "texte": "Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.",
     "reference": "Filipenses 4:7"
   }

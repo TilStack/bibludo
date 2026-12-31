@@ -2,8 +2,8 @@
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
-  ACCORD_FINAL, accordDe, avancer, cleSoirees, commencer, commencerChant, cordesGagnees, type Epreuve, EPREUVES, estOuvert, etoilesDe, type EvenementHarpe, GAMME, glisser, inspire, longueur, lueur,
-  noteDuSouffle, nouveaute, paixDe, plusLongue, pointsDe, reecouter, regles, rejouer, reussite, sauter, SEUILS, SOIRS, type Soirees, soirSuivant, tendre, toucher, VIES,
+  ACCORD_FINAL, accordDe, avancer, cleSoirees, commencer, commencerChant, cordesGagnees, epreuveDuSoir, type Epreuve, EPREUVES, estOuvert, etoilesDe, type EvenementHarpe, formeDuSoir, GAMME, glisser, inspire, longueur, lueur,
+  type NomEpreuve, noteDuSouffle, paixDe, plusLongue, pointsDe, reecouter, regles, rejouer, sauter, SEUILS, SOIRS, type Soirees, soirSuivant, tendre, toucher, VIES,
 } from "@/lib/harpe";
 import { COULEURS, type Instrument, monterHarpe } from "@/lib/harpe-corde";
 import type { RenduHarpe, Zone } from "@/lib/harpe-rendu";
@@ -47,11 +47,12 @@ export function Harpe({ versets }: { versets: VersetHarpe[] }) {
 }
 
 /** Ce que React affiche d'une épreuve. Le reste est dessiné à chaque image. */
-function mesurer(p: Epreuve | null, reussites: readonly number[]) {
+function mesurer(p: Epreuve | null) {
   return {
-    paix: paixDe(p ? [...reussites, reussite(p)] : reussites),
+    paix: p ? paixDe(p) : 0,
     ecoute: p?.genre === "melodie" && p.phase === "ecoute",
     rang: p?.genre === "melodie" && p.phase === "joue" ? p.rang : 0,
+    envers: p?.genre === "melodie" && p.envers,
     longueur: p?.genre === "melodie" ? longueur(p) : 0,
     vies: p?.genre === "melodie" ? p.vies : 0,
     serie: p?.genre === "lumieres" ? p.serie : 0,
@@ -67,18 +68,28 @@ const Etoiles = ({ nombre, nom }: { nombre: number; nom?: string }) => (
   </span>
 );
 
+const SIGNES: Record<NomEpreuve, string> = {
+  accord: "M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5",
+  melodie: "M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z",
+  lumieres: "M12 2v4M5 5l2.500 2.500M19 5l-2.500 2.500M18 15a6 6 0 1 1-12 0 6 6 0 0 1 12 0Z",
+  souffle: "M2 9h12a3 3 0 1 0-3-3M2 14h17a3 3 0 1 1-3 3M2 19h8",
+};
+/** Le signe d'une épreuve. */
+const Signe = ({ nom, titre }: { nom: NomEpreuve; titre?: string }) => (
+  <svg className="harpe-signe" viewBox="0 0 24 24" role={titre ? "img" : undefined} aria-label={titre} aria-hidden={titre ? undefined : true} style={{ "--corde": COULEURS[EPREUVES.indexOf(nom)] } as React.CSSProperties}><path d={SIGNES[nom]} /></svg>
+);
+
 function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau }) {
   const { harpe: t, partie: commun, jeux } = useTextes();
   const [soirees, setSoirees] = useState(() => lire<Soirees>(cleSoirees(niveau), {}));
   const [recordChant, setRecordChant] = useState(() => lire<Soirees>("bibludo.harpe.chant.records", {})[niveau] ?? 0);
   const [phase, setPhase] = useState<Phase>("soirs");
   const [soir, setSoir] = useState(() => soirSuivant(soirees));
-  const [reussites, setReussites] = useState<number[]>([]);
   /** Le chant sans fin n'appartient à aucun soir. */
   const [sansFin, setSansFin] = useState(false);
   /** L'épreuve vit hors de React : elle change soixante fois par seconde. */
   const [epreuve, setEpreuve] = useState<Epreuve | null>(null);
-  const [mesures, setMesures] = useState(() => mesurer(null, []));
+  const [mesures, setMesures] = useState(() => mesurer(null));
   const [avant, setAvant] = useState(0);
   const [sans3d, setSans3d] = useState(false);
 
@@ -93,7 +104,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
   const doigt = useRef<{ id: number; y: number } | null>(null);
   const fleche = useRef(0);
 
-  const nom = EPREUVES[Math.min(reussites.length, EPREUVES.length - 1)];
+  const [nom, forme] = [epreuveDuSoir(soir), formeDuSoir(soir)];
   const cordes = epreuve?.genre === "melodie" ? epreuve.cordes : regles(soir, niveau).cordes;
   const paix = mesures.paix;
   const etoiles = etoilesDe(paix);
@@ -169,7 +180,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
   const passer = useEffectEvent((p: Epreuve, dt: number) => {
     if (p.genre === "souffle" && fleche.current) reagir(glisser(p, (p.main ?? lueur(p)) + fleche.current * dt * VITESSE_MAIN), p);
     reagir(avancer(p, dt), p);
-    const nouvelles = mesurer(p, sansFin ? [] : reussites);
+    const nouvelles = mesurer(p);
     if ((Object.keys(nouvelles) as (keyof typeof nouvelles)[]).some((cle) => nouvelles[cle] !== mesures[cle])) setMesures(nouvelles);
   });
 
@@ -180,14 +191,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
       setRecordChant(Math.max(recordChant, plusLongue(p)));
       return setPhase("chant");
     }
-    const suite = [...reussites, reussite(p)];
-    setReussites(suite);
-    setMesures(mesurer(null, suite));
-    if (suite.length < EPREUVES.length) {
-      setEpreuve(null);
-      return setPhase("intro");
-    }
-    const total = paixDe(suite);
+    const total = paixDe(p);
     setAvant(soirees[soir] ?? 0);
     if (total > (soirees[soir] ?? 0)) {
       const nouvelles = { ...soirees, [soir]: total };
@@ -318,9 +322,8 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
     instrument.current?.vider();
     setSansFin(false);
     setSoir(numero);
-    setReussites([]);
     setEpreuve(null);
-    setMesures(mesurer(null, []));
+    setMesures(mesurer(null));
     setPhase("intro");
   }
   function chanter() {
@@ -328,15 +331,14 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
     instrument.current?.vider();
     const p = commencerChant(niveau);
     setSansFin(true);
-    setReussites([]);
     setEpreuve(p);
-    setMesures(mesurer(p, []));
+    setMesures(mesurer(p));
     setPhase("jeu");
   }
   function lancer() {
-    const p = commencer(nom, soir, niveau);
+    const p = commencer(soir, niveau);
     setEpreuve(p);
-    setMesures(mesurer(p, reussites));
+    setMesures(mesurer(p));
     setPhase("jeu");
   }
   function retourner() {
@@ -345,15 +347,14 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
     setSansFin(false);
     setEpreuve(null);
     setSoir(soirSuivant(soirees));
-    setReussites([]);
-    setMesures(mesurer(null, []));
+    setMesures(mesurer(null));
     setPhase("soirs");
   }
 
   const gagnees = cordesGagnees(soirees);
   const enSoiree = phase !== "soirs" && !sansFin;
   const genre = epreuve?.genre;
-  const demain = soir + 1 < SOIRS ? nouveaute(soir + 1, niveau) : null;
+  const annonce = (s: number) => (formeDuSoir(s) > 0 ? t.variantes[epreuveDuSoir(s)][formeDuSoir(s) - 1] : t.epreuves[epreuveDuSoir(s)].nom);
   const verset = versets[soir];
   return (
     <PageJeu {...PAGE} points={pointsDe(soirees)}>
@@ -384,7 +385,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
                 {genre === "melodie" && (
                   <>
                     <strong>{mesures.ecoute ? t.ecoute : t.aToi}</strong>
-                    <span className="harpe-notes" aria-hidden="true">{Array.from({ length: mesures.longueur }, (_, i) => <i key={i} data-faite={i < mesures.rang || undefined} />)}</span>
+                    <span className="harpe-notes" aria-hidden="true">{Array.from({ length: mesures.longueur }, (_, i) => <i key={i} data-faite={(mesures.envers ? mesures.longueur - 1 - i : i) < mesures.rang || undefined} />)}</span>
                     {mesures.vies < VIES && !sansFin && <span className="harpe-vies" role="img" aria-label={`${mesures.vies}/${VIES}`}>{Array.from({ length: VIES }, (_, i) => <svg key={i} viewBox="0 0 24 24" data-perdue={i >= mesures.vies || undefined}><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 8-10 13Z" /></svg>)}</span>}
                   </>
                 )}
@@ -413,9 +414,9 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
 
             {phase === "intro" && (
               <section className="harpe-carte">
-                <ol className="harpe-pas" aria-hidden="true">{EPREUVES.map((e, i) => <li key={e} data-faite={i < reussites.length || undefined} aria-current={e === nom ? "step" : undefined} />)}</ol>
+                <Signe nom={nom} />
                 <h2>{t.epreuves[nom].nom}</h2>
-                <p>{t.epreuves[nom].aide}{nom === "lumieres" && regles(soir, niveau).lances > 0 && <> <strong>{t.gare}</strong></>}</p>
+                <p>{forme > 0 ? t.variantes[nom][forme - 1] : t.epreuves[nom].aide}{nom === "lumieres" && regles(soir, niveau).lances > 0 && <> <strong>{t.gare}</strong></>}</p>
                 <button type="button" className="bouton bouton-rouge" ref={boutonRef} onClick={lancer}>{t.commencer}</button>
               </section>
             )}
@@ -445,7 +446,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
                 {etoiles > 0 && avant < SEUILS[0] && <p className="harpe-gain">{gagnees === SOIRS ? t.fin : t.corde}</p>}
                 {etoiles > 0 ? <p className="harpe-verset">{typo(verset.texte)} <cite>{verset.reference}</cite></p> : <p>{t.essaie}</p>}
                 {etoiles < SEUILS.length && <p className="harpe-manque">{t.encore(paix, SEUILS[etoiles])}</p>}
-                {etoiles > 0 && demain && <p className="harpe-demain"><strong>{t.demain}</strong> · {t.nouveautes[demain]}</p>}
+                {etoiles > 0 && soir + 1 < SOIRS && <p className="harpe-demain"><strong>{t.demain}</strong> · {annonce(soir + 1)}</p>}
                 <div className="actions">
                   {etoiles > 0 && soir + 1 < SOIRS && <button type="button" className="bouton bouton-rouge" ref={boutonRef} onClick={() => ouvrir(soir + 1)}>{t.suivant}</button>}
                   <button type="button" className={`bouton ${etoiles > 0 && soir + 1 < SOIRS ? "bouton-doux" : "bouton-rouge"}`} ref={etoiles > 0 && soir + 1 < SOIRS ? undefined : boutonRef} onClick={() => ouvrir(soir)}>{t.rejouer}</button>
@@ -455,6 +456,7 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
             )}
             {phase === "soirs" && (
               <section className="harpe-carte harpe-soirs">
+                <div className="harpe-methodes">{EPREUVES.map((e) => <Signe key={e} nom={e} titre={t.epreuves[e].nom} />)}</div>
                 <ol>
                   {Array.from({ length: SOIRS }, (_, i) => {
                     const n = etoilesDe(soirees[i] ?? 0);
@@ -462,8 +464,8 @@ function Palais({ versets, niveau }: { versets: VersetHarpe[]; niveau: Niveau })
                     return (
                       <li key={i}>
                         <button
-                          type="button" disabled={!ouvert} data-gagnee={n > 0 || undefined} aria-current={i === soir ? "step" : undefined} style={{ "--corde": COULEURS[i % 5] } as React.CSSProperties}
-                          aria-label={`${t.soir(i + 1, SOIRS)}, ${ouvert ? commun.etoiles(n) : t.ferme}`} onClick={() => ouvrir(i)}
+                          type="button" disabled={!ouvert} data-gagnee={n > 0 || undefined} aria-current={i === soir ? "step" : undefined} style={{ "--corde": COULEURS[i % EPREUVES.length] } as React.CSSProperties}
+                          aria-label={`${t.soir(i + 1, SOIRS)}, ${t.epreuves[epreuveDuSoir(i)].nom}, ${ouvert ? commun.etoiles(n) : t.ferme}`} onClick={() => ouvrir(i)}
                         >
                           {ouvert ? i + 1 : <svg className="harpe-cadenas" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z" /></svg>}
                           {ouvert && <Etoiles nombre={n} />}

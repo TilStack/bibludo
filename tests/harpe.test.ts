@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { fusionner } from "../lib/fusion.ts";
 import {
-  airDuSoir, avancer, cleSoirees, commencer, commencerChant, cordesGagnees, type Epreuve, EPREUVES, estOuvert, etoilesDe, glisser, longueur, lueur, NOUVEAUTES, nouveaute, paixDe, plusLongue,
+  airDuSoir, attendue, avancer, cachee, cleSoirees, commencer, commencerChant, cordesGagnees, type Epreuve, EPREUVES, epreuveDuSoir, estOuvert, etoilesDe, glisser, longueur, lueur, paixDe, plusLongue,
   reecouter, regles, rejouer, reussite, sauter, SOIRS, soirSuivant, tendre, totalEtoiles, toucher,
 } from "../lib/harpe.ts";
 import type { Niveau } from "../lib/quiz.ts";
@@ -28,7 +28,7 @@ function jouer(p: Epreuve, soin: number) {
     } else if (p.genre === "melodie") {
       if (p.phase === "joue" && pensee <= 0) {
         pensee = 0.4;
-        rejouer(p, Math.random() < 0.9 + 0.1 * soin || soin === 1 ? p.notes[p.rang] : (p.notes[p.rang] + 1) % p.cordes);
+        rejouer(p, Math.random() < 0.9 + 0.1 * soin || soin === 1 ? attendue(p) : (attendue(p) + 1) % p.cordes);
       }
     } else if (p.genre === "lumieres") {
       if (p.lance) {
@@ -66,32 +66,84 @@ test("chaque niveau est plus dur que le précédent, et chaque soir au moins aut
   }
   for (const niveau of NIVEAUX) for (const soir of TOUS.slice(1)) {
     const [a, b] = [regles(soir - 1, niveau), regles(soir, niveau)];
-    assert.ok(b.cordes >= a.cordes && b.tolerance < a.tolerance && b.debut >= a.debut && b.chute < a.chute && b.lances >= a.lances && b.cordes <= 7);
+    assert.ok(b.cordes >= a.cordes && b.tolerance < a.tolerance && b.chute < a.chute && b.lances >= a.lances && b.cordes <= 7);
   }
-  assert.equal(regles(0, 0).lances, 0);
-  for (const niveau of NIVEAUX) assert.ok(TOUS.filter((soir) => nouveaute(soir, niveau)).length >= 4);
+});
+
+test("une épreuve par soir : les quatre se suivent, puis chacune revient autrement", () => {
+  assert.deepEqual(TOUS.slice(0, 5).map(epreuveDuSoir), ["accord", "melodie", "lumieres", "souffle", "accord"]);
+  assert.equal(SOIRS % EPREUVES.length, 0);
+  for (const niveau of NIVEAUX) for (const soir of TOUS) {
+    const p = commencer(soir, niveau);
+    const r = regles(soir, niveau);
+    assert.equal(p.genre, epreuveDuSoir(soir));
+    const formes = { accord: [r.relache > 0, r.promenade > 0], melodie: [r.envers, r.nouvelle], lumieres: [r.ensemble, r.eteintes], souffle: [r.irregulier, r.cachee] };
+    assert.deepEqual(formes[p.genre], [[false, false], [true, false], [false, true]][Math.floor(soir / 4)]);
+  }
 });
 
 test("un joueur parfait a trois étoiles chaque soir, un joueur moyen avance, un joueur absent non", () => {
   for (const niveau of NIVEAUX) for (const soir of TOUS) {
     const jouerSoir = (soin: number) => {
-      const parties = EPREUVES.map((nom) => jouer(commencer(nom, soir, niveau), soin));
-      return { paix: paixDe(parties.map(({ part }) => part)), secondes: parties.reduce((somme, { secondes }) => somme + secondes, 0) };
+      const p = commencer(soir, niveau);
+      const { secondes } = jouer(p, soin);
+      return { paix: paixDe(p), secondes };
     };
     const parfait = jouerSoir(1);
+    if (process.env.BILAN) console.log(niveau, soir, epreuveDuSoir(soir), parfait, [1, 2, 3].map(() => jouerSoir(0.8).paix));
     assert.equal(etoilesDe(parfait.paix), 3, `soir ${soir}, niveau ${niveau} : ${parfait.paix}`);
-    assert.ok(parfait.secondes > 50 && parfait.secondes < 200, `soir ${soir}, niveau ${niveau} : ${parfait.secondes} s`);
+    assert.ok(parfait.secondes > 5 && parfait.secondes < 90, `soir ${soir}, niveau ${niveau} : ${parfait.secondes} s`);
     if (niveau < 2) {
-      const moyen = Array.from({ length: 5 }, () => jouerSoir(0.8).paix).sort((a, b) => a - b)[2];
+      const moyen = Array.from({ length: 7 }, () => jouerSoir(0.8).paix).sort((a, b) => a - b)[3];
       assert.ok(moyen >= 50, `soir ${soir}, niveau ${niveau}, joueur moyen : ${moyen}`);
     }
+    assert.ok(etoilesDe(jouerSoir(0).paix) === 0, `soir ${soir}, niveau ${niveau}, joueur absent`);
   }
-  assert.equal(jouer(commencer("lumieres", 3, 1), 0).part, 0);
-  assert.equal(jouer(commencer("melodie", 3, 1), 0).part, 0);
+});
+
+test("la corde qui se relâche et la note qui se promène demandent d'accompagner la corde", () => {
+  for (const soir of [4, 8]) {
+    const p = commencer(soir, 0);
+    assert.ok(p.genre === "accord");
+    p.ecarts[0] = 0;
+    for (let i = 0; i < 60 * 1.7; i++) avancer(p, PAS);
+    assert.equal(p.rang, 0, "sans y toucher, la corde n'est pas gardée");
+  }
+});
+
+test("la mélodie à l'envers, puis celle dont on n'entend que la note ajoutée", () => {
+  const entendre = (p: Epreuve) => {
+    assert.ok(p.genre === "melodie");
+    let notes = 0;
+    while (p.phase === "ecoute") notes += avancer(p, PAS).filter((e) => e.genre === "corde").length;
+    return notes;
+  };
+  const envers = commencer(5, 0);
+  assert.ok(envers.genre === "melodie");
+  entendre(envers);
+  assert.equal(attendue(envers), envers.notes[longueur(envers) - 1]);
+  const p = commencer(9, 0);
+  assert.ok(p.genre === "melodie");
+  const tour = () => { for (let i = longueur(p); i > 0; i--) rejouer(p, attendue(p)); };
+  assert.equal(entendre(p), 2);
+  tour();
+  assert.equal(entendre(p), 1, "seulement la note ajoutée");
+  rejouer(p, (attendue(p) + 1) % p.cordes);
+  assert.equal(entendre(p), 3, "tout, après une erreur");
+  tour();
+  assert.equal(entendre(p), 1);
+  reecouter(p);
+  assert.equal(entendre(p), 4, "tout, à la demande");
+});
+
+test("la lumière du souffle ne se cache que par moments", () => {
+  const p = commencer(11, 1);
+  assert.ok(p.genre === "souffle");
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map((phase) => cachee({ ...p, phase })), [false, false, true, false, false, true]);
 });
 
 test("frapper toutes les cordes sans écouter ne calme pas le roi", () => {
-  const p = commencer("lumieres", 2, 1);
+  const p = commencer(2, 1);
   assert.ok(p.genre === "lumieres");
   for (let i = 0; !p.fini; i++) {
     avancer(p, PAS);
@@ -101,7 +153,7 @@ test("frapper toutes les cordes sans écouter ne calme pas le roi", () => {
 });
 
 test("la mélodie s'allonge à chaque tour, une erreur la fait réécouter", () => {
-  const p = commencer("melodie", 0, 1);
+  const p = commencer(1, 1);
   assert.ok(p.genre === "melodie");
   const attendre = () => { while (p.phase === "ecoute" && !p.fini) avancer(p, PAS); };
   assert.deepEqual(rejouer(p, 0), [], "on écoute d'abord");
@@ -117,7 +169,7 @@ test("la mélodie s'allonge à chaque tour, une erreur la fait réécouter", () 
     longueurs.push(longueur(p));
     for (let i = longueur(p); i > 0; i--) rejouer(p, p.notes[p.rang]);
   }
-  assert.deepEqual(longueurs, [3, 4, 5]);
+  assert.deepEqual(longueurs, [3, 4, 5, 6, 7]);
   assert.equal(reussite(p), 1 - 0.08 - 0.04);
 });
 
@@ -156,6 +208,6 @@ chaqueLangue((langue) => {
     for (const { texte, reference } of versets) assert.ok(texte.length > 10 && VERSET.test(reference));
     const t = TEXTES[langue].harpe;
     for (const nom of EPREUVES) assert.ok(t.epreuves[nom].nom && t.epreuves[nom].aide);
-    for (const nom of NOUVEAUTES) assert.ok(t.nouveautes[nom]);
+    for (const nom of EPREUVES) assert.ok(t.variantes[nom].length === 2 && t.variantes[nom].every((texte) => texte.length <= 65), nom);
   });
 });

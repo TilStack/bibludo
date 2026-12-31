@@ -36,16 +36,26 @@
   },
   {
     "id": "soir8",
+    "texte": "Io altresì ti celebrerò col saltèro, celebrerò la tua verità, o mio Dio! A te salmeggerò con la cetra, o Santo d'Israele!",
+    "reference": "Salmo 71:22"
+  },
+  {
+    "id": "soir9",
+    "texte": "Allora andrò all'altare di Dio, all'Iddio, ch'è la mia allegrezza ed il mio giubilo; e ti celebrerò con la cetra, o Dio, Dio mio!",
+    "reference": "Salmo 43:4"
+  },
+  {
+    "id": "soir10",
     "texte": "L'Eterno darà forza al suo popolo; l'Eterno benedirà il suo popolo dandogli pace.",
     "reference": "Salmo 29:11"
   },
   {
-    "id": "soir9",
+    "id": "soir11",
     "texte": "Io vi lascio pace; vi do la mia pace. Io non vi do come il mondo dà. Il vostro cuore non sia turbato e non si sgomenti.",
     "reference": "Giovanni 14:27"
   },
   {
-    "id": "soir10",
+    "id": "soir12",
     "texte": "E la pace di Dio che sopravanza ogni intelligenza, guarderà i vostri cuori e i vostri pensieri in Cristo Gesù.",
     "reference": "Filippesi 4:7"
   }

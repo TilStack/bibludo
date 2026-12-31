@@ -1,4 +1,4 @@
-import { CORDES_SOUFFLE, type Epreuve, lueur } from "./harpe.ts";
+import { aTenir, cachee, CORDES_SOUFFLE, type Epreuve, lueur } from "./harpe.ts";
 
 /** La grande harpe à toucher, dessinée en 2D sur un canevas. */
 
@@ -147,6 +147,19 @@ export function monterHarpe(toile: HTMLCanvasElement, calme: boolean): Instrumen
           for (let j = 0; j <= 60; j++) x[j ? "lineTo" : "moveTo"](place(active, n) + Math.sin((j / 60) * Math.PI) * onde(0)(j / 60), haut() + ((bas() - haut()) * j) / 60);
           x.stroke();
           x.setLineDash([]);
+          if (p.r.relache || p.r.promenade) {
+            // La corde ou la note bouge : l'anneau se remplit tant que les deux se suivent.
+            const Xa = place(active, n);
+            x.lineWidth = 6;
+            x.strokeStyle = "rgba(255,255,255,.3)";
+            x.beginPath();
+            x.arc(Xa, milieu, 26, 0, 7);
+            x.stroke();
+            x.strokeStyle = OR;
+            x.beginPath();
+            x.arc(Xa, milieu, 26, -Math.PI / 2, -Math.PI / 2 + Math.min(1, p.juste / aTenir(p)) * Math.PI * 2);
+            x.stroke();
+          }
           if (p.r.fleche && p.juste === 0) {
             const X = place(active, n) + (active === n - 1 ? -1 : 1) * Math.min(52, l * 0.125);
             const s = p.ecarts[p.rang] < 0 ? -1 : 1;
@@ -175,7 +188,7 @@ export function monterHarpe(toile: HTMLCanvasElement, calme: boolean): Instrumen
         x.setLineDash([]);
         const v = lueur(p);
         const r = Math.min(34, l * 0.075) * (0.85 + v * 0.35);
-        lumiere(X(v), Y(v), r, p.tenu ? OR : "#7fd0dc");
+        if (!cachee(p)) lumiere(X(v), Y(v), r, p.tenu ? OR : "#7fd0dc");
         if (p.main !== null) {
           x.strokeStyle = p.tenu ? "#fff" : "#ff8a70";
           x.lineWidth = 5;
@@ -203,7 +216,9 @@ export function monterHarpe(toile: HTMLCanvasElement, calme: boolean): Instrumen
             const v = 1 - (note.temps - p.horloge) / p.r.chute;
             const Y = haut() + (rond() - haut()) * v;
             if (v < 0 || note.etat === "touchee" || Y > bas()) continue;
-            x.globalAlpha = note.etat === "ratee" ? 0.25 : Math.min(1, v * 6);
+            const eclat = p.r.eteintes ? Math.max(0, Math.min(1, (0.62 - v) * 5)) : 1;
+            if (eclat === 0) continue;
+            x.globalAlpha = note.etat === "ratee" ? 0.25 : Math.min(eclat, v * 6);
             lumiere(place(note.corde, n), Y, r * 0.8, COULEURS[note.corde]);
             x.globalAlpha = 1;
           }
