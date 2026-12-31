@@ -925,6 +925,7 @@ export const ar: Textes = {
     commencer: "ابدأ",
     ecoute: "استمع…",
     aToi: "دورك الآن!",
+    envers: "بالعكس!",
     reecouter: "استمع مرة أخرى",
     saute: "اقفز هنا!",
     esquive: "أحسنت التفادي!",

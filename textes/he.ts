@@ -920,6 +920,7 @@ export const he: Textes = {
     commencer: "התחלה",
     ecoute: "הקשיבו…",
     aToi: "תורכם!",
+    envers: "הפוך!",
     reecouter: "להקשיב שוב",
     saute: "קפצו לכאן!",
     esquive: "התחמקות יפה!",

@@ -1,4 +1,4 @@
-import { aTenir, cachee, CORDES_SOUFFLE, type Epreuve, lueur } from "./harpe.ts";
+import { aTenir, attendue, cachee, CORDES_SOUFFLE, type Epreuve, lueur } from "./harpe.ts";
 
 /** La grande harpe à toucher, dessinée en 2D sur un canevas. */
 
@@ -198,9 +198,15 @@ export function monterHarpe(toile: HTMLCanvasElement, calme: boolean): Instrumen
         }
       } else {
         // Pendant l'écoute, les cordes que David ne joue pas s'effacent un peu.
-        x.globalAlpha = p?.genre === "melodie" && p.phase === "ecoute" ? 0.75 : 1;
+        x.globalAlpha = p?.genre === "melodie" && p.phase === "ecoute" ? 0.5 : 1;
         tendre(n, t, dt, (i) => COULEURS[i], p?.genre === "melodie" ? 5 : 3.5);
         x.globalAlpha = 1;
+        if (p?.genre === "melodie" && p.aide && p.phase === "joue" && !p.fini) {
+          const X = place(attendue(p), n);
+          x.fillStyle = "rgba(255,255,255,.16)";
+          x.fillRect(X - (l / n) * 0.36, haut(), (l / n) * 0.72, bas() - haut());
+          lumiere(X, milieu, rayon(n) * (calme ? 1 : 1 + 0.12 * Math.sin(t * 6)), COULEURS[attendue(p)]);
+        }
         if (p?.genre === "lumieres") {
           const r = rayon(n);
           for (let i = 0; i < n; i++) {

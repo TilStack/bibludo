@@ -924,6 +924,7 @@ export const ru: Textes = {
     commencer: "Начать",
     ecoute: "Слушай…",
     aToi: "Твоя очередь!",
+    envers: "Наоборот!",
     reecouter: "Послушать ещё",
     saute: "Прыгай сюда!",
     esquive: "Отличный прыжок!",

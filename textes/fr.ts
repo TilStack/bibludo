@@ -941,6 +941,7 @@ export const fr = {
     commencer: "Commencer",
     ecoute: "Écoute…",
     aToi: "À toi\u00a0!",
+    envers: "À l'envers\u00a0!",
     reecouter: "Réécouter",
     saute: "Saute ici\u00a0!",
     esquive: "Bien esquivé\u00a0!",
