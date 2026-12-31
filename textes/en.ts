@@ -290,6 +290,13 @@ export const en: Textes = {
     transfert: "Choose money transfer and enter the number.",
     envoyer: ["Send ", " and check the name before you confirm."],
     montantLibre: "the amount of your choice",
+    carte: {
+      bouton: "Bank card",
+      ouvrir: "Open WorldRemit",
+      etapes: ["On WorldRemit, choose Cameroon, then Mobile Money.", "Enter the number and the name shown here."],
+      payer: ["Send ", " and pay with your card."],
+      note: "If you know me and live abroad. WorldRemit asks you to send money only to someone you know, and may add fees.",
+    },
     note: "This gift goes to the creator of the site. It is not an offering or a tithe for the church.",
   },
 

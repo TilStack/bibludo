@@ -1488,6 +1488,9 @@ html:has(.presentation[open]) { overflow: hidden; }
 .moyens button { min-height: 58px; padding: 0 8px; border-radius: 17px; background: var(--creux); font-weight: 800; }
 .moyens [data-moyen="orange"][aria-pressed="true"] { background: #ff7900; color: #1d1206; }
 .moyens [data-moyen="mtn"][aria-pressed="true"] { background: #ffcb05; color: var(--nuit); }
+.moyens [data-moyen="carte"] { grid-column: 1 / -1; }
+.moyens [data-moyen="carte"][aria-pressed="true"] { background: var(--nuit); color: #fff; }
+[data-theme="sombre"] .moyens [data-moyen="carte"][aria-pressed="true"] { background: #fff; color: var(--nuit); }
 .numero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; font-size: 16px; }
 .numero b { display: block; font: var(--gras) 32px/1.2 var(--titre); }
 .boite ol { padding-inline-start: 24px; display: flex; flex-direction: column; gap: 6px; }

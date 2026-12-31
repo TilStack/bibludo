@@ -47,3 +47,6 @@ export const COMPTES_DON = [
     titulaire: "TIENTCHEU TOUKO ISRAEL",
   },
 ] as const;
+
+/** Pour payer par carte : le donateur passe par ce service, et l'argent arrive sur le premier compte ci-dessus. Aucune carte n'est saisie sur le site. */
+export const CARTE_DON = "https://www.worldremit.com/en/cameroon/mobile-money";
