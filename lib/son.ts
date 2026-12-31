@@ -147,3 +147,76 @@ function lancer(notes: Note[]) {
 
 export const sonMontee = () => lancer(MONTEE);
 export const sonOuverture = () => lancer(OUVERTURE);
+
+/* --- La harpe de David --- */
+
+/** Une corde pincée, calculée une fois par note (méthode de Karplus et Strong) : aucun fichier à charger. */
+const cordes = new Map<number, AudioBuffer>();
+let salle: AudioNode | null = null;
+
+function corde(c: AudioContext, frequence: number) {
+  const cle = Math.round(frequence * 10);
+  const connue = cordes.get(cle);
+  if (connue) return connue;
+  const periode = c.sampleRate / frequence - 0.5;
+  const entiere = Math.floor(periode);
+  const reste = periode - entiere;
+  const n = c.sampleRate * 3;
+  const tampon = c.createBuffer(1, n, c.sampleRate);
+  const d = tampon.getChannelData(0);
+  let bruit = 0;
+  for (let i = 0; i < entiere + 2; i++) d[i] = bruit += (Math.random() * 2 - 1 - bruit) * 0.45;
+  const moyenne = d.subarray(0, entiere + 2).reduce((a, b) => a + b, 0) / (entiere + 2);
+  for (let i = 0; i < entiere + 2; i++) d[i] -= moyenne;
+  const perte = 0.001 ** (1 / (frequence * 3.4));
+  const ancien = (i: number) => d[i - entiere] * (1 - reste) + (i > entiere ? d[i - entiere - 1] * reste : 0);
+  for (let i = entiere + 2; i < n; i++) d[i] = perte * 0.5 * (ancien(i) + ancien(i - 1));
+  const crete = d.reduce((a, b) => Math.max(a, Math.abs(b)), 0);
+  for (let i = 0; i < n; i++) d[i] *= (1 - i / n) / crete;
+  cordes.set(cle, tampon);
+  return tampon;
+}
+
+/** L'écho de la grande salle du palais. */
+function ouvrirSalle(c: AudioContext) {
+  const entree = c.createGain();
+  const limite = c.createDynamicsCompressor();
+  const echo = c.createConvolver();
+  const retour = c.createGain();
+  const n = c.sampleRate * 2;
+  const tampon = c.createBuffer(2, n, c.sampleRate);
+  for (const cote of [0, 1]) {
+    const d = tampon.getChannelData(cote);
+    let bruit = 0;
+    for (let i = 0; i < n; i++) d[i] = (bruit += (Math.random() * 2 - 1 - bruit) * 0.35) * (1 - i / n) ** 3;
+  }
+  echo.buffer = tampon;
+  entree.gain.value = 0.75;
+  retour.gain.value = 0.3;
+  entree.connect(limite);
+  entree.connect(echo).connect(retour).connect(limite);
+  limite.connect(c.destination);
+  return entree;
+}
+
+/** `ecart` : fausseté de la corde, en centièmes de demi-ton. `retard` : en secondes. */
+export function sonCorde(frequence: number, force = 0.5, ecart = 0, retard = 0) {
+  if (!lireReglages().son) return;
+  try {
+    contexte ??= new AudioContext();
+    void contexte.resume();
+    salle ??= ouvrirSalle(contexte);
+    const source = contexte.createBufferSource();
+    const volume = contexte.createGain();
+    source.buffer = corde(contexte, frequence);
+    source.playbackRate.value = 2 ** (ecart / 1200);
+    volume.gain.value = force;
+    source.connect(volume).connect(salle);
+    source.start(contexte.currentTime + retard);
+  } catch {
+    // Pas d'audio disponible : les cordes s'allument quand même.
+  }
+}
+export const sonAccord = (frequences: readonly number[], force = 0.2, pas = 0.13) => frequences.forEach((f, i) => sonCorde(f, force, 0, i * pas));
+/** La lance se plante dans le sol. */
+export const sonLance = () => jouer([140, 70], "triangle", 0.16, 0.3);
